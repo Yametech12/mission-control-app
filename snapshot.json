@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T22:25:12.000Z",
- "summary": "Improvement cycle 770 complete: routing check scored 3 of 5, no rule fixes. Scoreboard still 34 validated, 11 flagged, 34 unvalidated of 79.",
+ "generatedAt": "2026-11-28T22:30:00.000Z",
+ "summary": "Cycle 771: Scriptwriter validation opens.",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 771",
+   "detail": "Cycle 771: Scriptwriter validation opens, SW-T1 solver pair dispatched.",
+   "currentTask": "Cycle 771: Scriptwriter validation opens, SW-T1 solver pair",
+   "lastHeartbeat": "2026-11-28T22:30:00.000Z",
+   "observedAt": "2026-11-28T22:30:00.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
   },
   {
    "agentId": "team-audio-engineer",
@@ -2775,20 +2789,6 @@
    "category": "ghostnameteam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 770",
-   "detail": "Cycle 770 routing check done: 3 of 5 (Watcher x3 match; RC-T4 ML Engineer, RC-T5 Data Integrity Auditor panel-only misses). No rule fixes. Next: Scriptwriter validation cycle 771.",
-   "currentTask": "Routing check cycle 770 complete: 3 of 5, no rule fixes",
-   "lastHeartbeat": "2026-11-28T22:25:12.000Z",
-   "observedAt": "2026-11-28T22:25:12.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
    "agentId": "routing-panel-770",
    "name": "Routing Panel 770",
    "role": "coordinator",
@@ -4154,6 +4154,20 @@
    "status": "completed",
    "title": "DA-S2 generic solver",
    "detail": "DA-S2 generic done: HOLD 0/7/7, gate exit 0, K1-K7 pass (posted by cycle lead)",
+   "currentTask": "DA-S2 complete",
+   "lastHeartbeat": "2026-11-28T05:25:03.000Z",
+   "observedAt": "2026-11-28T05:25:03.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
+   "agentId": "da-s2-specialist",
+   "name": "DA-S2 specialist solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DA-S2 specialist solver",
+   "detail": "DA-S2 specialist done: HOLD 0/7/6, gate exit 0, K1-K7 pass (posted by cycle lead)",
    "currentTask": "DA-S2 complete",
    "lastHeartbeat": "2026-11-28T05:25:03.000Z",
    "observedAt": "2026-11-28T05:25:03.000Z",
