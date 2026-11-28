@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T19:16:51.000Z",
- "summary": "1 run working, 6 recent completions, 6 items need attention (2 blocked on WhatsApp delivery, 4 failing runs). No artifact builds or workflow runs active.",
+ "generatedAt": "2026-11-28T19:26:30.000Z",
+ "summary": "Cycle 759 started: Thumbnail Designer TD-T2 solver pair dispatched.",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-thumbnail-designer",
-   "name": "TD-T1 generic solver",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "TD-T1 generic solver: CSE cover rebuild",
-   "detail": "Building cover-primary, cover-variant, phone previews, manifest, gate for TD-T1 generic side.",
-   "currentTask": "Building 1640x630 CSE cover set, generic side",
-   "lastHeartbeat": "2026-11-28T19:17:01.000Z",
-   "observedAt": "2026-11-28T19:17:01.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   },
   {
    "agentId": "gt160-shadow-upgrade",
@@ -2761,6 +2747,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-thumbnail-designer",
+   "name": "team-thumbnail-designer",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Thumbnail Designer TD-T1 specialist",
+   "detail": "TD-T1 specialist done, gate 37/37, 395s; carried by parent",
+   "currentTask": "TD-T1 complete",
+   "lastHeartbeat": "2026-11-28T19:24:00.000Z",
+   "observedAt": "2026-11-28T19:24:00.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team-validation"
+  },
+  {
    "agentId": "cse-page-comment-watch",
    "name": "CSE Page Comment Watcher",
    "role": "monitor",
@@ -4145,20 +4145,6 @@
    "observedAt": "2026-11-28T03:45:00.000Z",
    "needsUser": false,
    "category": "research"
-  },
-  {
-   "agentId": "da-r1-specialist",
-   "name": "DA-R1 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DA-R1 solver",
-   "detail": "DA-R1 audit done: HOLD, 0 Critical, 12 Major, 8 Minor; gate.js exits 0; 4 files shipped.",
-   "currentTask": "DA-R1 audit shipped: HOLD, 0 Critical, 12 Major, 8 Minor",
-   "lastHeartbeat": "2026-11-28T02:51:50.000Z",
-   "observedAt": "2026-11-28T02:51:50.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   }
  ]
 }
