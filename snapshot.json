@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T04:51:30.000Z",
- "summary": "AE-T1 generic solver done: casper render 64.488 s, -16.14 LUFS, 0 real misreads, gate PASS",
+ "generatedAt": "2026-11-28T21:11:10.000Z",
+ "summary": "Routing panel cycle 765 voting in progress",
  "agents": [
   {
    "agentId": null,
@@ -941,6 +941,34 @@
    "category": "SASE"
   },
   {
+   "agentId": "team-improvement-cycle-panel",
+   "name": "Routing Panel",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Routing panel cycle 765",
+   "detail": "Panel voting on 5 routing tasks RC-T1 to RC-T5 from tasks.md and roster triggers only.",
+   "currentTask": "Voting on routing check cycle 765 tasks RC-T1 to RC-T5",
+   "lastHeartbeat": "2026-11-28T21:11:10.000Z",
+   "observedAt": "2026-11-28T21:11:10.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 765",
+   "detail": "Cycle 765 routing check started: 5 fresh Nov 29 legs, Coordinator picks sealed, panel voting next",
+   "currentTask": "Cycle 765 routing check: Coordinator picks sealed, panel voting",
+   "lastHeartbeat": "2026-11-28T21:09:00.000Z",
+   "observedAt": "2026-11-28T21:09:00.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
    "agentId": "team-audio-engineer",
    "name": "Audio Engineer AE-T1 specialist",
    "role": "builder",
@@ -953,20 +981,6 @@
    "observedAt": "2026-11-28T20:41:21.000Z",
    "needsUser": false,
    "category": "validation"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team Improvement Cycle 764",
-   "detail": "Cycle 764 started: Audio Engineer (row 26, P3, never tested), filing 3 real tasks",
-   "currentTask": "Cycle 764: Audio Engineer validation, filing AE-T1 to AE-T3 tasks",
-   "lastHeartbeat": "2026-11-28T20:33:00.000Z",
-   "observedAt": "2026-11-28T20:33:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "gt160-shadow-upgrade",
@@ -2789,20 +2803,6 @@
    "category": "ghostname-team"
   },
   {
-   "agentId": "team-improvement-panel",
-   "name": "Routing Check Panel",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check 760 panel",
-   "detail": "Panel item carried by parent: 40 votes filed for cycle 760 (panel snapshot failed once on schema, not retried).",
-   "currentTask": "Panel votes filed for cycle 760",
-   "lastHeartbeat": "2026-11-28T19:49:42.000Z",
-   "observedAt": "2026-11-28T19:49:42.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
    "agentId": "team-thumbnail-designer",
    "name": "team-thumbnail-designer",
    "role": "builder",
@@ -4143,6 +4143,20 @@
    "currentTask": "DA-R3 complete",
    "lastHeartbeat": "2026-11-28T04:08:29.000Z",
    "observedAt": "2026-11-28T04:08:29.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
+   "agentId": "da-r2-generic",
+   "name": "DA-R2 generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DA-R2 generic solver",
+   "detail": "Generic pair verified on disk: 38,553 bytes, about 780s, gate 7/7 exit 0, PASS WITH MAJOR ISSUES 0/1/4. Posted by parent in completion snapshot.",
+   "currentTask": "DA-R2 generic pair collected",
+   "lastHeartbeat": "2026-11-28T03:49:05.000Z",
+   "observedAt": "2026-11-28T03:49:05.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
   }
