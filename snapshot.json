@@ -1,7 +1,49 @@
 {
- "generatedAt": "2026-11-28T23:12:43.000Z",
- "summary": "Improvement cycle 774 in progress: sealing Scriptwriter validation pairs.",
+ "generatedAt": "2026-11-28T23:20:16.000Z",
+ "summary": "Improvement cycle 774 complete: Scriptwriter validation sealed for blind judging in cycle 776.",
  "agents": [
+  {
+   "agentId": null,
+   "name": "Memory daily backup to Google Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "25 consecutive failures; last success Nov 4. Latest failure is a platform spawn error (binding_retired), not a completed backup.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-28T23:17:18.000Z",
+   "needsUser": false,
+   "category": "Backup"
+  },
+  {
+   "agentId": null,
+   "name": "Zulti Monday promo code check",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Zulti Monday promo code check",
+   "detail": "3 consecutive failures with the same platform spawn error; last success Nov 4, last failed Nov 23.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-28T23:17:18.000Z",
+   "needsUser": false,
+   "category": "Zulti"
+  },
+  {
+   "agentId": null,
+   "name": "1-week training sprint daily checkpoint",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "1-week training sprint daily checkpoint",
+   "detail": "Last run failed Nov 28 08:07 PHT and has never succeeded. Next checkpoint due 08:04 PHT today.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-28T23:17:18.000Z",
+   "needsUser": false,
+   "category": "Trading"
+  },
   {
    "agentId": "cse-quick-check-6h",
    "name": "CSE Quick Check 06:30",
@@ -15,6 +57,20 @@
    "observedAt": "2026-11-28T22:36:00.000Z",
    "needsUser": true,
    "category": "cse"
+  },
+  {
+   "agentId": null,
+   "name": "CSE Quick Check morning 06:30",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE Quick Check morning 06:30",
+   "detail": "Failed 06:35 PHT: Page post live, but group copy was removed within ~2 min. Group treated as banned pending owner decision; answer drop due 12:15 on Page only.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-28T22:35:29.000Z",
+   "needsUser": true,
+   "category": "CSE"
   },
   {
    "agentId": null,
@@ -46,20 +102,6 @@
   },
   {
    "agentId": null,
-   "name": "Memory daily backup to Google Drive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Memory daily backup to Google Drive",
-   "detail": "25 consecutive failures; last run failed Nov 28 with a spawn/binding error, last success Nov 4.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-28T22:16:40.000Z",
-   "needsUser": false,
-   "category": "Backup"
-  },
-  {
-   "agentId": null,
    "name": "Whop Townhall product posts",
    "role": null,
    "agentStatus": null,
@@ -71,34 +113,6 @@
    "observedAt": "2026-11-28T22:16:40.000Z",
    "needsUser": true,
    "category": "Messaging"
-  },
-  {
-   "agentId": null,
-   "name": "Zulti Monday promo code check",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Zulti Monday promo code check",
-   "detail": "3 consecutive failures; last run failed Nov 23 with a spawn/binding error, last success Nov 4.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-28T22:16:40.000Z",
-   "needsUser": false,
-   "category": "Zulti"
-  },
-  {
-   "agentId": null,
-   "name": "1-week training sprint daily checkpoint",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "1-week training sprint daily checkpoint",
-   "detail": "Failed Nov 28: checkpoint incomplete; Kronos gauntlet needs the owner's plain-words approval to proceed.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-28T22:16:30.000Z",
-   "needsUser": true,
-   "category": "Trading"
   },
   {
    "agentId": "team-mexc-kronos-k3-gt220",
@@ -981,20 +995,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 774",
-   "detail": "Cycle 774 sealing Scriptwriter SW-T1 to SW-T3 pairs for blind judging in cycle 776.",
-   "currentTask": "Sealing Scriptwriter pairs SW-T1, SW-T2, SW-T3",
-   "lastHeartbeat": "2026-11-28T23:12:43.000Z",
-   "observedAt": "2026-11-28T23:12:43.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   },
   {
    "agentId": "team-audio-engineer",
@@ -2803,6 +2803,20 @@
    "category": "ghostnameteam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 774",
+   "detail": "Cycle 774 complete: Scriptwriter sealed SEAL_OK, 22 neutral files, 0 identity hits, all six neutral gates exit 0; judging cycle 776.",
+   "currentTask": "Cycle 774 complete: Scriptwriter sealed for judging in cycle 776",
+   "lastHeartbeat": "2026-11-28T23:20:16.000Z",
+   "observedAt": "2026-11-28T23:20:16.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
    "agentId": "team-scriptwriter-sw-t3-generic",
    "name": "Scriptwriter SW-T3 generic solver",
    "role": "builder",
@@ -4173,20 +4187,6 @@
    "observedAt": "2026-11-28T07:17:40.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "m3d-r2-specialist",
-   "name": "M3D-R2 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "M3D-R2 specialist solver",
-   "detail": "Complete: gl.js 23,502 B, node check pass, gate 7/7 pass, all seven fix areas applied, contracts preserved.",
-   "currentTask": "M3D-R2 specialist run complete",
-   "lastHeartbeat": "2026-11-28T06:42:35.000Z",
-   "observedAt": "2026-11-28T06:42:35.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   }
  ]
 }
