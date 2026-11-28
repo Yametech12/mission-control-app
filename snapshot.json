@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T23:31:30.000Z",
- "summary": "Routing Panel 775 complete: panel picks filed for RC-T1 to RC-T5, Watcher x4 and Data Integrity Auditor x1, with dissent recorded.",
+ "generatedAt": "2026-11-28T23:35:34.000Z",
+ "summary": "Cycle 776: Scriptwriter judging (SW-T1 to SW-T3) in progress.",
  "agents": [
   {
    "agentId": null,
@@ -998,17 +998,17 @@
   },
   {
    "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
+   "name": "Improvement cycle",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Improvement cycle 775: routing check (127th)",
-   "detail": "Cycle 775 routing check starting: 5 fresh Nov 29 legs, Coordinator picks sealed before the leads panel reads.",
-   "currentTask": "Cycle 775 routing check: harvest 5 fresh legs",
-   "lastHeartbeat": "2026-11-28T23:25:34.000Z",
-   "observedAt": "2026-11-28T23:25:34.000Z",
+   "title": "Improvement cycle 776: Scriptwriter judging",
+   "detail": "Judging SW-T1 to SW-T3 blind in fresh QA contexts; mapping sealed cycle 774, unread until all three scores file.",
+   "currentTask": "Scriptwriter blind judging, cycle 776",
+   "lastHeartbeat": "2026-11-28T23:35:34.000Z",
+   "observedAt": "2026-11-28T23:35:34.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
+   "category": "ghostnam team validation"
   },
   {
    "agentId": "team-audio-engineer",
@@ -2817,6 +2817,20 @@
    "category": "ghostnameteam"
   },
   {
+   "agentId": "routing-panel-775",
+   "name": "Routing Panel 775",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing panel 775: picks filed",
+   "detail": "Routing panel 775 picks filed by the job lead: RC-T1 to RC-T3 Watcher 8-0, RC-T4 Watcher 6-2, RC-T5 Data Integrity Auditor 6-2.",
+   "currentTask": "Panel picks filed: Watcher x4, Data Integrity Auditor x1",
+   "lastHeartbeat": "2026-11-28T23:29:48.000Z",
+   "observedAt": "2026-11-28T23:29:48.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "team-scriptwriter-sw-t3-generic",
    "name": "Scriptwriter SW-T3 generic solver",
    "role": "builder",
@@ -4187,20 +4201,6 @@
    "observedAt": "2026-11-28T07:17:40.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "m3d-r2-specialist",
-   "name": "M3D-R2 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "M3D-R2 specialist solver",
-   "detail": "Complete: gl.js 23,502 B, node check pass, gate 7/7 pass, all seven fix areas applied, contracts preserved.",
-   "currentTask": "M3D-R2 specialist run complete",
-   "lastHeartbeat": "2026-11-28T06:42:35.000Z",
-   "observedAt": "2026-11-28T06:42:35.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   }
  ]
 }
