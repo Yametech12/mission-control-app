@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T23:43:14.000Z",
- "summary": "Cycle 776: Scriptwriter judged 8.25 vs 8.50, NOT VALIDATED, card rewritten.",
+ "generatedAt": "2026-11-28T23:50:44.000Z",
+ "summary": "CW-R1 generic solver running: writing captions, gate, and delivery note for the C1-N013 Quick Check Reel.",
  "agents": [
   {
    "agentId": null,
@@ -995,6 +995,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "team:cw-r1-generic",
+   "name": "CW-R1 generic solver",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CW-R1 generic solver",
+   "detail": "Writing captions.md, gate.js, and delivery-note.md for CW-R1 (C1-N013 Numerical).",
+   "currentTask": "Writing CW-R1 captions and gate",
+   "lastHeartbeat": "2026-11-28T23:50:44.000Z",
+   "observedAt": "2026-11-28T23:50:44.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 777: Caption Writer retest",
+   "detail": "Cycle 777 started: Caption Writer retest opens, CW-R1 solver pair dispatching.",
+   "currentTask": "Cycle 777: Caption Writer retest, CW-R1 solver pair",
+   "lastHeartbeat": "2026-11-28T23:47:20.000Z",
+   "observedAt": "2026-11-28T23:47:20.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
   },
   {
    "agentId": "team-audio-engineer",
@@ -2803,20 +2831,6 @@
    "category": "ghostnameteam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 776: Scriptwriter judging",
-   "detail": "Scriptwriter 8.25 vs 8.50 generic, 1 win 2 losses, NOT VALIDATED; card rewritten (rewrite 1), 7 new standards; Caption Writer retest opens 777.",
-   "currentTask": "Cycle 776 complete: Scriptwriter verdict filed",
-   "lastHeartbeat": "2026-11-28T23:43:14.000Z",
-   "observedAt": "2026-11-28T23:43:14.000Z",
-   "needsUser": false,
-   "category": "ghostnam team validation"
-  },
-  {
    "agentId": "team-scriptwriter-judge-t1",
    "name": "SW-T1 QA judge",
    "role": "auditor",
@@ -4187,6 +4201,20 @@
    "observedAt": "2026-11-28T07:40:43.000Z",
    "needsUser": false,
    "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-typography-generic",
+   "name": "Generic Solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "TYPO-R2 generic solver",
+   "detail": "TYPO-R2 generic: 7,160/1,572/3,311 bytes, 1,177 words, about 116s, gate 7/7 exit 0. Posted by cycle parent.",
+   "currentTask": "TYPO-R2 type decision record",
+   "lastHeartbeat": "2026-11-28T07:26:00.000Z",
+   "observedAt": "2026-11-28T07:26:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   }
  ]
 }
