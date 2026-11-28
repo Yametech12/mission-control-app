@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-11-28T21:12:28.000Z",
- "summary": "Routing panel cycle 765 complete: Watcher x3, no majority x2",
+ "generatedAt": "2026-11-28T21:16:57.000Z",
+ "summary": "2 cycles running now; 7 recent runs completed cleanly; 8 schedules waiting. Attention: memory backup failed 25x, Whop Townhall and TG session watch blocked on delivery chat (102/104 fails). Also failing: Zulti promo, training sprint, Epimetheus keep-alive.",
  "agents": [
+  {
+   "agentId": null,
+   "name": "Whop Townhall product posts",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Whop Townhall product posts",
+   "detail": "Blocked: the chat it posts to can no longer receive results; 102 consecutive failures, last success Nov 3.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-28T21:16:57.000Z",
+   "needsUser": true,
+   "category": "publishing"
+  },
   {
    "agentId": null,
    "name": "TG session watchdog",
@@ -9,12 +23,26 @@
    "agentStatus": null,
    "status": "attention",
    "title": "TG session watchdog",
-   "detail": "104 consecutive failures; blocked because the WhatsApp chat it posts to can no longer receive results. Last success was Oct 6.",
+   "detail": "Blocked: the chat it posts to can no longer receive results; 104 consecutive failures, last success Oct 6.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-28T19:46:31.000Z",
+   "observedAt": "2026-11-28T21:16:57.000Z",
    "needsUser": true,
-   "category": "Monitoring"
+   "category": "monitoring"
+  },
+  {
+   "agentId": null,
+   "name": "Memory daily backup to Google Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "25 consecutive failures; last run failed Nov 28 23:26, last success Nov 4. No reason recorded.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-28T21:16:39.000Z",
+   "needsUser": false,
+   "category": "backup"
   },
   {
    "agentId": "team-mexc-kronos-k3-gt220",
@@ -29,34 +57,6 @@
    "observedAt": "2026-11-28T16:00:00.000Z",
    "needsUser": true,
    "category": "mexc-trading"
-  },
-  {
-   "agentId": null,
-   "name": "Memory daily backup to Google Drive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Memory daily backup to Google Drive",
-   "detail": "25 consecutive failures; last run failed Nov 28 at 23:26 PHT and last success was Nov 4. No reason recorded.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-28T15:26:47.000Z",
-   "needsUser": false,
-   "category": "Backup"
-  },
-  {
-   "agentId": null,
-   "name": "Whop Townhall product posts",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Whop Townhall product posts",
-   "detail": "101 consecutive failures; same WhatsApp delivery block as the session watchdog. Last success was Nov 3.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-28T14:35:13.000Z",
-   "needsUser": true,
-   "category": "Whop"
   },
   {
    "agentId": null,
@@ -939,20 +939,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 765",
-   "detail": "Cycle 765 routing check started: 5 fresh Nov 29 legs, Coordinator picks sealed, panel voting next",
-   "currentTask": "Cycle 765 routing check: Coordinator picks sealed, panel voting",
-   "lastHeartbeat": "2026-11-28T21:09:00.000Z",
-   "observedAt": "2026-11-28T21:09:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   },
   {
    "agentId": "team-audio-engineer",
@@ -2761,16 +2747,30 @@
    "category": "ghostnameteam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 765",
+   "detail": "Cycle 765 routing check done: 3 of 5, matches Watcher x3; misses RC-T4 ML Engineer and RC-T5 Data Integrity Auditor, both panel no-majority; no rule fixes; AE-T1 pair verified",
+   "currentTask": "Cycle 765 routing check complete: 3 of 5, no rule fixes",
+   "lastHeartbeat": "2026-11-28T21:18:00.000Z",
+   "observedAt": "2026-11-28T21:18:00.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
    "agentId": "team-improvement-cycle-panel",
    "name": "Routing Panel",
    "role": "coordinator",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Routing panel cycle 765",
-   "detail": "Panel done: RC-T1 Watcher 6-1-1, RC-T2 Watcher 6-1-1, RC-T3 Watcher 6-1-1, RC-T4 no majority, RC-T5 no majority.",
-   "currentTask": "Routing panel cycle 765 complete",
+   "detail": "Routing panel cycle 765: Watcher 6-1-1 x3; RC-T4 no majority DIA 3 AE 2 W 2 DE 1; RC-T5 no majority QT 4 DIA 2 QAE 1 W 1",
+   "currentTask": "Panel voting complete",
    "lastHeartbeat": "2026-11-28T21:12:28.000Z",
-   "observedAt": "2026-11-28T21:12:28.000Z",
+   "observedAt": "2026-11-28T21:18:00.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
   },
@@ -4126,20 +4126,6 @@
    "status": "completed",
    "title": "DA-R3 solver",
    "detail": "DA-R3 generic: 41,754 bytes, about 538s, gate 7/7, PASS WITH MAJOR ISSUES 0/2/3.",
-   "currentTask": "DA-R3 complete",
-   "lastHeartbeat": "2026-11-28T04:08:29.000Z",
-   "observedAt": "2026-11-28T04:08:29.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
-   "agentId": "da-r3-specialist",
-   "name": "DA-R3 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DA-R3 solver",
-   "detail": "DA-R3 specialist: 50,419 bytes, 962s, gate 7/7, PASS WITH MAJOR ISSUES 0/1/6.",
    "currentTask": "DA-R3 complete",
    "lastHeartbeat": "2026-11-28T04:08:29.000Z",
    "observedAt": "2026-11-28T04:08:29.000Z",
