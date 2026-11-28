@@ -1,35 +1,7 @@
 {
- "generatedAt": "2026-11-28T15:14:14.000Z",
- "summary": "Cycle 742 complete: Caption Writer CW-T3 pair collected and verified.",
+ "generatedAt": "2026-11-28T15:19:16.000Z",
+ "summary": "Cycle 743 sealing Caption Writer validation: neutralizing 8 identity markers across 3 pairs, re-running 6 gates, mapping filed unread; judging lands cycle 744.",
  "agents": [
-  {
-   "agentId": null,
-   "name": "Memory daily backup to Google Drive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Memory daily backup to Google Drive",
-   "detail": "Attention: 24 consecutive failures; last run on Nov 27 failed and last success was Nov 4. Next attempt tonight at 23:30 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-28T14:16:48.000Z",
-   "needsUser": false,
-   "category": "Backup"
-  },
-  {
-   "agentId": null,
-   "name": "Epimetheus Supabase keep-alive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Epimetheus Supabase keep-alive",
-   "detail": "Attention: 8 consecutive failures; last run on Nov 26 failed and last success was Nov 2. Next attempt Nov 29 at 19:05 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-28T14:16:48.000Z",
-   "needsUser": false,
-   "category": "Epimetheus"
-  },
   {
    "agentId": null,
    "name": "Whop Townhall product posts",
@@ -37,10 +9,10 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Whop Townhall product posts",
-   "detail": "Attention: blocked, 100 consecutive failures. The WhatsApp chat it posts to can no longer receive results; last success was Nov 3.",
+   "detail": "Attention: blocked, 101 consecutive failures. Delivery chat can no longer receive results; last success Nov 3. Next probe 04:35:13 PHT Nov 29.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-28T14:16:48.000Z",
+   "observedAt": "2026-11-28T15:16:29.000Z",
    "needsUser": true,
    "category": "Whop"
   },
@@ -51,26 +23,26 @@
    "agentStatus": null,
    "status": "attention",
    "title": "TG session watchdog",
-   "detail": "Attention: blocked, 103 consecutive failures. The WhatsApp chat it posts to can no longer receive results; last success was Oct 6.",
+   "detail": "Attention: blocked, 103 consecutive failures. Delivery chat can no longer receive results; last success Oct 6. Next probe 03:46:31 PHT Nov 29.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-28T14:16:48.000Z",
+   "observedAt": "2026-11-28T15:16:29.000Z",
    "needsUser": true,
-   "category": "Telegram"
+   "category": "Monitoring"
   },
   {
    "agentId": null,
-   "name": "Zulti Monday promo code check",
+   "name": "Epimetheus Supabase keep-alive",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Zulti Monday promo code check",
-   "detail": "Attention: 3 consecutive failures; last run on Nov 23 failed and last success was Nov 4. Next run is Monday at 09:00 PHT.",
+   "title": "Epimetheus Supabase keep-alive",
+   "detail": "Attention: 8 consecutive failures. Last run failed Nov 26, 19:05:59 PHT; last success Nov 2. Next run Nov 29, 19:05:58 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-28T14:16:48.000Z",
+   "observedAt": "2026-11-28T15:16:29.000Z",
    "needsUser": false,
-   "category": "Zulti"
+   "category": "Epimetheus"
   },
   {
    "agentId": null,
@@ -79,12 +51,40 @@
    "agentStatus": null,
    "status": "attention",
    "title": "1-week training sprint daily checkpoint",
-   "detail": "Attention: today's 08:07 PHT run failed and the schedule has no recorded success yet. Next checkpoint tomorrow at 08:04 PHT.",
+   "detail": "Attention: last run failed Nov 28, 08:07:32 PHT and it has never succeeded. Next run 08:04:31 PHT Nov 29.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-28T14:16:48.000Z",
+   "observedAt": "2026-11-28T15:16:29.000Z",
    "needsUser": false,
    "category": "Trading"
+  },
+  {
+   "agentId": null,
+   "name": "Memory daily backup to Google Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "Attention: 24 consecutive failures. Last run failed Nov 27, 23:26:48 PHT; last success Nov 4. Next run 23:30 PHT Nov 28.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-28T15:16:12.000Z",
+   "needsUser": false,
+   "category": "Backup"
+  },
+  {
+   "agentId": null,
+   "name": "Zulti Monday promo code check",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Zulti Monday promo code check",
+   "detail": "Attention: 3 consecutive failures. Last run failed Nov 23, 08:56:31 PHT; last success Nov 4. Next run Mon Nov 30, 09:00 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-28T15:16:12.000Z",
+   "needsUser": false,
+   "category": "Zulti"
   },
   {
    "agentId": null,
@@ -953,6 +953,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team validation loop",
+   "detail": "Cycle 743 sealing Caption Writer validation: neutralizing identity markers across 3 pairs, re-running 6 gates, mapping filed unread.",
+   "currentTask": "Sealing Caption Writer pairs CW-T1 to CW-T3 (cycle 743)",
+   "lastHeartbeat": "2026-11-28T15:19:16.000Z",
+   "observedAt": "2026-11-28T15:19:16.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "gt160-shadow-upgrade",
@@ -2761,20 +2775,6 @@
    "category": "ghostnameteam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team validation cycle 742",
-   "detail": "Cycle 742 complete: CW-T3 pair verified, both gates exit 0, K1-K7 pass both. Sealing 743, judging 744.",
-   "currentTask": "Cycle 742 complete: CW-T3 pair collected and verified",
-   "lastHeartbeat": "2026-11-28T15:14:14.000Z",
-   "observedAt": "2026-11-28T15:14:14.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
    "agentId": "cw-t2-generic",
    "name": "CW-T2 generic solver",
    "role": "builder",
@@ -4128,6 +4128,20 @@
    "detail": "M3D-R3 generic: 32,627 bytes, gate 7/7 exit 0, hand-rolled on 425,617 B gz unbundled path (posted by cycle lead)",
    "currentTask": "M3D-R3 generic run complete",
    "lastHeartbeat": "2026-11-27T23:15:17.000Z",
+   "observedAt": "2026-11-27T23:20:00.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
+   "agentId": "m3d-r3-specialist",
+   "name": "M3D-R3 specialist solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "M3D-R3 solver",
+   "detail": "M3D-R3 specialist: 32,837 bytes, gate 7/7 exit 0, Three.js on measured tree-shaken bundle (posted by cycle lead)",
+   "currentTask": "M3D-R3 specialist run complete",
+   "lastHeartbeat": "2026-11-27T23:15:33.000Z",
    "observedAt": "2026-11-27T23:20:00.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
