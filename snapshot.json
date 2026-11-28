@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T16:20:00.000Z",
- "summary": "PD-T1 generic solver finished: poster built, gate 64/64 pass.",
+ "generatedAt": "2026-11-28T16:25:28.000Z",
+ "summary": "GT-226 Shadow Army hardening complete: all 14 GT-223 fixes applied and verified in ~/workspace/shadow-army/, final suite 269 passed, live mode still exits 2. One hand-off: the F-08 cron-body step is the parent's to apply.",
  "agents": [
   {
    "agentId": null,
@@ -967,34 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-mexc-shadow-hardening-gt226",
-   "name": "shadow-army-hardening-gt226",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-226 Shadow Army hardening (GT-223 fix list)",
-   "detail": "GT-226 P1 done: F-01 alert outbox+retry, F-02 failed-cycle record+alert, F-03 decision log idempotent load, F-04 cycle flock. All with failing tests first. P2 next.",
-   "currentTask": "P1 fixes F-01 to F-04 applied and verified; starting P2 (F-05)",
-   "lastHeartbeat": "2026-11-28T16:24:00.000Z",
-   "observedAt": "2026-11-28T16:24:00.000Z",
-   "needsUser": false,
-   "category": "trading"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 746",
-   "detail": "Cycle 746 started: Poster Designer validation opens, 3 real tasks filed from GT-131, PD-T1 solver pair running.",
-   "currentTask": "Cycle 746: Poster Designer validation, PD-T1 solver pair",
-   "lastHeartbeat": "2026-11-28T16:08:00.000Z",
-   "observedAt": "2026-11-28T16:08:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "gt160-shadow-upgrade",
@@ -2775,6 +2747,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-mexc-shadow-hardening-gt226",
+   "name": "Shadow Army Hardening Coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-226 Shadow Army hardening (GT-223 fix list)",
+   "detail": "GT-226 done: 14 of 14 GT-223 items applied (F-08 cron step flagged for parent), final suite 269 passed, live mode still exits 2. Report: ghostname-team/jobs/GT-20261128-226-reports/hardening-report.md",
+   "currentTask": "GT-226 complete: all 14 GT-223 fixes applied and verified, suite 269 passed",
+   "lastHeartbeat": "2026-11-28T16:25:28.000Z",
+   "observedAt": "2026-11-28T16:25:28.000Z",
+   "needsUser": false,
+   "category": "mexc"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 746",
+   "detail": "Cycle 746 done: Poster Designer PD-T1 pair collected and verified, both gates exit 0, no key defect. PD-T2 solvers next cycle 747.",
+   "currentTask": "Cycle 746 complete: PD-T1 pair collected and verified",
+   "lastHeartbeat": "2026-11-28T16:21:00.000Z",
+   "observedAt": "2026-11-28T16:21:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "pd-t1-generic",
    "name": "PD-T1 generic solver",
    "role": "builder",
@@ -4143,34 +4143,6 @@
    "currentTask": "M3D-S3 generic run complete",
    "lastHeartbeat": "2026-11-28T01:22:30.000Z",
    "observedAt": "2026-11-28T01:22:30.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
-   "agentId": "m3d-s3-specialist",
-   "name": "M3D-S3 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "M3D-S3 specialist solver",
-   "detail": "M3D-S3 specialist done: 42,467 bytes, gate 7/7 exit 0, READ-BACK PASS, 606s. Posted by parent in cycle completion snapshot.",
-   "currentTask": "M3D-S3 specialist run complete",
-   "lastHeartbeat": "2026-11-28T01:22:30.000Z",
-   "observedAt": "2026-11-28T01:22:30.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
-   "agentId": "m3d-s2-generic",
-   "name": "M3D-S2 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "M3D-S2 generic solver",
-   "detail": "Generic M3D-S2 shipped (18,727 B gl.js, gate 7/7 exit 0, 261s); verified by parent; posted by job lead.",
-   "currentTask": "M3D-S2 complete",
-   "lastHeartbeat": "2026-11-28T01:05:32.000Z",
-   "observedAt": "2026-11-28T01:05:32.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
   }
