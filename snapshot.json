@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T17:38:09.000Z",
- "summary": "VE-T1 specialist solver done: GT101 re-master at -14.09 LUFS, gate 40 of 40 passed",
+ "generatedAt": "2026-11-29T01:46:30.000Z",
+ "summary": "VE-T2 specialist solver started: GT112 Franklin caption-timing audit plus 15s burned-caption proof.",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 753: Video Editor VE-T2",
+   "detail": "VE-T2 solvers dispatched: specialist from the Video Editor card, generic from the task file only.",
+   "currentTask": "Cycle 753: VE-T2 solver pair running",
+   "lastHeartbeat": "2026-11-28T17:45:30.000Z",
+   "observedAt": "2026-11-28T17:45:30.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "team-ve-t2-generic",
+   "name": "VE-T2 generic solver",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "VE-T2 generic solver",
+   "detail": "Generic solver solving VE-T2 caption audit plus 15s proof (posted by cycle lead).",
+   "currentTask": "VE-T2 caption-timing audit and 15s proof",
+   "lastHeartbeat": "2026-11-28T17:45:30.000Z",
+   "observedAt": "2026-11-28T17:45:30.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "gt160-shadow-upgrade",
@@ -2691,6 +2719,20 @@
    "category": "validation"
   },
   {
+   "agentId": "team-ve-t2-specialist",
+   "name": "VE-T2 Specialist",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "VE-T2 specialist solver started",
+   "detail": "VE-T2 specialist started: probing GT112 final and auditing captions word for word.",
+   "currentTask": "GT112 caption audit and 15s proof",
+   "lastHeartbeat": "2026-11-29T01:46:30.000Z",
+   "observedAt": null,
+   "needsUser": false,
+   "category": "Ghostname Team"
+  },
+  {
    "agentId": "gt88-jokoy-posting",
    "name": "clipp-team-poster",
    "role": "poster",
@@ -2747,16 +2789,30 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
+   "agentId": "team-ve-t1-generic",
+   "name": "VE-T1 generic solver",
+   "role": "builder",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Ghostname Team improvement cycle 752",
-   "detail": "Cycle 752 filed: Video Editor validation opened, VE-T1 to VE-T3 filed, VE-T1 solver pair dispatched. No verdict; collection cycle 753.",
-   "currentTask": "Cycle 752 filed; VE-T1 solver pair running, collection cycle 753",
-   "lastHeartbeat": "2026-11-28T17:29:00.000Z",
-   "observedAt": "2026-11-28T17:29:00.000Z",
+   "title": "VE-T1 generic solver",
+   "detail": "VE-T1 generic (carried by parent): master -14.36 LUFS, gate 34/34, 273s, files verified on disk.",
+   "currentTask": "VE-T1 generic solve done (carried by parent)",
+   "lastHeartbeat": "2026-11-28T17:39:00.000Z",
+   "observedAt": "2026-11-28T17:39:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-ve-t1-specialist",
+   "name": "VE-T1 specialist solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "VE-T1 specialist solver",
+   "detail": "VE-T1 specialist (carried by parent): master -14.09 LUFS, gate 40/40, 263s, files verified on disk.",
+   "currentTask": "VE-T1 specialist solve done (carried by parent)",
+   "lastHeartbeat": "2026-11-28T17:39:00.000Z",
+   "observedAt": "2026-11-28T17:39:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   },
@@ -4129,20 +4185,6 @@
    "currentTask": "Complete: registration frozen, runner live on 5m cron, first cycle verified, report filed",
    "lastHeartbeat": "2026-11-28T02:29:00.000Z",
    "observedAt": "2026-11-28T02:29:00.000Z",
-   "needsUser": false,
-   "category": "trading"
-  },
-  {
-   "agentId": "team-mexc-training-gt191",
-   "name": "mexc-training-gt191",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-191 own-model training improvement pass",
-   "detail": "Complete: diagnosis written, spec V2 frozen, 128 trials trained on v2, selected cfg0 theta 0.006 PF 1.0806 validation, independently verified",
-   "currentTask": "GT-191 complete, report filed",
-   "lastHeartbeat": "2026-11-28T02:15:00.000Z",
-   "observedAt": "2026-11-28T02:15:00.000Z",
    "needsUser": false,
    "category": "trading"
   }
