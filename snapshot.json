@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T18:00:56.000Z",
- "summary": "Cycle 754 running: Video Editor VE-T3 solver pair.",
+ "generatedAt": "2026-11-28T18:02:04.000Z",
+ "summary": "VE-T3 specialist solver running: GT112 Franklin final cut verification by measurement.",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "team-video-editor-ve-t3-specialist",
+   "name": "VE-T3 specialist solver",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "VE-T3 specialist solver",
+   "detail": "Probing GT112 Franklin final and measuring 11 shot-boundary cut times against the plan.",
+   "currentTask": "Probe GT112 final master and detect scene changes at 11 plan boundaries",
+   "lastHeartbeat": "2026-11-28T18:02:04.000Z",
+   "observedAt": "2026-11-28T18:02:04.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-video-editor-ve-t3-generic",
+   "name": "VE-T3 generic solver",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "VE-T3 generic solver",
+   "detail": "Starting VE-T3: probing GT112 final and measuring 11 shot boundaries",
+   "currentTask": "Probing GT112 Franklin final with ffprobe",
+   "lastHeartbeat": "2026-11-28T18:02:03.000Z",
+   "observedAt": "2026-11-28T18:02:03.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-improvement-cycle",
