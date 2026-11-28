@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T23:02:00.000Z",
- "summary": "Scriptwriter SW-T3 specialist solver finished: deck price list NOT complete, 21 of 22 offers present, Migration Custom missing, gate 63 of 63 passed.",
+ "generatedAt": "2026-11-28T23:06:30.000Z",
+ "summary": "Cycle 773 complete: Scriptwriter SW-T3 pair collected and verified; all three pairs ready for sealing 774.",
  "agents": [
   {
    "agentId": "cse-quick-check-6h",
@@ -981,20 +981,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 773: Scriptwriter SW-T3 solvers",
-   "detail": "Cycle 773 started: Scriptwriter SW-T3 solver pair running, sealing 774, judging 776.",
-   "currentTask": "Cycle 773: Scriptwriter SW-T3 solver pair",
-   "lastHeartbeat": "2026-11-28T22:56:41.000Z",
-   "observedAt": "2026-11-28T22:56:41.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "team-audio-engineer",
@@ -2803,18 +2789,18 @@
    "category": "ghostnameteam"
   },
   {
-   "agentId": "team-scriptwriter-sw-t3-specialist",
-   "name": "Scriptwriter SW-T3 specialist solver",
-   "role": "builder",
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "SW-T3 price sweep complete",
-   "detail": "SW-T3 done: 22 offers swept, 21 present, 0 mismatches, 1 missing (Migration Custom from PHP 59,900). Gate exits 0, 63 checks passed.",
-   "currentTask": "SW-T3 price sweep of Scope and Build copy deck",
-   "lastHeartbeat": "2026-11-28T23:02:00.000Z",
-   "observedAt": "2026-11-28T23:02:00.000Z",
+   "title": "Improvement cycle 773 complete: Scriptwriter SW-T3",
+   "detail": "Cycle 773 done: SW-T3 pair verified (spec 133s gate 63, gen 153s gate 47, K1-K7 both). All 3 pairs collected; sealing 774, judging 776.",
+   "currentTask": "Cycle 773 complete: SW-T3 pair collected and verified",
+   "lastHeartbeat": "2026-11-28T23:06:30.000Z",
+   "observedAt": "2026-11-28T23:06:30.000Z",
    "needsUser": false,
-   "category": "validation"
+   "category": "ghostnameteam"
   },
   {
    "agentId": "team-scriptwriter-sw-t3-generic",
@@ -2822,13 +2808,27 @@
    "role": "builder",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "SW-T3 generic sweep completed",
-   "detail": "Sweep done: 12 of 13 plan offers present, Migration Custom missing, verdict INCOMPLETE. Gate exits 0, 47 assertions passed.",
-   "currentTask": "SW-T3 price sweep, generic side",
-   "lastHeartbeat": "2026-11-28T23:01:46.000Z",
-   "observedAt": "2026-11-28T23:01:46.000Z",
+   "title": "SW-T3 generic solver complete",
+   "detail": "SW-T3 generic solver complete, 153s, gate exit 0 (posted by cycle lead).",
+   "currentTask": "SW-T3 complete: sweep-report 7121 bytes, gate 47 passed",
+   "lastHeartbeat": "2026-11-28T23:06:30.000Z",
+   "observedAt": "2026-11-28T23:06:30.000Z",
    "needsUser": false,
-   "category": "validation"
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "team-scriptwriter-sw-t3-specialist",
+   "name": "Scriptwriter SW-T3 specialist solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SW-T3 specialist solver complete",
+   "detail": "SW-T3 specialist solver complete, 133s, gate exit 0 (posted by cycle lead).",
+   "currentTask": "SW-T3 complete: sweep-report 5952 bytes, gate 63 passed",
+   "lastHeartbeat": "2026-11-28T23:06:30.000Z",
+   "observedAt": "2026-11-28T23:06:30.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "team-sw-t2-generic",
@@ -4173,20 +4173,6 @@
    "observedAt": "2026-11-28T07:17:40.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "m3d-r2-specialist",
-   "name": "M3D-R2 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "M3D-R2 specialist solver",
-   "detail": "Complete: gl.js 23,502 B, node check pass, gate 7/7 pass, all seven fix areas applied, contracts preserved.",
-   "currentTask": "M3D-R2 specialist run complete",
-   "lastHeartbeat": "2026-11-28T06:42:35.000Z",
-   "observedAt": "2026-11-28T06:42:35.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   }
  ]
 }
