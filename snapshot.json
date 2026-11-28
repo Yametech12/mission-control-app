@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T23:50:44.000Z",
- "summary": "CW-R1 generic solver running: writing captions, gate, and delivery note for the C1-N013 Quick Check Reel.",
+ "generatedAt": "2026-11-28T23:56:24.000Z",
+ "summary": "CW-R1 specialist solver complete: C1-N013 caption, verification note, and answer drop written; gate 69/69 checks, exit 0.",
  "agents": [
   {
    "agentId": null,
@@ -995,20 +995,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team:cw-r1-generic",
-   "name": "CW-R1 generic solver",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "CW-R1 generic solver",
-   "detail": "Writing captions.md, gate.js, and delivery-note.md for CW-R1 (C1-N013 Numerical).",
-   "currentTask": "Writing CW-R1 captions and gate",
-   "lastHeartbeat": "2026-11-28T23:50:44.000Z",
-   "observedAt": "2026-11-28T23:50:44.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2831,6 +2817,34 @@
    "category": "ghostnameteam"
   },
   {
+   "agentId": "team:cw-r1-specialist",
+   "name": "CW-R1 specialist solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CW-R1 specialist solver",
+   "detail": "Done. captions.md 1539 bytes, gate.js 69 checks exit 0, wall time 251 s. No em dash; no brief discrepancy found.",
+   "currentTask": "Complete: CW-R1 specialist files delivered and gate passing",
+   "lastHeartbeat": "2026-11-28T23:56:24.000Z",
+   "observedAt": "2026-11-28T23:56:24.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
+   "agentId": "team:cw-r1-generic",
+   "name": "CW-R1 generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CW-R1 generic solver",
+   "detail": "Done. captions.md 1441 bytes, 233 words; gate.js 37/37 checks, exit 0; no em dash; no brief-vs-source discrepancy.",
+   "currentTask": "CW-R1 generic run complete",
+   "lastHeartbeat": "2026-11-28T23:53:20.000Z",
+   "observedAt": "2026-11-28T23:53:20.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
    "agentId": "team-scriptwriter-judge-t1",
    "name": "SW-T1 QA judge",
    "role": "auditor",
@@ -4187,34 +4201,6 @@
    "observedAt": "2026-11-28T07:54:19.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-routing-coordinator-710",
-   "name": "Routing Coordinator 710",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing Coordinator 710",
-   "detail": "Routing check cycle 710 complete: 5 picks filed. Watcher for RC-T1, RC-T2, RC-T3, RC-T4; Data Integrity Auditor for RC-T5.",
-   "currentTask": "Picks filed for RC-T1 to RC-T5",
-   "lastHeartbeat": "2026-11-28T07:40:43.000Z",
-   "observedAt": "2026-11-28T07:40:43.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-typography-generic",
-   "name": "Generic Solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "TYPO-R2 generic solver",
-   "detail": "TYPO-R2 generic: 7,160/1,572/3,311 bytes, 1,177 words, about 116s, gate 7/7 exit 0. Posted by cycle parent.",
-   "currentTask": "TYPO-R2 type decision record",
-   "lastHeartbeat": "2026-11-28T07:26:00.000Z",
-   "observedAt": "2026-11-28T07:26:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   }
  ]
 }
