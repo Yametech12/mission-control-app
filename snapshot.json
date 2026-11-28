@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T16:33:00.000Z",
- "summary": "PD-T2 poster build complete (cycle 747): gate passed, 31 of 31 checks.",
+ "generatedAt": "2026-11-28T16:41:00.000Z",
+ "summary": "PD-T3 build started.",
  "agents": [
   {
    "agentId": null,
@@ -969,18 +969,46 @@
    "category": "SASE"
   },
   {
+   "agentId": "team-poster-designer-pd-t3-specialist",
+   "name": "Poster Designer PD-T3",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "PD-T3 Poster Designer build",
+   "detail": "Building Target Practice poster Q1 C1-V021 to Direction 3 spec.",
+   "currentTask": "Reading Direction 3 spec and pool item, then building poster.",
+   "lastHeartbeat": "2026-11-28T16:41:00.000Z",
+   "observedAt": "2026-11-28T16:41:00.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
+   "agentId": "team-poster-designer-pd-t3-generic",
+   "name": "PD-T3 poster builder",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "PD-T3 Poster Designer",
+   "detail": "PD-T3 Target Practice poster build started, pool item C1-V021.",
+   "currentTask": "Building PD-T3 Target Practice poster from pool item C1-V021",
+   "lastHeartbeat": "2026-11-28T16:40:16.000Z",
+   "observedAt": "2026-11-28T16:40:16.000Z",
+   "needsUser": false,
+   "category": "ghost name team"
+  },
+  {
    "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
+   "name": "Team improvement cycle",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Improvement cycle 747: Poster Designer PD-T2 solvers",
-   "detail": "Cycle 747 running PD-T2 solver pair (Fourfold Table Q1); PD-T1 collected cycle 746.",
-   "currentTask": "Running PD-T2 specialist and generic solvers",
-   "lastHeartbeat": "2026-11-28T16:26:47.000Z",
-   "observedAt": "2026-11-28T16:26:47.000Z",
+   "title": "Ghostname Team validation cycle 748",
+   "detail": "Cycle 748 started: Poster Designer PD-T3 solvers running (Target Practice poster, Q1 C1-V021).",
+   "currentTask": "PD-T3 solvers cycle 748",
+   "lastHeartbeat": "2026-11-28T16:38:00.000Z",
+   "observedAt": "2026-11-28T16:38:00.000Z",
    "needsUser": false,
-   "category": "ghostnam-team"
+   "category": "ghostnameteam"
   },
   {
    "agentId": "gt160-shadow-upgrade",
@@ -2761,32 +2789,32 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-poster-designer-pd-t2-specialist",
-   "name": "PD-T2 poster builder",
+   "agentId": "team-poster-designer-pd-t2-generic",
+   "name": "Poster Designer PD-T2 generic",
    "role": "builder",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "PD-T2 Fourfold Table poster build",
-   "detail": "Done. poster.png 60040 bytes, gate 31/31 PASS, exit 0. One memo arithmetic discrepancy reported in the delivery note.",
-   "currentTask": "PD-T2 build complete, gate passed",
-   "lastHeartbeat": "2026-11-28T16:33:00.000Z",
-   "observedAt": "2026-11-28T16:33:00.000Z",
+   "title": "PD-T2 generic solver",
+   "detail": "PD-T2 generic complete: 60,085-byte poster, gate 32 checks exit 0. Posted by cycle parent.",
+   "currentTask": "PD-T2 generic build complete",
+   "lastHeartbeat": "2026-11-28T16:36:14.000Z",
+   "observedAt": "2026-11-28T16:36:14.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
+   "category": "ghostnam-team"
   },
   {
-   "agentId": "team-poster-designer-pd-t2-generic",
-   "name": "PD-T2 Poster Builder",
+   "agentId": "team-poster-designer-pd-t2-specialist",
+   "name": "Poster Designer PD-T2 specialist",
    "role": "builder",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "PD-T2 Poster: Fourfold Table Q1 C1-V021",
-   "detail": "PD-T2 poster done: 1080x1080, question 76px 2 lines, gate exit 0, one first-draft fix (accent square 17px to 16px).",
-   "currentTask": "PD-T2 Fourfold Table poster built, gate passed",
-   "lastHeartbeat": "2026-11-28T16:32:04.000Z",
-   "observedAt": "2026-11-28T16:32:04.000Z",
+   "title": "PD-T2 specialist solver",
+   "detail": "Poster Designer PD-T2 complete: 60,040-byte poster, gate 31 checks exit 0, 217s. Posted by cycle parent.",
+   "currentTask": "PD-T2 specialist build complete",
+   "lastHeartbeat": "2026-11-28T16:36:14.000Z",
+   "observedAt": "2026-11-28T16:36:14.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
+   "category": "ghostnam-team"
   },
   {
    "agentId": "team-mexc-shadow-hardening-gt226",
