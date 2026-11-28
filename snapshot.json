@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T16:29:40.000Z",
- "summary": "PD-T2 poster build in progress (cycle 747).",
+ "generatedAt": "2026-11-28T16:33:00.000Z",
+ "summary": "PD-T2 poster build complete (cycle 747): gate passed, 31 of 31 checks.",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-poster-designer-pd-t2-specialist",
-   "name": "PD-T2 poster builder",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "PD-T2 Fourfold Table poster build",
-   "detail": "Building the Direction 2 poster for item C1-V021 from the pool JSON.",
-   "currentTask": "Rendering poster.png to the Direction 2 spec",
-   "lastHeartbeat": "2026-11-28T16:29:40.000Z",
-   "observedAt": "2026-11-28T16:29:40.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2775,6 +2761,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-poster-designer-pd-t2-specialist",
+   "name": "PD-T2 poster builder",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "PD-T2 Fourfold Table poster build",
+   "detail": "Done. poster.png 60040 bytes, gate 31/31 PASS, exit 0. One memo arithmetic discrepancy reported in the delivery note.",
+   "currentTask": "PD-T2 build complete, gate passed",
+   "lastHeartbeat": "2026-11-28T16:33:00.000Z",
+   "observedAt": "2026-11-28T16:33:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-poster-designer-pd-t2-generic",
+   "name": "PD-T2 Poster Builder",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "PD-T2 Poster: Fourfold Table Q1 C1-V021",
+   "detail": "PD-T2 poster done: 1080x1080, question 76px 2 lines, gate exit 0, one first-draft fix (accent square 17px to 16px).",
+   "currentTask": "PD-T2 Fourfold Table poster built, gate passed",
+   "lastHeartbeat": "2026-11-28T16:32:04.000Z",
+   "observedAt": "2026-11-28T16:32:04.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "team-mexc-shadow-hardening-gt226",
    "name": "Shadow Army Hardening Coordinator",
    "role": "coordinator",
@@ -4145,34 +4159,6 @@
    "observedAt": "2026-11-28T01:37:10.000Z",
    "needsUser": false,
    "category": "trading"
-  },
-  {
-   "agentId": "m3d-s3-generic",
-   "name": "M3D-S3 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "M3D-S3 generic solver",
-   "detail": "M3D-S3 generic done: 44,358 bytes, gate 7/7 exit 0, READ-BACK PASS, 503s. Posted by parent in cycle completion snapshot.",
-   "currentTask": "M3D-S3 generic run complete",
-   "lastHeartbeat": "2026-11-28T01:22:30.000Z",
-   "observedAt": "2026-11-28T01:22:30.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
-   "agentId": "m3d-s3-specialist",
-   "name": "M3D-S3 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "M3D-S3 specialist solver",
-   "detail": "M3D-S3 specialist done: 42,467 bytes, gate 7/7 exit 0, READ-BACK PASS, 606s. Posted by parent in cycle completion snapshot.",
-   "currentTask": "M3D-S3 specialist run complete",
-   "lastHeartbeat": "2026-11-28T01:22:30.000Z",
-   "observedAt": "2026-11-28T01:22:30.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   }
  ]
 }
