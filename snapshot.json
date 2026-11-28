@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T16:41:00.000Z",
- "summary": "PD-T3 build started.",
+ "generatedAt": "2026-11-28T16:49:40.000Z",
+ "summary": "PD-T3 poster complete, gate exit 0.",
  "agents": [
   {
    "agentId": null,
@@ -967,34 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-poster-designer-pd-t3-specialist",
-   "name": "Poster Designer PD-T3",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "PD-T3 Poster Designer build",
-   "detail": "Building Target Practice poster Q1 C1-V021 to Direction 3 spec.",
-   "currentTask": "Reading Direction 3 spec and pool item, then building poster.",
-   "lastHeartbeat": "2026-11-28T16:41:00.000Z",
-   "observedAt": "2026-11-28T16:41:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
-   "agentId": "team-poster-designer-pd-t3-generic",
-   "name": "PD-T3 poster builder",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "PD-T3 Poster Designer",
-   "detail": "PD-T3 Target Practice poster build started, pool item C1-V021.",
-   "currentTask": "Building PD-T3 Target Practice poster from pool item C1-V021",
-   "lastHeartbeat": "2026-11-28T16:40:16.000Z",
-   "observedAt": "2026-11-28T16:40:16.000Z",
-   "needsUser": false,
-   "category": "ghost name team"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2789,6 +2761,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-poster-designer-pd-t3-generic",
+   "name": "PD-T3 poster builder",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "PD-T3 Poster Designer",
+   "detail": "PD-T3 Target Practice poster done: 56500 bytes, gate 41 assertions exit 0, wall 564 s.",
+   "currentTask": "PD-T3 poster complete, gate exit 0",
+   "lastHeartbeat": "2026-11-28T16:49:40.000Z",
+   "observedAt": "2026-11-28T16:49:40.000Z",
+   "needsUser": false,
+   "category": "ghost name team"
+  },
+  {
+   "agentId": "team-poster-designer-pd-t3-specialist",
+   "name": "Poster Designer PD-T3",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "PD-T3 Poster Designer build",
+   "detail": "PD-T3 poster done: 1080x1080, gate 66 of 66 passed, 497 s wall time.",
+   "currentTask": "PD-T3 poster complete, gate 66 of 66 passed.",
+   "lastHeartbeat": "2026-11-28T16:48:45.000Z",
+   "observedAt": "2026-11-28T16:48:45.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
    "agentId": "team-poster-designer-pd-t2-generic",
    "name": "Poster Designer PD-T2 generic",
    "role": "builder",
@@ -4159,34 +4159,6 @@
    "observedAt": "2026-11-28T01:56:00.000Z",
    "needsUser": false,
    "category": "fitorskip"
-  },
-  {
-   "agentId": "team-mexc-promax-gt190",
-   "name": "MEXC Team Coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-190 MEXC Pro Max improvement pass 2",
-   "detail": "Complete. Panel refreshed and verified live; disconnect toggle driven live both ways (REALTIME recovery unverified, sandbox egress blocks wss); data source and age added where missing; phone 0 px overflow. Report filed.",
-   "currentTask": "GT-190 complete, report filed",
-   "lastHeartbeat": "2026-11-28T01:37:10.000Z",
-   "observedAt": "2026-11-28T01:37:10.000Z",
-   "needsUser": false,
-   "category": "trading"
-  },
-  {
-   "agentId": "b132ab75-d5e0-4c72-8824-156d3548341a",
-   "name": "Data Integrity Auditor",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-190 data integrity audit (posted by job lead)",
-   "detail": "Complete: FIGURES VERIFIED. All six figures and the as-of timestamp match status.json, phase1_status.txt, latest_phase1.json; ledger hash chain ok (6 rows); shadow positions confirmed excluded.",
-   "currentTask": "Audit complete, report filed",
-   "lastHeartbeat": "2026-11-28T01:37:10.000Z",
-   "observedAt": "2026-11-28T01:37:10.000Z",
-   "needsUser": false,
-   "category": "trading"
   }
  ]
 }
