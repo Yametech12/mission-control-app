@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T22:36:34.000Z",
- "summary": "SW-T1 specialist solver completed, gate 65/65",
+ "generatedAt": "2026-11-28T22:39:00.000Z",
+ "summary": "Cycle 771 complete: Scriptwriter validation opened, SW-T1 pair verified.",
  "agents": [
   {
    "agentId": "cse-quick-check-6h",
@@ -981,34 +981,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-improvement-cycle-sw-t1-generic",
-   "name": "SW-T1 generic solver",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "SW-T1 generic solver",
-   "detail": "Generic solve of SW-T1 (EP3 HALOS structure sheet) started.",
-   "currentTask": "SW-T1 generic solve",
-   "lastHeartbeat": "2026-11-28T22:33:57.000Z",
-   "observedAt": "2026-11-28T22:33:57.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 771",
-   "detail": "Cycle 771: Scriptwriter validation opens, SW-T1 solver pair dispatched.",
-   "currentTask": "Cycle 771: Scriptwriter validation opens, SW-T1 solver pair",
-   "lastHeartbeat": "2026-11-28T22:30:00.000Z",
-   "observedAt": "2026-11-28T22:30:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   },
   {
    "agentId": "team-audio-engineer",
@@ -2817,16 +2789,44 @@
    "category": "ghostnameteam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 771",
+   "detail": "Cycle 771 complete: Scriptwriter validation opened, SW-T1 pair collected and verified, both gates exit 0.",
+   "currentTask": "Cycle 771 complete: SW-T1 pair collected and verified",
+   "lastHeartbeat": "2026-11-28T22:39:00.000Z",
+   "observedAt": "2026-11-28T22:39:00.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
+   "agentId": "team-improvement-cycle-sw-t1-generic",
+   "name": "SW-T1 generic solver",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SW-T1 generic solver",
+   "detail": "SW-T1 generic solve complete (posted by parent): 217s, gate exit 0, 25 checks passed.",
+   "currentTask": "SW-T1 generic solve complete",
+   "lastHeartbeat": "2026-11-28T22:38:13.000Z",
+   "observedAt": "2026-11-28T22:39:00.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
    "agentId": "team-improvement-cycle-sw-t1-specialist",
    "name": "SW-T1 specialist solver",
    "role": "coordinator",
    "agentStatus": "offline",
    "status": "completed",
    "title": "SW-T1 specialist solver",
-   "detail": "SW-T1 specialist solve done: EP3 HALOS sheet, gate.js 65/65 pass, 3 flags in fact-check.",
-   "currentTask": "SW-T1 specialist solve",
-   "lastHeartbeat": "2026-11-28T22:36:34.000Z",
-   "observedAt": "2026-11-28T22:36:34.000Z",
+   "detail": "SW-T1 specialist solve complete (posted by parent): 146s, gate exit 0, 65 checks passed.",
+   "currentTask": "SW-T1 specialist solve complete",
+   "lastHeartbeat": "2026-11-28T22:36:07.000Z",
+   "observedAt": "2026-11-28T22:39:00.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
   },
@@ -4171,34 +4171,6 @@
    "currentTask": "DA-S3 audit complete, HOLD verdict delivered",
    "lastHeartbeat": "2026-11-28T05:50:35.000Z",
    "observedAt": "2026-11-28T05:50:35.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
-   "agentId": "da-s3-generic",
-   "name": "DA-S3 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DA-S3 solver",
-   "detail": "Audit shipped: design-audit.md, audit-note.md, gate.js, delivery-note.md. Verdict HOLD, gate exit 0.",
-   "currentTask": "DA-S3 generic audit complete",
-   "lastHeartbeat": "2026-11-28T05:47:00.000Z",
-   "observedAt": "2026-11-28T05:47:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
-   "agentId": "da-s2-generic",
-   "name": "DA-S2 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DA-S2 generic solver",
-   "detail": "DA-S2 generic done: HOLD 0/7/7, gate exit 0, K1-K7 pass (posted by cycle lead)",
-   "currentTask": "DA-S2 complete",
-   "lastHeartbeat": "2026-11-28T05:25:03.000Z",
-   "observedAt": "2026-11-28T05:25:03.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
   }
