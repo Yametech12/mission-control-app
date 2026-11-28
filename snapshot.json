@@ -1,21 +1,7 @@
 {
- "generatedAt": "2026-11-28T22:13:00.000Z",
- "summary": "Cycle 769: Audio Engineer judged 8.29 vs 7.46 (2 wins, 1 loss, not a clear win); card rewritten (rewrite 1). Scoreboard still 34 validated, 11 flagged, 34 unvalidated of 79.",
+ "generatedAt": "2026-11-28T22:21:26.000Z",
+ "summary": "Routing check 770 panel complete: majority picks filed for all five tasks.",
  "agents": [
-  {
-   "agentId": null,
-   "name": "Whop Townhall product posts",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Whop Townhall product posts",
-   "detail": "Blocked: the chat it posts to can no longer receive results; 102 consecutive failures, last success Nov 3.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-28T21:16:57.000Z",
-   "needsUser": true,
-   "category": "publishing"
-  },
   {
    "agentId": null,
    "name": "TG session watchdog",
@@ -23,12 +9,26 @@
    "agentStatus": null,
    "status": "attention",
    "title": "TG session watchdog",
-   "detail": "Blocked: the chat it posts to can no longer receive results; 104 consecutive failures, last success Oct 6.",
+   "detail": "Blocked: 104 consecutive failures; delivery chat cannot receive results (account action required), last success Oct 6.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-28T21:16:57.000Z",
+   "observedAt": "2026-11-28T22:16:53.000Z",
    "needsUser": true,
-   "category": "monitoring"
+   "category": "Messaging"
+  },
+  {
+   "agentId": null,
+   "name": "Epimetheus Supabase keep-alive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Epimetheus Supabase keep-alive",
+   "detail": "8 consecutive failures; last run failed Nov 26, last success Nov 2.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-28T22:16:53.000Z",
+   "needsUser": false,
+   "category": "Monitoring"
   },
   {
    "agentId": null,
@@ -37,12 +37,54 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Google Drive",
-   "detail": "25 consecutive failures; last run failed Nov 28 23:26, last success Nov 4. No reason recorded.",
+   "detail": "25 consecutive failures; last run failed Nov 28 with a spawn/binding error, last success Nov 4.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-28T21:16:39.000Z",
+   "observedAt": "2026-11-28T22:16:40.000Z",
    "needsUser": false,
-   "category": "backup"
+   "category": "Backup"
+  },
+  {
+   "agentId": null,
+   "name": "Whop Townhall product posts",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Whop Townhall product posts",
+   "detail": "Blocked: 102 consecutive failures; delivery chat cannot receive results (account action required), last success Nov 3.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-28T22:16:40.000Z",
+   "needsUser": true,
+   "category": "Messaging"
+  },
+  {
+   "agentId": null,
+   "name": "Zulti Monday promo code check",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Zulti Monday promo code check",
+   "detail": "3 consecutive failures; last run failed Nov 23 with a spawn/binding error, last success Nov 4.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-28T22:16:40.000Z",
+   "needsUser": false,
+   "category": "Zulti"
+  },
+  {
+   "agentId": null,
+   "name": "1-week training sprint daily checkpoint",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "1-week training sprint daily checkpoint",
+   "detail": "Failed Nov 28: checkpoint incomplete; Kronos gauntlet needs the owner's plain-words approval to proceed.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-28T22:16:30.000Z",
+   "needsUser": true,
+   "category": "Trading"
   },
   {
    "agentId": "team-mexc-kronos-k3-gt220",
@@ -113,20 +155,6 @@
    "observedAt": "2026-11-28T00:08:57.000Z",
    "needsUser": false,
    "category": "trading"
-  },
-  {
-   "agentId": null,
-   "name": "1-week training sprint daily checkpoint",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "1-week training sprint daily checkpoint",
-   "detail": "Daily training sprint checkpoint failed Nov 28 and has never succeeded. Next checkpoint is today at 08:04 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-28T00:07:32.000Z",
-   "needsUser": false,
-   "category": "Trading"
   },
   {
    "agentId": null,
@@ -939,6 +967,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 770",
+   "detail": "Cycle 770 routing check started: 126th check, 5 fresh Nov 29 legs (VERITY 43, MONTRA, BULLA, F6 06:10, health 06:13).",
+   "currentTask": "Routing check cycle 770: 5 fresh Nov 29 legs, Coordinator picks sealed",
+   "lastHeartbeat": "2026-11-28T22:19:13.000Z",
+   "observedAt": "2026-11-28T22:19:13.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "team-audio-engineer",
@@ -2789,20 +2831,6 @@
    "category": "ghostname-team"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team validation cycle 769",
-   "detail": "Cycle 769 done: Audio Engineer 8.29 vs 7.46, 2 wins 1 loss, not a clear win, card rewritten (rewrite 1)",
-   "currentTask": "Cycle 769 complete: Audio Engineer judged, card rewritten",
-   "lastHeartbeat": "2026-11-28T22:13:00.000Z",
-   "observedAt": "2026-11-28T22:13:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
    "agentId": "team-audio-engineer-ae-t3-generic",
    "name": "AE-T3 generic solver",
    "role": "builder",
@@ -2855,20 +2883,6 @@
    "currentTask": "AE-T2 done: PASS, gate exit 0, 322s",
    "lastHeartbeat": "2026-11-28T21:31:00.000Z",
    "observedAt": "2026-11-28T21:31:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
-   "agentId": "team-improvement-cycle-panel",
-   "name": "Routing Panel",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing panel cycle 765",
-   "detail": "Routing panel cycle 765: Watcher 6-1-1 x3; RC-T4 no majority DIA 3 AE 2 W 2 DE 1; RC-T5 no majority QT 4 DIA 2 QAE 1 W 1",
-   "currentTask": "Panel voting complete",
-   "lastHeartbeat": "2026-11-28T21:12:28.000Z",
-   "observedAt": "2026-11-28T21:18:00.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
   },
@@ -4129,6 +4143,34 @@
    "currentTask": "DA-S2 complete",
    "lastHeartbeat": "2026-11-28T05:25:03.000Z",
    "observedAt": "2026-11-28T05:25:03.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
+   "agentId": "da-s2-specialist",
+   "name": "DA-S2 specialist solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DA-S2 specialist solver",
+   "detail": "DA-S2 specialist done: HOLD 0/7/6, gate exit 0, K1-K7 pass (posted by cycle lead)",
+   "currentTask": "DA-S2 complete",
+   "lastHeartbeat": "2026-11-28T05:25:03.000Z",
+   "observedAt": "2026-11-28T05:25:03.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
+   "agentId": "da-s1-generic",
+   "name": "DA-S1 generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DA-S1 solver",
+   "detail": "DA-S1 generic audit done: HOLD (check 8 FAIL on P13 stand-in), 0 Critical, 1 Major, 2 Minor; gate exits 0.",
+   "currentTask": "DA-S1 generic audit complete: HOLD, 0 Critical, 1 Major, 2 Minor",
+   "lastHeartbeat": "2026-11-28T04:59:46.000Z",
+   "observedAt": "2026-11-28T04:59:46.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
   }
