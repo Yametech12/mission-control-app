@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T15:35:34.000Z",
- "summary": "Improvement cycle 744 in progress: Caption Writer judging.",
+ "generatedAt": "2026-11-28T15:39:00.000Z",
+ "summary": "Improvement cycle 744 complete: Caption Writer judged 7.33 / 8.00, card rewritten (rewrite 1).",
  "agents": [
   {
    "agentId": null,
@@ -953,20 +953,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 744: Caption Writer judging",
-   "detail": "Cycle 744 judging Caption Writer CW-T1 to CW-T3: three fresh-context QA judges scoring the sealed blind pairs.",
-   "currentTask": "Judging Caption Writer sealed pairs CW-T1 to CW-T3",
-   "lastHeartbeat": "2026-11-28T15:35:34.000Z",
-   "observedAt": "2026-11-28T15:35:34.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "gt160-shadow-upgrade",
@@ -2747,6 +2733,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 744: Caption Writer judged, card rewritten",
+   "detail": "Caption Writer 7.33 / 8.00 (0 wins, 1 tie, 2 losses); card rewritten (rewrite 1) with standards 6 to 14 from the exact losses. Scoreboard 34 validated, 11 flagged, 34 unvalidated.",
+   "currentTask": "Cycle 744 complete: Caption Writer judged and card rewritten",
+   "lastHeartbeat": "2026-11-28T15:39:00.000Z",
+   "observedAt": "2026-11-28T15:39:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "cw-t3-generic-solver",
    "name": "CW-T3 generic solver",
    "role": "builder",
@@ -4128,20 +4128,6 @@
    "detail": "M3D-R3 generic: 32,627 bytes, gate 7/7 exit 0, hand-rolled on 425,617 B gz unbundled path (posted by cycle lead)",
    "currentTask": "M3D-R3 generic run complete",
    "lastHeartbeat": "2026-11-27T23:15:17.000Z",
-   "observedAt": "2026-11-27T23:20:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
-   "agentId": "m3d-r3-specialist",
-   "name": "M3D-R3 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "M3D-R3 solver",
-   "detail": "M3D-R3 specialist: 32,837 bytes, gate 7/7 exit 0, Three.js on measured tree-shaken bundle (posted by cycle lead)",
-   "currentTask": "M3D-R3 specialist run complete",
-   "lastHeartbeat": "2026-11-27T23:15:33.000Z",
    "observedAt": "2026-11-27T23:20:00.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
