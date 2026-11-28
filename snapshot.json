@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-11-28T15:56:00.000Z",
- "summary": "GT-220: dataset hashes verified, building K3 data pack for the registered Colab route",
+ "generatedAt": "2026-11-28T15:56:30.000Z",
+ "summary": "GT-221 Shadow Army pilot upgrade in progress",
  "agents": [
+  {
+   "agentId": "team-mexc-kronos-k3-gt220",
+   "name": "kronos-k3-coordinator",
+   "role": "coordinator",
+   "agentStatus": "idle",
+   "status": "attention",
+   "title": "GT-220 Kronos K3 fine-tune execution",
+   "detail": "GT-220 done: local fine-tune infeasible (0.6 GB free RAM vs 1.7 GB floor, no torch); hash-verified K3 pack (13,894 train examples) and verified Colab notebook ready; owner uploads pack to Drive and runs the notebook on T4",
+   "currentTask": "GT-220 complete: pack and notebook ready, waiting on owner Colab launch",
+   "lastHeartbeat": "2026-11-28T16:00:00.000Z",
+   "observedAt": "2026-11-28T16:00:00.000Z",
+   "needsUser": true,
+   "category": "mexc-trading"
+  },
   {
    "agentId": null,
    "name": "Whop Townhall product posts",
@@ -955,32 +969,18 @@
    "category": "SASE"
   },
   {
-   "agentId": "team-mexc-kronos-k3-gt220",
-   "name": "kronos-k3-coordinator",
+   "agentId": "team-mexc-shadow-upgrade-gt221",
+   "name": "shadow-army-upgrade-gt221",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "GT-220 Kronos K3 fine-tune execution",
-   "detail": "GT-220: train and validation SHA-256 match the GT-179 manifest; local fine-tune infeasible (RAM, no torch); preparing Colab pack per spec Section 6",
-   "currentTask": "Hashes verified; building K3 example index per frozen construction",
-   "lastHeartbeat": "2026-11-28T15:56:00.000Z",
-   "observedAt": "2026-11-28T15:56:00.000Z",
+   "title": "GT-221 Shadow Army pilot upgrade",
+   "detail": "GT-221 Shadow Army pilot upgrade started: re-agent, blocker 7 verification, runbook, refusal matrix",
+   "currentTask": "GT-221 start: reading repo, gate pack, key test kit",
+   "lastHeartbeat": "2026-11-28T15:56:30.000Z",
+   "observedAt": "2026-11-28T15:56:30.000Z",
    "needsUser": false,
-   "category": "mexc-trading"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 745",
-   "detail": "Cycle 745 routing check started: 5 fresh Nov 28 legs (VERITY 37, MONTRA, BULLA, F6 23:10, health 23:35), picks sealed, panel reading.",
-   "currentTask": "Routing check cycle 745: coordinator picks sealed, panel reading tasks",
-   "lastHeartbeat": "2026-11-28T15:50:00.000Z",
-   "observedAt": "2026-11-28T15:50:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
+   "category": "trading"
   },
   {
    "agentId": "gt160-shadow-upgrade",
@@ -2761,6 +2761,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 745",
+   "detail": "Cycle 745 routing check done: 3 of 5 (Watcher x3, all 8-0). Two panel-only misses: F6 stays ML Engineer (rule 48), health cycle stays Data Integrity Auditor (rules 40, 23). No rule fixes.",
+   "currentTask": "Cycle 745 done: routing check scored 3 of 5",
+   "lastHeartbeat": "2026-11-28T15:52:00.000Z",
+   "observedAt": "2026-11-28T15:52:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "cw-t3-generic-solver",
    "name": "CW-T3 generic solver",
    "role": "builder",
@@ -4142,20 +4156,6 @@
    "detail": "M3D-R3 generic: 32,627 bytes, gate 7/7 exit 0, hand-rolled on 425,617 B gz unbundled path (posted by cycle lead)",
    "currentTask": "M3D-R3 generic run complete",
    "lastHeartbeat": "2026-11-27T23:15:17.000Z",
-   "observedAt": "2026-11-27T23:20:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
-   "agentId": "m3d-r3-specialist",
-   "name": "M3D-R3 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "M3D-R3 solver",
-   "detail": "M3D-R3 specialist: 32,837 bytes, gate 7/7 exit 0, Three.js on measured tree-shaken bundle (posted by cycle lead)",
-   "currentTask": "M3D-R3 specialist run complete",
-   "lastHeartbeat": "2026-11-27T23:15:33.000Z",
    "observedAt": "2026-11-27T23:20:00.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
