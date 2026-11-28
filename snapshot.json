@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T16:12:00.000Z",
- "summary": "GT-225 complete: two new Shadow Army agents integrated and verified; full suite 252 passed, live refusal intact.",
+ "generatedAt": "2026-11-28T16:24:00.000Z",
+ "summary": "GT-226: all 4 P1 hardening fixes applied and verified; P2 in progress.",
  "agents": [
   {
    "agentId": "team-mexc-kronos-k3-gt220",
@@ -969,6 +969,48 @@
    "category": "SASE"
   },
   {
+   "agentId": "team-mexc-shadow-hardening-gt226",
+   "name": "shadow-army-hardening-gt226",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-226 Shadow Army hardening (GT-223 fix list)",
+   "detail": "GT-226 P1 done: F-01 alert outbox+retry, F-02 failed-cycle record+alert, F-03 decision log idempotent load, F-04 cycle flock. All with failing tests first. P2 next.",
+   "currentTask": "P1 fixes F-01 to F-04 applied and verified; starting P2 (F-05)",
+   "lastHeartbeat": "2026-11-28T16:24:00.000Z",
+   "observedAt": "2026-11-28T16:24:00.000Z",
+   "needsUser": false,
+   "category": "trading"
+  },
+  {
+   "agentId": "pd-t1-specialist",
+   "name": "PD-T1 specialist solver",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "PD-T1 Sumbong Wall poster",
+   "detail": "PD-T1 specialist: building Sumbong Wall poster for C1-V021, 1080x1080, from pool JSON.",
+   "currentTask": "Building Sumbong Wall poster for C1-V021",
+   "lastHeartbeat": "2026-11-28T16:13:00.000Z",
+   "observedAt": "2026-11-28T16:13:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "pd-t1-generic",
+   "name": "PD-T1 generic solver",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "PD-T1 generic solver",
+   "detail": "PD-T1 generic solver started: building Sumbong Wall poster for C1-V021.",
+   "currentTask": "Building Sumbong Wall poster C1-V021 from pool JSON",
+   "lastHeartbeat": "2026-11-28T16:13:00.000Z",
+   "observedAt": "2026-11-28T16:13:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Improvement Cycle",
    "role": "coordinator",
@@ -981,20 +1023,6 @@
    "observedAt": "2026-11-28T16:08:00.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "team-mexc-shadow-hardening-gt226",
-   "name": "shadow-army-hardening-gt226",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-226 Shadow Army hardening (GT-223 fix list)",
-   "detail": "GT-226 started: baseline suite 234 passed. Applying F-01 to F-04 (P1) first, one fix at a time with failing tests first.",
-   "currentTask": "Starting GT-226: applying GT-223 14-item hardening list, P1 first",
-   "lastHeartbeat": "2026-11-28T16:06:30.000Z",
-   "observedAt": "2026-11-28T16:06:30.000Z",
-   "needsUser": false,
-   "category": "trading"
   },
   {
    "agentId": "gt160-shadow-upgrade",
