@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T17:51:19.000Z",
- "summary": "VE-T2 generic solver active on GT112 caption audit and proof clip",
+ "generatedAt": "2026-11-28T17:55:46.000Z",
+ "summary": "VE-T2 specialist solver complete: GT112 caption audit 0 mismatches, 15s proof built, gate 31 of 31 pass.",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-ve-t2-generic",
-   "name": "VE-T2 generic solver",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "VE-T2 generic solver",
-   "detail": "VE-T2 generic solver working: caption audit 0 mismatches in 145 words, proof clip built, look sheet viewed",
-   "currentTask": "VE-T2 generic run: audit done, proof clip and look sheet built",
-   "lastHeartbeat": "2026-11-28T17:51:19.000Z",
-   "observedAt": "2026-11-28T17:51:19.000Z",
-   "needsUser": false,
-   "category": "ghosting"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2719,20 +2705,6 @@
    "category": "validation"
   },
   {
-   "agentId": "team-ve-t2-specialist",
-   "name": "VE-T2 Specialist",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "VE-T2 specialist solver started",
-   "detail": "VE-T2 specialist started: probing GT112 final and auditing captions word for word.",
-   "currentTask": "GT112 caption audit and 15s proof",
-   "lastHeartbeat": "2026-11-29T01:46:30.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "Ghostname Team"
-  },
-  {
    "agentId": "gt88-jokoy-posting",
    "name": "clipp-team-poster",
    "role": "poster",
@@ -2787,6 +2759,20 @@
    "observedAt": "2026-10-13T02:42:00.000Z",
    "needsUser": false,
    "category": "sase-exam"
+  },
+  {
+   "agentId": "team-ve-t2-generic",
+   "name": "VE-T2 generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "VE-T2 generic solver",
+   "detail": "VE-T2 generic done: 0 mismatches in 145 words, proof clip 15s, look sheet viewed, gate 39/39 pass",
+   "currentTask": "VE-T2 generic run complete",
+   "lastHeartbeat": "2026-11-28T17:53:00.000Z",
+   "observedAt": "2026-11-28T17:53:00.000Z",
+   "needsUser": false,
+   "category": "ghosting"
   },
   {
    "agentId": "team-ve-t1-generic",
@@ -4171,20 +4157,6 @@
    "currentTask": "Complete: desk built, first forecast set issued and graded-track record started",
    "lastHeartbeat": "2026-11-28T02:31:00.000Z",
    "observedAt": "2026-11-28T02:31:00.000Z",
-   "needsUser": false,
-   "category": "trading"
-  },
-  {
-   "agentId": "team-mexc-scalping-gt194",
-   "name": "mexc-scalping-coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-194 Scalping Sim Track",
-   "detail": "GT-194 complete. Scalping sim live (10 pairs, 5m, full MEXC costs). Cycle 1: 67 signals, 62 sizing skips, 5 trades, gross -168.80 vs net -252.52. Ledger verified. Report filed.",
-   "currentTask": "Complete: registration frozen, runner live on 5m cron, first cycle verified, report filed",
-   "lastHeartbeat": "2026-11-28T02:29:00.000Z",
-   "observedAt": "2026-11-28T02:29:00.000Z",
    "needsUser": false,
    "category": "trading"
   }
