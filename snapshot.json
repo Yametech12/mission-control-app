@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T18:10:21.000Z",
- "summary": "VE-T3 generic solver done: 11 of 11 cuts on plan, gate 44 of 44",
+ "generatedAt": "2026-11-28T18:15:22.000Z",
+ "summary": "Cycle 754 complete: Video Editor VE-T3 pair collected and verified; all three pairs collected, sealing 756, judging 757.",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 754: Video Editor VE-T3",
-   "detail": "Cycle 754 running: Video Editor VE-T3 solver pair (GT112 12-shot cut verification).",
-   "currentTask": "Cycle 754: Video Editor VE-T3 solver pair",
-   "lastHeartbeat": "2026-11-28T18:00:56.000Z",
-   "observedAt": "2026-11-28T18:00:56.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "gt160-shadow-upgrade",
@@ -2761,16 +2747,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 754: Video Editor VE-T3",
+   "detail": "Cycle 754 complete: VE-T3 pair collected (spec 385s gate 54, gen 486s gate 44; 11/11 cuts on plan both). All pairs collected; sealing 756.",
+   "currentTask": "Cycle 754 complete: VE-T3 pair collected and verified",
+   "lastHeartbeat": "2026-11-28T18:15:22.000Z",
+   "observedAt": "2026-11-28T18:15:22.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "team-video-editor-ve-t3-generic",
    "name": "VE-T3 generic solver",
    "role": "builder",
    "agentStatus": "offline",
    "status": "completed",
    "title": "VE-T3 generic solver",
-   "detail": "VE-T3 done: 11 of 11 cuts on plan, duration 61.583s, 12 shots, gate 44 of 44 passed",
-   "currentTask": "VE-T3 complete: cut verification done, gate passed",
-   "lastHeartbeat": "2026-11-28T18:10:21.000Z",
-   "observedAt": "2026-11-28T18:10:21.000Z",
+   "detail": "VE-T3 generic solver complete (posted by cycle lead): gate 44/44, 486s, 11/11 cuts on plan.",
+   "currentTask": "VE-T3 complete: gate 44/44, 11/11 cuts on plan",
+   "lastHeartbeat": "2026-11-28T18:15:22.000Z",
+   "observedAt": "2026-11-28T18:15:22.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   },
@@ -2781,10 +2781,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "VE-T3 specialist solver",
-   "detail": "GT112 Franklin final verified: 11 of 11 cuts on plan, duration 61.583 s, 12 shots, gate 54 of 54 passed.",
-   "currentTask": "VE-T3 complete: cut report, look sheet, and gate filed",
-   "lastHeartbeat": "2026-11-28T18:08:40.000Z",
-   "observedAt": "2026-11-28T18:08:40.000Z",
+   "detail": "VE-T3 specialist solver complete (posted by cycle lead): gate 54/54, 385s, 11/11 cuts on plan.",
+   "currentTask": "VE-T3 complete: gate 54/54, 11/11 cuts on plan",
+   "lastHeartbeat": "2026-11-28T18:15:22.000Z",
+   "observedAt": "2026-11-28T18:15:22.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   },
@@ -4143,20 +4143,6 @@
    "currentTask": "DA-R1 audit shipped: HOLD, 0 Critical, 12 Major, 8 Minor",
    "lastHeartbeat": "2026-11-28T02:51:50.000Z",
    "observedAt": "2026-11-28T02:51:50.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
-   "agentId": "da-r1-generic",
-   "name": "DA-R1 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DA-R1 solver",
-   "detail": "DA-R1 generic solver done: audit shipped, verdict HOLD (0 Critical, 8 Major, 13 Minor), gate exit 0.",
-   "currentTask": "DA-R1 audit shipped: HOLD, 0 Critical, 8 Major, 13 Minor, gate exit 0",
-   "lastHeartbeat": "2026-11-28T02:45:30.000Z",
-   "observedAt": "2026-11-28T02:45:30.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
   }
