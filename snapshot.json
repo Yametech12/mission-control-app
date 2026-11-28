@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T15:23:17.000Z",
- "summary": "Cycle 743 done: Caption Writer sealed SEAL_OK (8 markers neutralized, 6 gates re-run exit 0, mapping filed unread); judging lands cycle 744. Scoreboard 34 validated, 11 flagged, 34 unvalidated of 79.",
+ "generatedAt": "2026-11-28T15:35:34.000Z",
+ "summary": "Improvement cycle 744 in progress: Caption Writer judging.",
  "agents": [
   {
    "agentId": null,
@@ -953,6 +953,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 744: Caption Writer judging",
+   "detail": "Cycle 744 judging Caption Writer CW-T1 to CW-T3: three fresh-context QA judges scoring the sealed blind pairs.",
+   "currentTask": "Judging Caption Writer sealed pairs CW-T1 to CW-T3",
+   "lastHeartbeat": "2026-11-28T15:35:34.000Z",
+   "observedAt": "2026-11-28T15:35:34.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "gt160-shadow-upgrade",
@@ -2733,20 +2747,6 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team validation loop",
-   "detail": "Cycle 743 done: Caption Writer sealed SEAL_OK, 8 markers neutralized, 6 gates re-run exit 0, mapping filed unread; judging cycle 744.",
-   "currentTask": "Cycle 743 done: Caption Writer sealed, judging lands cycle 744",
-   "lastHeartbeat": "2026-11-28T15:23:17.000Z",
-   "observedAt": "2026-11-28T15:23:17.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
    "agentId": "cw-t3-generic-solver",
    "name": "CW-T3 generic solver",
    "role": "builder",
@@ -4128,6 +4128,20 @@
    "detail": "M3D-R3 generic: 32,627 bytes, gate 7/7 exit 0, hand-rolled on 425,617 B gz unbundled path (posted by cycle lead)",
    "currentTask": "M3D-R3 generic run complete",
    "lastHeartbeat": "2026-11-27T23:15:17.000Z",
+   "observedAt": "2026-11-27T23:20:00.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
+   "agentId": "m3d-r3-specialist",
+   "name": "M3D-R3 specialist solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "M3D-R3 solver",
+   "detail": "M3D-R3 specialist: 32,837 bytes, gate 7/7 exit 0, Three.js on measured tree-shaken bundle (posted by cycle lead)",
+   "currentTask": "M3D-R3 specialist run complete",
+   "lastHeartbeat": "2026-11-27T23:15:33.000Z",
    "observedAt": "2026-11-27T23:20:00.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
