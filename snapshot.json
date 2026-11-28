@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T18:02:04.000Z",
- "summary": "VE-T3 specialist solver running: GT112 Franklin final cut verification by measurement.",
+ "generatedAt": "2026-11-28T18:10:21.000Z",
+ "summary": "VE-T3 generic solver done: 11 of 11 cuts on plan, gate 44 of 44",
  "agents": [
   {
    "agentId": null,
@@ -967,34 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-video-editor-ve-t3-specialist",
-   "name": "VE-T3 specialist solver",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "VE-T3 specialist solver",
-   "detail": "Probing GT112 Franklin final and measuring 11 shot-boundary cut times against the plan.",
-   "currentTask": "Probe GT112 final master and detect scene changes at 11 plan boundaries",
-   "lastHeartbeat": "2026-11-28T18:02:04.000Z",
-   "observedAt": "2026-11-28T18:02:04.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-video-editor-ve-t3-generic",
-   "name": "VE-T3 generic solver",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "VE-T3 generic solver",
-   "detail": "Starting VE-T3: probing GT112 final and measuring 11 shot boundaries",
-   "currentTask": "Probing GT112 Franklin final with ffprobe",
-   "lastHeartbeat": "2026-11-28T18:02:03.000Z",
-   "observedAt": "2026-11-28T18:02:03.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2789,6 +2761,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-video-editor-ve-t3-generic",
+   "name": "VE-T3 generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "VE-T3 generic solver",
+   "detail": "VE-T3 done: 11 of 11 cuts on plan, duration 61.583s, 12 shots, gate 44 of 44 passed",
+   "currentTask": "VE-T3 complete: cut verification done, gate passed",
+   "lastHeartbeat": "2026-11-28T18:10:21.000Z",
+   "observedAt": "2026-11-28T18:10:21.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-video-editor-ve-t3-specialist",
+   "name": "VE-T3 specialist solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "VE-T3 specialist solver",
+   "detail": "GT112 Franklin final verified: 11 of 11 cuts on plan, duration 61.583 s, 12 shots, gate 54 of 54 passed.",
+   "currentTask": "VE-T3 complete: cut report, look sheet, and gate filed",
+   "lastHeartbeat": "2026-11-28T18:08:40.000Z",
+   "observedAt": "2026-11-28T18:08:40.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "team-ve-t2-specialist",
    "name": "VE-T2 specialist solver",
    "role": "builder",
@@ -4159,34 +4159,6 @@
    "observedAt": "2026-11-28T02:45:30.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
-  },
-  {
-   "agentId": "team-mexc-dji-gt196",
-   "name": "mexc-team-coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-196 DJI desk read (MEXC Team)",
-   "detail": "GT-196 complete: DJI desk read delivered. Next session up 0.40/flat 0.25/down 0.35; next week up 0.45/flat 0.20/down 0.35. Chart PNG and report in GT-20261128-196-reports.",
-   "currentTask": "GT-196 complete: DJI desk read, chart, and one-off forecast log delivered",
-   "lastHeartbeat": "2026-11-28T02:36:00.000Z",
-   "observedAt": "2026-11-28T02:36:00.000Z",
-   "needsUser": false,
-   "category": "trading"
-  },
-  {
-   "agentId": "team-mexc-trader-gt193",
-   "name": "mexc-team-coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-193: Professional Trader Pro Max agent",
-   "detail": "GT-193 done: agent card at mexc-team/agents/professional-trader-pro-max.md, charter roster updated, report filed. Paper and research only; proposes, never executes.",
-   "currentTask": "GT-193 complete",
-   "lastHeartbeat": "2026-11-28T02:34:00.000Z",
-   "observedAt": "2026-11-28T02:34:00.000Z",
-   "needsUser": false,
-   "category": "trading"
   }
  ]
 }
