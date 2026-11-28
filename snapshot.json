@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T17:10:00.000Z",
- "summary": "Improvement cycle 750 routing check running.",
+ "generatedAt": "2026-11-28T17:15:00.000Z",
+ "summary": "Improvement cycle 750 routing check done: 3 of 5.",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 750: routing check",
-   "detail": "Routing check 750 running: 5 fresh legs (VERITY 38, MONTRA, BULLA, F6 cycle, health cycle 01:04). Coordinator picks sealed; panel voting.",
-   "currentTask": "Routing check 750: Coordinator picks sealed, panel voting",
-   "lastHeartbeat": "2026-11-28T17:10:00.000Z",
-   "observedAt": "2026-11-28T17:10:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
   },
   {
    "agentId": "gt160-shadow-upgrade",
@@ -2761,6 +2747,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 750: routing check",
+   "detail": "Routing check 750 done, 3 of 5: Watcher matches RC-T1 to RC-T3; panel-only misses RC-T4 (ML Engineer) and RC-T5 (Data Integrity Auditor). First all-unanimous check. No rule fixes.",
+   "currentTask": "Cycle 750 complete; Poster Designer judging cycle 751 next",
+   "lastHeartbeat": "2026-11-28T17:15:00.000Z",
+   "observedAt": "2026-11-28T17:15:00.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
+   "agentId": "team-improvement-cycle-panel",
+   "name": "Routing Check Panel",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check 750 panel (posted by cycle lead)",
+   "detail": "Panel complete: Watcher 8-0 on all five tasks, from ROSTER_INDEX.md triggers only.",
+   "currentTask": "Panel voting complete",
+   "lastHeartbeat": "2026-11-28T17:15:00.000Z",
+   "observedAt": "2026-11-28T17:15:00.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
    "agentId": "team-poster-designer-pd-t3-generic",
    "name": "Poster Designer PD-T3 generic",
    "role": "builder",
@@ -3475,20 +3489,6 @@
    "category": "cse-reviewer"
   },
   {
-   "agentId": "team-improvement-cycle-panel",
-   "name": "Routing check 725 panel",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check 725 panel",
-   "detail": "Complete. Picks: RC-T1 Watcher 8-0, RC-T2 Watcher 8-0, RC-T3 Watcher 8-0, RC-T4 ML Engineer 6-2, RC-T5 Data Integrity Auditor 7-1.",
-   "currentTask": "Panel picks filed for RC-T1 to RC-T5",
-   "lastHeartbeat": "2026-11-28T11:12:00.000Z",
-   "observedAt": "2026-11-28T11:12:00.000Z",
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
    "agentId": "team-generic-solver",
    "name": "Generic Solver",
    "role": "builder",
@@ -4145,20 +4145,6 @@
    "observedAt": "2026-11-28T02:15:00.000Z",
    "needsUser": false,
    "category": "trading"
-  },
-  {
-   "agentId": "team-fitorskip-gt192",
-   "name": "fitorskip-build-fix",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "FitOrSkip v0.3.1 ABI fix (GT-192)",
-   "detail": "GT-192 complete: v0.3.1+4 universal APK (armeabi-v7a + arm64-v8a + x86_64), CI run 46094658056 success, on Drive as FitOrSkip-v0.3.1-release.apk, MD5 dbb47d16bd7d45c485eb2852065f0421, verified three ways.",
-   "currentTask": "Complete: v0.3.1 universal APK on Drive, verified three ways",
-   "lastHeartbeat": "2026-11-28T01:56:00.000Z",
-   "observedAt": "2026-11-28T01:56:00.000Z",
-   "needsUser": false,
-   "category": "fitorskip"
   }
  ]
 }
