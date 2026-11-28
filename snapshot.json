@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T21:11:10.000Z",
- "summary": "Routing panel cycle 765 voting in progress",
+ "generatedAt": "2026-11-28T21:12:28.000Z",
+ "summary": "Routing panel cycle 765 complete: Watcher x3, no majority x2",
  "agents": [
   {
    "agentId": null,
@@ -939,20 +939,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-improvement-cycle-panel",
-   "name": "Routing Panel",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Routing panel cycle 765",
-   "detail": "Panel voting on 5 routing tasks RC-T1 to RC-T5 from tasks.md and roster triggers only.",
-   "currentTask": "Voting on routing check cycle 765 tasks RC-T1 to RC-T5",
-   "lastHeartbeat": "2026-11-28T21:11:10.000Z",
-   "observedAt": "2026-11-28T21:11:10.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2775,6 +2761,20 @@
    "category": "ghostnameteam"
   },
   {
+   "agentId": "team-improvement-cycle-panel",
+   "name": "Routing Panel",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing panel cycle 765",
+   "detail": "Panel done: RC-T1 Watcher 6-1-1, RC-T2 Watcher 6-1-1, RC-T3 Watcher 6-1-1, RC-T4 no majority, RC-T5 no majority.",
+   "currentTask": "Routing panel cycle 765 complete",
+   "lastHeartbeat": "2026-11-28T21:12:28.000Z",
+   "observedAt": "2026-11-28T21:12:28.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Thumbnail Designer TD-T3 generic",
    "role": "builder",
@@ -4143,20 +4143,6 @@
    "currentTask": "DA-R3 complete",
    "lastHeartbeat": "2026-11-28T04:08:29.000Z",
    "observedAt": "2026-11-28T04:08:29.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
-   "agentId": "da-r2-generic",
-   "name": "DA-R2 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DA-R2 generic solver",
-   "detail": "Generic pair verified on disk: 38,553 bytes, about 780s, gate 7/7 exit 0, PASS WITH MAJOR ISSUES 0/1/4. Posted by parent in completion snapshot.",
-   "currentTask": "DA-R2 generic pair collected",
-   "lastHeartbeat": "2026-11-28T03:49:05.000Z",
-   "observedAt": "2026-11-28T03:49:05.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
   }
