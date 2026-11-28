@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T22:21:26.000Z",
- "summary": "Routing check 770 panel complete: majority picks filed for all five tasks.",
+ "generatedAt": "2026-11-28T22:25:12.000Z",
+ "summary": "Improvement cycle 770 complete: routing check scored 3 of 5, no rule fixes. Scoreboard still 34 validated, 11 flagged, 34 unvalidated of 79.",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 770",
-   "detail": "Cycle 770 routing check started: 126th check, 5 fresh Nov 29 legs (VERITY 43, MONTRA, BULLA, F6 06:10, health 06:13).",
-   "currentTask": "Routing check cycle 770: 5 fresh Nov 29 legs, Coordinator picks sealed",
-   "lastHeartbeat": "2026-11-28T22:19:13.000Z",
-   "observedAt": "2026-11-28T22:19:13.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "team-audio-engineer",
@@ -2789,6 +2775,34 @@
    "category": "ghostnameteam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 770",
+   "detail": "Cycle 770 routing check done: 3 of 5 (Watcher x3 match; RC-T4 ML Engineer, RC-T5 Data Integrity Auditor panel-only misses). No rule fixes. Next: Scriptwriter validation cycle 771.",
+   "currentTask": "Routing check cycle 770 complete: 3 of 5, no rule fixes",
+   "lastHeartbeat": "2026-11-28T22:25:12.000Z",
+   "observedAt": "2026-11-28T22:25:12.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "routing-panel-770",
+   "name": "Routing Panel 770",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing Panel 770",
+   "detail": "Panel 770 complete (posted by cycle lead): majority picks Watcher, Watcher, Watcher, Watcher, API Integration Engineer.",
+   "currentTask": "Routing check 770 panel complete",
+   "lastHeartbeat": "2026-11-28T22:21:35.000Z",
+   "observedAt": "2026-11-28T22:25:12.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "team-audio-engineer-ae-t1-judge",
    "name": "AE-T1 Judge",
    "role": "auditor",
@@ -4143,34 +4157,6 @@
    "currentTask": "DA-S2 complete",
    "lastHeartbeat": "2026-11-28T05:25:03.000Z",
    "observedAt": "2026-11-28T05:25:03.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
-   "agentId": "da-s2-specialist",
-   "name": "DA-S2 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DA-S2 specialist solver",
-   "detail": "DA-S2 specialist done: HOLD 0/7/6, gate exit 0, K1-K7 pass (posted by cycle lead)",
-   "currentTask": "DA-S2 complete",
-   "lastHeartbeat": "2026-11-28T05:25:03.000Z",
-   "observedAt": "2026-11-28T05:25:03.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
-   "agentId": "da-s1-generic",
-   "name": "DA-S1 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DA-S1 solver",
-   "detail": "DA-S1 generic audit done: HOLD (check 8 FAIL on P13 stand-in), 0 Critical, 1 Major, 2 Minor; gate exits 0.",
-   "currentTask": "DA-S1 generic audit complete: HOLD, 0 Critical, 1 Major, 2 Minor",
-   "lastHeartbeat": "2026-11-28T04:59:46.000Z",
-   "observedAt": "2026-11-28T04:59:46.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
   }
