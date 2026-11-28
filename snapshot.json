@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T22:46:20.000Z",
- "summary": "SW-T2 generic solver complete, gate 30/30",
+ "generatedAt": "2026-11-28T22:48:30.000Z",
+ "summary": "Cycle 772 complete: Scriptwriter SW-T2 pair collected and verified. Scoreboard still 34 validated, 11 flagged, 34 unvalidated of 79.",
  "agents": [
   {
    "agentId": "cse-quick-check-6h",
@@ -981,20 +981,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 772: Scriptwriter SW-T2 solvers",
-   "detail": "Cycle 772 started: Scriptwriter SW-T2 solver pair (GT112 Franklin Muse TTS adaptation).",
-   "currentTask": "Cycle 772: SW-T2 solver pair (Scriptwriter)",
-   "lastHeartbeat": "2026-11-28T22:42:54.000Z",
-   "observedAt": "2026-11-28T22:42:54.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   },
   {
    "agentId": "team-audio-engineer",
@@ -2803,18 +2789,46 @@
    "category": "ghostnameteam"
   },
   {
-   "agentId": "team-sw-t2-specialist",
-   "name": "SW-T2 specialist solver",
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 772: Scriptwriter SW-T2 solvers",
+   "detail": "Cycle 772 done: SW-T2 pair verified (spec 120s gate 39, generic 150s gate 30, K1-K7 pass both, 0 em dashes). SW-T3 next.",
+   "currentTask": "Cycle 772 complete: SW-T2 pair collected",
+   "lastHeartbeat": "2026-11-28T22:48:30.000Z",
+   "observedAt": "2026-11-28T22:48:30.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
+   "agentId": "team-sw-t2-generic",
+   "name": "SW-T2 Generic Solver",
    "role": "builder",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "SW-T2 specialist: GT112 Franklin TTS adaptation",
-   "detail": "Done. Gate exit 0, 39/39 checks. 145 words verbatim. 1 discrepancy flagged, script unchanged.",
-   "currentTask": "SW-T2 specialist files complete",
-   "lastHeartbeat": "2026-11-28T22:45:56.000Z",
-   "observedAt": "2026-11-28T22:45:56.000Z",
+   "title": "SW-T2 generic solver",
+   "detail": "SW-T2 generic (posted by cycle lead): 4,822/5,824 bytes, 150s, gate 30/30 exit 0, 145 words verbatim.",
+   "currentTask": "SW-T2 generic solve complete",
+   "lastHeartbeat": "2026-11-28T22:48:30.000Z",
+   "observedAt": "2026-11-28T22:48:30.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
+   "category": "ghostnames-team"
+  },
+  {
+   "agentId": "team-sw-t2-specialist",
+   "name": "SW-T2 Specialist Solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SW-T2 specialist solver",
+   "detail": "SW-T2 specialist (posted by cycle lead): 5,558/5,172 bytes, 120s, gate 39/39 exit 0, 145 words verbatim.",
+   "currentTask": "SW-T2 specialist solve complete",
+   "lastHeartbeat": "2026-11-28T22:48:30.000Z",
+   "observedAt": "2026-11-28T22:48:30.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
   },
   {
    "agentId": "team-improvement-cycle-sw-t1-generic",
@@ -4159,34 +4173,6 @@
    "observedAt": "2026-11-28T06:11:04.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "routing-check-705-panel",
-   "name": "Routing check 705 panel",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check 705 panel",
-   "detail": "Panel done. Picks: RC-T1 Watcher 7-1, RC-T2 Watcher 8-0, RC-T3 Watcher 8-0, RC-T4 Watcher 5-3, RC-T5 Data Integrity Auditor 6-2.",
-   "currentTask": "Panel voting complete, files written",
-   "lastHeartbeat": "2026-11-28T06:11:00.000Z",
-   "observedAt": "2026-11-28T06:11:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "da-s3-specialist",
-   "name": "DA-S3 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DA-S3 solver",
-   "detail": "DA-S3 audit done: HOLD, 0 Critical, 3 Major, 11 Minor; cheap yes, no 3D; gate.js exit 0, all 4 files shipped.",
-   "currentTask": "DA-S3 audit complete, HOLD verdict delivered",
-   "lastHeartbeat": "2026-11-28T05:50:35.000Z",
-   "observedAt": "2026-11-28T05:50:35.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   }
  ]
 }
