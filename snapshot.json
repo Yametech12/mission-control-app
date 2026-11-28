@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T21:51:00.000Z",
- "summary": "Cycle 767 complete: AE-T3 pair collected and verified; all three Audio Engineer pairs collected, sealing 768, judging 769.",
+ "generatedAt": "2026-11-28T21:52:00.000Z",
+ "summary": "Improvement cycle 768 sealing Audio Engineer.",
  "agents": [
   {
    "agentId": null,
@@ -939,6 +939,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 768: Audio Engineer sealing",
+   "detail": "Cycle 768 sealing Audio Engineer AE-T1 to AE-T3 under the cycle 199 differential rule; judging cycle 769.",
+   "currentTask": "Cycle 768: sealing Audio Engineer AE-T1 to AE-T3",
+   "lastHeartbeat": "2026-11-28T21:52:00.000Z",
+   "observedAt": "2026-11-28T21:52:00.000Z",
+   "needsUser": false,
+   "category": "ghostnames"
   },
   {
    "agentId": "team-audio-engineer",
@@ -2775,20 +2789,6 @@
    "category": "ghostname-team"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 767: AE-T3 collected",
-   "detail": "AE-T3 pair verified: specialist 812s, 45.28 s, -14.41 LUFS; generic 896s, 46.44 s, -15.21 LUFS. K5 shared line-07 exception, K4 generic band-edge note. Sealing 768.",
-   "currentTask": "Cycle 767 complete",
-   "lastHeartbeat": "2026-11-28T21:51:00.000Z",
-   "observedAt": "2026-11-28T21:51:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
    "agentId": "team-audio-engineer-ae-t2-generic",
    "name": "AE-T2 generic solver",
    "role": "builder",
@@ -4131,6 +4131,20 @@
    "observedAt": "2026-11-28T04:58:30.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
+  },
+  {
+   "agentId": "team-routing-panel",
+   "name": "Routing Panel",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check cycle 700 panel",
+   "detail": "Cycle 700 panel done: Watcher 4 of 5 (T1 7-1, T2 8-0, T3 7-1, T4 6-2), Data Integrity Auditor T5 6-2.",
+   "currentTask": "Routing check cycle 700 panel picks",
+   "lastHeartbeat": "2026-11-28T04:39:16.000Z",
+   "observedAt": "2026-11-28T04:39:16.000Z",
+   "needsUser": false,
+   "category": "Ghostname Team"
   }
  ]
 }
