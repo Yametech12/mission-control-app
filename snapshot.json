@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T22:48:30.000Z",
- "summary": "Cycle 772 complete: Scriptwriter SW-T2 pair collected and verified. Scoreboard still 34 validated, 11 flagged, 34 unvalidated of 79.",
+ "generatedAt": "2026-11-28T23:02:00.000Z",
+ "summary": "Scriptwriter SW-T3 specialist solver finished: deck price list NOT complete, 21 of 22 offers present, Migration Custom missing, gate 63 of 63 passed.",
  "agents": [
   {
    "agentId": "cse-quick-check-6h",
@@ -981,6 +981,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 773: Scriptwriter SW-T3 solvers",
+   "detail": "Cycle 773 started: Scriptwriter SW-T3 solver pair running, sealing 774, judging 776.",
+   "currentTask": "Cycle 773: Scriptwriter SW-T3 solver pair",
+   "lastHeartbeat": "2026-11-28T22:56:41.000Z",
+   "observedAt": "2026-11-28T22:56:41.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "team-audio-engineer",
@@ -2789,18 +2803,32 @@
    "category": "ghostnameteam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
+   "agentId": "team-scriptwriter-sw-t3-specialist",
+   "name": "Scriptwriter SW-T3 specialist solver",
+   "role": "builder",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Improvement cycle 772: Scriptwriter SW-T2 solvers",
-   "detail": "Cycle 772 done: SW-T2 pair verified (spec 120s gate 39, generic 150s gate 30, K1-K7 pass both, 0 em dashes). SW-T3 next.",
-   "currentTask": "Cycle 772 complete: SW-T2 pair collected",
-   "lastHeartbeat": "2026-11-28T22:48:30.000Z",
-   "observedAt": "2026-11-28T22:48:30.000Z",
+   "title": "SW-T3 price sweep complete",
+   "detail": "SW-T3 done: 22 offers swept, 21 present, 0 mismatches, 1 missing (Migration Custom from PHP 59,900). Gate exits 0, 63 checks passed.",
+   "currentTask": "SW-T3 price sweep of Scope and Build copy deck",
+   "lastHeartbeat": "2026-11-28T23:02:00.000Z",
+   "observedAt": "2026-11-28T23:02:00.000Z",
    "needsUser": false,
-   "category": "ghostnames-team"
+   "category": "validation"
+  },
+  {
+   "agentId": "team-scriptwriter-sw-t3-generic",
+   "name": "Scriptwriter SW-T3 generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SW-T3 generic sweep completed",
+   "detail": "Sweep done: 12 of 13 plan offers present, Migration Custom missing, verdict INCOMPLETE. Gate exits 0, 47 assertions passed.",
+   "currentTask": "SW-T3 price sweep, generic side",
+   "lastHeartbeat": "2026-11-28T23:01:46.000Z",
+   "observedAt": "2026-11-28T23:01:46.000Z",
+   "needsUser": false,
+   "category": "validation"
   },
   {
    "agentId": "team-sw-t2-generic",
@@ -4159,20 +4187,6 @@
    "observedAt": "2026-11-28T06:42:35.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
-  },
-  {
-   "agentId": "routing-check-705-coordinator",
-   "name": "Routing Check 705 Coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing Check 705 Coordinator",
-   "detail": "Routing check 705 sealed picks filed: Watcher x4 (RC-T1 to RC-T4), Data Integrity Auditor (RC-T5).",
-   "currentTask": "Sealed picks filed for cycle 705",
-   "lastHeartbeat": "2026-11-28T06:11:04.000Z",
-   "observedAt": "2026-11-28T06:11:04.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
