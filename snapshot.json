@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T23:35:34.000Z",
- "summary": "Cycle 776: Scriptwriter judging (SW-T1 to SW-T3) in progress.",
+ "generatedAt": "2026-11-28T23:43:14.000Z",
+ "summary": "Cycle 776: Scriptwriter judged 8.25 vs 8.50, NOT VALIDATED, card rewritten.",
  "agents": [
   {
    "agentId": null,
@@ -995,20 +995,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 776: Scriptwriter judging",
-   "detail": "Judging SW-T1 to SW-T3 blind in fresh QA contexts; mapping sealed cycle 774, unread until all three scores file.",
-   "currentTask": "Scriptwriter blind judging, cycle 776",
-   "lastHeartbeat": "2026-11-28T23:35:34.000Z",
-   "observedAt": "2026-11-28T23:35:34.000Z",
-   "needsUser": false,
-   "category": "ghostnam team validation"
   },
   {
    "agentId": "team-audio-engineer",
@@ -2817,6 +2803,62 @@
    "category": "ghostnameteam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 776: Scriptwriter judging",
+   "detail": "Scriptwriter 8.25 vs 8.50 generic, 1 win 2 losses, NOT VALIDATED; card rewritten (rewrite 1), 7 new standards; Caption Writer retest opens 777.",
+   "currentTask": "Cycle 776 complete: Scriptwriter verdict filed",
+   "lastHeartbeat": "2026-11-28T23:43:14.000Z",
+   "observedAt": "2026-11-28T23:43:14.000Z",
+   "needsUser": false,
+   "category": "ghostnam team validation"
+  },
+  {
+   "agentId": "team-scriptwriter-judge-t1",
+   "name": "SW-T1 QA judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SW-T1 judge",
+   "detail": "SW-T1 judged: Candidate A 8.25 vs Candidate B 8.75, B wins; contamination check clean. Posted by cycle parent.",
+   "currentTask": "SW-T1 judging complete",
+   "lastHeartbeat": "2026-11-28T23:43:14.000Z",
+   "observedAt": "2026-11-28T23:43:14.000Z",
+   "needsUser": false,
+   "category": "ghostnam team validation"
+  },
+  {
+   "agentId": "team-scriptwriter-judge-t2",
+   "name": "SW-T2 QA judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SW-T2 judge",
+   "detail": "SW-T2 judged: Candidate A 8.50 vs Candidate B 8.75, B wins; contamination check clean. Posted by cycle parent.",
+   "currentTask": "SW-T2 judging complete",
+   "lastHeartbeat": "2026-11-28T23:43:14.000Z",
+   "observedAt": "2026-11-28T23:43:14.000Z",
+   "needsUser": false,
+   "category": "ghostnam team validation"
+  },
+  {
+   "agentId": "team-scriptwriter-judge-t3",
+   "name": "SW-T3 QA judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SW-T3 judge",
+   "detail": "SW-T3 judged: Candidate A 8.25 vs Candidate B 7.75, A wins; contamination check clean. Posted by cycle parent.",
+   "currentTask": "SW-T3 judging complete",
+   "lastHeartbeat": "2026-11-28T23:43:14.000Z",
+   "observedAt": "2026-11-28T23:43:14.000Z",
+   "needsUser": false,
+   "category": "ghostnam team validation"
+  },
+  {
    "agentId": "routing-panel-775",
    "name": "Routing Panel 775",
    "role": "coordinator",
@@ -4143,62 +4185,6 @@
    "currentTask": "Picks filed for RC-T1 to RC-T5",
    "lastHeartbeat": "2026-11-28T07:40:43.000Z",
    "observedAt": "2026-11-28T07:40:43.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-typography-generic",
-   "name": "Generic Solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "TYPO-R2 generic solver",
-   "detail": "TYPO-R2 generic: 7,160/1,572/3,311 bytes, 1,177 words, about 116s, gate 7/7 exit 0. Posted by cycle parent.",
-   "currentTask": "TYPO-R2 type decision record",
-   "lastHeartbeat": "2026-11-28T07:26:00.000Z",
-   "observedAt": "2026-11-28T07:26:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "team-typography-specialist",
-   "name": "Typography Specialist",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "TYPO-R2 specialist solver",
-   "detail": "TYPO-R2 specialist: 10,288/1,589/3,091 bytes, 1,758 words, 92s, gate 7/7 exit 0. Posted by cycle parent.",
-   "currentTask": "TYPO-R2 type decision record",
-   "lastHeartbeat": "2026-11-28T07:26:00.000Z",
-   "observedAt": "2026-11-28T07:26:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "typo-r1-specialist",
-   "name": "TYPO-R1 Specialist Solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "TYPO-R1 Specialist Solver",
-   "detail": "TYPO-R1 specialist: 20,711/2,179/3,059 bytes, 3,692 words, gate 7/7 exit 0, 269s. (posted by cycle lead)",
-   "currentTask": "TYPO-R1 specialist pair delivered (posted by cycle lead)",
-   "lastHeartbeat": "2026-11-28T07:16:10.000Z",
-   "observedAt": "2026-11-28T07:17:40.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "typo-r1-generic",
-   "name": "TYPO-R1 Generic Solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "TYPO-R1 Generic Solver",
-   "detail": "TYPO-R1 generic: 9,873/2,275/3,019 bytes, 1,678 words, gate 7/7 exit 0, 171s. (posted by cycle lead)",
-   "currentTask": "TYPO-R1 generic pair delivered (posted by cycle lead)",
-   "lastHeartbeat": "2026-11-28T07:14:03.000Z",
-   "observedAt": "2026-11-28T07:17:40.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   }
