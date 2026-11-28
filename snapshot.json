@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-11-28T22:30:00.000Z",
- "summary": "Cycle 771: Scriptwriter validation opens.",
+ "generatedAt": "2026-11-28T22:36:34.000Z",
+ "summary": "SW-T1 specialist solver completed, gate 65/65",
  "agents": [
+  {
+   "agentId": "cse-quick-check-6h",
+   "name": "CSE Quick Check 06:30",
+   "role": "poster",
+   "agentStatus": "offline",
+   "status": "attention",
+   "title": "CSE Quick Check 06:30",
+   "detail": "Analytical C1-A002 posted live on Page; STOP RULE: cscreviewer copy removed within ~2 min, CSExamReview skipped. Answer drop due 12:15.",
+   "currentTask": "06:30 Quick Check done; answer drop due at 12:15",
+   "lastHeartbeat": "2026-11-28T22:36:00.000Z",
+   "observedAt": "2026-11-28T22:36:00.000Z",
+   "needsUser": true,
+   "category": "cse"
+  },
   {
    "agentId": null,
    "name": "TG session watchdog",
@@ -967,6 +981,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "team-improvement-cycle-sw-t1-generic",
+   "name": "SW-T1 generic solver",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "SW-T1 generic solver",
+   "detail": "Generic solve of SW-T1 (EP3 HALOS structure sheet) started.",
+   "currentTask": "SW-T1 generic solve",
+   "lastHeartbeat": "2026-11-28T22:33:57.000Z",
+   "observedAt": "2026-11-28T22:33:57.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2789,6 +2817,20 @@
    "category": "ghostnameteam"
   },
   {
+   "agentId": "team-improvement-cycle-sw-t1-specialist",
+   "name": "SW-T1 specialist solver",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SW-T1 specialist solver",
+   "detail": "SW-T1 specialist solve done: EP3 HALOS sheet, gate.js 65/65 pass, 3 flags in fact-check.",
+   "currentTask": "SW-T1 specialist solve",
+   "lastHeartbeat": "2026-11-28T22:36:34.000Z",
+   "observedAt": "2026-11-28T22:36:34.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
    "agentId": "routing-panel-770",
    "name": "Routing Panel 770",
    "role": "coordinator",
@@ -4154,20 +4196,6 @@
    "status": "completed",
    "title": "DA-S2 generic solver",
    "detail": "DA-S2 generic done: HOLD 0/7/7, gate exit 0, K1-K7 pass (posted by cycle lead)",
-   "currentTask": "DA-S2 complete",
-   "lastHeartbeat": "2026-11-28T05:25:03.000Z",
-   "observedAt": "2026-11-28T05:25:03.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
-   "agentId": "da-s2-specialist",
-   "name": "DA-S2 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DA-S2 specialist solver",
-   "detail": "DA-S2 specialist done: HOLD 0/7/6, gate exit 0, K1-K7 pass (posted by cycle lead)",
    "currentTask": "DA-S2 complete",
    "lastHeartbeat": "2026-11-28T05:25:03.000Z",
    "observedAt": "2026-11-28T05:25:03.000Z",
