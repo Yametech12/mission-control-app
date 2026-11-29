@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T20:39:30.000Z",
- "summary": "DA-T1 specialist audit complete: 18 findings (High 3, Medium 10, Low 5), gate 71 assertions pass",
+ "generatedAt": "2026-11-29T20:41:49.000Z",
+ "summary": "Chatsuki lead alert check: 0 new leads, no alerts sent.",
  "agents": [
   {
    "agentId": null,
@@ -2831,6 +2831,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Watermark unchanged.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-29T20:41:49.000Z",
+   "observedAt": "2026-11-29T20:41:49.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-da-t1-specialist",
    "name": "DA-T1 specialist solver",
    "role": "auditor",
@@ -2843,20 +2857,6 @@
    "observedAt": "2026-11-29T20:39:30.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done 04:36 PHT: 0 new leads, 0 alerts sent, feed healthy.",
-   "currentTask": "Lead check complete",
-   "lastHeartbeat": "2026-11-29T20:36:49.000Z",
-   "observedAt": "2026-11-29T20:36:49.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-panel-simulator-psim-t3-generic",
