@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T13:21:30.000Z",
- "summary": "GT-233 Chatsuki redesign started",
+ "generatedAt": "2026-11-29T13:26:00.000Z",
+ "summary": "Cycle 828 done: Scriptwriter retest 2 SW2-R2 pair collected and verified; SW2-R3 next, sealing 831, judging 832.",
  "agents": [
   {
    "agentId": null,
@@ -995,20 +995,6 @@
    "observedAt": "2026-11-29T13:21:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 828",
-   "detail": "Cycle 828 started: Scriptwriter retest 2, SW2-R2 solver pair (SASE Lesson 01 TTS adaptation).",
-   "currentTask": "Cycle 828: Scriptwriter retest 2, SW2-R2 solver pair",
-   "lastHeartbeat": "2026-11-29T13:07:46.000Z",
-   "observedAt": "2026-11-29T13:07:46.000Z",
-   "needsUser": false,
-   "category": "validation-loop"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2803,16 +2789,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 828",
+   "detail": "Cycle 828 done: SW2-R2 pair collected and verified, K1-K7 pass both, no key defect. Scoreboard still 39/12/28.",
+   "currentTask": "Cycle 828 done: SW2-R2 pair collected and verified",
+   "lastHeartbeat": "2026-11-29T13:26:00.000Z",
+   "observedAt": "2026-11-29T13:26:00.000Z",
+   "needsUser": false,
+   "category": "validation-loop"
+  },
+  {
    "agentId": "sw2-r2-generic",
    "name": "SW2-R2 generic solver",
    "role": "builder",
    "agentStatus": "offline",
    "status": "completed",
    "title": "SW2-R2 generic solver",
-   "detail": "SW2-R2 generic solver done: 4 files, gate 0 with 70 assertions, 4 source flags recorded.",
-   "currentTask": "SW2-R2 generic solver: Lesson 01 TTS adaptation",
-   "lastHeartbeat": "2026-11-29T13:19:30.000Z",
-   "observedAt": "2026-11-29T13:19:30.000Z",
+   "detail": "SW2-R2 generic done (posted by cycle lead): gate 70/70 exit 0, 603s, 26-row sheet, 4 flags.",
+   "currentTask": "SW2-R2 done: gate 70/70, 603s",
+   "lastHeartbeat": "2026-11-29T13:26:00.000Z",
+   "observedAt": "2026-11-29T13:26:00.000Z",
    "needsUser": false,
    "category": "validation-loop"
   },
@@ -2823,10 +2823,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "SW2-R2 specialist solver",
-   "detail": "Done: 491-word verbatim TTS script, 35-row direction sheet, gate exit 0 with 105 assertions.",
-   "currentTask": "SW2-R2 specialist solver: Lesson 01 TTS adaptation",
-   "lastHeartbeat": "2026-11-29T13:19:13.000Z",
-   "observedAt": "2026-11-29T13:19:13.000Z",
+   "detail": "SW2-R2 specialist done (posted by cycle lead): gate 105/105 exit 0, 541s, 35-row sheet, 7 flags.",
+   "currentTask": "SW2-R2 done: gate 105/105, 541s",
+   "lastHeartbeat": "2026-11-29T13:26:00.000Z",
+   "observedAt": "2026-11-29T13:26:00.000Z",
    "needsUser": false,
    "category": "validation-loop"
   },
@@ -4183,20 +4183,6 @@
    "title": "SW-T1 judge",
    "detail": "SW-T1 judged: Candidate A 8.25 vs Candidate B 8.75, B wins; contamination check clean. Posted by cycle parent.",
    "currentTask": "SW-T1 judging complete",
-   "lastHeartbeat": "2026-11-28T23:43:14.000Z",
-   "observedAt": "2026-11-28T23:43:14.000Z",
-   "needsUser": false,
-   "category": "ghostnam team validation"
-  },
-  {
-   "agentId": "team-scriptwriter-judge-t2",
-   "name": "SW-T2 QA judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "SW-T2 judge",
-   "detail": "SW-T2 judged: Candidate A 8.50 vs Candidate B 8.75, B wins; contamination check clean. Posted by cycle parent.",
-   "currentTask": "SW-T2 judging complete",
    "lastHeartbeat": "2026-11-28T23:43:14.000Z",
    "observedAt": "2026-11-28T23:43:14.000Z",
    "needsUser": false,
