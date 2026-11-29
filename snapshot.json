@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T15:31:24.000Z",
- "summary": "Routing panel cycle 835 complete: Watcher for RC-T1 to RC-T4, Data Integrity Auditor for RC-T5.",
+ "generatedAt": "2026-11-29T15:35:00.000Z",
+ "summary": "Improvement cycle 835 complete: routing check 139 scored 4 of 5.",
  "agents": [
   {
    "agentId": null,
@@ -995,34 +995,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 835",
-   "detail": "Routing check 139: 5 fresh Nov 29 legs (VERITY snapshot 60, MONTRA, BULLA, F6 seq 86, health cycle 23:24).",
-   "currentTask": "Routing check 139: gathering fresh legs and verifying freshness",
-   "lastHeartbeat": "2026-11-29T15:28:00.000Z",
-   "observedAt": "2026-11-29T15:28:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "gt-237-coordinator",
-   "name": "gt-237-coordinator",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-237 Chatsuki brand-mark redesign (preview only)",
-   "detail": "Started: re-theme site to owner brand mark colors, integrate mark, preview deploy only",
-   "currentTask": "Inspecting repo theme tokens and components",
-   "lastHeartbeat": "2026-11-29T15:15:00.000Z",
-   "observedAt": "2026-11-29T15:15:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2817,16 +2789,44 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 835",
+   "detail": "Routing check 139 done: 4 of 5. Matches Watcher x3, Data Integrity Auditor; miss RC-T4 panel-only (ML Engineer correct). No rule fixes.",
+   "currentTask": "Routing check 139 complete",
+   "lastHeartbeat": "2026-11-29T15:35:00.000Z",
+   "observedAt": "2026-11-29T15:35:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "team-routing-panel-835",
+   "name": "Routing panel 835",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing panel cycle 835",
+   "detail": "Panel picks filed (Watcher 8-0 x3, Watcher 6-1-1, Data Integrity Auditor 6-1-1). Posted by cycle parent.",
+   "currentTask": "Panel complete",
+   "lastHeartbeat": "2026-11-29T15:31:24.000Z",
+   "observedAt": "2026-11-29T15:35:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK at 23:26 PHT: 0 new leads, 0 alerts sent.",
+   "detail": "Check ran OK at 23:31 PHT: 0 new leads, 0 rows fetched, no alerts needed.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-11-29T15:27:00.000Z",
-   "observedAt": "2026-11-29T15:27:00.000Z",
+   "lastHeartbeat": "2026-11-29T15:32:00.000Z",
+   "observedAt": "2026-11-29T15:32:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4185,34 +4185,6 @@
    "currentTask": "Done: poster built, gate 51/51 exit 0",
    "lastHeartbeat": "2026-11-29T02:41:03.000Z",
    "observedAt": "2026-11-29T02:41:03.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-poster-designer",
-   "name": "Poster Designer PD-R3 specialist",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "PD-R3 Poster Designer specialist",
-   "detail": "PD-R3 specialist done: Target Practice poster C1-V024 built, gate.js 68 checks 0 failures exit 0, viewed PNG, 6 first-draft corrections logged.",
-   "currentTask": "PD-R3 Target Practice poster complete, gate 68/68 pass",
-   "lastHeartbeat": "2026-11-29T02:37:25.000Z",
-   "observedAt": "2026-11-29T02:37:25.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team-validation"
-  },
-  {
-   "agentId": "routing-check-panel-785",
-   "name": "Routing Check Panel",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check panel 785",
-   "detail": "Panel done: Watcher 8-0 on RC-T1 to RC-T4, Data Integrity Auditor 6-2 on RC-T5.",
-   "currentTask": "Panel voting complete",
-   "lastHeartbeat": "2026-11-29T02:15:00.000Z",
-   "observedAt": "2026-11-29T02:19:03.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   }
