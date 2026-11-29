@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T03:49:03.000Z",
- "summary": "Improvement cycle 790 routing check complete: 5 of 5 matches, RC-T4 both-sides miss recorded.",
+ "generatedAt": "2026-11-29T03:53:07.000Z",
+ "summary": "VE-R2 generic solver started: GT101 caption audit and 15s proof",
  "agents": [
   {
    "agentId": null,
@@ -995,6 +995,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "team-ve-r2-generic",
+   "name": "VE-R2 generic solver",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "VE-R2 generic solver: GT101 caption audit",
+   "detail": "Started: probing GT101 final, auditing captions word for word, building proof clip.",
+   "currentTask": "Probing GT101 final and auditing captions",
+   "lastHeartbeat": "2026-11-29T03:53:07.000Z",
+   "observedAt": "2026-11-29T03:53:07.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 791",
+   "detail": "Cycle 791 started: VE-R2 solver pair (GT101 caption audit plus 15s proof).",
+   "currentTask": "Cycle 791: VE-R2 solvers (Video Editor retest)",
+   "lastHeartbeat": "2026-11-29T03:52:00.000Z",
+   "observedAt": "2026-11-29T03:52:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-audio-engineer",
@@ -2803,20 +2831,6 @@
    "category": "ghostnameteam"
   },
   {
-   "agentId": "team-improvement-cycle-panel",
-   "name": "Routing Check Panel",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check 790 panel (carried by parent)",
-   "detail": "Panel item carried by parent: 8 leads voted, RC-T1 to RC-T3 Watcher 8-0, RC-T4 Watcher 7-1, RC-T5 Data Integrity Auditor 6-2.",
-   "currentTask": "Panel votes filed for cycle 790",
-   "lastHeartbeat": "2026-11-29T03:45:11.000Z",
-   "observedAt": "2026-11-29T03:49:03.000Z",
-   "needsUser": false,
-   "category": "ghostnames"
-  },
-  {
    "agentId": "ve-r1-generic",
    "name": "Video Editor retest generic",
    "role": "builder",
@@ -4185,6 +4199,20 @@
    "currentTask": "TYPO-S3 specialist run complete",
    "lastHeartbeat": "2026-11-28T10:44:00.000Z",
    "observedAt": "2026-11-28T10:44:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "team-typography-specialist",
+   "name": "Typography Specialist",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "TYPO-S1 Typography Specialist",
+   "detail": "TYPO-S1 done: type record shipped, 6 faces 61,640 B, gate 7/7 exit 0, read-back PASS.",
+   "currentTask": "TYPO-S1 record done: gate 7/7, read-back PASS",
+   "lastHeartbeat": "2026-11-28T10:17:50.000Z",
+   "observedAt": "2026-11-28T10:17:50.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
   }
