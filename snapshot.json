@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T17:31:00.000Z",
- "summary": "LP-T3 generic solver done: 5-clip KreekCraft source inventory, gate 69 assertions exit 0",
+ "generatedAt": "2026-11-29T17:47:00.000Z",
+ "summary": "GT-242 complete: Chatsuki front end elevated on redesign/brand-mark dbf13c1, preview READY and HTTP verified, tests 40/40, lint clean, build exit 0. Not merged, not deployed to production. Awaiting owner verdict.",
  "agents": [
   {
    "agentId": null,
@@ -981,20 +981,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "gt-242-coordinator",
-   "name": "gt-242-coordinator",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-242 Chatsuki front-end elevation",
-   "detail": "Started: design plan set (engine: living front desk demo; costume: kept front-desk register). Self-hosting subset fonts first.",
-   "currentTask": "Self-hosting subset webfonts (Fraunces, Jakarta, JetBrains Mono)",
-   "lastHeartbeat": "2026-11-29T17:30:00.000Z",
-   "observedAt": "2026-11-29T17:30:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2789,6 +2775,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt-242-coordinator",
+   "name": "gt-242-coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-242 Chatsuki front-end elevation",
+   "detail": "Completed: head dbf13c1 pushed, preview dpl_Cs3SAh2bgBCVSdr4Qc2CZAP3mgnW READY, tests 40/40, lint clean, build exit 0, report and 6 screenshots filed. Awaiting owner deploy verdict.",
+   "currentTask": "GT-242 delivered; preview awaiting owner verdict",
+   "lastHeartbeat": "2026-11-29T17:47:00.000Z",
+   "observedAt": "2026-11-29T17:47:00.000Z",
+   "needsUser": true,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran OK: 0 new leads, 0 alerts sent. No action needed.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-11-29T17:32:30.000Z",
+   "observedAt": "2026-11-29T17:32:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt-241-coordinator",
    "name": "gt-241-coordinator",
    "role": "coordinator",
@@ -2799,20 +2813,6 @@
    "currentTask": "Flow system section written into the GT-240 plan and verified",
    "lastHeartbeat": "2026-11-29T17:32:00.000Z",
    "observedAt": "2026-11-29T17:32:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. No new leads.",
-   "currentTask": "Lead check complete",
-   "lastHeartbeat": "2026-11-29T17:27:00.000Z",
-   "observedAt": "2026-11-29T17:27:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4168,20 +4168,6 @@
    "status": "completed",
    "title": "GT-228 QA Tester audit",
    "detail": "Done: 4 High, 4 Medium, 2 Low. gettickers timing out on real server, batch actions returning empty successes, refresh blanks snapshot (posted by job lead)",
-   "currentTask": "Audit complete, findings filed",
-   "lastHeartbeat": "2026-11-29T04:33:37.000Z",
-   "observedAt": "2026-11-29T04:33:37.000Z",
-   "needsUser": false,
-   "category": "trading"
-  },
-  {
-   "agentId": "gt-228-live-verifier",
-   "name": "gt-228-live-verifier",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-228 Live Verifier audit",
-   "detail": "Done: 21 of 21 official figures match source files exactly, 0 mismatches, 2 Low process notes (posted by job lead)",
    "currentTask": "Audit complete, findings filed",
    "lastHeartbeat": "2026-11-29T04:33:37.000Z",
    "observedAt": "2026-11-29T04:33:37.000Z",
