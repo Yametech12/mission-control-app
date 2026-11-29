@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T15:41:25.000Z",
- "summary": "PS-T3 specialist run complete: Gate 3 FAIL, gate.js 48/48 exit 0",
+ "generatedAt": "2026-11-29T15:45:00.000Z",
+ "summary": "Improvement cycle 836 complete: Product Shot Specialist PS-T3 pair collected and parent-verified. Sealing 837, judging 838.",
  "agents": [
   {
    "agentId": null,
@@ -2789,16 +2789,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-product-shot-generic",
+   "name": "Generic Solver PS-T3",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "PS-T3 generic solver (posted by cycle lead)",
+   "detail": "Generic PS-T3 run complete: 4,579/6,962 bytes, gate 55/55 exit 0, 230s. Start snapshot failed once on schema; carried here by the cycle lead.",
+   "currentTask": "PS-T3 generic run complete",
+   "lastHeartbeat": "2026-11-29T15:45:00.000Z",
+   "observedAt": "2026-11-29T15:45:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done 23:36 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-29T15:37:30.000Z",
-   "observedAt": "2026-11-29T15:37:30.000Z",
+   "detail": "Check ran OK at 23:41 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-11-29T15:42:00.000Z",
+   "observedAt": "2026-11-29T15:42:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4173,20 +4187,6 @@
    "observedAt": "2026-11-29T02:41:03.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-poster-designer",
-   "name": "Poster Designer PD-R3 specialist",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "PD-R3 Poster Designer specialist",
-   "detail": "PD-R3 specialist done: Target Practice poster C1-V024 built, gate.js 68 checks 0 failures exit 0, viewed PNG, 6 first-draft corrections logged.",
-   "currentTask": "PD-R3 Target Practice poster complete, gate 68/68 pass",
-   "lastHeartbeat": "2026-11-29T02:37:25.000Z",
-   "observedAt": "2026-11-29T02:37:25.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team-validation"
   }
  ]
 }
