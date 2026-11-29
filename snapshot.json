@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T21:40:59.000Z",
- "summary": "Routing check 855 panel done: Watcher 8-0 on RC-T1, RC-T2, RC-T3; ML Engineer 6-2 on RC-T4; Data Integrity Auditor 6-1-1 on RC-T5.",
+ "generatedAt": "2026-11-29T21:44:23.000Z",
+ "summary": "Ghostname Team improvement cycle 855 complete: routing check 143, 5 of 5 clean sweep.",
  "agents": [
   {
    "agentId": null,
@@ -1009,20 +1009,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 855: routing check",
-   "detail": "Cycle 855 routing check 143 started: VERITY snap 67, MONTRA, BULLA 05:28 legs, F6 05:10, health 05:29.",
-   "currentTask": "Routing check 143: sealing 5 fresh Nov 30 legs",
-   "lastHeartbeat": "2026-11-29T21:35:13.000Z",
-   "observedAt": "2026-11-29T21:35:13.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   },
   {
    "agentId": "team-da-t1-generic",
@@ -2831,30 +2817,44 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 855: routing check",
+   "detail": "Cycle 855 done: routing check 143 scored 5 of 5, clean sweep. Panel agreed ML Engineer on F6 leg first time; clean sweeps 34 in 143.",
+   "currentTask": "Cycle 855 complete: routing check 143, 5 of 5 clean sweep",
+   "lastHeartbeat": "2026-11-29T21:44:23.000Z",
+   "observedAt": "2026-11-29T21:44:23.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
    "agentId": "routing-check-855-panel",
    "name": "Routing check 855 panel",
    "role": "coordinator",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Routing check 855 panel",
-   "detail": "Done: Watcher 8-0 x3, ML Engineer 6-2 on RC-T4, Data Integrity Auditor 6-1-1 on RC-T5. Files filed.",
-   "currentTask": "Panel picks filed for routing check 855",
+   "detail": "Routing check 855 panel complete (posted by parent): picks filed, Watcher 8-0 x3, ML Engineer 6-2, Data Integrity Auditor 6-1-1.",
+   "currentTask": "Panel picks filed: Watcher x3, ML Engineer, Data Integrity Auditor",
    "lastHeartbeat": "2026-11-29T21:40:59.000Z",
-   "observedAt": "2026-11-29T21:40:59.000Z",
+   "observedAt": "2026-11-29T21:44:23.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
+   "category": "ghostnames-team"
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Exit 0.",
-   "currentTask": "Lead poll complete, no new leads.",
-   "lastHeartbeat": "2026-11-29T21:37:00.000Z",
-   "observedAt": "2026-11-29T21:37:00.000Z",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched.",
+   "currentTask": "Lead poll complete, no new leads",
+   "lastHeartbeat": "2026-11-29T21:42:00.000Z",
+   "observedAt": "2026-11-29T21:42:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4215,20 +4215,6 @@
    "observedAt": "2026-11-29T06:31:00.000Z",
    "needsUser": false,
    "category": "trading"
-  },
-  {
-   "agentId": "team-improvement-cycle-generic",
-   "name": "Generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "TD-R3 generic solver",
-   "detail": "Generic solver posted its own start and completion snapshots. TD-R3 generic done, gate 33 exit 0.",
-   "currentTask": "TD-R3 generic complete",
-   "lastHeartbeat": "2026-11-29T06:11:00.000Z",
-   "observedAt": "2026-11-29T06:11:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam team"
   }
  ]
 }
