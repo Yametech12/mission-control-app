@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T05:42:30.000Z",
- "summary": "TD-R2 specialist run started: QC1 hype reel cover for C1-V025.",
+ "generatedAt": "2026-11-29T05:49:00.000Z",
+ "summary": "TD-R2 generic solver done: gate 51/51 passed",
  "agents": [
   {
    "agentId": null,
@@ -1007,20 +1007,6 @@
    "currentTask": "Build QC1 hype reel cover TD-R2 (C1-V025) primary plus variant",
    "lastHeartbeat": "2026-11-29T05:42:30.000Z",
    "observedAt": "2026-11-29T05:42:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "td-r2-generic",
-   "name": "TD-R2 generic solver",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "TD-R2 generic solver",
-   "detail": "Started building QC1 cover for C1-V025, generic side, no role card.",
-   "currentTask": "Building cover-primary and cover-variant for C1-V025",
-   "lastHeartbeat": "2026-11-29T05:40:00.000Z",
-   "observedAt": "2026-11-29T05:40:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   },
@@ -2831,6 +2817,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "td-r2-generic",
+   "name": "TD-R2 generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "TD-R2 generic solver",
+   "detail": "Done. Gate 51/51 passed, exit 0. Covers 1080x1920, previews true 10 percent downscales, wall 556s.",
+   "currentTask": "TD-R2 generic run complete",
+   "lastHeartbeat": "2026-11-29T05:49:00.000Z",
+   "observedAt": "2026-11-29T05:49:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "team-generic-solver-td-r1",
    "name": "Generic solver TD-R1",
    "role": "builder",
@@ -4211,20 +4211,6 @@
    "title": "GT-216 Greed Family F4",
    "detail": "F4: 0 of 18 pass screen; entry25 width1.5 trio holds the hunt best t-stat 0.544 but only 66 trades and negative train nets",
    "currentTask": "F4 complete (posted by job lead)",
-   "lastHeartbeat": "2026-11-28T12:22:00.000Z",
-   "observedAt": "2026-11-28T12:22:00.000Z",
-   "needsUser": false,
-   "category": "mexc-trading"
-  },
-  {
-   "agentId": "team-mexc-hunt-gt216-framework",
-   "name": "framework-check-worker",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-216 Framework Pipeline Check",
-   "detail": "ReplayPipeline Tusk vs harness mirror: 50 of 50 validation signals identical, zero unexplained divergences, batch spot-check 23 of 23",
-   "currentTask": "Pipeline cross-check complete: PASS (posted by job lead)",
    "lastHeartbeat": "2026-11-28T12:22:00.000Z",
    "observedAt": "2026-11-28T12:22:00.000Z",
    "needsUser": false,
