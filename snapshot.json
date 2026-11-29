@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T13:26:00.000Z",
- "summary": "Cycle 828 done: Scriptwriter retest 2 SW2-R2 pair collected and verified; SW2-R3 next, sealing 831, judging 832.",
+ "generatedAt": "2026-11-29T13:31:16.000Z",
+ "summary": "SW2-R3 generic solver active: writing the Chatsuki positioning one-pager.",
  "agents": [
   {
    "agentId": null,
@@ -981,6 +981,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "team-sw2-r3-generic",
+   "name": "SW2-R3 generic solver",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "SW2-R3 generic solver",
+   "detail": "SW2-R3 generic solver started: writing Chatsuki positioning one-pager from competitor research and build plan.",
+   "currentTask": "Writing SW2-R3 one-pager, fact-check, gate, delivery note",
+   "lastHeartbeat": "2026-11-29T13:31:16.000Z",
+   "observedAt": "2026-11-29T13:31:16.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 829: SW2-R3 solvers",
+   "detail": "Cycle 829 started: SW2-R3 solver pair dispatched (specialist + generic) on the Chatsuki positioning one-pager.",
+   "currentTask": "Cycle 829: SW2-R3 solvers (Scriptwriter retest 2, Chatsuki one-pager)",
+   "lastHeartbeat": "2026-11-29T13:29:00.000Z",
+   "observedAt": "2026-11-29T13:29:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "team:gt-233-redesign",
@@ -2789,20 +2817,6 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 828",
-   "detail": "Cycle 828 done: SW2-R2 pair collected and verified, K1-K7 pass both, no key defect. Scoreboard still 39/12/28.",
-   "currentTask": "Cycle 828 done: SW2-R2 pair collected and verified",
-   "lastHeartbeat": "2026-11-29T13:26:00.000Z",
-   "observedAt": "2026-11-29T13:26:00.000Z",
-   "needsUser": false,
-   "category": "validation-loop"
-  },
-  {
    "agentId": "sw2-r2-generic",
    "name": "SW2-R2 generic solver",
    "role": "builder",
@@ -4183,6 +4197,20 @@
    "title": "SW-T1 judge",
    "detail": "SW-T1 judged: Candidate A 8.25 vs Candidate B 8.75, B wins; contamination check clean. Posted by cycle parent.",
    "currentTask": "SW-T1 judging complete",
+   "lastHeartbeat": "2026-11-28T23:43:14.000Z",
+   "observedAt": "2026-11-28T23:43:14.000Z",
+   "needsUser": false,
+   "category": "ghostnam team validation"
+  },
+  {
+   "agentId": "team-scriptwriter-judge-t2",
+   "name": "SW-T2 QA judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SW-T2 judge",
+   "detail": "SW-T2 judged: Candidate A 8.50 vs Candidate B 8.75, B wins; contamination check clean. Posted by cycle parent.",
+   "currentTask": "SW-T2 judging complete",
    "lastHeartbeat": "2026-11-28T23:43:14.000Z",
    "observedAt": "2026-11-28T23:43:14.000Z",
    "needsUser": false,
