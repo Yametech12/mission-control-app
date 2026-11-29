@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T23:19:44.000Z",
- "summary": "Cycle 861 complete: Defense Coach DC-T1 pair collected and parent-verified; K1-K6 and K8 PASS both.",
+ "generatedAt": "2026-11-29T23:25:00.000Z",
+ "summary": "Cycle 862: Defense Coach DC-T2 solvers dispatching.",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement Cycle 862",
+   "detail": "Cycle 862 started: Defense Coach validation, DC-T2 drill record session 1 (worst ten Q1-Q10), solver pair dispatching.",
+   "currentTask": "Cycle 862: dispatch Defense Coach DC-T2 solver pair",
+   "lastHeartbeat": "2026-11-29T23:25:00.000Z",
+   "observedAt": "2026-11-29T23:25:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-da-t1-generic",
@@ -2775,6 +2789,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran OK at 07:21 PHT: 0 new leads, 0 alerts sent. Leads table healthy.",
+   "currentTask": "Lead alert check complete, no new leads",
+   "lastHeartbeat": "2026-11-29T23:21:49.000Z",
+   "observedAt": "2026-11-29T23:21:49.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "dc-t1-specialist",
    "name": "DC-T1 Specialist",
    "role": "builder",
@@ -2783,20 +2811,6 @@
    "title": "DC-T1 specialist run (parent-carried)",
    "detail": "DC-T1 specialist drill plan delivered (21,567 bytes, gate 277 exit 0, 137s). Dashboard snapshots failed on schema, posted by parent.",
    "currentTask": "DC-T1 drill plan delivered (parent-carried dashboard item)",
-   "lastHeartbeat": "2026-11-29T23:19:44.000Z",
-   "observedAt": "2026-11-29T23:19:44.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 861: Defense Coach DC-T1 verified",
-   "detail": "Cycle 861 complete: DC-T1 pair verified (specialist gate 277 exit 0, generic gate 134 exit 0; K1-K6, K8 PASS both). Specialist dashboard snapshots failed on schema, carried here; generic posted both.",
-   "currentTask": "Cycle 861 complete: DC-T1 pair collected and verified",
    "lastHeartbeat": "2026-11-29T23:19:44.000Z",
    "observedAt": "2026-11-29T23:19:44.000Z",
    "needsUser": false,
