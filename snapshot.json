@@ -1,21 +1,7 @@
 {
- "generatedAt": "2026-11-29T13:03:00.000Z",
- "summary": "Shadow Army entry check complete: A-Revised Basket8 is 0 READY and 8 WAIT at the 2026-11-29 20:00 PHT close. Closest pair BNB is 13.39 pct below its trigger. Report saved to shadow-army/entry-check-2026-11-29.md.",
+ "generatedAt": "2026-11-29T13:07:46.000Z",
+ "summary": "Cycle 828 running: Scriptwriter retest 2, SW2-R2 solver pair.",
  "agents": [
-  {
-   "agentId": "gt232-coordinator",
-   "name": "gt232-coordinator",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "attention",
-   "title": "GT-232 Chatsuki clone improvement pass",
-   "detail": "Spawn platform blocked further specialists. Lead takeover (owner rule): executing Typography, UI, Performance, and QA slices directly under their briefs, labeled in reports. Posted by job lead.",
-   "currentTask": "Last step: takeover recorded. Next: lead-executed Typography pass (P2c)",
-   "lastHeartbeat": "2026-11-29T13:00:30.000Z",
-   "observedAt": "2026-11-29T13:00:30.000Z",
-   "needsUser": false,
-   "category": "automation-sprints"
-  },
   {
    "agentId": "team-typography-specialist",
    "name": "team-typography-specialist",
@@ -1011,18 +997,46 @@
    "category": "SASE"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
+   "agentId": "gt232-coordinator",
+   "name": "gt232-coordinator",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Ghostname Team improvement cycle 827",
-   "detail": "Cycle 827 open: Scriptwriter retest 2 (rewrite-2 card, row 27 P3). Harvesting SW2-R1 to SW2-R3 from real Nov briefs.",
-   "currentTask": "Cycle 827: opening Scriptwriter retest 2, harvesting 3 fresh tasks",
-   "lastHeartbeat": "2026-11-29T12:38:51.000Z",
-   "observedAt": "2026-11-29T12:38:51.000Z",
+   "title": "GT-232 Chatsuki clone improvement pass",
+   "detail": "Phase 4: accessibility contrast table computed (all pairs pass after warning fix). QA running: byte scans, i18n completeness, demo coverage, preview smoke test. Posted by job lead.",
+   "currentTask": "Last step: warning fix committed. Next: QA tester verification run",
+   "lastHeartbeat": "2026-11-29T13:09:00.000Z",
+   "observedAt": "2026-11-29T13:09:00.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
+   "category": "automation-sprints"
+  },
+  {
+   "agentId": "team-qa-tester",
+   "name": "team-qa-tester",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "QA Tester: Chatsuki verification",
+   "detail": "Running under lead takeover: build, lint, tests re-run; byte-level em dash scan; EN and TL completeness; demo coverage; preview smoke test. Posted by job lead.",
+   "currentTask": "Phase 4: independent verification run in progress",
+   "lastHeartbeat": "2026-11-29T13:09:00.000Z",
+   "observedAt": "2026-11-29T13:09:00.000Z",
+   "needsUser": false,
+   "category": "automation-sprints"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 828",
+   "detail": "Cycle 828 started: Scriptwriter retest 2, SW2-R2 solver pair (SASE Lesson 01 TTS adaptation).",
+   "currentTask": "Cycle 828: Scriptwriter retest 2, SW2-R2 solver pair",
+   "lastHeartbeat": "2026-11-29T13:07:46.000Z",
+   "observedAt": "2026-11-29T13:07:46.000Z",
+   "needsUser": false,
+   "category": "validation-loop"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2817,6 +2831,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-accessibility-specialist",
+   "name": "team-accessibility-specialist",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Accessibility Specialist: Chatsuki contrast audit",
+   "detail": "Complete under lead takeover: full contrast table, warning fixed at #C9725D (4.50:1 on card), build green, commit c28f7ae. Posted by job lead.",
+   "currentTask": "Phase 4 done under lead takeover: contrast audit delivered",
+   "lastHeartbeat": "2026-11-29T13:09:00.000Z",
+   "observedAt": "2026-11-29T13:09:00.000Z",
+   "needsUser": false,
+   "category": "automation-sprints"
+  },
+  {
    "agentId": "shadow-army-entry-check",
    "name": "shadow-army-entry-check",
    "role": "researcher",
@@ -3095,20 +3123,6 @@
    "observedAt": "2026-11-29T11:17:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-qa-tester",
-   "name": "qa-tester",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki test plan (RLS, bookings, reminders)",
-   "detail": "Done: test-plan.md, 107,196 bytes, 184 executable cases, open decisions flagged, 0 em dashes. Posted by job lead.",
-   "currentTask": "Complete: test-plan.md delivered (plan only, nothing executed)",
-   "lastHeartbeat": "2026-11-29T11:17:00.000Z",
-   "observedAt": "2026-11-29T11:17:00.000Z",
-   "needsUser": false,
-   "category": "automation-sprints"
   },
   {
    "agentId": "team-design-auditor",
