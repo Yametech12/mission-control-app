@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T07:04:00.000Z",
- "summary": "Improvement cycle 802 complete: CW2-R1 pair collected and verified",
+ "generatedAt": "2026-11-29T07:15:00.000Z",
+ "summary": "Cycle 803: CW2-R2 solvers dispatched (Caption Writer second retest, JK4/JK5 clip table)",
  "agents": [
   {
    "agentId": null,
@@ -2677,6 +2677,34 @@
    "category": "Audit"
   },
   {
+   "agentId": "team:cw2-r2-generic",
+   "name": "CW2-R2 generic solver",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CW2-R2 generic solver",
+   "detail": "Caption Writer second retest CW2-R2 running (posted by parent).",
+   "currentTask": "CW2-R2 JK4/JK5 caption table",
+   "lastHeartbeat": "2026-11-29T07:15:00.000Z",
+   "observedAt": null,
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
+   "agentId": "team:cw2-r2-specialist",
+   "name": "CW2-R2 specialist solver",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CW2-R2 specialist solver",
+   "detail": "Caption Writer second retest CW2-R2 running (posted by parent).",
+   "currentTask": "CW2-R2 JK4/JK5 caption table",
+   "lastHeartbeat": "2026-11-29T07:15:00.000Z",
+   "observedAt": null,
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
    "agentId": "gt186-raw-archive",
    "name": "GT-186 Raw Archive",
    "role": "builder",
@@ -2689,6 +2717,20 @@
    "observedAt": null,
    "needsUser": false,
    "category": "MEXC Team"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 803 running",
+   "detail": "CW2-R2 solver pair dispatched; Caption Writer second retest, JK4/JK5 clip table. CW2-R3 cycle 804, sealing 806, judging 807.",
+   "currentTask": "CW2-R2 solvers running",
+   "lastHeartbeat": "2026-11-29T07:15:00.000Z",
+   "observedAt": null,
+   "needsUser": false,
+   "category": "ghostnam-team"
   },
   {
    "agentId": "sase-landing-portal-audit",
@@ -2811,20 +2853,6 @@
    "title": "CW2-R1 specialist solver",
    "detail": "Posted by job lead: CW2-R1 specialist done (1516B, 276 words, 116s, gate 37/37). Its own completion snapshot failed on schema; lead carries the item.",
    "currentTask": "CW2-R1 specialist run complete",
-   "lastHeartbeat": "2026-11-29T07:04:00.000Z",
-   "observedAt": "2026-11-29T07:04:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 802",
-   "detail": "Cycle 802 complete: Caption Writer second retest opened; CW2-R1 pair verified (spec 1516B/276w/116s gate 37, generic 1387B/254w/96s gate 40, K1-K7 pass both). CW2-R2 cycle 803.",
-   "currentTask": "Cycle 802 complete: CW2-R1 pair collected and verified",
    "lastHeartbeat": "2026-11-29T07:04:00.000Z",
    "observedAt": "2026-11-29T07:04:00.000Z",
    "needsUser": false,
@@ -4184,6 +4212,20 @@
    "detail": "IID-S1 judged blind: Candidate B 8.75 vs Candidate A 6.50, B wins, contamination clean.",
    "currentTask": "IID-S1 judging complete",
    "lastHeartbeat": "2026-11-28T12:39:11.000Z",
+   "observedAt": "2026-11-28T12:41:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "team-improvement-cycle-judge-iid-s2",
+   "name": "Judge IID-S2",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Judge IID-S2 (posted by cycle lead)",
+   "detail": "IID-S2 judged blind: Candidate A 8.75 vs Candidate B 7.50, A wins, contamination clean.",
+   "currentTask": "IID-S2 judging complete",
+   "lastHeartbeat": "2026-11-28T12:38:56.000Z",
    "observedAt": "2026-11-28T12:41:00.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
