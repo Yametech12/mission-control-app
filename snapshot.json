@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-11-29T00:12:00.000Z",
- "summary": "Training sprint Day 2 checkpoint running: GT-179 dataset re-verified, Kronos verdict still blocked on both paths.",
+ "generatedAt": "2026-11-29T00:20:00.000Z",
+ "summary": "Training sprint Day 2 checkpoint done: Kronos verdict blocked on both paths; dataset re-verified intact; owner input still needed.",
  "agents": [
+  {
+   "agentId": "sprint-daily-checkpoint",
+   "name": "Sprint Daily Checkpoint",
+   "role": "monitor",
+   "agentStatus": "waiting",
+   "status": "attention",
+   "title": "Training sprint Day 2 checkpoint",
+   "detail": "Day 2 (Nov 29) done: Kronos verdict NOT deliverable. VM gauntlet BLOCKED pending owner go-ahead; no Colab results in workspace or Drive. GT-179 hashes re-verified match.",
+   "currentTask": "Checkpoint complete; waiting on owner for Kronos go-ahead or Colab results",
+   "lastHeartbeat": "2026-11-29T00:20:00.000Z",
+   "observedAt": "2026-11-29T00:20:00.000Z",
+   "needsUser": true,
+   "category": "api-trading"
+  },
   {
    "agentId": null,
    "name": "Memory daily backup to Google Drive",
@@ -981,20 +995,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "sprint-daily-checkpoint",
-   "name": "Sprint Daily Checkpoint",
-   "role": "monitor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Training sprint Day 2 checkpoint",
-   "detail": "Day 2 (Nov 29): Kronos verdict due. GT-179 dataset re-verified, hashes match. GT-180 VM gauntlet still BLOCKED; no Colab results in Drive or workspace.",
-   "currentTask": "Verifying Kronos gauntlet state from files and Drive",
-   "lastHeartbeat": "2026-11-29T00:12:00.000Z",
-   "observedAt": "2026-11-29T00:12:00.000Z",
-   "needsUser": true,
-   "category": "api-trading"
   },
   {
    "agentId": "team-audio-engineer",
