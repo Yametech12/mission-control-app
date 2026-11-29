@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T10:13:09.000Z",
- "summary": "Improvement cycle 815: routing check 135 scored 4 of 5; no rule fixes; scoreboard still 38 validated, 12 flagged, 29 unvalidated of 79.",
+ "generatedAt": "2026-11-29T10:20:00.000Z",
+ "summary": "Scriptwriter SW-R2 specialist run in progress",
  "agents": [
   {
    "agentId": null,
@@ -9,12 +9,54 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Whop Townhall product posts",
-   "detail": "Blocked: the WhatsApp chat it posts to can no longer receive results. 104 consecutive failures; last success Nov 3.",
+   "detail": "Blocked: the chat it posts to can no longer receive results. 104 consecutive failures; last success Nov 3.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-29T08:35:19.000Z",
+   "observedAt": "2026-11-29T10:16:37.000Z",
    "needsUser": true,
-   "category": "Messaging"
+   "category": "Whop"
+  },
+  {
+   "agentId": null,
+   "name": "Memory daily backup to Google Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "25 consecutive failures with no recorded reason; last success Nov 4. Last run failed Nov 28 at 23:26 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-29T10:16:37.000Z",
+   "needsUser": false,
+   "category": "Automation"
+  },
+  {
+   "agentId": null,
+   "name": "Zulti Monday promo code check",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Zulti Monday promo code check",
+   "detail": "3 consecutive failures; last run failed Nov 23 and last success was Nov 4. Next run Mon Nov 30, 09:00 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-29T10:16:37.000Z",
+   "needsUser": false,
+   "category": "Zulti"
+  },
+  {
+   "agentId": null,
+   "name": "1-week training sprint daily checkpoint",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "1-week training sprint daily checkpoint",
+   "detail": "2 consecutive failures and no successful run on record; last run failed today at 08:08 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-29T10:16:37.000Z",
+   "needsUser": false,
+   "category": "Trading"
   },
   {
    "agentId": null,
@@ -59,20 +101,6 @@
    "category": "api-trading"
   },
   {
-   "agentId": null,
-   "name": "Training sprint daily checkpoint blocked",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Training sprint daily checkpoint blocked",
-   "detail": "Day 2 checkpoint failed (2nd straight): Kronos verdict not deliverable; owner step pending, Colab results or plain-words VM go-ahead.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T00:08:50.000Z",
-   "needsUser": true,
-   "category": "Trading"
-  },
-  {
    "agentId": "cse-quick-check-6h",
    "name": "CSE Quick Check 06:30",
    "role": "poster",
@@ -113,20 +141,6 @@
    "observedAt": "2026-11-28T16:00:00.000Z",
    "needsUser": true,
    "category": "mexc-trading"
-  },
-  {
-   "agentId": null,
-   "name": "Memory daily backup to Google Drive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Memory daily backup to Google Drive",
-   "detail": "25 consecutive failures; last success Nov 4, last failure Nov 28. Spawn error: binding_retired.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-28T15:26:47.000Z",
-   "needsUser": false,
-   "category": "Backup"
   },
   {
    "agentId": null,
@@ -967,6 +981,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "team-scriptwriter",
+   "name": "Scriptwriter",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Scriptwriter SW-R2",
+   "detail": "SW-R2 specialist run started: GT101 Oates TTS adaptation, sources verified (10 lines, 149 words).",
+   "currentTask": "SW-R2 specialist run: GT101 Oates TTS adaptation",
+   "lastHeartbeat": "2026-11-29T10:20:00.000Z",
+   "observedAt": "2026-11-29T10:20:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 816: Scriptwriter retest SW-R2",
+   "detail": "Cycle 816 collecting SW-R2 pair (GT101 Oates narration for Muse TTS), specialist and generic solvers dispatched.",
+   "currentTask": "Collecting SW-R2 solver pair",
+   "lastHeartbeat": "2026-11-29T10:17:00.000Z",
+   "observedAt": "2026-11-29T10:17:00.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2719,6 +2761,20 @@
    "category": "validation"
   },
   {
+   "agentId": "team-generic-solver",
+   "name": "Generic Solver SW-R2",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "SW-R2 generic solver started",
+   "detail": "Generic solver started SW-R2: adapting GT101 Oates narration for Muse TTS, verbatim script, direction sheet, gate.",
+   "currentTask": "SW-R2 generic TTS adaptation",
+   "lastHeartbeat": "2026-11-29T10:19:03.000Z",
+   "observedAt": null,
+   "needsUser": false,
+   "category": "validation-loop"
+  },
+  {
    "agentId": "gt88-jokoy-posting",
    "name": "clipp-team-poster",
    "role": "poster",
@@ -2773,20 +2829,6 @@
    "observedAt": "2026-10-13T02:42:00.000Z",
    "needsUser": false,
    "category": "sase-exam"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 815",
-   "detail": "Routing check 135 done: 4 of 5. Matches Watcher x3, Data Integrity Auditor; miss RC-T4 (ML Engineer correct, panel Automation Engineer 5-2-1, new shape). No rule fixes.",
-   "currentTask": "Cycle 815 complete",
-   "lastHeartbeat": "2026-11-29T10:13:09.000Z",
-   "observedAt": "2026-11-29T10:13:09.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-routing-panel-815",
@@ -2869,20 +2911,6 @@
    "currentTask": "SW-R1 generic run complete (posted by cycle parent)",
    "lastHeartbeat": "2026-11-29T10:00:08.000Z",
    "observedAt": "2026-11-29T10:00:08.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-scriptwriter",
-   "name": "Scriptwriter",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Scriptwriter SW-R1 specialist",
-   "detail": "SW-R1 specialist: structure sheet + fact check, gate 35/35 exit 0, 127s (posted by cycle parent)",
-   "currentTask": "SW-R1 specialist run complete (posted by cycle parent)",
-   "lastHeartbeat": "2026-11-29T09:58:37.000Z",
-   "observedAt": "2026-11-29T09:58:37.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   },
@@ -4171,6 +4199,34 @@
    "currentTask": "Complete: specs filed, both agents integrated, suite 252 passed, drills 14/14",
    "lastHeartbeat": "2026-11-28T16:12:00.000Z",
    "observedAt": "2026-11-28T16:12:00.000Z",
+   "needsUser": false,
+   "category": "trading"
+  },
+  {
+   "agentId": "team-mexc-shadow-training-gt222",
+   "name": "shadow-army-training-gt222",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Shadow Army skill training (GT-222)",
+   "detail": "GT-222 complete. Drills baseline 47/50, final 50/50. One real fix: SimBeru cash could go negative by rounding dust, fixed at cause. Full suite 234 passed. LiveBeru still refuses on every path.",
+   "currentTask": "GT-222 complete: drills 50 of 50, suite 234 passed",
+   "lastHeartbeat": "2026-11-28T16:12:00.000Z",
+   "observedAt": "2026-11-28T16:12:00.000Z",
+   "needsUser": false,
+   "category": "trading"
+  },
+  {
+   "agentId": "team-mexc-shadow-upgrade-gt221",
+   "name": "Shadow Army Upgrade Coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-221 Shadow Army pilot upgrade",
+   "detail": "GT-221 complete. Blocker 7 closed: no documented REST spot stop placement (UI only). Runbook and empty approval template written. 234 tests passed, live exits 2.",
+   "currentTask": "Complete: report filed at GT-20261128-221-reports/upgrade-report.md",
+   "lastHeartbeat": "2026-11-28T16:04:04.000Z",
+   "observedAt": "2026-11-28T16:04:04.000Z",
    "needsUser": false,
    "category": "trading"
   }
