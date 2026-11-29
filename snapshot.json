@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T11:33:30.000Z",
- "summary": "Cycle 821 complete: Localization Specialist validation opened, LS-T1 pair collected and verified (K1-K7 pass both, identical verdicts).",
+ "generatedAt": "2026-11-29T11:46:27.000Z",
+ "summary": "Cycle 822 running: LS-T2 solver pair for Localization Specialist validation.",
  "agents": [
   {
    "agentId": null,
@@ -995,6 +995,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 822: LS-T2 solvers",
+   "detail": "Cycle 822 started: LS-T2 solver pair for Localization Specialist validation (per-lane voice table).",
+   "currentTask": "Cycle 822: LS-T2 solver pair (Localization Specialist voice table)",
+   "lastHeartbeat": "2026-11-29T11:46:27.000Z",
+   "observedAt": "2026-11-29T11:46:27.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2789,20 +2803,6 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle",
-   "detail": "Cycle 821 complete: LS-T1 pair collected and verified, K1-K7 pass both, identical verdicts 1 CORRECTED 4 CONFIRMED. LS-T2 next cycle.",
-   "currentTask": "Cycle 821 complete",
-   "lastHeartbeat": "2026-11-29T11:33:30.000Z",
-   "observedAt": "2026-11-29T11:33:30.000Z",
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
    "agentId": "validation-generic-ls-t1",
    "name": "LS-T1 generic solver",
    "role": "builder",
@@ -4187,6 +4187,20 @@
    "observedAt": "2026-11-28T19:24:00.000Z",
    "needsUser": false,
    "category": "ghostnam-team-validation"
+  },
+  {
+   "agentId": "team-routing-panel-755",
+   "name": "Routing Panel 755",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check 755 panel",
+   "detail": "Panel item posted by cycle parent: panel filed votes 5-1-1-1 x3 Watcher, 5-1-1-1 auditor, 4-2-1-1 auditor; its own snapshot attempt failed on schema.",
+   "currentTask": "Panel votes filed: Watcher x3, Data Integrity Auditor x2",
+   "lastHeartbeat": "2026-11-28T18:31:40.000Z",
+   "observedAt": "2026-11-28T18:31:40.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
   }
  ]
 }
