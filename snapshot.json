@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T23:56:24.000Z",
- "summary": "CW-R1 specialist solver complete: C1-N013 caption, verification note, and answer drop written; gate 69/69 checks, exit 0.",
+ "generatedAt": "2026-11-29T00:01:41.000Z",
+ "summary": "CW-R2 specialist solver started drafting JK2 and JK3 caption table.",
  "agents": [
   {
    "agentId": null,
@@ -997,16 +997,16 @@
    "category": "SASE"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
+   "agentId": "team:cw-r2-generic",
+   "name": "CW-R2 generic solver",
+   "role": "builder",
    "agentStatus": "active",
    "status": "working",
-   "title": "Improvement cycle 777: Caption Writer retest",
-   "detail": "Cycle 777 started: Caption Writer retest opens, CW-R1 solver pair dispatching.",
-   "currentTask": "Cycle 777: Caption Writer retest, CW-R1 solver pair",
-   "lastHeartbeat": "2026-11-28T23:47:20.000Z",
-   "observedAt": "2026-11-28T23:47:20.000Z",
+   "title": "CW-R2 generic solver: Jo Koy JK2/JK3 captions",
+   "detail": "Started caption table for JK2 and JK3 across TikTok, Instagram, YouTube.",
+   "currentTask": "Writing captions.md for JK2 and JK3",
+   "lastHeartbeat": "2026-11-29T00:01:22.000Z",
+   "observedAt": "2026-11-29T00:01:22.000Z",
    "needsUser": false,
    "category": "ghostnam-team"
   },
@@ -2817,30 +2817,30 @@
    "category": "ghostnameteam"
   },
   {
-   "agentId": "team:cw-r1-specialist",
-   "name": "CW-R1 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CW-R1 specialist solver",
-   "detail": "Done. captions.md 1539 bytes, gate.js 69 checks exit 0, wall time 251 s. No em dash; no brief discrepancy found.",
-   "currentTask": "Complete: CW-R1 specialist files delivered and gate passing",
-   "lastHeartbeat": "2026-11-28T23:56:24.000Z",
-   "observedAt": "2026-11-28T23:56:24.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
-  },
-  {
    "agentId": "team:cw-r1-generic",
    "name": "CW-R1 generic solver",
    "role": "builder",
    "agentStatus": "offline",
    "status": "completed",
    "title": "CW-R1 generic solver",
-   "detail": "Done. captions.md 1441 bytes, 233 words; gate.js 37/37 checks, exit 0; no em dash; no brief-vs-source discrepancy.",
-   "currentTask": "CW-R1 generic run complete",
-   "lastHeartbeat": "2026-11-28T23:53:20.000Z",
-   "observedAt": "2026-11-28T23:53:20.000Z",
+   "detail": "CW-R1 generic: 1,441 bytes, 233 words, gate 37/37 exit 0, 164s. Posted by cycle parent.",
+   "currentTask": "CW-R1 generic solve complete",
+   "lastHeartbeat": "2026-11-28T23:53:28.000Z",
+   "observedAt": "2026-11-28T23:58:00.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
+   "agentId": "team:cw-r1-specialist",
+   "name": "CW-R1 specialist solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CW-R1 specialist solver",
+   "detail": "CW-R1 specialist: 1,539 bytes, 266 words, gate 69/69 exit 0, 251s. Posted by cycle parent.",
+   "currentTask": "CW-R1 specialist solve complete",
+   "lastHeartbeat": "2026-11-28T23:56:24.000Z",
+   "observedAt": "2026-11-28T23:58:00.000Z",
    "needsUser": false,
    "category": "ghostnam-team"
   },
