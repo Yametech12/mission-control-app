@@ -1,7 +1,49 @@
 {
- "generatedAt": "2026-11-29T23:14:24.000Z",
- "summary": "DC-T1 generic solver complete: defense drill plan delivered, gate 134 assertions pass",
+ "generatedAt": "2026-11-29T23:19:44.000Z",
+ "summary": "Cycle 861 complete: Defense Coach DC-T1 pair collected and parent-verified; K1-K6 and K8 PASS both.",
  "agents": [
+  {
+   "agentId": null,
+   "name": "Zulti Monday promo code check",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Zulti Monday promo code check",
+   "detail": "3 consecutive failures; last run Nov 23 failed with no recorded reason. Last success was Nov 4. Next run today 09:00 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-29T23:18:12.000Z",
+   "needsUser": false,
+   "category": "Zulti"
+  },
+  {
+   "agentId": null,
+   "name": "1-week training sprint daily checkpoint",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "1-week training sprint daily checkpoint",
+   "detail": "2 consecutive failures; last run Nov 29 failed with no recorded reason and it has never succeeded. Next run today 08:04 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-29T23:18:12.000Z",
+   "needsUser": false,
+   "category": "Trading"
+  },
+  {
+   "agentId": null,
+   "name": "Memory daily backup to Google Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "26 consecutive failures; last run Nov 29 at 23:26 PHT failed with no recorded reason. Last success was Nov 4.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-29T23:18:12.000Z",
+   "needsUser": false,
+   "category": "Backup"
+  },
   {
    "agentId": null,
    "name": "Chatsuki x Manus keep-alive exchange",
@@ -46,20 +88,6 @@
   },
   {
    "agentId": null,
-   "name": "1-week training sprint daily checkpoint",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "1-week training sprint daily checkpoint",
-   "detail": "2 consecutive failures; last run Sun 08:08 PST failed and the job has no recorded success yet.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T20:16:58.000Z",
-   "needsUser": false,
-   "category": "Trading"
-  },
-  {
-   "agentId": null,
    "name": "TG session watchdog",
    "role": null,
    "agentStatus": null,
@@ -71,20 +99,6 @@
    "observedAt": "2026-11-29T19:46:32.000Z",
    "needsUser": true,
    "category": "messaging"
-  },
-  {
-   "agentId": null,
-   "name": "Memory daily backup to Google Drive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Memory daily backup to Google Drive",
-   "detail": "Failed 26 times in a row; last success Nov 4. Last attempt Nov 29, 23:26 PHT. Next try 23:30 PHT tonight.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T15:26:47.000Z",
-   "needsUser": false,
-   "category": "backup"
   },
   {
    "agentId": "team-typography-specialist",
@@ -953,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 861: Defense Coach validation",
-   "detail": "Cycle 861 started: Defense Coach validation opened (row 55, P3, first test); DC-T1 drill plan solver pair dispatched.",
-   "currentTask": "Cycle 861: Defense Coach validation opened, DC-T1 pair dispatched",
-   "lastHeartbeat": "2026-11-29T23:06:21.000Z",
-   "observedAt": "2026-11-29T23:06:21.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-da-t1-generic",
@@ -2775,6 +2775,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "dc-t1-specialist",
+   "name": "DC-T1 Specialist",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DC-T1 specialist run (parent-carried)",
+   "detail": "DC-T1 specialist drill plan delivered (21,567 bytes, gate 277 exit 0, 137s). Dashboard snapshots failed on schema, posted by parent.",
+   "currentTask": "DC-T1 drill plan delivered (parent-carried dashboard item)",
+   "lastHeartbeat": "2026-11-29T23:19:44.000Z",
+   "observedAt": "2026-11-29T23:19:44.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 861: Defense Coach DC-T1 verified",
+   "detail": "Cycle 861 complete: DC-T1 pair verified (specialist gate 277 exit 0, generic gate 134 exit 0; K1-K6, K8 PASS both). Specialist dashboard snapshots failed on schema, carried here; generic posted both.",
+   "currentTask": "Cycle 861 complete: DC-T1 pair collected and verified",
+   "lastHeartbeat": "2026-11-29T23:19:44.000Z",
+   "observedAt": "2026-11-29T23:19:44.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "dc-t1-generic",
    "name": "DC-T1 generic solver",
    "role": "builder",
@@ -2787,20 +2815,6 @@
    "observedAt": "2026-11-29T23:14:24.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done 07:11 PHT: 0 new leads, 0 alerts sent, watermark unchanged.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-29T23:12:30.000Z",
-   "observedAt": "2026-11-29T23:12:30.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "routing-check-860-panel",
@@ -4155,20 +4169,6 @@
    "title": "CW2-R3 generic solver",
    "detail": "CW2-R3 generic done: 8,933 bytes, 1,492 words, 168s, gate 111/111 (posted by cycle lead).",
    "currentTask": "CW2-R3 generic output collected and verified",
-   "lastHeartbeat": "2026-11-29T07:33:00.000Z",
-   "observedAt": "2026-11-29T07:33:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
-  },
-  {
-   "agentId": "team:cw2-r3-specialist",
-   "name": "CW2-R3 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CW2-R3 specialist solver",
-   "detail": "CW2-R3 specialist done: 8,225 bytes, 1,370 words, 233s, gate 108/108 (posted by cycle lead).",
-   "currentTask": "CW2-R3 specialist output collected and verified",
    "lastHeartbeat": "2026-11-29T07:33:00.000Z",
    "observedAt": "2026-11-29T07:33:00.000Z",
    "needsUser": false,
