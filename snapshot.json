@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T15:12:57.000Z",
- "summary": "PS-T2 generic solver started the Faceless Boxy Tee shot record.",
+ "generatedAt": "2026-11-29T15:21:40.000Z",
+ "summary": "Ghostname Team improvement cycle 834 complete",
  "agents": [
   {
    "agentId": null,
@@ -9,12 +9,68 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: owner Chrome device/browser unavailable, Manus thread unreachable, 28 consecutive blocked runs reported; next probe in about 1 hour.",
+   "detail": "Blocked: owner Chrome device offline; 5 consecutive failures, 30th blocked run in a row. Owner must open Chrome with the Manus session to unblock.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-29T13:54:05.000Z",
+   "observedAt": "2026-11-29T15:16:14.000Z",
    "needsUser": true,
    "category": "Chatsuki"
+  },
+  {
+   "agentId": null,
+   "name": "Memory daily backup to Google Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "Daily backup failed 25 times in a row; last success Nov 4. Next attempt tonight 23:30.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-29T15:16:14.000Z",
+   "needsUser": false,
+   "category": "Backup"
+  },
+  {
+   "agentId": null,
+   "name": "Zulti Monday promo code check",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Zulti Monday promo code check",
+   "detail": "Weekly promo check failed 3 times in a row; last success Nov 4. Next run Mon 09:00.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-29T15:16:14.000Z",
+   "needsUser": false,
+   "category": "Zulti"
+  },
+  {
+   "agentId": null,
+   "name": "CSE Quick Check morning 06:30",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE Quick Check morning 06:30",
+   "detail": "Morning Quick Check run failed today; last success Nov 28. Next run Mon 06:30.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-29T15:16:14.000Z",
+   "needsUser": false,
+   "category": "CSE"
+  },
+  {
+   "agentId": null,
+   "name": "1-week training sprint daily checkpoint",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "1-week training sprint daily checkpoint",
+   "detail": "Daily checkpoint failed twice in a row and has never succeeded yet. Next run Mon 08:04.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-29T15:16:14.000Z",
+   "needsUser": false,
+   "category": "Trading"
   },
   {
    "agentId": "team-typography-specialist",
@@ -101,20 +157,6 @@
    "category": "api-trading"
   },
   {
-   "agentId": null,
-   "name": "1-week training sprint daily checkpoint",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "1-week training sprint daily checkpoint",
-   "detail": "Failed twice in a row, most recently Nov 29 at 08:08 PHT, with no successful run recorded.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T00:08:50.000Z",
-   "needsUser": false,
-   "category": "Trading"
-  },
-  {
    "agentId": "cse-quick-check-6h",
    "name": "CSE Quick Check 06:30",
    "role": "poster",
@@ -129,20 +171,6 @@
    "category": "cse"
   },
   {
-   "agentId": null,
-   "name": "CSE Quick Check morning 06:30",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE Quick Check morning 06:30",
-   "detail": "Today's 06:30 run failed with no recorded reason; last success was Nov 28.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-28T22:35:29.000Z",
-   "needsUser": false,
-   "category": "CSE"
-  },
-  {
    "agentId": "team-mexc-kronos-k3-gt220",
    "name": "kronos-k3-coordinator",
    "role": "coordinator",
@@ -155,20 +183,6 @@
    "observedAt": "2026-11-28T16:00:00.000Z",
    "needsUser": true,
    "category": "mexc-trading"
-  },
-  {
-   "agentId": null,
-   "name": "Memory daily backup to Google Drive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Memory daily backup to Google Drive",
-   "detail": "25 consecutive failures; last run failed Nov 28 and last success was Nov 4, with no recorded reason.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-28T15:26:47.000Z",
-   "needsUser": false,
-   "category": "Backup"
   },
   {
    "agentId": null,
@@ -995,48 +1009,6 @@
    "observedAt": "2026-11-29T15:15:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-product-shot-specialist-ps-t2-specialist",
-   "name": "Product Shot Specialist PS-T2",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "PS-T2 Product Shot Specialist solver",
-   "detail": "PS-T2 specialist run started; reading task, card, skill, catalog, audit, runbook, and three Faceless images.",
-   "currentTask": "PS-T2: shot record for Faceless Boxy Tee",
-   "lastHeartbeat": "2026-11-29T15:13:00.000Z",
-   "observedAt": "2026-11-29T15:13:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-product-shot-specialist-ps-t2-generic",
-   "name": "PS-T2 generic solver",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "PS-T2 generic solver: Faceless Boxy Tee",
-   "detail": "PS-T2 generic run started: catalog and all three images read, flat photos show FACELESS. text only.",
-   "currentTask": "Writing PS-T2 shot record and fidelity note for Faceless Boxy Tee",
-   "lastHeartbeat": "2026-11-29T15:12:57.000Z",
-   "observedAt": "2026-11-29T15:12:57.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement Cycle 834",
-   "detail": "Cycle 834 started: PS-T1 pair collected cycle 833, awaiting parent verification; PS-T2 solvers next.",
-   "currentTask": "Cycle 834: verify PS-T1 pair late, collect PS-T2 pair",
-   "lastHeartbeat": "2026-11-29T15:00:30.000Z",
-   "observedAt": "2026-11-29T15:00:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2831,6 +2803,62 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement Cycle 834",
+   "detail": "Cycle 834 done: PS-T1 verified late, PS-T2 pair collected and verified (K1 fails specialist on fabric fact). Scoreboard 39/13/27.",
+   "currentTask": "Cycle 834 complete",
+   "lastHeartbeat": "2026-11-29T15:21:40.000Z",
+   "observedAt": "2026-11-29T15:21:40.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-product-shot-specialist-ps-t2-generic",
+   "name": "Product Shot Specialist PS-T2 Generic",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "PS-T2 Generic Solver",
+   "detail": "PS-T2 generic done: gate 40/40, 332s. Posted by cycle parent; solver posted its own snapshots too.",
+   "currentTask": "PS-T2 generic run complete",
+   "lastHeartbeat": "2026-11-29T15:21:40.000Z",
+   "observedAt": "2026-11-29T15:21:40.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-product-shot-specialist-ps-t2-specialist",
+   "name": "Product Shot Specialist PS-T2",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "PS-T2 Specialist Solver",
+   "detail": "PS-T2 specialist done: gate 54/54, 239s. Posted by cycle parent; solver posted its own snapshots too.",
+   "currentTask": "PS-T2 specialist run complete",
+   "lastHeartbeat": "2026-11-29T15:21:40.000Z",
+   "observedAt": "2026-11-29T15:21:40.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki Lead Alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki Lead Alert Check",
+   "detail": "Lead alert check done: 0 new leads, 0 rows fetched, exit 0.",
+   "currentTask": "Lead alert check done: 0 new leads",
+   "lastHeartbeat": "2026-11-29T15:17:00.000Z",
+   "observedAt": "2026-11-29T15:17:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team:gt-236-conversion-fix",
    "name": "gt-236-conversion-fix",
    "role": "builder",
@@ -4173,62 +4201,6 @@
    "observedAt": "2026-11-29T02:37:25.000Z",
    "needsUser": false,
    "category": "ghostnam-team-validation"
-  },
-  {
-   "agentId": "routing-check-panel-785",
-   "name": "Routing Check Panel",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check panel 785",
-   "detail": "Panel done: Watcher 8-0 on RC-T1 to RC-T4, Data Integrity Auditor 6-2 on RC-T5.",
-   "currentTask": "Panel voting complete",
-   "lastHeartbeat": "2026-11-29T02:15:00.000Z",
-   "observedAt": "2026-11-29T02:19:03.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-poster-designer",
-   "name": "Poster Designer PD-R2 specialist",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "PD-R2 Poster Designer specialist",
-   "detail": "PD-R2 complete: Direction 2 poster for C1-V023 built, gate 83/83 passed, exit 0.",
-   "currentTask": "PD-R2 complete: gate 83/83 passed",
-   "lastHeartbeat": "2026-11-29T01:53:04.000Z",
-   "observedAt": "2026-11-29T01:53:04.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "pd-r1-specialist",
-   "name": "PD-R1 Specialist Solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "PD-R1 Poster Designer retest (specialist)",
-   "detail": "PD-R1 done: poster.png 77948 B, manifest 7159 B, gate 114 assertions 0 failures exit 0. 2 spec defects flagged with measurements.",
-   "currentTask": "PD-R1 poster complete, gate passed",
-   "lastHeartbeat": "2026-11-29T01:27:00.000Z",
-   "observedAt": "2026-11-29T01:27:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-cw-r1-judge",
-   "name": "CW-R1 QA Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CW-R1 judge (cycle 782)",
-   "detail": "CW-R1 judged blind: specialist win 8.75 vs 6.50. Filed by parent.",
-   "currentTask": "CW-R1 judgement filed",
-   "lastHeartbeat": "2026-11-29T00:59:41.000Z",
-   "observedAt": "2026-11-29T01:05:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
   }
  ]
 }
