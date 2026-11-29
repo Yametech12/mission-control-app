@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T01:53:04.000Z",
- "summary": "PD-R2 specialist build complete, gate 83/83 passed",
+ "generatedAt": "2026-11-29T01:57:09.000Z",
+ "summary": "Improvement cycle 784 complete: Poster Designer retest PD-R2 pair verified; PD-R3 runs cycle 786, sealing 787, judging 788.",
  "agents": [
   {
    "agentId": "sprint-daily-checkpoint",
@@ -981,20 +981,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle",
-   "detail": "Cycle 784 running: verifying Poster Designer retest PD-R1 pair collected cycle 783, then PD-R2 solvers.",
-   "currentTask": "Cycle 784: verify PD-R1 pair, run PD-R2 solvers",
-   "lastHeartbeat": "2026-11-29T01:40:31.000Z",
-   "observedAt": "2026-11-29T01:40:31.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "team-audio-engineer",
@@ -2803,6 +2789,20 @@
    "category": "ghostnameteam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle",
+   "detail": "Cycle 784 complete: Poster Designer retest PD-R2 pair verified, both gates exit 0, K1-K7 pass both. PD-R3 cycle 786.",
+   "currentTask": "Cycle 784 complete: PD-R2 pair verified",
+   "lastHeartbeat": "2026-11-29T01:57:09.000Z",
+   "observedAt": "2026-11-29T01:57:09.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "team-poster-designer",
    "name": "Poster Designer PD-R2 specialist",
    "role": "builder",
@@ -4173,20 +4173,6 @@
    "observedAt": "2026-11-28T09:52:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-illustration-icon-designer",
-   "name": "Illustration and Icon Designer",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "IID-R3 specialist solver",
-   "detail": "IID-R3 specialist solve complete: 5,902/984w, gate 13/13, READ-BACK PASS (posted by cycle lead)",
-   "currentTask": "IID-R3 specialist solve complete",
-   "lastHeartbeat": "2026-11-28T09:12:45.000Z",
-   "observedAt": "2026-11-28T09:12:45.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   }
  ]
 }
