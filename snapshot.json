@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T20:25:00.000Z",
- "summary": "Chatsuki lead alert check 04:21 PHT: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-11-29T20:28:00.000Z",
+ "summary": "DA-T1 specialist audit started: reading v5 manuscript and sample pack",
  "agents": [
   {
    "agentId": null,
@@ -1009,6 +1009,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "team-da-t1-specialist",
+   "name": "DA-T1 specialist solver",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "DA-T1 specialist audit",
+   "detail": "Specialist audit of v5 drone proposal started, reading manuscript extraction and samples.",
+   "currentTask": "Reading v5 manuscript and sample pack",
+   "lastHeartbeat": "2026-11-29T20:28:00.000Z",
+   "observedAt": "2026-11-29T20:28:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2818,15 +2832,15 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done 04:21 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
+   "detail": "Check ran OK at 04:26 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-11-29T20:25:00.000Z",
-   "observedAt": "2026-11-29T20:25:00.000Z",
+   "lastHeartbeat": "2026-11-29T20:27:00.000Z",
+   "observedAt": "2026-11-29T20:27:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
