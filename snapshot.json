@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T01:03:00.000Z",
- "summary": "Facebook search complete: Sergeant Idol is Iligan PNP vlogger Patmn Leonilo S. Maglasang; his publicly posted vlog contact number 0917 712 7411 was found on his public patch posts.",
+ "generatedAt": "2026-11-29T01:05:00.000Z",
+ "summary": "Improvement cycle 782 complete: Caption Writer retest judged 8.33 vs 7.58, card rewritten (rewrite 2).",
  "agents": [
   {
    "agentId": "sprint-daily-checkpoint",
@@ -995,20 +995,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 782: Caption Writer judging",
-   "detail": "Cycle 782 judging Caption Writer retest: 3 fresh QA judges, one per task, blind on sealed neutrals.",
-   "currentTask": "Cycle 782: judging Caption Writer retest CW-R1 to CW-R3",
-   "lastHeartbeat": "2026-11-29T00:57:00.000Z",
-   "observedAt": "2026-11-29T00:57:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
   },
   {
    "agentId": "team-audio-engineer",
@@ -2817,6 +2803,62 @@
    "category": "ghostnameteam"
   },
   {
+   "agentId": "team-cw-r1-judge",
+   "name": "CW-R1 QA Judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CW-R1 judge (cycle 782)",
+   "detail": "CW-R1 judged blind: specialist win 8.75 vs 6.50. Filed by parent.",
+   "currentTask": "CW-R1 judgement filed",
+   "lastHeartbeat": "2026-11-29T00:59:41.000Z",
+   "observedAt": "2026-11-29T01:05:00.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
+   "agentId": "team-cw-r2-judge",
+   "name": "CW-R2 QA Judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CW-R2 judge (cycle 782)",
+   "detail": "CW-R2 judged blind: generic win 8.50 vs 8.00. Filed by parent.",
+   "currentTask": "CW-R2 judgement filed",
+   "lastHeartbeat": "2026-11-29T00:59:51.000Z",
+   "observedAt": "2026-11-29T01:05:00.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
+   "agentId": "team-cw-r3-judge",
+   "name": "CW-R3 QA Judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CW-R3 judge (cycle 782)",
+   "detail": "CW-R3 judged blind: specialist win 8.25 vs 7.75. Filed by parent.",
+   "currentTask": "CW-R3 judgement filed",
+   "lastHeartbeat": "2026-11-29T00:59:50.000Z",
+   "observedAt": "2026-11-29T01:05:00.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 782: Caption Writer judging",
+   "detail": "Cycle 782 done: Caption Writer retest 8.33 vs 7.58, 2W 1L, not a clear win; card rewritten (rewrite 2), 6 new standards.",
+   "currentTask": "Cycle 782 complete: Caption Writer retest judged, card rewritten",
+   "lastHeartbeat": "2026-11-29T01:05:00.000Z",
+   "observedAt": "2026-11-29T01:05:00.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
    "agentId": "shadow-army-fb-search-idol",
    "name": "shadow-army-scout-research",
    "role": "researcher",
@@ -4143,62 +4185,6 @@
    "currentTask": "IID-R3 generic solve complete",
    "lastHeartbeat": "2026-11-28T09:12:45.000Z",
    "observedAt": "2026-11-28T09:12:45.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "iid-r2-generic",
-   "name": "IID-R2 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "IID-R2 generic solver",
-   "detail": "IID-R2 generic solver (posted by cycle lead): icon-set 5,626 bytes / 954 words, gate 15/15, 357s.",
-   "currentTask": "IID-R2 generic output collected",
-   "lastHeartbeat": "2026-11-28T09:06:30.000Z",
-   "observedAt": "2026-11-28T09:06:30.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
-   "agentId": "iid-r2-specialist",
-   "name": "IID-R2 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "IID-R2 specialist solver",
-   "detail": "IID-R2 specialist solver (posted by cycle lead): icon-set 7,796 bytes / 1,355 words, gate 15/15, 427s.",
-   "currentTask": "IID-R2 specialist output collected",
-   "lastHeartbeat": "2026-11-28T09:06:30.000Z",
-   "observedAt": "2026-11-28T09:06:30.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
-   "agentId": "team-iid-r1-generic-solver",
-   "name": "IID retest IID-R1 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "IID retest IID-R1 generic solver",
-   "detail": "IID-R1 generic solver complete (posted by cycle parent): 9,666-byte record, gate 13/13 PASS, 176s.",
-   "currentTask": "IID-R1 generic solve complete",
-   "lastHeartbeat": "2026-11-28T08:39:00.000Z",
-   "observedAt": "2026-11-28T08:39:00.000Z",
-   "needsUser": false,
-   "category": "ghostename-team"
-  },
-  {
-   "agentId": "team-improvement-cycle-judge-typo-r1",
-   "name": "TYPO-R1 judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "TYPO-R1 judge",
-   "detail": "TYPO-R1 judge: specialist win 8.75 vs 6.50, contamination clean. Posted by cycle parent.",
-   "currentTask": "TYPO-R1 judging done",
-   "lastHeartbeat": "2026-11-28T08:18:57.000Z",
-   "observedAt": "2026-11-28T08:21:00.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
   }
