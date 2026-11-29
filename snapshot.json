@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T01:12:26.000Z",
- "summary": "PD-R1 generic solver started: Direction 1 Sumbong Wall poster for C1-V022",
+ "generatedAt": "2026-11-29T01:18:16.000Z",
+ "summary": "2 runs active now; trading and CSE cycles completed this morning. 5 jobs need attention: CSE morning check failed, memory backup, Whop posts, TG watchdog and Zulti promo failing.",
  "agents": [
   {
    "agentId": "sprint-daily-checkpoint",
@@ -18,30 +18,16 @@
   },
   {
    "agentId": null,
-   "name": "Zulti Monday promo code check",
+   "name": "Training sprint daily checkpoint",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Zulti Monday promo code check",
-   "detail": "Last run Nov 23 failed; 3 consecutive failures and no success since Nov 4. Next run is Monday 09:00 Manila time.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T00:16:32.000Z",
-   "needsUser": false,
-   "category": "Zulti"
-  },
-  {
-   "agentId": null,
-   "name": "Training sprint daily checkpoint (Kronos)",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Training sprint daily checkpoint (Kronos)",
-   "detail": "Day 2 checkpoint failed: Kronos verdict not deliverable, no gauntlet results; VM path blocked pending owner go-ahead and Colab results unverified.",
+   "title": "Training sprint daily checkpoint",
+   "detail": "2 consecutive failures and no successful run on record; latest run today at 08:08 PHT failed.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-11-29T00:08:50.000Z",
-   "needsUser": true,
+   "needsUser": false,
    "category": "Trading"
   },
   {
@@ -60,31 +46,17 @@
   },
   {
    "agentId": null,
-   "name": "CSE Quick Check morning 06:30",
+   "name": "CSE Quick Check morning",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "CSE Quick Check morning 06:30",
-   "detail": "06:30 run failed after the Page post went live: a group copy was removed within about 2 minutes. Treat that group as banned pending owner decision.",
+   "title": "CSE Quick Check morning",
+   "detail": "Today 06:30 run failed: Page post live, but group copy was removed within about 2 min; cscreviewer treated as banned pending owner decision.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-11-28T22:35:29.000Z",
    "needsUser": true,
    "category": "CSE"
-  },
-  {
-   "agentId": null,
-   "name": "TG session watchdog",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "TG session watchdog",
-   "detail": "Blocked: 104 consecutive failures; delivery chat cannot receive results (account action required), last success Oct 6.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-28T22:16:53.000Z",
-   "needsUser": true,
-   "category": "Messaging"
   },
   {
    "agentId": null,
@@ -107,12 +79,26 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Whop Townhall product posts",
-   "detail": "Blocked: 102 consecutive failures; delivery chat cannot receive results (account action required), last success Nov 3.",
+   "detail": "Blocked: the chat it posts to can no longer receive results (account_action_required). 102 consecutive failures; last success Nov 3.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-28T22:16:40.000Z",
+   "observedAt": "2026-11-28T20:35:18.000Z",
    "needsUser": true,
-   "category": "Messaging"
+   "category": "Whop"
+  },
+  {
+   "agentId": null,
+   "name": "TG session watchdog",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "TG session watchdog",
+   "detail": "Blocked: the chat it posts to can no longer receive results (account_action_required). 104 consecutive failures; last success Oct 6.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-28T19:46:31.000Z",
+   "needsUser": true,
+   "category": "Telegram"
   },
   {
    "agentId": "team-mexc-kronos-k3-gt220",
@@ -135,7 +121,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Google Drive",
-   "detail": "Failed again Nov 28 at 23:30 with a spawn/binding error; 25 consecutive failures, last success Nov 4. Backup is not running.",
+   "detail": "25 consecutive failures; last success Nov 4. Latest failure is a platform spawn error (binding_retired), before the backup could run.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-11-28T15:26:47.000Z",
