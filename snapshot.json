@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T23:10:42.000Z",
- "summary": "DC-T1 generic solver running: defense drill plan for December 2026 proposal defense",
+ "generatedAt": "2026-11-29T23:14:24.000Z",
+ "summary": "DC-T1 generic solver complete: defense drill plan delivered, gate 134 assertions pass",
  "agents": [
   {
    "agentId": null,
@@ -953,20 +953,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "dc-t1-generic",
-   "name": "DC-T1 generic solver",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "DC-T1 generic solver: defense drill plan",
-   "detail": "DC-T1 generic solver started: writing drill-plan.md, gate.js, delivery-note.md",
-   "currentTask": "Writing drill plan for defense task DC-T1",
-   "lastHeartbeat": "2026-11-29T23:10:42.000Z",
-   "observedAt": "2026-11-29T23:10:42.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2789,16 +2775,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "dc-t1-generic",
+   "name": "DC-T1 generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DC-T1 generic solver: defense drill plan",
+   "detail": "DC-T1 generic done: drill-plan.md 30725 B, gate.js 134 assertions pass, delivery-note.md written",
+   "currentTask": "DC-T1 complete: drill plan, gate, delivery note written",
+   "lastHeartbeat": "2026-11-29T23:14:24.000Z",
+   "observedAt": "2026-11-29T23:14:24.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done 07:06 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
+   "detail": "Check done 07:11 PHT: 0 new leads, 0 alerts sent, watermark unchanged.",
    "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-29T23:07:30.000Z",
-   "observedAt": "2026-11-29T23:07:30.000Z",
+   "lastHeartbeat": "2026-11-29T23:12:30.000Z",
+   "observedAt": "2026-11-29T23:12:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4171,20 +4171,6 @@
    "currentTask": "CW2-R3 specialist output collected and verified",
    "lastHeartbeat": "2026-11-29T07:33:00.000Z",
    "observedAt": "2026-11-29T07:33:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
-  },
-  {
-   "agentId": "team:cw2-r1-generic",
-   "name": "CW2-R1 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CW2-R1 generic solver",
-   "detail": "Posted by job lead: CW2-R1 generic done (1387B, 254 words, 96s, gate 40/40). Its start snapshot failed on schema; completion posted cleanly.",
-   "currentTask": "CW2-R1 generic run complete",
-   "lastHeartbeat": "2026-11-29T07:04:00.000Z",
-   "observedAt": "2026-11-29T07:04:00.000Z",
    "needsUser": false,
    "category": "ghostnam-team"
   }
