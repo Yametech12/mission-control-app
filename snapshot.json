@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T09:56:38.000Z",
- "summary": "Scriptwriter generic solver started SW-R1 (cycle 814): EP4 ANG MENSAHE structure sheet, fact check, and gate.",
+ "generatedAt": "2026-11-29T09:59:50.000Z",
+ "summary": "Scriptwriter generic solver finished SW-R1 (cycle 814): EP4 structure sheet and fact check complete, gate exit 0, 4 guide-vs-script flags recorded.",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-scriptwriter",
-   "name": "Scriptwriter",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Scriptwriter retest SW-R1 EP4 structure sheet",
-   "detail": "Specialist solver started SW-R1, reading guide and EP4 script section.",
-   "currentTask": "Writing EP4 structure sheet and fact check",
-   "lastHeartbeat": "2026-11-29T09:56:00.000Z",
-   "observedAt": "2026-11-29T09:56:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2747,20 +2733,6 @@
    "category": "validation"
   },
   {
-   "agentId": "team-scriptwriter-generic",
-   "name": "Scriptwriter Generic Solver",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "SW-R1 generic run started",
-   "detail": "Generic solver started SW-R1 for Sa Pagitan EP4 ANG MENSAHE, working from the task file and the two sources only.",
-   "currentTask": "SW-R1 generic run: EP4 structure sheet",
-   "lastHeartbeat": "2026-11-29T09:56:38.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "Validation"
-  },
-  {
    "agentId": "gt88-jokoy-posting",
    "name": "clipp-team-poster",
    "role": "poster",
@@ -2815,6 +2787,20 @@
    "observedAt": "2026-10-13T02:42:00.000Z",
    "needsUser": false,
    "category": "sase-exam"
+  },
+  {
+   "agentId": "team-scriptwriter",
+   "name": "Scriptwriter",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Scriptwriter retest SW-R1 EP4 structure sheet",
+   "detail": "SW-R1 specialist done: gate exit 0, 35/35 checks, fact-check 10 PASS and 4 FLAG.",
+   "currentTask": "SW-R1 specialist run complete",
+   "lastHeartbeat": "2026-11-29T09:58:17.000Z",
+   "observedAt": "2026-11-29T09:58:17.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
   },
   {
    "agentId": "ae-r3-generic",
@@ -4201,20 +4187,6 @@
    "observedAt": "2026-11-28T14:54:29.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "cw-t1-generic",
-   "name": "CW-T1 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CW-T1 generic solver",
-   "detail": "Posted by the cycle lead: CW-T1 generic pair collected, 2,710 B, 447 words, 113s, gate 32 exit 0.",
-   "currentTask": "CW-T1 generic done",
-   "lastHeartbeat": "2026-11-28T14:32:00.000Z",
-   "observedAt": "2026-11-28T14:32:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
   }
  ]
 }
