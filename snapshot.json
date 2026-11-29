@@ -1,21 +1,7 @@
 {
- "generatedAt": "2026-11-29T14:01:21.000Z",
- "summary": "Cycle 831: sealing Scriptwriter retest 2 (SW2-R1 to SW2-R3) for blind judging in cycle 832.",
+ "generatedAt": "2026-11-29T14:04:00.000Z",
+ "summary": "GT-234: Phase B wiring verified (33 tests, lint and build green). Phase C builder in flight. Keep-alive: workflow in repo, cron ping registered, anon key extracted to kit .env; live proof still blocked on 002_grants.sql (three workflow runs, 42501). RLS gate test pack written.",
  "agents": [
-  {
-   "agentId": "team:gt-234-backend",
-   "name": "GT-234 Backend Coordinator",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "attention",
-   "title": "GT-234 Chatsuki backend build",
-   "detail": "Keep-alive workflow runs failed twice: 42501 permission denied on public.keepalive (RLS policies exist, table GRANTs missing). 002_grants.sql prepared for parent to run in SQL Editor after schema.sql. Systems Builder wiring Phase B now.",
-   "currentTask": "Keep-alive proof waiting on grants fix; Phase B wiring in flight",
-   "lastHeartbeat": "2026-11-29T13:50:00.000Z",
-   "observedAt": "2026-11-29T13:50:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki-backend"
-  },
   {
    "agentId": null,
    "name": "Chatsuki x Manus keep-alive",
@@ -995,6 +981,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "team:gt-234-backend",
+   "name": "GT-234 Backend Coordinator",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-234 Chatsuki backend build",
+   "detail": "Phase B verified by coordinator. Phase C (dashboard on Supabase) in flight. Keep-alive proof awaits parent running 002_grants.sql; RLS test pack ready at GT-20261129-234-reports/rls-gate.",
+   "currentTask": "Coordinating Phase C build; RLS pack and keep-alive activation done up to the grants step",
+   "lastHeartbeat": "2026-11-29T14:04:00.000Z",
+   "observedAt": "2026-11-29T14:04:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki-backend"
+  },
+  {
+   "agentId": "team:gt-234-site-builder",
+   "name": "GT-234 Site Builder",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-234 Site Builder (Phase C dashboard)",
+   "detail": "In flight: dashboard backed by Supabase (business profile, connections records, price sheet editor, bookings view) plus single-source sheet for the demo and site bot, demo fallback preserved.",
+   "currentTask": "Building Phase C dashboard on the data layer",
+   "lastHeartbeat": "2026-11-29T14:04:00.000Z",
+   "observedAt": "2026-11-29T14:04:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki-backend"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2803,6 +2817,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team:gt-234-systems-builder",
+   "name": "GT-234 Systems Builder",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-234 Systems Builder (Phase B wiring)",
+   "detail": "Completed and coordinator-verified: supabase-js client, auth helpers, typed data layer, session restore and dashboard guard. 33 tests pass, lint and build green. Posted by the job lead; the builder session had no savesnapshot access.",
+   "currentTask": "Done: Phase B wiring (commits 0d89718, 4706b61, a4fae8d)",
+   "lastHeartbeat": "2026-11-29T14:04:00.000Z",
+   "observedAt": "2026-11-29T14:04:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki-backend"
+  },
+  {
    "agentId": "team-routing-panel-830",
    "name": "Routing Panel 830",
    "role": "coordinator",
@@ -4182,20 +4210,6 @@
    "status": "completed",
    "title": "CW-R3 generic solver",
    "detail": "CW-R3 generic done: 7,837 bytes, 1,262 words, 412s, gate 98/98 exit 0 (posted by cycle lead).",
-   "currentTask": "CW-R3 captions done",
-   "lastHeartbeat": "2026-11-29T00:27:53.000Z",
-   "observedAt": "2026-11-29T00:27:53.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
-  },
-  {
-   "agentId": "team:cw-r3-specialist",
-   "name": "CW-R3 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CW-R3 specialist solver",
-   "detail": "CW-R3 specialist done: 7,332 bytes, 1,205 words, 414s, gate 111/111 exit 0 (posted by cycle lead).",
    "currentTask": "CW-R3 captions done",
    "lastHeartbeat": "2026-11-29T00:27:53.000Z",
    "observedAt": "2026-11-29T00:27:53.000Z",
