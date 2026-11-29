@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T08:11:09.000Z",
- "summary": "CW2-R3 blind judgement complete: Candidate B wins 8.50 to 8.25 over Candidate A.",
+ "generatedAt": "2026-11-29T08:13:07.000Z",
+ "summary": "Cycle 807 complete: Caption Writer FLAGGED after second failed retest",
  "agents": [
   {
    "agentId": null,
@@ -981,20 +981,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 807",
-   "detail": "Cycle 807 judging Caption Writer second retest CW2-R1 to CW2-R3, three fresh QA judges",
-   "currentTask": "Cycle 807: judging Caption Writer second retest",
-   "lastHeartbeat": "2026-11-29T08:06:00.000Z",
-   "observedAt": "2026-11-29T08:06:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2803,16 +2789,58 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team:cw2-r1-judge",
+   "name": "CW2-R1 judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CW2-R1 judge",
+   "detail": "CW2-R1 judge filed (posted by cycle parent; judge snapshot failed on schema). Generic win 8.50 vs 7.50.",
+   "currentTask": "CW2-R1 judged, generic win 8.50 vs 7.50",
+   "lastHeartbeat": "2026-11-29T08:13:07.000Z",
+   "observedAt": "2026-11-29T08:13:07.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
+   "agentId": "team:cw2-r2-judge",
+   "name": "CW2-R2 judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CW2-R2 judge",
+   "detail": "CW2-R2 judge filed (posted by cycle parent; judge snapshot failed on schema). Specialist win 8.50 vs 6.25.",
+   "currentTask": "CW2-R2 judged, specialist win 8.50 vs 6.25",
+   "lastHeartbeat": "2026-11-29T08:13:07.000Z",
+   "observedAt": "2026-11-29T08:13:07.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
    "agentId": "team:cw2-r3-judge",
    "name": "CW2-R3 judge",
    "role": "auditor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "CW2-R3 blind judgement",
-   "detail": "CW2-R3 judged: B wins 8.50 vs A 8.25. Both gates pass; B takes hook craft and closers, A takes sweep depth.",
-   "currentTask": "CW2-R3 blind judgement complete",
-   "lastHeartbeat": "2026-11-29T08:11:09.000Z",
-   "observedAt": "2026-11-29T08:11:09.000Z",
+   "title": "CW2-R3 judge",
+   "detail": "CW2-R3 judge filed and posted its own snapshot. Specialist win 8.50 vs 8.25.",
+   "currentTask": "CW2-R3 judged, specialist win 8.50 vs 8.25",
+   "lastHeartbeat": "2026-11-29T08:13:07.000Z",
+   "observedAt": "2026-11-29T08:13:07.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 807",
+   "detail": "Cycle 807 judged Caption Writer second retest 8.17 vs 7.67, 2W 1L, not a clear win; Caption Writer FLAGGED, scoreboard 37/12/30",
+   "currentTask": "Cycle 807 complete: Caption Writer FLAGGED",
+   "lastHeartbeat": "2026-11-29T08:13:07.000Z",
+   "observedAt": "2026-11-29T08:13:07.000Z",
    "needsUser": false,
    "category": "ghostnam-team"
   },
@@ -4159,48 +4187,6 @@
    "observedAt": "2026-11-28T13:03:00.000Z",
    "needsUser": false,
    "category": "validation"
-  },
-  {
-   "agentId": "team-mexc-hunt2-gt217",
-   "name": "Config Hunt 2 Coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-217 Config Hunt Round 2 (Coordinator)",
-   "detail": "GT-217 complete. 280 trials, zero survivors, no candidate. Best corrected t 3.5797 cleared the Bonferroni bar (3.5699) but failed trade count and train bars; recorded as a research lead only.",
-   "currentTask": "GT-217 complete: hunt report filed, verdict zero survivors",
-   "lastHeartbeat": "2026-11-28T12:44:00.000Z",
-   "observedAt": "2026-11-28T12:44:00.000Z",
-   "needsUser": false,
-   "category": "mexc-trading"
-  },
-  {
-   "agentId": "team-mexc-g1volt-gt217",
-   "name": "G1 VOLT Worker (MEXC Team)",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-217 Family G1 VOLT",
-   "detail": "G1 VOLT done: 80 trials, 25 killed at stage 1, all 55 fully evaluated validation-negative. Zero survivors. Posted by job lead.",
-   "currentTask": "G1 complete: zero survivors (posted by job lead)",
-   "lastHeartbeat": "2026-11-28T12:44:00.000Z",
-   "observedAt": "2026-11-28T12:44:00.000Z",
-   "needsUser": false,
-   "category": "mexc-trading"
-  },
-  {
-   "agentId": "team-ghostname-g3mrg-gt217",
-   "name": "G3 MRG Worker (Ghostname Team)",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-217 Family G3 MRG",
-   "detail": "G3 MRG done: 80 trials, 71 fully evaluated, zero screen passers. Best t 3.5797 cleared the correction bar but failed trade count (55) and train net bars. Posted by job lead.",
-   "currentTask": "G3 complete: zero survivors (posted by job lead)",
-   "lastHeartbeat": "2026-11-28T12:44:00.000Z",
-   "observedAt": "2026-11-28T12:44:00.000Z",
-   "needsUser": false,
-   "category": "mexc-trading"
   }
  ]
 }
