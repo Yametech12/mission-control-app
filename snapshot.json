@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T14:38:00.000Z",
- "summary": "GT-235: production flow on branch main fully mapped (landing, demo, widget, login, dashboard, api/chat). Now diffing backend/phase-b-c flow changes.",
+ "generatedAt": "2026-11-29T14:45:00.000Z",
+ "summary": "GT-235 complete: Chatsuki flow audit delivered. Direction is solid in structure, weak at the finish: the conversion path terminates in local state.",
  "agents": [
   {
    "agentId": null,
@@ -981,20 +981,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team:gt-235-flow-audit",
-   "name": "gt-235-flow-auditor",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-235 Chatsuki website flow audit",
-   "detail": "Milestone: production flow mapped from code. Checking backend branch deltas (Supabase session, real dashboard) next.",
-   "currentTask": "Diffing backend/phase-b-c flow against production main",
-   "lastHeartbeat": "2026-11-29T14:38:00.000Z",
-   "observedAt": "2026-11-29T14:38:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2789,6 +2775,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team:gt-235-flow-audit",
+   "name": "gt-235-flow-auditor",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-235 Chatsuki website flow audit",
+   "detail": "Complete: flowchart.md and flow-audit-report.md filed. Verdict: structure lig-on, conversion path not complete (ends in local state; only real exit is the pricing mailto).",
+   "currentTask": "Audit complete, reports filed",
+   "lastHeartbeat": "2026-11-29T14:45:00.000Z",
+   "observedAt": "2026-11-29T14:45:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Improvement cycle",
    "role": "coordinator",
@@ -4170,20 +4170,6 @@
    "detail": "CW-R1 judged blind: specialist win 8.75 vs 6.50. Filed by parent.",
    "currentTask": "CW-R1 judgement filed",
    "lastHeartbeat": "2026-11-29T00:59:41.000Z",
-   "observedAt": "2026-11-29T01:05:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
-  },
-  {
-   "agentId": "team-cw-r2-judge",
-   "name": "CW-R2 QA Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CW-R2 judge (cycle 782)",
-   "detail": "CW-R2 judged blind: generic win 8.50 vs 8.00. Filed by parent.",
-   "currentTask": "CW-R2 judgement filed",
-   "lastHeartbeat": "2026-11-29T00:59:51.000Z",
    "observedAt": "2026-11-29T01:05:00.000Z",
    "needsUser": false,
    "category": "ghostnam-team"
