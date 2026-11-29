@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T09:33:45.000Z",
- "summary": "Cycle 812: Audio Engineer retest sealed for judging (cycle 813). 80 neutral files, 6 neutral gates re-run: AE-R1 46/46 and 24/24 pass, AE-R2 67/67 and 37/37 pass, AE-R3 exit 1 with the 2 loudness checks named on both sides.",
+ "generatedAt": "2026-11-29T09:38:02.000Z",
+ "summary": "Improvement cycle 813 in progress: judging the Audio Engineer retest.",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 813: Audio Engineer retest judging",
+   "detail": "Cycle 813 judging AE-R1, AE-R2, AE-R3 sealed pairs; three fresh QA judges dispatched.",
+   "currentTask": "Judging Audio Engineer retest AE-R1/AE-R2/AE-R3",
+   "lastHeartbeat": "2026-11-29T09:38:02.000Z",
+   "observedAt": "2026-11-29T09:38:02.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2775,20 +2789,6 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle",
-   "detail": "Cycle 812 sealed AE-R1/R2/R3 for judging 813; 80 neutral files, all 6 neutral gates re-run at collection counts.",
-   "currentTask": "Cycle 812 sealed; judging cycle 813",
-   "lastHeartbeat": "2026-11-29T09:33:45.000Z",
-   "observedAt": "2026-11-29T09:33:45.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
    "agentId": "ae-r3-generic",
    "name": "ae-r3-generic",
    "role": "builder",
@@ -4173,6 +4173,20 @@
    "observedAt": "2026-11-28T14:54:29.000Z",
    "needsUser": false,
    "category": "ghostname-team"
+  },
+  {
+   "agentId": "cw-t1-generic",
+   "name": "CW-T1 generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CW-T1 generic solver",
+   "detail": "Posted by the cycle lead: CW-T1 generic pair collected, 2,710 B, 447 words, 113s, gate 32 exit 0.",
+   "currentTask": "CW-T1 generic done",
+   "lastHeartbeat": "2026-11-28T14:32:00.000Z",
+   "observedAt": "2026-11-28T14:32:00.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
   }
  ]
 }
