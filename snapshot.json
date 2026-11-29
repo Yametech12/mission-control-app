@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T04:46:40.000Z",
- "summary": "Cycle 794: judging Video Editor retest VE-R1 to VE-R3 blind.",
+ "generatedAt": "2026-11-29T04:58:29.000Z",
+ "summary": "GT-228: fresh QA passed labelling and cadences but FAILED refresh persistence (a saved snapshot served for about 90 seconds, then reverted; durable store never updated). Second focused edit pass dispatched to fix persistence and getTickers resilience.",
  "agents": [
   {
    "agentId": null,
@@ -997,6 +997,20 @@
    "category": "SASE"
   },
   {
+   "agentId": "gt-228-coordinator",
+   "name": "gt-228-coordinator",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-228 Pro Max team pass",
+   "detail": "QA verdict: labelling PASS, cadences PASS, reliability PARTIAL, refresh persistence FAIL. Second edit pass dispatched (posted by job lead)",
+   "currentTask": "Phase 2 second pass: snapshot persistence fix",
+   "lastHeartbeat": "2026-11-29T04:58:29.000Z",
+   "observedAt": "2026-11-29T04:58:29.000Z",
+   "needsUser": false,
+   "category": "trading"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Team Improvement Cycle",
    "role": "coordinator",
@@ -1009,20 +1023,6 @@
    "observedAt": "2026-11-29T04:46:40.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "gt-228-coordinator",
-   "name": "gt-228-coordinator",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-228 Pro Max team pass",
-   "detail": "Audit consolidated: 50 findings, 0 Critical, 11 High. Briefing the single fix and upgrade edit (posted by job lead)",
-   "currentTask": "Phase 2: artifact edit with consolidated fixes",
-   "lastHeartbeat": "2026-11-29T04:33:37.000Z",
-   "observedAt": "2026-11-29T04:33:37.000Z",
-   "needsUser": false,
-   "category": "trading"
   },
   {
    "agentId": "team-audio-engineer",
@@ -2817,6 +2817,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt-228-qa-verifier",
+   "name": "gt-228-qa-verifier",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-228 fresh QA verification",
+   "detail": "Done: labelling PASS, cadences PASS, server reliability PARTIAL, refresh atomicity FAIL on persistence. NEAR sourcing confirmed correct (posted by job lead)",
+   "currentTask": "Verification complete, report filed",
+   "lastHeartbeat": "2026-11-29T04:58:29.000Z",
+   "observedAt": "2026-11-29T04:58:29.000Z",
+   "needsUser": false,
+   "category": "trading"
+  },
+  {
    "agentId": "team-improvement-cycle-generic",
    "name": "AE-T1 generic solver",
    "role": "builder",
@@ -4201,20 +4215,6 @@
    "observedAt": "2026-11-28T12:01:31.000Z",
    "needsUser": false,
    "category": "trading"
-  },
-  {
-   "agentId": "team-routing-panel-730",
-   "name": "Routing Panel 730",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing panel cycle 730",
-   "detail": "Panel complete: Watcher for RC-T1 to RC-T4, Data Integrity Auditor for RC-T5; panel-picks.md and panel-votes.md written.",
-   "currentTask": "Routing panel cycle 730: picks filed for RC-T1 to RC-T5",
-   "lastHeartbeat": "2026-11-28T12:01:22.000Z",
-   "observedAt": "2026-11-28T12:01:22.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
