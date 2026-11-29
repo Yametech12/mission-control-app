@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T16:10:00.000Z",
- "summary": "GT-238 in progress: design and demo passes done, widget pass running, then coordinator verification, commit, preview deploy.",
+ "generatedAt": "2026-11-29T16:16:54.000Z",
+ "summary": "PS-T3 judging started: blind scoring of candidates A and B on accuracy, depth, usefulness, originality.",
  "agents": [
   {
    "agentId": null,
@@ -997,32 +997,32 @@
    "category": "SASE"
   },
   {
-   "agentId": "gt-238-coordinator",
-   "name": "gt-238-coordinator",
+   "agentId": "shadow-army-scout-chatsuki-gap",
+   "name": "Scout-Research",
+   "role": "researcher",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Chatsuki competitor gap scout",
+   "detail": "Started: mapping Messenger/SMB chat-automation rivals (ManyChat, Chatfuel, Respond.io, SleekFlow, Wati, Interakt, PH locals) and hunting big-gap additions for Chatsuki.",
+   "currentTask": "Reading Chatsuki baseline and competitor pricing pages",
+   "lastHeartbeat": "2026-11-29T16:15:23.000Z",
+   "observedAt": "2026-11-29T16:15:23.000Z",
+   "needsUser": false,
+   "category": "shadow-army research"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "GT-238 Chatsuki site improvement pass (preview)",
-   "detail": "Design and demo specialists done; widget specialist running. Next: full tests, commit, preview deployment, screenshots.",
-   "currentTask": "Widget pass in flight; verification next",
-   "lastHeartbeat": "2026-11-29T16:10:00.000Z",
-   "observedAt": "2026-11-29T16:10:00.000Z",
+   "title": "Ghostname Team validation cycle 838",
+   "detail": "Cycle 838 judging Product Shot Specialist PS-T1 to PS-T3 blind, 3 fresh QA judges.",
+   "currentTask": "Cycle 838: judging Product Shot Specialist PS-T1 to PS-T3 blind",
+   "lastHeartbeat": "2026-11-29T16:13:34.000Z",
+   "observedAt": "2026-11-29T16:13:34.000Z",
    "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-238-widget",
-   "name": "gt-238-widget-engineer",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-238 widget pass: chat panel and greeting bubble",
-   "detail": "Posted by job lead. Running: panel header and message rhythm, composer treatment, greeting bubble mobile placement, button finish.",
-   "currentTask": "Polishing ChatWidget presentation",
-   "lastHeartbeat": "2026-11-29T16:10:00.000Z",
-   "observedAt": "2026-11-29T16:10:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
+   "category": "ghostname-team"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2747,6 +2747,34 @@
    "category": "SASE portal"
   },
   {
+   "agentId": "team-improvement-cycle-judge-ps-t2",
+   "name": "PS-T2 Judge",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "PS-T2 judging",
+   "detail": "Blind judging of PS-T2 candidates A and B against the brief, four scores each.",
+   "currentTask": "Score PS-T2 candidates A and B blind",
+   "lastHeartbeat": "2026-11-29T16:16:46.000Z",
+   "observedAt": null,
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-improvement-cycle-judge-ps-t3",
+   "name": "PS-T3 Judge",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "PS-T3 judging",
+   "detail": "Blind judging of PS-T3 candidates A and B against the brief, scoring accuracy, depth, usefulness, originality.",
+   "currentTask": "Score PS-T3 candidates A and B blind from task file and candidate files only.",
+   "lastHeartbeat": "2026-11-29T16:16:54.000Z",
+   "observedAt": null,
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "team-site-builder-retest-specialist",
    "name": "Site Builder retest specialist",
    "role": "builder",
@@ -2817,6 +2845,48 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt-238-coordinator",
+   "name": "gt-238-coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-238 Chatsuki site improvement pass (preview)",
+   "detail": "Complete: head 222f214 pushed, preview dpl_DzpZhN9j88mXEH9L7iAzW47XJco1 READY and HTTP verified, tests 40/40, lint clean, build exit 0, report filed.",
+   "currentTask": "Complete: improvement-report.md filed",
+   "lastHeartbeat": "2026-11-29T16:18:00.000Z",
+   "observedAt": "2026-11-29T16:18:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "gt-238-widget",
+   "name": "gt-238-widget-engineer",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-238 widget pass: chat panel and greeting bubble",
+   "detail": "Posted by job lead. Done: gradient hairline panel, grouped message rhythm, unified composer pill, greeting bubble clear of the button tap zone, 44px dismiss.",
+   "currentTask": "Complete: notes-widget.md filed",
+   "lastHeartbeat": "2026-11-29T16:18:00.000Z",
+   "observedAt": "2026-11-29T16:18:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-29T16:12:00.000Z",
+   "observedAt": "2026-11-29T16:12:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt-238-design",
    "name": "gt-238-design-engineer",
    "role": "builder",
@@ -2843,34 +2913,6 @@
    "observedAt": "2026-11-29T16:10:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran 00:06 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-11-29T16:08:00.000Z",
-   "observedAt": "2026-11-29T16:08:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 837: Product Shot Specialist sealed",
-   "detail": "Cycle 837 complete: PS-T1 to PS-T3 sealed, SEAL_OK first run, 63 lines, 24 files, 0 hits; gates re-run exit 0.",
-   "currentTask": "Cycle 837 complete: Product Shot Specialist sealed for blind judging in 838",
-   "lastHeartbeat": "2026-11-29T16:08:00.000Z",
-   "observedAt": "2026-11-29T16:08:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-routing-panel-835",
@@ -4199,20 +4241,6 @@
    "currentTask": "VE-R2 specialist run complete",
    "lastHeartbeat": "2026-11-29T04:01:00.000Z",
    "observedAt": "2026-11-29T04:04:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "ve-r1-generic",
-   "name": "Video Editor retest generic",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "VE-R1 generic solve",
-   "detail": "VE-R1 generic done (posted by parent): master -14.10 LUFS, TP -1.99, gate 28, 254s.",
-   "currentTask": "VE-R1 generic solve complete",
-   "lastHeartbeat": "2026-11-29T03:27:28.000Z",
-   "observedAt": "2026-11-29T03:33:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   }
