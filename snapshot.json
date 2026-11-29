@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T19:48:00.000Z",
- "summary": "Ghostname Team improvement cycle 850 running: routing check on 5 fresh Nov 30 legs.",
+ "generatedAt": "2026-11-29T19:55:30.000Z",
+ "summary": "Ghostname Team improvement cycle 850 complete: routing check 142 scored 4 of 5, no rule fixes. Judging cycle 851 next.",
  "agents": [
   {
    "agentId": null,
@@ -995,20 +995,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 850",
-   "detail": "Cycle 850 routing check started: 5 fresh Nov 30 legs (VERITY snap 65, MONTRA, BULLA, F6 03:10, health 03:28).",
-   "currentTask": "Cycle 850 routing check: 5 fresh Nov 30 legs, sealing Coordinator picks",
-   "lastHeartbeat": "2026-11-29T19:48:00.000Z",
-   "observedAt": "2026-11-29T19:48:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2803,16 +2789,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 850",
+   "detail": "Cycle 850 routing check done: 4 of 5 on 5 fresh Nov 30 legs. Watcher x3 unanimous, Data Integrity Auditor 6-2; miss RC-T4 panel-only (ML Engineer vs Watcher 7-1). No rule fixes.",
+   "currentTask": "Cycle 850 routing check complete: 4 of 5, no rule fixes",
+   "lastHeartbeat": "2026-11-29T19:55:30.000Z",
+   "observedAt": "2026-11-29T19:55:30.000Z",
+   "needsUser": false,
+   "category": "ghostnames"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new leads, 0 rows fetched. No alerts sent.",
-   "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-11-29T19:47:00.000Z",
-   "observedAt": "2026-11-29T19:47:00.000Z",
+   "detail": "Check done 03:51 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-29T19:53:00.000Z",
+   "observedAt": "2026-11-29T19:53:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4184,20 +4184,6 @@
    "detail": "TD-R2 generic: CSE QUICK CHECK cover, gate 51 exit 0, 556s. Posted by cycle parent.",
    "currentTask": "TD-R2 cover complete",
    "lastHeartbeat": "2026-11-29T05:49:34.000Z",
-   "observedAt": "2026-11-29T05:55:48.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "td-r2-specialist",
-   "name": "TD-R2 Specialist",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "TD-R2 specialist solver",
-   "detail": "TD-R2 specialist: SUMBONG WALL 108px cover, gate 53 exit 0, 794s. Posted by cycle parent.",
-   "currentTask": "TD-R2 cover complete",
-   "lastHeartbeat": "2026-11-29T05:53:56.000Z",
    "observedAt": "2026-11-29T05:55:48.000Z",
    "needsUser": false,
    "category": "ghostname-team"
