@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T00:25:00.000Z",
- "summary": "CW-R3 solver finished: three captions, sweep note, answer notes, drops, gate 111 of 111 passed.",
+ "generatedAt": "2026-11-29T00:27:53.000Z",
+ "summary": "Cycle 779 complete: CW-R3 pair verified. Sealing 781, judging 782.",
  "agents": [
   {
    "agentId": "sprint-daily-checkpoint",
@@ -995,20 +995,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle 779",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 779: CW-R3 solvers",
-   "detail": "Cycle 779 running: CW-R3 solver pair (Caption Writer retest, 3-caption buyer-hook set with sweep).",
-   "currentTask": "CW-R3 solvers: Caption Writer retest task 3",
-   "lastHeartbeat": "2026-11-29T00:16:31.000Z",
-   "observedAt": "2026-11-29T00:16:31.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
   },
   {
    "agentId": "team-audio-engineer",
@@ -2817,6 +2803,48 @@
    "category": "ghostnameteam"
   },
   {
+   "agentId": "team:cw-r3-generic",
+   "name": "CW-R3 generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CW-R3 generic solver",
+   "detail": "CW-R3 generic done: 7,837 bytes, 1,262 words, 412s, gate 98/98 exit 0 (posted by cycle lead).",
+   "currentTask": "CW-R3 captions done",
+   "lastHeartbeat": "2026-11-29T00:27:53.000Z",
+   "observedAt": "2026-11-29T00:27:53.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
+   "agentId": "team:cw-r3-specialist",
+   "name": "CW-R3 specialist solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CW-R3 specialist solver",
+   "detail": "CW-R3 specialist done: 7,332 bytes, 1,205 words, 414s, gate 111/111 exit 0 (posted by cycle lead).",
+   "currentTask": "CW-R3 captions done",
+   "lastHeartbeat": "2026-11-29T00:27:53.000Z",
+   "observedAt": "2026-11-29T00:27:53.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle 779",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 779: CW-R3 solvers",
+   "detail": "Cycle 779 done: CW-R3 pair verified (specialist gate 111, generic gate 98, both exit 0). Sealing 781, judging 782.",
+   "currentTask": "CW-R3 pair collected and verified",
+   "lastHeartbeat": "2026-11-29T00:27:53.000Z",
+   "observedAt": "2026-11-29T00:27:53.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
    "agentId": "team:cw-r1-generic",
    "name": "CW-R1 generic solver",
    "role": "builder",
@@ -4159,48 +4187,6 @@
    "observedAt": "2026-11-28T08:21:00.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "team-mexc-shadowarmy-gt199",
-   "name": "shadow-army-builder-gt199",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-199 Shadow Army framework build",
-   "detail": "GT-199 complete: integration map, charter registration, repo steps 1-2 built, 52 of 52 tests passing, staged plan for steps 3-12 filed.",
-   "currentTask": "GT-199 complete",
-   "lastHeartbeat": "2026-11-28T08:05:00.000Z",
-   "observedAt": "2026-11-28T08:05:00.000Z",
-   "needsUser": false,
-   "category": "trading"
-  },
-  {
-   "agentId": "typo-r3-generic",
-   "name": "TYPO-R3 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "TYPO-R3 generic solve",
-   "detail": "TYPO-R3 generic solve complete (posted by cycle lead): 7,156/1,857/3,842 B, gate 7/7 exit 0.",
-   "currentTask": "TYPO-R3 generic solve complete",
-   "lastHeartbeat": "2026-11-28T07:54:19.000Z",
-   "observedAt": "2026-11-28T07:54:19.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-typography-specialist",
-   "name": "Typography Specialist",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "TYPO-R3 specialist solve",
-   "detail": "TYPO-R3 specialist solve complete (posted by cycle lead): 7,094/1,946/3,206 B, gate 7/7 exit 0.",
-   "currentTask": "TYPO-R3 specialist solve complete",
-   "lastHeartbeat": "2026-11-28T07:54:19.000Z",
-   "observedAt": "2026-11-28T07:54:19.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
