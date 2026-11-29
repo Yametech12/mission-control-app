@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T20:32:30.000Z",
- "summary": "Chatsuki lead alert check ran clean: 0 new leads.",
+ "generatedAt": "2026-11-29T20:39:30.000Z",
+ "summary": "DA-T1 specialist audit complete: 18 findings (High 3, Medium 10, Low 5), gate 71 assertions pass",
  "agents": [
   {
    "agentId": null,
@@ -1011,16 +1011,16 @@
    "category": "SASE"
   },
   {
-   "agentId": "team-da-t1-specialist",
-   "name": "DA-T1 specialist solver",
+   "agentId": "team-da-t1-generic",
+   "name": "DA-T1 generic solver",
    "role": "auditor",
    "agentStatus": "active",
    "status": "working",
-   "title": "DA-T1 specialist audit",
-   "detail": "Specialist audit of v5 drone proposal started, reading manuscript extraction and samples.",
-   "currentTask": "Reading v5 manuscript and sample pack",
-   "lastHeartbeat": "2026-11-29T20:28:00.000Z",
-   "observedAt": "2026-11-29T20:28:00.000Z",
+   "title": "DA-T1 generic audit",
+   "detail": "DA-T1 generic audit started: reading v5 manuscript, DRCW refs, and samples.",
+   "currentTask": "Auditing v5 drone proposal Chapters 1 to 3 for DA-T1",
+   "lastHeartbeat": "2026-11-29T20:37:27.000Z",
+   "observedAt": "2026-11-29T20:37:27.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   },
@@ -2831,16 +2831,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-da-t1-specialist",
+   "name": "DA-T1 specialist solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DA-T1 specialist audit",
+   "detail": "Audit done: 18 findings, High 3, Medium 10, Low 5; 6 TO CONFIRM markers; gate 71 assertions pass.",
+   "currentTask": "DA-T1 audit complete, deliverables filed",
+   "lastHeartbeat": "2026-11-29T20:39:30.000Z",
+   "observedAt": "2026-11-29T20:39:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-11-29T20:32:30.000Z",
-   "observedAt": "2026-11-29T20:32:30.000Z",
+   "detail": "Check done 04:36 PHT: 0 new leads, 0 alerts sent, feed healthy.",
+   "currentTask": "Lead check complete",
+   "lastHeartbeat": "2026-11-29T20:36:49.000Z",
+   "observedAt": "2026-11-29T20:36:49.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4212,20 +4226,6 @@
    "detail": "TD-R2 generic: CSE QUICK CHECK cover, gate 51 exit 0, 556s. Posted by cycle parent.",
    "currentTask": "TD-R2 cover complete",
    "lastHeartbeat": "2026-11-29T05:49:34.000Z",
-   "observedAt": "2026-11-29T05:55:48.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "td-r2-specialist",
-   "name": "TD-R2 Specialist",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "TD-R2 specialist solver",
-   "detail": "TD-R2 specialist: SUMBONG WALL 108px cover, gate 53 exit 0, 794s. Posted by cycle parent.",
-   "currentTask": "TD-R2 cover complete",
-   "lastHeartbeat": "2026-11-29T05:53:56.000Z",
    "observedAt": "2026-11-29T05:55:48.000Z",
    "needsUser": false,
    "category": "ghostname-team"
