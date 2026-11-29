@@ -1,63 +1,7 @@
 {
- "generatedAt": "2026-11-29T06:16:00.000Z",
- "summary": "GT-229 milestone: both specialist specs in; consolidated edit dispatched to the artifact builder.",
+ "generatedAt": "2026-11-29T06:15:00.000Z",
+ "summary": "Improvement cycle 799 running: Thumbnail Designer retest sealing.",
  "agents": [
-  {
-   "agentId": null,
-   "name": "CSE Quick Check morning 06:30",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE Quick Check morning 06:30",
-   "detail": "Today 06:30 run failed: the group copy was removed within about 2 minutes and the stop rule triggered. Treat that group as banned pending owner decision.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T05:16:18.000Z",
-   "needsUser": true,
-   "category": "CSE Reviewer"
-  },
-  {
-   "agentId": null,
-   "name": "Zulti Monday promo code check",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Zulti Monday promo code check",
-   "detail": "3 consecutive failures; last run Nov 23 failed before finishing with a spawn/binding error. Last success Nov 4. Next run Nov 30, 09:00 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T05:16:18.000Z",
-   "needsUser": false,
-   "category": "Zulti"
-  },
-  {
-   "agentId": null,
-   "name": "Memory daily backup to Google Drive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Memory daily backup to Google Drive",
-   "detail": "25 consecutive failures; last run Nov 28 failed and last success was Nov 4. Next run tonight 23:30 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T05:16:18.000Z",
-   "needsUser": false,
-   "category": "Backup"
-  },
-  {
-   "agentId": null,
-   "name": "Whop Townhall product posts",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Whop Townhall product posts",
-   "detail": "Blocked: the chat it posts to can no longer receive results (account action required). 103 consecutive failures; last success Nov 3.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T05:16:18.000Z",
-   "needsUser": true,
-   "category": "Whop"
-  },
   {
    "agentId": null,
    "name": "TG session watchdog",
@@ -101,6 +45,20 @@
    "category": "Epimetheus"
   },
   {
+   "agentId": null,
+   "name": "Whop Townhall product posts",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Whop Townhall product posts",
+   "detail": "Blocked: the destination chat can no longer receive results (account action required); 103 consecutive failures, last Nov 29 02:35:19Z.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-29T02:35:19.000Z",
+   "needsUser": true,
+   "category": "Posting"
+  },
+  {
    "agentId": "sprint-daily-checkpoint",
    "name": "Sprint Daily Checkpoint",
    "role": "monitor",
@@ -129,6 +87,20 @@
    "category": "cse"
   },
   {
+   "agentId": null,
+   "name": "CSE Quick Check morning 06:30",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE Quick Check morning 06:30",
+   "detail": "Failed 22:35:29Z Nov 28: Page post live, but the group copy was removed within ~2 min; treat that group as banned pending owner decision.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-28T22:35:29.000Z",
+   "needsUser": true,
+   "category": "CSE"
+  },
+  {
    "agentId": "team-mexc-kronos-k3-gt220",
    "name": "kronos-k3-coordinator",
    "role": "coordinator",
@@ -141,6 +113,20 @@
    "observedAt": "2026-11-28T16:00:00.000Z",
    "needsUser": true,
    "category": "mexc-trading"
+  },
+  {
+   "agentId": null,
+   "name": "Memory daily backup to Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Drive",
+   "detail": "Failed Nov 28 15:26:47Z with 25 consecutive failures and no recorded reason; last success Nov 4. Next run 15:30:00Z.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-28T15:26:47.000Z",
+   "needsUser": true,
+   "category": "Backup"
   },
   {
    "agentId": null,
@@ -997,6 +983,20 @@
    "category": "SASE"
   },
   {
+   "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
+   "name": "MEXC Pro Max editor",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "MEXC AI Trading Bot Pro Max edit",
+   "detail": "Artifact edit build is running now; the dashboard is not shared.",
+   "currentTask": "Edit MEXC AI Trading Bot Pro Max artifact",
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-29T06:16:33.000Z",
+   "needsUser": false,
+   "category": "Trading"
+  },
+  {
    "agentId": "gt-229-coordinator",
    "name": "gt-229-coordinator",
    "role": "coordinator",
@@ -1009,6 +1009,20 @@
    "observedAt": "2026-11-29T06:16:00.000Z",
    "needsUser": false,
    "category": "trading"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 799",
+   "detail": "Cycle 799: sealing Thumbnail Designer retest pairs TD-R1 to TD-R3 under the cycle 199 differential rule; judging cycle 801.",
+   "currentTask": "Sealing TD-R1 to TD-R3 pairs",
+   "lastHeartbeat": "2026-11-29T06:15:00.000Z",
+   "observedAt": "2026-11-29T06:15:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-audio-engineer",
@@ -2803,20 +2817,6 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 798: Thumbnail Designer TD-R3",
-   "detail": "Cycle 798 complete: TD-R3 pair collected and verified (specialist gate 36, generic gate 33, both exit 0). All 3 pairs collected; sealing 799, judging 801.",
-   "currentTask": "Cycle 798 done: TD-R3 collected and verified",
-   "lastHeartbeat": "2026-11-29T06:11:00.000Z",
-   "observedAt": "2026-11-29T06:11:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam team"
-  },
-  {
    "agentId": "team-improvement-cycle-generic",
    "name": "Generic solver",
    "role": "builder",
@@ -4201,6 +4201,20 @@
    "observedAt": "2026-11-28T12:33:00.000Z",
    "needsUser": false,
    "category": "trading"
+  },
+  {
+   "agentId": "team-mexc-hunt-gt216",
+   "name": "config-hunt-coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-216 Config Hunt (Shadow Army archive)",
+   "detail": "GT-216 complete: 43 configs, zero Phase 0 candidates, best t 0.544 vs Bonferroni bar 3.0452 (N=43); pipeline cross-check PASS; report filed",
+   "currentTask": "Hunt complete: zero survivors of 43 trials, report filed",
+   "lastHeartbeat": "2026-11-28T12:22:00.000Z",
+   "observedAt": "2026-11-28T12:22:00.000Z",
+   "needsUser": false,
+   "category": "mexc-trading"
   }
  ]
 }
