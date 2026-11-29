@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T12:05:34.000Z",
- "summary": "Improvement cycle 824 sealing the Localization Specialist validation pairs.",
+ "generatedAt": "2026-11-29T12:12:22.000Z",
+ "summary": "Improvement cycle 824 sealed the Localization Specialist validation pairs; judging lands cycle 826.",
  "agents": [
   {
    "agentId": null,
@@ -253,20 +253,6 @@
    "observedAt": "2026-11-27T12:10:00.000Z",
    "needsUser": true,
    "category": "clipping"
-  },
-  {
-   "agentId": null,
-   "name": "Shadow Army check 3 freshness failure",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Shadow Army check 3 freshness failure",
-   "detail": "Failed 13 times in a row: candidate-b 1h track 4 closes behind, a cadence artifact. Fix needs a team job decision: 1h shadow run or cadence-scaled limit.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-27T12:07:43.000Z",
-   "needsUser": true,
-   "category": "Trading"
   },
   {
    "agentId": "9bc3b699-9c2b-49df-a453-5ca824b2ef61",
@@ -981,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 824: sealing Localization Specialist",
-   "detail": "Cycle 824 sealing LS-T1 to LS-T3: pre-scan done, writing seal script",
-   "currentTask": "Cycle 824: sealing Localization Specialist LS-T1 to LS-T3 pairs",
-   "lastHeartbeat": "2026-11-29T12:05:34.000Z",
-   "observedAt": "2026-11-29T12:05:34.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2789,6 +2761,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 824: sealing Localization Specialist",
+   "detail": "Cycle 824 done: LS-T1 to LS-T3 sealed SEAL_OK first run; neutral gates exit 0, counts match; judging cycle 826",
+   "currentTask": "Cycle 824 complete: LS-T1 to LS-T3 sealed",
+   "lastHeartbeat": "2026-11-29T12:12:22.000Z",
+   "observedAt": "2026-11-29T12:12:22.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "team-localization-specialist",
    "name": "team-localization-specialist",
    "role": "builder",
@@ -4169,20 +4155,6 @@
    "title": "AE-T2 generic solver",
    "detail": "AE-T2 generic solver completed: PASS, gate exit 0, 245s (posted by cycle parent)",
    "currentTask": "AE-T2 done: PASS, gate exit 0, 245s",
-   "lastHeartbeat": "2026-11-28T21:31:00.000Z",
-   "observedAt": "2026-11-28T21:31:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
-   "agentId": "team-audio-engineer-ae-t2-specialist",
-   "name": "AE-T2 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "AE-T2 specialist solver",
-   "detail": "AE-T2 specialist solver completed: PASS, gate exit 0, 322s (posted by cycle parent)",
-   "currentTask": "AE-T2 done: PASS, gate exit 0, 322s",
    "lastHeartbeat": "2026-11-28T21:31:00.000Z",
    "observedAt": "2026-11-28T21:31:00.000Z",
    "needsUser": false,
