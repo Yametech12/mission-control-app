@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-11-29T14:16:00.000Z",
- "summary": "Improvement cycle 832 running: Scriptwriter retest 2 judging.",
+ "generatedAt": "2026-11-29T14:25:00.000Z",
+ "summary": "SW2-R3 blind judgement complete: A wins 8.25 to 8.00",
  "agents": [
   {
    "agentId": null,
-   "name": "Chatsuki x Manus keep-alive",
+   "name": "Chatsuki x Manus keep-alive exchange",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Chatsuki x Manus keep-alive",
-   "detail": "Failed 6 times in a row; blocked because no owner Chrome browser with the Manus session was available. Open Chrome with Manus signed in.",
+   "title": "Chatsuki x Manus keep-alive exchange",
+   "detail": "Blocked: owner Chrome device/browser unavailable, Manus thread unreachable, 28 consecutive blocked runs reported; next probe in about 1 hour.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-29T13:04:27.000Z",
+   "observedAt": "2026-11-29T13:54:05.000Z",
    "needsUser": true,
    "category": "Chatsuki"
   },
@@ -29,20 +29,6 @@
    "observedAt": "2026-11-29T13:00:30.000Z",
    "needsUser": false,
    "category": "automation-sprints"
-  },
-  {
-   "agentId": null,
-   "name": "Memory daily backup to Google Drive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Memory daily backup to Google Drive",
-   "detail": "Attention: 25 consecutive failures, last failed Nov 28 23:26 PHT, last success Nov 4. No reason recorded in status.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T12:16:32.000Z",
-   "needsUser": false,
-   "category": "Backup"
   },
   {
    "agentId": null,
@@ -149,11 +135,11 @@
    "agentStatus": null,
    "status": "attention",
    "title": "CSE Quick Check morning 06:30",
-   "detail": "Nov 29 run failed: Page post went live, but the group copy was removed within about 2 minutes. Treat that group as banned pending owner decision.",
+   "detail": "Today's 06:30 run failed with no recorded reason; last success was Nov 28.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-11-28T22:35:29.000Z",
-   "needsUser": true,
+   "needsUser": false,
    "category": "CSE"
   },
   {
@@ -169,6 +155,20 @@
    "observedAt": "2026-11-28T16:00:00.000Z",
    "needsUser": true,
    "category": "mexc-trading"
+  },
+  {
+   "agentId": null,
+   "name": "Memory daily backup to Google Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "25 consecutive failures; last run failed Nov 28 and last success was Nov 4, with no recorded reason.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-28T15:26:47.000Z",
+   "needsUser": false,
+   "category": "Backup"
   },
   {
    "agentId": null,
@@ -2789,6 +2789,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "judge-sw2-r2",
+   "name": "SW2-R2 blind judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SW2-R2 blind judge",
+   "detail": "SW2-R2 judged: A wins 8.75 to 7.75. Gates re-run: A 105/105 pass, B 70/70 in place (crashes in neutral folder). Judgement filed.",
+   "currentTask": "SW2-R2 blind judging complete, A wins 8.75 to 7.75",
+   "lastHeartbeat": "2026-11-29T14:20:00.000Z",
+   "observedAt": "2026-11-29T14:20:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "team:gt-234-backend",
    "name": "GT-234 Backend Coordinator",
    "role": "coordinator",
@@ -4173,20 +4187,6 @@
    "observedAt": "2026-11-29T01:05:00.000Z",
    "needsUser": false,
    "category": "ghostnam-team"
-  },
-  {
-   "agentId": "shadow-army-fb-search-idol",
-   "name": "shadow-army-scout-research",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Facebook search: Sergeant Idol",
-   "detail": "Done. Sergeant Idol = Iligan PNP vlogger, appears to be Patmn Leonilo S. Maglasang (Zone 4, Abuno). Public number 0917 712 7411 is printed on his public Sergeant Idol Vlog patch and shared in his post captions.",
-   "currentTask": "Search complete, report delivered",
-   "lastHeartbeat": "2026-11-29T01:03:00.000Z",
-   "observedAt": "2026-11-29T01:03:00.000Z",
-   "needsUser": false,
-   "category": "shadow-army research"
   }
  ]
 }
