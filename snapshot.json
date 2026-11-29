@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T11:17:00.000Z",
- "summary": "Ghostname Team improvement cycle 820 done: routing check 136 scored 3 of 5, both misses panel-only.",
+ "generatedAt": "2026-11-29T11:21:00.000Z",
+ "summary": "GT-231 DELIVERED: Chatsuki launch-readiness pack complete. 4 deliverables verified, Fact Checker corrections applied, hygiene gate passed. Drafts and research only.",
  "agents": [
   {
    "agentId": null,
@@ -995,34 +995,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-lead-chatsuki-launch-pack",
-   "name": "chatsuki-launch-pack-lead",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-231: Chatsuki launch-readiness pack",
-   "detail": "4 of 4 deliverables drafted. Fact Checker still verifying competitor claims; then lead verification and close. Posted by job lead.",
-   "currentTask": "S3, S5, S6, S7 done; awaiting S4 (fact check), then S8 verification",
-   "lastHeartbeat": "2026-11-29T11:17:00.000Z",
-   "observedAt": "2026-11-29T11:17:00.000Z",
-   "needsUser": false,
-   "category": "automation-sprints"
-  },
-  {
-   "agentId": "team-fact-checker",
-   "name": "fact-checker",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Fact check: competitor pricing claims",
-   "detail": "Now verifying every price and positioning claim in competitor-pricing.md against primary pages. Posted by job lead.",
-   "currentTask": "Re-fetching primary pages for each price claim",
-   "lastHeartbeat": "2026-11-29T11:15:00.000Z",
-   "observedAt": "2026-11-29T11:15:00.000Z",
-   "needsUser": false,
-   "category": "automation-sprints"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2817,6 +2789,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-lead-chatsuki-launch-pack",
+   "name": "chatsuki-launch-pack-lead",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-231: Chatsuki launch-readiness pack",
+   "detail": "DELIVERED: competitor pricing (fact-checked, 51 claims), test plan (184 cases), outreach sequence (drafts only), design audit checklist. Posted by job lead.",
+   "currentTask": "Complete: job closed DELIVERED, record at jobs/GT-20261129-231.md",
+   "lastHeartbeat": "2026-11-29T11:21:00.000Z",
+   "observedAt": "2026-11-29T11:21:00.000Z",
+   "needsUser": false,
+   "category": "automation-sprints"
+  },
+  {
+   "agentId": "team-fact-checker",
+   "name": "fact-checker",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Fact check: competitor pricing claims",
+   "detail": "Done: 51 claims vs 11 primary pages; 47 confirmed, 1 contradicted, 1 unverified, 2 split; 6 corrections applied by lead. Posted by job lead.",
+   "currentTask": "Complete: verification table at jobs/GT-20261129-231-reports/fact-checker.md",
+   "lastHeartbeat": "2026-11-29T11:21:00.000Z",
+   "observedAt": "2026-11-29T11:21:00.000Z",
+   "needsUser": false,
+   "category": "automation-sprints"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Team Improvement Cycle",
    "role": "coordinator",
@@ -4187,34 +4187,6 @@
    "observedAt": "2026-11-28T18:15:22.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-ve-t2-specialist",
-   "name": "VE-T2 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "VE-T2 specialist solver",
-   "detail": "Specialist VE-T2 done: 539s, gate 31/31 exit 0, audit 145/145 words, 0 mismatches (posted by cycle lead).",
-   "currentTask": "VE-T2 complete",
-   "lastHeartbeat": "2026-11-28T17:58:30.000Z",
-   "observedAt": "2026-11-28T17:58:30.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "team-ve-t2-generic",
-   "name": "VE-T2 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "VE-T2 generic solver",
-   "detail": "Generic VE-T2 done: 358s, gate 39/39 exit 0, audit 145/145 words, 0 mismatches (posted by cycle lead).",
-   "currentTask": "VE-T2 complete",
-   "lastHeartbeat": "2026-11-28T17:58:30.000Z",
-   "observedAt": "2026-11-28T17:58:30.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   }
  ]
 }
