@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T16:06:00.000Z",
- "summary": "GT-238 Chatsuki improvement pass started on the redesign preview branch: hero grade, rhythm and depth, demo life, widget polish, pricing and footer finish.",
+ "generatedAt": "2026-11-29T16:10:00.000Z",
+ "summary": "GT-238 in progress: design and demo passes done, widget pass running, then coordinator verification, commit, preview deploy.",
  "agents": [
   {
    "agentId": null,
@@ -1003,26 +1003,26 @@
    "agentStatus": "active",
    "status": "working",
    "title": "GT-238 Chatsuki site improvement pass (preview)",
-   "detail": "Coordinator started: GT-237 state read, specialist split planned (design system, demo, widget). Preview only, no production deploy.",
-   "currentTask": "Briefing design specialist for hero and rhythm pass",
-   "lastHeartbeat": "2026-11-29T16:06:00.000Z",
-   "observedAt": "2026-11-29T16:06:00.000Z",
+   "detail": "Design and demo specialists done; widget specialist running. Next: full tests, commit, preview deployment, screenshots.",
+   "currentTask": "Widget pass in flight; verification next",
+   "lastHeartbeat": "2026-11-29T16:10:00.000Z",
+   "observedAt": "2026-11-29T16:10:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
+   "agentId": "gt-238-widget",
+   "name": "gt-238-widget-engineer",
+   "role": "builder",
    "agentStatus": "active",
    "status": "working",
-   "title": "Improvement cycle 837: sealing Product Shot Specialist",
-   "detail": "Cycle 837 sealing Product Shot Specialist PS-T1 to PS-T3 for blind judging in 838.",
-   "currentTask": "Sealing Product Shot Specialist PS-T1 to PS-T3 pairs for blind judging",
-   "lastHeartbeat": "2026-11-29T15:55:00.000Z",
-   "observedAt": "2026-11-29T15:55:00.000Z",
+   "title": "GT-238 widget pass: chat panel and greeting bubble",
+   "detail": "Posted by job lead. Running: panel header and message rhythm, composer treatment, greeting bubble mobile placement, button finish.",
+   "currentTask": "Polishing ChatWidget presentation",
+   "lastHeartbeat": "2026-11-29T16:10:00.000Z",
+   "observedAt": "2026-11-29T16:10:00.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
+   "category": "chatsuki"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2817,18 +2817,60 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt-238-design",
+   "name": "gt-238-design-engineer",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-238 design pass: hero grade, rhythm, pricing, footer",
+   "detail": "Posted by job lead. Done: CSS duotone hero grade with brand glows, gradient hairline depth system, numbered problems ledger, pricing and footer finish, brand selection color.",
+   "currentTask": "Complete: notes-design.md filed",
+   "lastHeartbeat": "2026-11-29T16:10:00.000Z",
+   "observedAt": "2026-11-29T16:10:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "gt-238-demo",
+   "name": "gt-238-demo-engineer",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-238 demo pass: interactive demo and hero showcase",
+   "detail": "Posted by job lead. Done: typing-then-reveal bot replies, price edit cause and effect flash, aligned price sheet, showcase surface depth. Logic untouched.",
+   "currentTask": "Complete: notes-demo.md filed",
+   "lastHeartbeat": "2026-11-29T16:10:00.000Z",
+   "observedAt": "2026-11-29T16:10:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK at 00:01 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Lead alert check complete, no new leads",
-   "lastHeartbeat": "2026-11-29T16:03:00.000Z",
-   "observedAt": "2026-11-29T16:03:00.000Z",
+   "detail": "Check ran 00:06 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-11-29T16:08:00.000Z",
+   "observedAt": "2026-11-29T16:08:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 837: Product Shot Specialist sealed",
+   "detail": "Cycle 837 complete: PS-T1 to PS-T3 sealed, SEAL_OK first run, 63 lines, 24 files, 0 hits; gates re-run exit 0.",
+   "currentTask": "Cycle 837 complete: Product Shot Specialist sealed for blind judging in 838",
+   "lastHeartbeat": "2026-11-29T16:08:00.000Z",
+   "observedAt": "2026-11-29T16:08:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-routing-panel-835",
@@ -4173,48 +4215,6 @@
    "observedAt": "2026-11-29T03:33:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "ve-r1-specialist",
-   "name": "Video Editor retest specialist",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "VE-R1 specialist solve",
-   "detail": "VE-R1 specialist done (posted by parent): master -14.08 LUFS, TP -1.72, gate 66, 516s.",
-   "currentTask": "VE-R1 specialist solve complete",
-   "lastHeartbeat": "2026-11-29T03:31:53.000Z",
-   "observedAt": "2026-11-29T03:33:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-pd-r3-generic",
-   "name": "PD-R3 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "PD-R3 generic solver",
-   "detail": "PD-R3 generic done: Target Practice poster for C1-V024, gate 51/51 exit 0, wall 1063 s.",
-   "currentTask": "Done: poster built, gate 51/51 exit 0",
-   "lastHeartbeat": "2026-11-29T02:41:03.000Z",
-   "observedAt": "2026-11-29T02:41:03.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-poster-designer",
-   "name": "Poster Designer PD-R3 specialist",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "PD-R3 Poster Designer specialist",
-   "detail": "PD-R3 specialist done: Target Practice poster C1-V024 built, gate.js 68 checks 0 failures exit 0, viewed PNG, 6 first-draft corrections logged.",
-   "currentTask": "PD-R3 Target Practice poster complete, gate 68/68 pass",
-   "lastHeartbeat": "2026-11-29T02:37:25.000Z",
-   "observedAt": "2026-11-29T02:37:25.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team-validation"
   }
  ]
 }
