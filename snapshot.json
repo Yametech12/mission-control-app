@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T19:55:30.000Z",
- "summary": "Ghostname Team improvement cycle 850 complete: routing check 142 scored 4 of 5, no rule fixes. Judging cycle 851 next.",
+ "generatedAt": "2026-11-29T19:57:00.000Z",
+ "summary": "Chatsuki lead alert check completed, 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2789,6 +2789,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran OK at 03:56 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Lead alert check complete, no new leads",
+   "lastHeartbeat": "2026-11-29T19:57:00.000Z",
+   "observedAt": "2026-11-29T19:57:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Ghostname Team Improvement Cycle",
    "role": "coordinator",
@@ -2801,20 +2815,6 @@
    "observedAt": "2026-11-29T19:55:30.000Z",
    "needsUser": false,
    "category": "ghostnames"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done 03:51 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-29T19:53:00.000Z",
-   "observedAt": "2026-11-29T19:53:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-panel-simulator-psim-t3-generic",
