@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T22:15:43.000Z",
- "summary": "Cycle 857 complete: DA-T3 pair verified, all three Document Auditor pairs collected.",
+ "generatedAt": "2026-11-29T22:18:00.000Z",
+ "summary": "6 cycles running now; recent shadow and trading cycles completed cleanly. 4 blockers need attention: Manus keepalive offline, memory backup failing 26 times in a row, TG session watch and Whop posts blocked on WhatsApp delivery.",
  "agents": [
   {
    "agentId": null,
@@ -9,54 +9,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: device_browser offline, 8 consecutive failures. Last success 03:26 PHT; next probe 05:48 PHT. Bring the device/browser back online.",
+   "detail": "Blocked: owner device browser offline, 55th consecutive blocked run; Manus queue item 2 still unfinished. Next probe 06:49 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-29T21:16:08.000Z",
+   "observedAt": "2026-11-29T21:49:17.000Z",
    "needsUser": true,
-   "category": "Chatsuki"
-  },
-  {
-   "agentId": null,
-   "name": "Memory daily backup to Google Drive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Memory daily backup to Google Drive",
-   "detail": "Failed Nov 29 at 23:26 PHT; 26 consecutive failures and no success since Nov 4. Next run tonight at 23:30 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T21:16:08.000Z",
-   "needsUser": false,
-   "category": "Backup"
-  },
-  {
-   "agentId": null,
-   "name": "Zulti Monday promo code check",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Zulti Monday promo code check",
-   "detail": "Failed Nov 23; 3 consecutive failures and no success since Nov 4. Next run today at 09:00 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T21:16:08.000Z",
-   "needsUser": false,
-   "category": "Zulti"
-  },
-  {
-   "agentId": null,
-   "name": "CSE Quick Check morning 06:30",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE Quick Check morning 06:30",
-   "detail": "Last run Nov 29 failed with no recorded reason; last success Nov 28. Next run today at 06:30 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T21:16:08.000Z",
-   "needsUser": false,
-   "category": "CSE"
+   "category": "chatsuki"
   },
   {
    "agentId": null,
@@ -74,6 +32,20 @@
   },
   {
    "agentId": null,
+   "name": "Whop Townhall product posts",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Whop Townhall product posts",
+   "detail": "Blocked 106 runs in a row: the WhatsApp chat it posts to can no longer receive results; account action required. Last success Nov 3.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-29T20:35:19.000Z",
+   "needsUser": true,
+   "category": "whop"
+  },
+  {
+   "agentId": null,
    "name": "1-week training sprint daily checkpoint",
    "role": null,
    "agentStatus": null,
@@ -88,17 +60,31 @@
   },
   {
    "agentId": null,
-   "name": "Whop Townhall product posts",
+   "name": "TG session watchdog",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Whop Townhall product posts",
-   "detail": "Paused: the WhatsApp chat it posts to can no longer receive results (account action required). 105 consecutive failures; last success Nov 3.",
+   "title": "TG session watchdog",
+   "detail": "Blocked 108 runs in a row: the WhatsApp chat it posts to can no longer receive results; account action required. Last success Oct 6.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-29T14:35:19.000Z",
+   "observedAt": "2026-11-29T19:46:32.000Z",
    "needsUser": true,
-   "category": "Whop"
+   "category": "messaging"
+  },
+  {
+   "agentId": null,
+   "name": "Memory daily backup to Google Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "Failed 26 times in a row; last success Nov 4. Last attempt Nov 29, 23:26 PHT. Next try 23:30 PHT tonight.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-29T15:26:47.000Z",
+   "needsUser": false,
+   "category": "backup"
   },
   {
    "agentId": "team-typography-specialist",
@@ -113,20 +99,6 @@
    "observedAt": "2026-11-29T13:00:30.000Z",
    "needsUser": false,
    "category": "automation-sprints"
-  },
-  {
-   "agentId": null,
-   "name": "TG session watchdog",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "TG session watchdog",
-   "detail": "Blocked: WhatsApp delivery chat cannot receive results; 106 consecutive failures, last success Oct 6. Needs delivery moved or chat restored.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T11:16:19.000Z",
-   "needsUser": true,
-   "category": "Automation"
   },
   {
    "agentId": null,
@@ -2817,6 +2789,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done, exit 0: 0 new leads, 0 rows fetched. No alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-11-29T22:17:30.000Z",
+   "observedAt": "2026-11-29T22:17:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Improvement Cycle",
    "role": "coordinator",
@@ -2829,20 +2815,6 @@
    "observedAt": "2026-11-29T22:15:43.000Z",
    "needsUser": false,
    "category": "Validation loop"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 rows fetched, 0 alerts sent. Exit 0.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-11-29T22:13:00.000Z",
-   "observedAt": "2026-11-29T22:13:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "da-t3-generic",
