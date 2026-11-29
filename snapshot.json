@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T13:36:44.000Z",
- "summary": "SW2-R3 specialist solver complete: Chatsuki one-pager, fact-check, and gate written; gate exits 0 with 58 checks passing.",
+ "generatedAt": "2026-11-29T13:40:00.000Z",
+ "summary": "Cycle 829 complete: Scriptwriter retest 2 fully collected; sealing 831, judging 832; cycle 830 is a routing check.",
  "agents": [
   {
    "agentId": null,
@@ -981,20 +981,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 829: SW2-R3 solvers",
-   "detail": "Cycle 829 started: SW2-R3 solver pair dispatched (specialist + generic) on the Chatsuki positioning one-pager.",
-   "currentTask": "Cycle 829: SW2-R3 solvers (Scriptwriter retest 2, Chatsuki one-pager)",
-   "lastHeartbeat": "2026-11-29T13:29:00.000Z",
-   "observedAt": "2026-11-29T13:29:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2803,32 +2789,46 @@
    "category": "chatsuki"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 829: SW2-R3 collected",
+   "detail": "Cycle 829 done: SW2-R3 pair collected and verified (specialist gate 58/58, generic 60/60; K1-K5 pass both, K6 shared miss). All 3 SW2 pairs collected.",
+   "currentTask": "Cycle 829 complete: SW2-R3 pair collected and verified",
+   "lastHeartbeat": "2026-11-29T13:40:00.000Z",
+   "observedAt": "2026-11-29T13:40:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "team-sw2-r3-specialist",
-   "name": "SW2-R3 specialist solver",
+   "name": "SW2-R3 Specialist",
    "role": "builder",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "SW2-R3 specialist: Chatsuki one-pager",
-   "detail": "SW2-R3 done: one-pager, 38-row fact-check, gate exits 0 with 58 checks pass. Two discrepancies flagged.",
-   "currentTask": "SW2-R3 done: gate exits 0, 58 checks pass",
-   "lastHeartbeat": "2026-11-29T13:36:44.000Z",
-   "observedAt": "2026-11-29T13:36:44.000Z",
+   "title": "SW2-R3 specialist: one-pager done",
+   "detail": "SW2-R3 specialist done: one-pager 7,477 bytes, fact-check 12,499 bytes, gate 58/58 exit 0, 357s. Posted by job lead.",
+   "currentTask": "SW2-R3 one-pager done",
+   "lastHeartbeat": "2026-11-29T13:37:00.000Z",
+   "observedAt": "2026-11-29T13:37:00.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
   },
   {
    "agentId": "team-sw2-r3-generic",
-   "name": "SW2-R3 generic solver",
+   "name": "SW2-R3 Generic",
    "role": "builder",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "SW2-R3 generic solver",
-   "detail": "SW2-R3 generic done: one-pager, fact-check, gate.js (exit 0, 60 checks), delivery note; 265s wall time.",
-   "currentTask": "SW2-R3 generic run complete: gate exit 0, 60 checks passed",
-   "lastHeartbeat": "2026-11-29T13:34:56.000Z",
-   "observedAt": "2026-11-29T13:34:56.000Z",
+   "title": "SW2-R3 generic: one-pager done",
+   "detail": "SW2-R3 generic done: one-pager 9,460 bytes, fact-check 13,756 bytes, gate 60/60 exit 0, 265s. Posted by job lead.",
+   "currentTask": "SW2-R3 one-pager done",
+   "lastHeartbeat": "2026-11-29T13:35:00.000Z",
+   "observedAt": "2026-11-29T13:35:00.000Z",
    "needsUser": false,
-   "category": "ghostnames-team"
+   "category": "ghostnameteam"
   },
   {
    "agentId": "sw2-r2-generic",
@@ -4171,20 +4171,6 @@
    "currentTask": "CW-R3 captions done",
    "lastHeartbeat": "2026-11-29T00:27:53.000Z",
    "observedAt": "2026-11-29T00:27:53.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
-  },
-  {
-   "agentId": "team:cw-r1-generic",
-   "name": "CW-R1 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CW-R1 generic solver",
-   "detail": "CW-R1 generic: 1,441 bytes, 233 words, gate 37/37 exit 0, 164s. Posted by cycle parent.",
-   "currentTask": "CW-R1 generic solve complete",
-   "lastHeartbeat": "2026-11-28T23:53:28.000Z",
-   "observedAt": "2026-11-28T23:58:00.000Z",
    "needsUser": false,
    "category": "ghostnam-team"
   }
