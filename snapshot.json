@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T04:16:00.000Z",
- "summary": "CSE 12:15 slot done: C1-A004 reel live, C1-A002 answer dropped on Page, group drops skipped (no live copies).",
+ "generatedAt": "2026-11-29T04:19:30.000Z",
+ "summary": "VE-R3 generic solver completed: PASS, 12 of 12 boundaries on plan.",
  "agents": [
   {
    "agentId": null,
@@ -9,12 +9,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Whop Townhall product posts",
-   "detail": "Blocked: 103 consecutive failures, last success Nov 3. Paused because its WhatsApp delivery chat can no longer receive results; action required.",
+   "detail": "Blocked: 103 consecutive failures; last success 2026-11-03. Delivery chat can no longer receive results (account action required).",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-29T03:17:09.000Z",
+   "observedAt": "2026-11-29T04:16:36.000Z",
    "needsUser": true,
-   "category": "monitoring"
+   "category": "Whop"
   },
   {
    "agentId": null,
@@ -23,12 +23,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Google Drive",
-   "detail": "Failed 25 times in a row; last success Nov 4, last failure Sat 23:26 PHT. Next run tonight 23:30 PHT.",
+   "detail": "Attention: 25 consecutive failures; last success 2026-11-04. Last run failed without a recorded reason.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-29T03:17:09.000Z",
+   "observedAt": "2026-11-29T04:16:36.000Z",
    "needsUser": false,
-   "category": "backup"
+   "category": "Backup"
   },
   {
    "agentId": null,
@@ -37,12 +37,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Epimetheus Supabase keep-alive",
-   "detail": "Failed 8 times in a row; last success Nov 2, last failure Thu 19:05 PHT. Next run today 19:05 PHT.",
+   "detail": "Attention: 8 consecutive failures; last success 2026-11-02. Last run failed without a recorded reason.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-29T03:17:09.000Z",
+   "observedAt": "2026-11-29T04:16:36.000Z",
    "needsUser": false,
-   "category": "monitoring"
+   "category": "Epimetheus"
   },
   {
    "agentId": null,
@@ -51,12 +51,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "1-week training sprint daily checkpoint",
-   "detail": "Failed twice in a row and has never succeeded; last failure today 08:08 PHT. Next run Mon 08:04 PHT.",
+   "detail": "Attention: 2 consecutive failures and no successful run recorded; today's checkpoint failed without a recorded reason.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-29T03:17:09.000Z",
+   "observedAt": "2026-11-29T04:16:29.000Z",
    "needsUser": false,
-   "category": "trading"
+   "category": "Trading"
   },
   {
    "agentId": null,
@@ -65,12 +65,26 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Zulti Monday promo code check",
-   "detail": "Failed 3 times in a row; last success Nov 4, last failure Mon Nov 23. Next run Mon 09:00 PHT.",
+   "detail": "Attention: 3 consecutive failures; last success 2026-11-04. Last run failed without a recorded reason.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-29T03:17:09.000Z",
+   "observedAt": "2026-11-29T04:16:21.000Z",
    "needsUser": false,
-   "category": "zulti"
+   "category": "Zulti"
+  },
+  {
+   "agentId": null,
+   "name": "CSE Quick Check morning 06:30",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE Quick Check morning 06:30",
+   "detail": "Attention: today's 06:30 run failed without a recorded reason; last success was 2026-11-28.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-29T04:16:21.000Z",
+   "needsUser": false,
+   "category": "CSE"
   },
   {
    "agentId": null,
@@ -85,20 +99,6 @@
    "observedAt": "2026-11-29T03:17:01.000Z",
    "needsUser": true,
    "category": "monitoring"
-  },
-  {
-   "agentId": null,
-   "name": "CSE Quick Check morning 06:30",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE Quick Check morning 06:30",
-   "detail": "Failed this morning at 06:35 PHT, 1 consecutive failure; last success Sat 06:35 PHT. Next run Mon 06:30 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T03:16:21.000Z",
-   "needsUser": false,
-   "category": "sase"
   },
   {
    "agentId": "sprint-daily-checkpoint",
@@ -995,20 +995,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "ve-r3-generic",
-   "name": "VE-R3 generic solver",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "VE-R3 generic solver",
-   "detail": "VE-R3 generic solver started: probing GT101 final and detecting 12 shot boundaries.",
-   "currentTask": "Measuring GT101 shot boundaries by ffmpeg scene scores",
-   "lastHeartbeat": "2026-11-29T04:07:30.000Z",
-   "observedAt": "2026-11-29T04:07:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2831,6 +2817,20 @@
    "category": "ghostnameteam"
   },
   {
+   "agentId": "ve-r3-generic",
+   "name": "VE-R3 generic solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "VE-R3 generic solver",
+   "detail": "VE-R3 generic done: 12/12 cuts on plan, PASS, gate.js exit 0 (119 assertions).",
+   "currentTask": "VE-R3 complete: 12 of 12 boundaries on plan, gate 119 of 119",
+   "lastHeartbeat": "2026-11-29T04:19:30.000Z",
+   "observedAt": "2026-11-29T04:19:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "cse-qc-reel-1215",
    "name": "CSE QC Reel 12:15",
    "role": "poster",
@@ -4197,20 +4197,6 @@
    "title": "IID-S1 generic solver",
    "detail": "IID-S1 generic: 6,654 bytes / 1,183 words, gate 11/11, READ-BACK PASS. Posted by cycle lead.",
    "currentTask": "IID-S1 generic run complete",
-   "lastHeartbeat": "2026-11-28T11:34:30.000Z",
-   "observedAt": "2026-11-28T11:34:30.000Z",
-   "needsUser": false,
-   "category": "ghostnam team"
-  },
-  {
-   "agentId": "team-improvement-cycle-iid-s1-specialist",
-   "name": "IID-S1 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "IID-S1 specialist solver",
-   "detail": "IID-S1 specialist: 12,609 bytes / 2,097 words, gate 11/11, READ-BACK PASS. Posted by cycle lead.",
-   "currentTask": "IID-S1 specialist run complete",
    "lastHeartbeat": "2026-11-28T11:34:30.000Z",
    "observedAt": "2026-11-28T11:34:30.000Z",
    "needsUser": false,
