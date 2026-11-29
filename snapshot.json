@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T08:40:30.000Z",
- "summary": "AE-R1 generic verification complete: PASS, gate 24/24, 0 real misreads",
+ "generatedAt": "2026-11-29T08:45:29.000Z",
+ "summary": "AE-R1 specialist completion done: gate 46/46 PASS, exit 0",
  "agents": [
   {
    "agentId": null,
@@ -955,30 +955,44 @@
    "category": "SASE"
   },
   {
-   "agentId": "team-audio-engineer",
-   "name": "Audio Engineer AE-R1 specialist",
-   "role": "auditor",
+   "agentId": "team-audio-engineer-ae-r2-specialist",
+   "name": "Audio Engineer AE-R2 specialist",
+   "role": "builder",
    "agentStatus": "active",
    "status": "working",
-   "title": "AE-R1 Audio Engineer specialist run",
-   "detail": "Extracting and measuring the GT112 Franklin final audio against the script.",
-   "currentTask": "Extracting GT112 Franklin audio at 48 kHz stereo",
-   "lastHeartbeat": "2026-11-29T08:25:30.000Z",
-   "observedAt": "2026-11-29T08:25:30.000Z",
+   "title": "AE-R2 Hormuz narration (specialist)",
+   "detail": "Rendering 4 Hormuz lines in Muse TTS, Helio voice test first.",
+   "currentTask": "Test-listen line 00, render 4 lines",
+   "lastHeartbeat": "2026-11-29T08:44:10.000Z",
+   "observedAt": "2026-11-29T08:44:10.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
+   "category": "validation"
+  },
+  {
+   "agentId": "team-audio-engineer-ae-r2-generic",
+   "name": "AE-R2 generic solver",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "AE-R2 generic: Hormuz narration",
+   "detail": "Rendering 4 Muse TTS lines, test-listening line 00 first.",
+   "currentTask": "Rendering line 00 with Helio voice",
+   "lastHeartbeat": "2026-11-29T08:44:00.000Z",
+   "observedAt": "2026-11-29T08:44:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
+   "name": "Improvement Cycle",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Ghostname Team improvement cycle 808",
-   "detail": "Cycle 808 started: Audio Engineer retest opening (row 26, P3, rewrite 1, judged 769 at 8.29/7.46). Filing AE-R1 to AE-R3 tasks with sealed keys.",
-   "currentTask": "Cycle 808: Audio Engineer retest opening, AE-R1 pair",
-   "lastHeartbeat": "2026-11-29T08:18:04.000Z",
-   "observedAt": "2026-11-29T08:18:04.000Z",
+   "title": "Ghostname Team improvement cycle 809",
+   "detail": "Cycle 809 started: AE-R1 specialist completion plus AE-R2 specialist and generic solvers running.",
+   "currentTask": "Cycle 809: finish AE-R1 specialist side, dispatch AE-R2 solvers",
+   "lastHeartbeat": "2026-11-29T08:43:25.000Z",
+   "observedAt": "2026-11-29T08:43:25.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   },
@@ -2789,6 +2803,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-audio-engineer-ae-r1-specialist",
+   "name": "Audio Engineer AE-R1 specialist",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "AE-R1 specialist completion",
+   "detail": "AE-R1 specialist side complete: gate.js 46/46 PASS exit 0, delivery-note.md filed, verdict PASS.",
+   "currentTask": "AE-R1 specialist completion done",
+   "lastHeartbeat": "2026-11-29T08:45:29.000Z",
+   "observedAt": "2026-11-29T08:45:29.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "team:cw2-r1-judge",
    "name": "CW2-R1 judge",
    "role": "auditor",
@@ -4173,20 +4201,6 @@
    "observedAt": "2026-11-28T13:03:00.000Z",
    "needsUser": false,
    "category": "validation"
-  },
-  {
-   "agentId": "team-mexc-hunt2-gt217",
-   "name": "Config Hunt 2 Coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-217 Config Hunt Round 2 (Coordinator)",
-   "detail": "GT-217 complete. 280 trials, zero survivors, no candidate. Best corrected t 3.5797 cleared the Bonferroni bar (3.5699) but failed trade count and train bars; recorded as a research lead only.",
-   "currentTask": "GT-217 complete: hunt report filed, verdict zero survivors",
-   "lastHeartbeat": "2026-11-28T12:44:00.000Z",
-   "observedAt": "2026-11-28T12:44:00.000Z",
-   "needsUser": false,
-   "category": "mexc-trading"
   }
  ]
 }
