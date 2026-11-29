@@ -1,7 +1,35 @@
 {
- "generatedAt": "2026-11-29T12:56:21.000Z",
- "summary": "SW2-R1 specialist solver completed: EP5 sheet, fact-check, gate 88/88 PASS.",
+ "generatedAt": "2026-11-29T13:03:00.000Z",
+ "summary": "Shadow Army entry check complete: A-Revised Basket8 is 0 READY and 8 WAIT at the 2026-11-29 20:00 PHT close. Closest pair BNB is 13.39 pct below its trigger. Report saved to shadow-army/entry-check-2026-11-29.md.",
  "agents": [
+  {
+   "agentId": "gt232-coordinator",
+   "name": "gt232-coordinator",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "attention",
+   "title": "GT-232 Chatsuki clone improvement pass",
+   "detail": "Spawn platform blocked further specialists. Lead takeover (owner rule): executing Typography, UI, Performance, and QA slices directly under their briefs, labeled in reports. Posted by job lead.",
+   "currentTask": "Last step: takeover recorded. Next: lead-executed Typography pass (P2c)",
+   "lastHeartbeat": "2026-11-29T13:00:30.000Z",
+   "observedAt": "2026-11-29T13:00:30.000Z",
+   "needsUser": false,
+   "category": "automation-sprints"
+  },
+  {
+   "agentId": "team-typography-specialist",
+   "name": "team-typography-specialist",
+   "role": "builder",
+   "agentStatus": "error",
+   "status": "attention",
+   "title": "Typography Specialist: Chatsuki type scale",
+   "detail": "Spawn blocked by platform (bootstrap no longer authorized). Slice taken over by the job lead under the written brief, labeled lead-executed. Posted by job lead.",
+   "currentTask": "Blocked at spawn; slice reassigned to job lead under takeover rule",
+   "lastHeartbeat": "2026-11-29T13:00:30.000Z",
+   "observedAt": "2026-11-29T13:00:30.000Z",
+   "needsUser": false,
+   "category": "automation-sprints"
+  },
   {
    "agentId": null,
    "name": "Chatsuki x Manus keep-alive",
@@ -981,48 +1009,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "gt232-coordinator",
-   "name": "gt232-coordinator",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-232 Chatsuki clone improvement pass",
-   "detail": "Phase 1 closed: build, lint, tests all exit 0 at HEAD 77191fb; baseline JS 308,400 B, CSS 34,675 B. Phase 2 design pass started. Posted by job lead.",
-   "currentTask": "Last step: Phase 1 closed green. Next: Phase 2 round A (Art Director, Design Systems Engineer)",
-   "lastHeartbeat": "2026-11-29T12:56:30.000Z",
-   "observedAt": "2026-11-29T12:56:30.000Z",
-   "needsUser": false,
-   "category": "automation-sprints"
-  },
-  {
-   "agentId": "team-art-director",
-   "name": "team-art-director",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Art Director: Chatsuki design direction and hero",
-   "detail": "Starting: engine naming, hero composition strengthening, gold discipline, owner-eye self-check. Posted by job lead.",
-   "currentTask": "Phase 2: direction memo and HeroShowcase composition",
-   "lastHeartbeat": "2026-11-29T12:56:30.000Z",
-   "observedAt": "2026-11-29T12:56:30.000Z",
-   "needsUser": false,
-   "category": "automation-sprints"
-  },
-  {
-   "agentId": "team-design-systems-engineer",
-   "name": "team-design-systems-engineer",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Design Systems Engineer: Chatsuki tokens",
-   "detail": "Starting: token architecture in src/index.css (palette, type, spacing, motion), token record. Posted by job lead.",
-   "currentTask": "Phase 2: token system in src/index.css",
-   "lastHeartbeat": "2026-11-29T12:56:30.000Z",
-   "observedAt": "2026-11-29T12:56:30.000Z",
-   "needsUser": false,
-   "category": "automation-sprints"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2831,6 +2817,48 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "shadow-army-entry-check",
+   "name": "shadow-army-entry-check",
+   "role": "researcher",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Shadow Army entry check: A-Revised Basket8",
+   "detail": "Complete: 0 of 8 READY, all WAIT on close below EMA200, falling EMA200 slope, and no trigger leg. Closest: BNB 13.39 pct below trigger. Next re-evaluation at the 2026-11-30 00:00 PHT 4h close.",
+   "currentTask": "Entry check complete, report delivered",
+   "lastHeartbeat": "2026-11-29T13:03:00.000Z",
+   "observedAt": "2026-11-29T13:03:00.000Z",
+   "needsUser": false,
+   "category": "trading"
+  },
+  {
+   "agentId": "team-art-director",
+   "name": "team-art-director",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Art Director: Chatsuki design direction and hero",
+   "detail": "Phase 2 slice complete: engine named, hero proof-first recomposition, gold discipline, owner-eye NO on all four, commit 498bfa3. Posted by job lead.",
+   "currentTask": "Phase 2 done: direction memo and hero composition delivered",
+   "lastHeartbeat": "2026-11-29T12:59:30.000Z",
+   "observedAt": "2026-11-29T12:59:30.000Z",
+   "needsUser": false,
+   "category": "automation-sprints"
+  },
+  {
+   "agentId": "team-design-systems-engineer",
+   "name": "team-design-systems-engineer",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Design Systems Engineer: Chatsuki tokens",
+   "detail": "Phase 2 slice complete: token architecture in index.css (palette, type, spacing, motion, 7 state classes), commit d7f40c8, build exit 0. Posted by job lead.",
+   "currentTask": "Phase 2 done: token record delivered",
+   "lastHeartbeat": "2026-11-29T12:59:30.000Z",
+   "observedAt": "2026-11-29T12:59:30.000Z",
+   "needsUser": false,
+   "category": "automation-sprints"
+  },
+  {
    "agentId": "team-site-builder",
    "name": "team-site-builder",
    "role": "builder",
@@ -4187,48 +4215,6 @@
    "observedAt": "2026-11-28T22:48:30.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
-  },
-  {
-   "agentId": "team-improvement-cycle-sw-t1-generic",
-   "name": "SW-T1 generic solver",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "SW-T1 generic solver",
-   "detail": "SW-T1 generic solve complete (posted by parent): 217s, gate exit 0, 25 checks passed.",
-   "currentTask": "SW-T1 generic solve complete",
-   "lastHeartbeat": "2026-11-28T22:38:13.000Z",
-   "observedAt": "2026-11-28T22:39:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
-   "agentId": "team-improvement-cycle-sw-t1-specialist",
-   "name": "SW-T1 specialist solver",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "SW-T1 specialist solver",
-   "detail": "SW-T1 specialist solve complete (posted by parent): 146s, gate exit 0, 65 checks passed.",
-   "currentTask": "SW-T1 specialist solve complete",
-   "lastHeartbeat": "2026-11-28T22:36:07.000Z",
-   "observedAt": "2026-11-28T22:39:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
-   "agentId": "team-audio-engineer-ae-t1-judge",
-   "name": "AE-T1 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "AE-T1 blind judge",
-   "detail": "AE-T1 judged (posted by parent; judge snapshots failed on schema): generic win 7.75 vs 7.50, missing delivery note",
-   "currentTask": "AE-T1 judged: generic win 7.75 vs 7.50",
-   "lastHeartbeat": "2026-11-28T22:12:05.000Z",
-   "observedAt": "2026-11-28T22:13:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
