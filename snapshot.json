@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T12:26:25.000Z",
- "summary": "Cycle 826: judging Localization Specialist LS-T1 to LS-T3.",
+ "generatedAt": "2026-11-29T12:30:44.000Z",
+ "summary": "Cycle 826: Localization Specialist VALIDATED on first test, 8.25 / 7.58. Scoreboard 39 validated, 12 flagged, 28 unvalidated of 79.",
  "agents": [
   {
    "agentId": null,
@@ -981,20 +981,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 826",
-   "detail": "Cycle 826 judging Localization Specialist LS-T1 to LS-T3 (sealed cycle 824).",
-   "currentTask": "Cycle 826: judging Localization Specialist LS-T1 to LS-T3",
-   "lastHeartbeat": "2026-11-29T12:26:25.000Z",
-   "observedAt": "2026-11-29T12:26:25.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2789,6 +2775,62 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 826",
+   "detail": "Cycle 826 done: Localization Specialist VALIDATED on first test, 8.25 / 7.58, 3 wins 0 losses. Scoreboard 39 validated, 12 flagged, 28 unvalidated.",
+   "currentTask": "Cycle 826 complete: Localization Specialist VALIDATED 8.25 / 7.58",
+   "lastHeartbeat": "2026-11-29T12:30:44.000Z",
+   "observedAt": "2026-11-29T12:30:44.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "QA Judge LS-T1",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "LS-T1 blind judging",
+   "detail": "Posted by cycle lead: LS-T1 judge filed, specialist win 8.75 vs 7.75, contamination clean.",
+   "currentTask": "LS-T1 judged: specialist win 8.75 vs 7.75",
+   "lastHeartbeat": "2026-11-29T12:30:44.000Z",
+   "observedAt": "2026-11-29T12:30:44.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "QA Judge LS-T2",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "LS-T2 blind judging",
+   "detail": "Posted by cycle lead: LS-T2 judge filed, specialist win 7.50 vs 7.00, contamination clean.",
+   "currentTask": "LS-T2 judged: specialist win 7.50 vs 7.00",
+   "lastHeartbeat": "2026-11-29T12:30:44.000Z",
+   "observedAt": "2026-11-29T12:30:44.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "QA Judge LS-T3",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "LS-T3 blind judging",
+   "detail": "Posted by cycle lead: LS-T3 judge filed, specialist win 8.50 vs 8.00, contamination clean.",
+   "currentTask": "LS-T3 judged: specialist win 8.50 vs 8.00",
+   "lastHeartbeat": "2026-11-29T12:30:44.000Z",
+   "observedAt": "2026-11-29T12:30:44.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "team-routing-panel-825",
    "name": "Routing panel 825",
    "role": "auditor",
@@ -4131,62 +4173,6 @@
    "observedAt": "2026-11-28T22:13:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-audio-engineer-ae-t3-judge",
-   "name": "AE-T3 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "AE-T3 blind judge",
-   "detail": "AE-T3 judged (posted by parent; start snapshot failed on schema, completion posted): specialist win 8.50 vs 7.00",
-   "currentTask": "AE-T3 judged: specialist win 8.50 vs 7.00",
-   "lastHeartbeat": "2026-11-28T22:11:36.000Z",
-   "observedAt": "2026-11-28T22:13:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-audio-engineer-ae-t3-generic",
-   "name": "AE-T3 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "AE-T3 generic solver",
-   "detail": "Generic AE-T3 complete: gate exit 0, 46.44 s, -15.21 LUFS loudnorm / -15.0 ebur128 (posted by parent).",
-   "currentTask": "AE-T3 complete",
-   "lastHeartbeat": "2026-11-28T21:51:00.000Z",
-   "observedAt": "2026-11-28T21:51:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-audio-engineer-ae-t3-specialist",
-   "name": "AE-T3 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "AE-T3 specialist solver",
-   "detail": "Specialist AE-T3 complete: gate exit 0, 69 PASS lines, 45.28 s, -14.41 LUFS, delivery note complete (posted by parent).",
-   "currentTask": "AE-T3 complete",
-   "lastHeartbeat": "2026-11-28T21:51:00.000Z",
-   "observedAt": "2026-11-28T21:51:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-audio-engineer-ae-t2-generic",
-   "name": "AE-T2 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "AE-T2 generic solver",
-   "detail": "AE-T2 generic solver completed: PASS, gate exit 0, 245s (posted by cycle parent)",
-   "currentTask": "AE-T2 done: PASS, gate exit 0, 245s",
-   "lastHeartbeat": "2026-11-28T21:31:00.000Z",
-   "observedAt": "2026-11-28T21:31:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   }
  ]
 }
