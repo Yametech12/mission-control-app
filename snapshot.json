@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T02:15:00.000Z",
- "summary": "Routing check panel cycle 785 complete",
+ "generatedAt": "2026-11-29T02:19:03.000Z",
+ "summary": "Cycle 785 routing check complete: 4 of 5. RC-T4 panel-only miss (ML Engineer, 24 precedents). VERITY realtime layer recovered. No rule fixes.",
  "agents": [
   {
    "agentId": "sprint-daily-checkpoint",
@@ -23,11 +23,11 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Training sprint daily checkpoint",
-   "detail": "2 consecutive failures and no successful run on record; latest run today at 08:08 PHT failed.",
+   "detail": "Failed: Kronos verdict not deliverable; no gauntlet results exist. VM path needs the owner's plain-words go-ahead and no Colab results were found.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-11-29T00:08:50.000Z",
-   "needsUser": false,
+   "needsUser": true,
    "category": "Trading"
   },
   {
@@ -46,12 +46,12 @@
   },
   {
    "agentId": null,
-   "name": "CSE Quick Check morning",
+   "name": "CSE Quick Check morning 06:30",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "CSE Quick Check morning",
-   "detail": "Today 06:30 run failed: Page post live, but group copy was removed within about 2 min; cscreviewer treated as banned pending owner decision.",
+   "title": "CSE Quick Check morning 06:30",
+   "detail": "Failed: Page post C1-A002 went live, but the group copy was removed within about 2 minutes and the group is treated as banned pending the owner's decision.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-11-28T22:35:29.000Z",
@@ -121,7 +121,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Google Drive",
-   "detail": "25 consecutive failures; last success Nov 4. Latest failure is a platform spawn error (binding_retired), before the backup could run.",
+   "detail": "Failed 25 times in a row; latest run failed before starting with a platform spawn error. Last success was Nov 4.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-11-28T15:26:47.000Z",
@@ -981,20 +981,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 785",
-   "detail": "Routing check 785 running: 5 fresh Nov 29 legs, Coordinator picks sealed, panel voting next.",
-   "currentTask": "Routing check 785: sealing Coordinator picks, panel voting next",
-   "lastHeartbeat": "2026-11-29T02:07:00.000Z",
-   "observedAt": "2026-11-29T02:07:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-audio-engineer",
@@ -2803,6 +2789,34 @@
    "category": "ghostnameteam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 785",
+   "detail": "Routing check 785 done: 4 of 5. RC-T4 panel-only miss (ML Engineer per 24 precedents). No rule fixes.",
+   "currentTask": "Routing check 785 complete: 4 of 5",
+   "lastHeartbeat": "2026-11-29T02:19:03.000Z",
+   "observedAt": "2026-11-29T02:19:03.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "routing-check-panel-785",
+   "name": "Routing Check Panel",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check panel 785",
+   "detail": "Panel done: Watcher 8-0 on RC-T1 to RC-T4, Data Integrity Auditor 6-2 on RC-T5.",
+   "currentTask": "Panel voting complete",
+   "lastHeartbeat": "2026-11-29T02:15:00.000Z",
+   "observedAt": "2026-11-29T02:19:03.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "team-poster-designer",
    "name": "Poster Designer PD-R2 specialist",
    "role": "builder",
@@ -4159,34 +4173,6 @@
    "observedAt": "2026-11-28T09:53:30.000Z",
    "needsUser": false,
    "category": "trading"
-  },
-  {
-   "agentId": "team-routing-coordinator-720",
-   "name": "Routing Coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing Coordinator cycle 720",
-   "detail": "Coordinator picks filed (posted by the Coordinator; carried by the parent).",
-   "currentTask": "Cycle 720 picks filed: Watcher x4, Data Integrity Auditor x1",
-   "lastHeartbeat": "2026-11-28T09:52:00.000Z",
-   "observedAt": "2026-11-28T09:52:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-illustration-icon-designer",
-   "name": "Illustration and Icon Designer",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "IID-R3 specialist solver",
-   "detail": "IID-R3 specialist solve complete: 5,902/984w, gate 13/13, READ-BACK PASS (posted by cycle lead)",
-   "currentTask": "IID-R3 specialist solve complete",
-   "lastHeartbeat": "2026-11-28T09:12:45.000Z",
-   "observedAt": "2026-11-28T09:12:45.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   }
  ]
 }
