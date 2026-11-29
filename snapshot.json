@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T01:18:16.000Z",
- "summary": "2 runs active now; trading and CSE cycles completed this morning. 5 jobs need attention: CSE morning check failed, memory backup, Whop posts, TG watchdog and Zulti promo failing.",
+ "generatedAt": "2026-11-29T01:28:37.000Z",
+ "summary": "PD-R1 generic solver done: Direction 1 poster for C1-V022, gate 39/39 exit 0",
  "agents": [
   {
    "agentId": "sprint-daily-checkpoint",
@@ -981,20 +981,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "pd-r1-specialist",
-   "name": "PD-R1 Specialist Solver",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "PD-R1 Poster Designer retest (specialist)",
-   "detail": "PD-R1 specialist run started: building Sumbong Wall poster for C1-V022, cycle 783 retest.",
-   "currentTask": "Building Direction 1 Sumbong Wall poster for C1-V022",
-   "lastHeartbeat": "2026-11-29T01:12:33.000Z",
-   "observedAt": "2026-11-29T01:12:33.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2733,20 +2719,6 @@
    "category": "SASE portal"
   },
   {
-   "agentId": "pd-r1-generic",
-   "name": "PD-R1 Generic Solver",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "PD-R1 generic poster build",
-   "detail": "Generic solver building poster.png from pool JSON for C1-V022, Direction 1 spec.",
-   "currentTask": "Build Direction 1 poster for C1-V022",
-   "lastHeartbeat": "2026-11-29T01:12:26.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "Validation"
-  },
-  {
    "agentId": "team-site-builder-retest-specialist",
    "name": "Site Builder retest specialist",
    "role": "builder",
@@ -2829,6 +2801,20 @@
    "observedAt": "2026-11-29T04:51:30.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
+  },
+  {
+   "agentId": "pd-r1-specialist",
+   "name": "PD-R1 Specialist Solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "PD-R1 Poster Designer retest (specialist)",
+   "detail": "PD-R1 done: poster.png 77948 B, manifest 7159 B, gate 114 assertions 0 failures exit 0. 2 spec defects flagged with measurements.",
+   "currentTask": "PD-R1 poster complete, gate passed",
+   "lastHeartbeat": "2026-11-29T01:27:00.000Z",
+   "observedAt": "2026-11-29T01:27:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-cw-r1-judge",
@@ -4201,20 +4187,6 @@
    "observedAt": "2026-11-28T09:12:45.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "iid-r2-generic",
-   "name": "IID-R2 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "IID-R2 generic solver",
-   "detail": "IID-R2 generic solver (posted by cycle lead): icon-set 5,626 bytes / 954 words, gate 15/15, 357s.",
-   "currentTask": "IID-R2 generic output collected",
-   "lastHeartbeat": "2026-11-28T09:06:30.000Z",
-   "observedAt": "2026-11-28T09:06:30.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   }
  ]
 }
