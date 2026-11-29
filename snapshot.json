@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T20:41:49.000Z",
- "summary": "Chatsuki lead alert check: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-11-29T20:50:00.000Z",
+ "summary": "DA-T2 generic solver started the v8 Chapters 1 to 3 consistency audit.",
  "agents": [
   {
    "agentId": null,
@@ -1011,6 +1011,20 @@
    "category": "SASE"
   },
   {
+   "agentId": "da-t2-generic",
+   "name": "DA-T2 generic solver",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "DA-T2 generic solver",
+   "detail": "Auditing v8 Chapters 1 to 3 for consistency, DRCW mechanics, figures, numbers, citations.",
+   "currentTask": "Reading v8 DOCX extraction and DRCW references",
+   "lastHeartbeat": "2026-11-29T20:50:00.000Z",
+   "observedAt": "2026-11-29T20:50:00.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
    "agentId": "team-da-t1-generic",
    "name": "DA-T1 generic solver",
    "role": "auditor",
@@ -1021,20 +1035,6 @@
    "currentTask": "Auditing v5 drone proposal Chapters 1 to 3 for DA-T1",
    "lastHeartbeat": "2026-11-29T20:37:27.000Z",
    "observedAt": "2026-11-29T20:37:27.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Cycle 852: Document Auditor validation",
-   "detail": "Opening first test for Document Auditor (row 54, P3); DA-T1 audit pair running.",
-   "currentTask": "Cycle 852: filing DA tasks and keys, dispatching DA-T1 solvers",
-   "lastHeartbeat": "2026-11-29T20:21:06.000Z",
-   "observedAt": "2026-11-29T20:21:06.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   },
@@ -2837,10 +2837,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Watermark unchanged.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-29T20:41:49.000Z",
-   "observedAt": "2026-11-29T20:41:49.000Z",
+   "detail": "Check done, exit 0: 0 new lead alert(s), 0 row(s) fetched. No new leads.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-11-29T20:47:00.000Z",
+   "observedAt": "2026-11-29T20:47:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
