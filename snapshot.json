@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T19:27:30.000Z",
- "summary": "Chatsuki lead alert check completed: 0 new leads, 0 alerts sent.",
+ "generatedAt": "2026-11-29T19:36:07.000Z",
+ "summary": "Cycle 849: sealing the three Panel Simulator pairs for blind judging.",
  "agents": [
   {
    "agentId": null,
@@ -995,6 +995,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team validation cycle 849",
+   "detail": "Cycle 849 sealing Panel Simulator pairs PSIM-T1 to PSIM-T3 under the cycle 199 differential rule.",
+   "currentTask": "Cycle 849: sealing PSIM-T1 to PSIM-T3 pairs",
+   "lastHeartbeat": "2026-11-29T19:36:07.000Z",
+   "observedAt": "2026-11-29T19:36:07.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2789,18 +2803,18 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Ghostname Team improvement cycle 848",
-   "detail": "Cycle 848 complete: PSIM-T3 pair verified (specialist 30,416B gate 92, generic 41,574B gate 242). All 3 PSIM pairs collected; sealing 849, judging 851.",
-   "currentTask": "Cycle 848 complete: PSIM-T3 pair verified",
-   "lastHeartbeat": "2026-11-29T19:23:00.000Z",
-   "observedAt": "2026-11-29T19:23:00.000Z",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran OK at 03:31 PHT: 0 new leads, 0 alerts sent, watermark unchanged.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-11-29T19:32:00.000Z",
+   "observedAt": "2026-11-29T19:32:00.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
+   "category": "chatsuki"
   },
   {
    "agentId": "team-panel-simulator-psim-t3-generic",
