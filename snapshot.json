@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T21:35:13.000Z",
- "summary": "Ghostname Team improvement cycle 855 running: routing check 143.",
+ "generatedAt": "2026-11-29T21:40:59.000Z",
+ "summary": "Routing check 855 panel done: Watcher 8-0 on RC-T1, RC-T2, RC-T3; ML Engineer 6-2 on RC-T4; Data Integrity Auditor 6-1-1 on RC-T5.",
  "agents": [
   {
    "agentId": null,
@@ -2831,16 +2831,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "routing-check-855-panel",
+   "name": "Routing check 855 panel",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check 855 panel",
+   "detail": "Done: Watcher 8-0 x3, ML Engineer 6-2 on RC-T4, Data Integrity Auditor 6-1-1 on RC-T5. Files filed.",
+   "currentTask": "Panel picks filed for routing check 855",
+   "lastHeartbeat": "2026-11-29T21:40:59.000Z",
+   "observedAt": "2026-11-29T21:40:59.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done 05:31 PHT: 0 new leads, 0 alerts sent, watermark unchanged.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-11-29T21:32:00.000Z",
-   "observedAt": "2026-11-29T21:32:00.000Z",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Exit 0.",
+   "currentTask": "Lead poll complete, no new leads.",
+   "lastHeartbeat": "2026-11-29T21:37:00.000Z",
+   "observedAt": "2026-11-29T21:37:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4211,20 +4225,6 @@
    "title": "TD-R3 generic solver",
    "detail": "Generic solver posted its own start and completion snapshots. TD-R3 generic done, gate 33 exit 0.",
    "currentTask": "TD-R3 generic complete",
-   "lastHeartbeat": "2026-11-29T06:11:00.000Z",
-   "observedAt": "2026-11-29T06:11:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam team"
-  },
-  {
-   "agentId": "team-thumbnail-designer",
-   "name": "Thumbnail Designer",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "TD-R3 specialist solver",
-   "detail": "Carried by cycle parent: specialist start snapshot (its own start post failed once on invalid args; completion succeeded). TD-R3 specialist done, gate 36 exit 0.",
-   "currentTask": "TD-R3 specialist complete",
    "lastHeartbeat": "2026-11-29T06:11:00.000Z",
    "observedAt": "2026-11-29T06:11:00.000Z",
    "needsUser": false,
