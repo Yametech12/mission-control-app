@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T23:33:45.000Z",
- "summary": "DC-T2 specialist drill complete: Q1 to Q10 drilled, gate passed 127 assertions, 9-item cannot-answer-yet list.",
+ "generatedAt": "2026-11-29T23:41:32.000Z",
+ "summary": "DC-T3 generic solver working on timed rehearsal plan.",
  "agents": [
   {
    "agentId": null,
@@ -969,16 +969,16 @@
    "category": "SASE"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
+   "agentId": "team-improvement-cycle-dc-t3-generic",
+   "name": "DC-T3 generic solver",
+   "role": "builder",
    "agentStatus": "active",
    "status": "working",
-   "title": "Improvement Cycle 862",
-   "detail": "Cycle 862 started: Defense Coach validation, DC-T2 drill record session 1 (worst ten Q1-Q10), solver pair dispatching.",
-   "currentTask": "Cycle 862: dispatch Defense Coach DC-T2 solver pair",
-   "lastHeartbeat": "2026-11-29T23:25:00.000Z",
-   "observedAt": "2026-11-29T23:25:00.000Z",
+   "title": "DC-T3 generic solver",
+   "detail": "DC-T3 generic solver started: timing plan for ChapterSplit v2 deck, recorded total 17:28 of 20:00.",
+   "currentTask": "DC-T3 generic run: building timed rehearsal plan from scripts and deck",
+   "lastHeartbeat": "2026-11-29T23:41:32.000Z",
+   "observedAt": "2026-11-29T23:41:32.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   },
@@ -2789,32 +2789,46 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "dc-t2-generic",
-   "name": "DC-T2 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DC-T2 generic solver",
-   "detail": "DC-T2 generic done: 10 answers drilled, 4 ready, 6 cannot-answer-yet, 9 fix items, gate 78 assertions pass.",
-   "currentTask": "DC-T2 generic run complete: drill record, gate, and delivery note delivered",
-   "lastHeartbeat": "2026-11-29T23:33:00.000Z",
-   "observedAt": "2026-11-29T23:33:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam team validation"
-  },
-  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done 07:31 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-11-29T23:31:52.000Z",
-   "observedAt": "2026-11-29T23:31:52.000Z",
+   "detail": "Check ran OK: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-29T23:37:00.000Z",
+   "observedAt": "2026-11-29T23:37:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "dc-t2-generic",
+   "name": "DC-T2 Generic",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DC-T2 Generic",
+   "detail": "DC-T2 generic (posted by cycle lead): drill record 17,723 bytes, gate 78 exit 0, 300s, both snapshots posted.",
+   "currentTask": "DC-T2 drill record delivered and verified",
+   "lastHeartbeat": "2026-11-29T23:37:00.000Z",
+   "observedAt": "2026-11-29T23:37:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "dc-t2-specialist",
+   "name": "DC-T2 Specialist",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DC-T2 Specialist",
+   "detail": "DC-T2 specialist (posted by cycle lead): drill record 21,450 bytes, gate 127 exit 0, 369s, both snapshots posted.",
+   "currentTask": "DC-T2 drill record delivered and verified",
+   "lastHeartbeat": "2026-11-29T23:37:00.000Z",
+   "observedAt": "2026-11-29T23:37:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "dc-t1-specialist",
@@ -4173,20 +4187,6 @@
    "observedAt": "2026-11-29T08:06:30.000Z",
    "needsUser": false,
    "category": "cse"
-  },
-  {
-   "agentId": "team-improvement-cycle-panel",
-   "name": "Routing Check Panel",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check 805 panel",
-   "detail": "Routing check 805 panel complete (posted by parent): Watcher 8-0 x3, DIA 5-2-1 and 5-1-1-1.",
-   "currentTask": "Routing check 805 panel complete",
-   "lastHeartbeat": "2026-11-29T07:39:55.000Z",
-   "observedAt": "2026-11-29T07:42:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
