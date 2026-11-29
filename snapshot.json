@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T21:07:00.000Z",
- "summary": "Chatsuki lead alert check complete: no new leads.",
+ "generatedAt": "2026-11-29T21:15:00.000Z",
+ "summary": "Improvement cycle 854 complete: DA-T2 generic re-dispatched, specialist pair verified. Scoreboard 39 validated, 13 flagged, 27 unvalidated of 79.",
  "agents": [
   {
    "agentId": null,
@@ -1009,6 +1009,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "da-t2-generic-solver",
+   "name": "DA-T2 generic solver",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "DA-T2 generic solver (cycle 854 re-run)",
+   "detail": "DA-T2 generic solver running (cycle 854 re-run); parent carries this item, solver posts its own snapshots too.",
+   "currentTask": "DA-T2 generic audit of v8 print copy, re-run cycle 854",
+   "lastHeartbeat": "2026-11-29T21:15:00.000Z",
+   "observedAt": "2026-11-29T21:15:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "team-da-t1-generic",
@@ -2817,32 +2831,32 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 854: Document Auditor DA-T2 generic re-run",
+   "detail": "Cycle 854 done: DA-T2 generic re-dispatched after 853 timeout; specialist verified (gate 250/250, 1017s). Collection cycle 855.",
+   "currentTask": "Cycle 854 done: DA-T2 generic re-run dispatched, specialist pair verified",
+   "lastHeartbeat": "2026-11-29T21:15:00.000Z",
+   "observedAt": "2026-11-29T21:15:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Lead poll complete, no new leads",
-   "lastHeartbeat": "2026-11-29T21:07:00.000Z",
-   "observedAt": "2026-11-29T21:07:00.000Z",
+   "detail": "Check ran OK at 05:11 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-11-29T21:12:00.000Z",
+   "observedAt": "2026-11-29T21:12:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "da-t2-specialist",
-   "name": "DA-T2 specialist solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DA-T2 specialist solver",
-   "detail": "v8 audit done: 2 High, 16 Medium, 14 Low defects; 6 placeholders open; gate 250 assertions passed",
-   "currentTask": "DA-T2 audit complete, deliverables filed",
-   "lastHeartbeat": "2026-11-29T21:06:27.000Z",
-   "observedAt": "2026-11-29T21:06:27.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   },
   {
    "agentId": "team-da-t1-specialist",
