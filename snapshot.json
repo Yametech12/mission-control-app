@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T04:07:30.000Z",
- "summary": "VE-R3 generic solver started.",
+ "generatedAt": "2026-11-29T04:16:00.000Z",
+ "summary": "CSE 12:15 slot done: C1-A004 reel live, C1-A002 answer dropped on Page, group drops skipped (no live copies).",
  "agents": [
   {
    "agentId": null,
@@ -1007,20 +1007,6 @@
    "currentTask": "Measuring GT101 shot boundaries by ffmpeg scene scores",
    "lastHeartbeat": "2026-11-29T04:07:30.000Z",
    "observedAt": "2026-11-29T04:07:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "ve-r3-specialist",
-   "name": "VE-R3 specialist solver",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "VE-R3 specialist solver",
-   "detail": "VE-R3 specialist started: probing GT101 final and measuring 12 shot boundaries.",
-   "currentTask": "VE-R3 cut verification: probing GT101 final",
-   "lastHeartbeat": "2026-11-29T04:07:00.000Z",
-   "observedAt": "2026-11-29T04:07:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   },
@@ -2845,6 +2831,34 @@
    "category": "ghostnameteam"
   },
   {
+   "agentId": "cse-qc-reel-1215",
+   "name": "CSE QC Reel 12:15",
+   "role": "poster",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CSE Quick Check Reel 12:15",
+   "detail": "Done: C1-A004 reel live https://www.facebook.com/reel/1511490380859035/; C1-A002 answer dropped on Page; group drops skipped (no live copies)",
+   "currentTask": "Done: reel live, morning answer dropped",
+   "lastHeartbeat": "2026-11-29T04:16:00.000Z",
+   "observedAt": "2026-11-29T04:16:00.000Z",
+   "needsUser": false,
+   "category": "cse"
+  },
+  {
+   "agentId": "ve-r3-specialist",
+   "name": "VE-R3 specialist solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "VE-R3 specialist solver",
+   "detail": "VE-R3 specialist done: 12 of 12 cuts on plan, PASS, gate 94 of 94, wall 391 s.",
+   "currentTask": "VE-R3 complete: 12 of 12 boundaries on plan, PASS",
+   "lastHeartbeat": "2026-11-29T04:13:00.000Z",
+   "observedAt": "2026-11-29T04:13:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "team-ve-r2-generic",
    "name": "VE-R2 generic solver",
    "role": "builder",
@@ -4201,34 +4215,6 @@
    "observedAt": "2026-11-28T11:34:30.000Z",
    "needsUser": false,
    "category": "ghostnam team"
-  },
-  {
-   "agentId": "cse-qc-evening-1930",
-   "name": "CSE Evening Poster",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Evening 19:30",
-   "detail": "CSE 19:30 done: Reel answer C dropped and verified; How to Order Day 2 live on Page, Public.",
-   "currentTask": "Evening slot done: Reel answer C1-N004 dropped, How to Order Day 2 posted",
-   "lastHeartbeat": "2026-11-28T11:31:00.000Z",
-   "observedAt": "2026-11-28T11:31:00.000Z",
-   "needsUser": false,
-   "category": "cse-reviewer"
-  },
-  {
-   "agentId": "team-generic-solver",
-   "name": "Generic Solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "TYPO-S3 generic solver",
-   "detail": "TYPO-S3 generic run complete (posted by cycle lead): 17,975 bytes / 3,356 words, gate 7/7 exit 0.",
-   "currentTask": "TYPO-S3 generic run complete",
-   "lastHeartbeat": "2026-11-28T10:44:00.000Z",
-   "observedAt": "2026-11-28T10:44:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   }
  ]
 }
