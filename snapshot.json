@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T21:06:27.000Z",
- "summary": "DA-T2 specialist solver complete: 32 defects found in v8 Chapters 1 to 3",
+ "generatedAt": "2026-11-29T21:07:00.000Z",
+ "summary": "Chatsuki lead alert check complete: no new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2817,6 +2817,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check complete: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Lead poll complete, no new leads",
+   "lastHeartbeat": "2026-11-29T21:07:00.000Z",
+   "observedAt": "2026-11-29T21:07:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "da-t2-specialist",
    "name": "DA-T2 specialist solver",
    "role": "auditor",
@@ -2829,20 +2843,6 @@
    "observedAt": "2026-11-29T21:06:27.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done, 0 new leads, 0 rows fetched. No alerts needed.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-29T21:02:00.000Z",
-   "observedAt": "2026-11-29T21:02:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-da-t1-specialist",
