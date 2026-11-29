@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T14:25:00.000Z",
- "summary": "SW2-R3 blind judgement complete: A wins 8.25 to 8.00",
+ "generatedAt": "2026-11-29T14:38:00.000Z",
+ "summary": "GT-235: production flow on branch main fully mapped (landing, demo, widget, login, dashboard, api/chat). Now diffing backend/phase-b-c flow changes.",
  "agents": [
   {
    "agentId": null,
@@ -983,18 +983,18 @@
    "category": "SASE"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
+   "agentId": "team:gt-235-flow-audit",
+   "name": "gt-235-flow-auditor",
+   "role": "auditor",
    "agentStatus": "active",
    "status": "working",
-   "title": "Improvement cycle 832: Scriptwriter retest 2 judging",
-   "detail": "Cycle 832 judging Scriptwriter retest 2 (SW2-R1/R2/R3): 3 blind QA judges dispatched, verdict lands this cycle.",
-   "currentTask": "Judging Scriptwriter retest 2, 3 blind QA judges",
-   "lastHeartbeat": "2026-11-29T14:16:00.000Z",
-   "observedAt": "2026-11-29T14:16:00.000Z",
+   "title": "GT-235 Chatsuki website flow audit",
+   "detail": "Milestone: production flow mapped from code. Checking backend branch deltas (Supabase session, real dashboard) next.",
+   "currentTask": "Diffing backend/phase-b-c flow against production main",
+   "lastHeartbeat": "2026-11-29T14:38:00.000Z",
+   "observedAt": "2026-11-29T14:38:00.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
+   "category": "chatsuki"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2789,6 +2789,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 832: Scriptwriter retest 2 judging",
+   "detail": "Cycle 832 done: Scriptwriter retest 2 judged 8.50 vs 7.83, 2W 1L, not a clear win. Scriptwriter FLAGGED after two failed rewrites. Scoreboard 39 validated, 13 flagged, 27 unvalidated.",
+   "currentTask": "Cycle 832 complete: Scriptwriter flagged",
+   "lastHeartbeat": "2026-11-29T14:29:00.000Z",
+   "observedAt": "2026-11-29T14:29:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "judge-sw2-r2",
    "name": "SW2-R2 blind judge",
    "role": "auditor",
@@ -4170,20 +4184,6 @@
    "detail": "CW-R2 judged blind: generic win 8.50 vs 8.00. Filed by parent.",
    "currentTask": "CW-R2 judgement filed",
    "lastHeartbeat": "2026-11-29T00:59:51.000Z",
-   "observedAt": "2026-11-29T01:05:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
-  },
-  {
-   "agentId": "team-cw-r3-judge",
-   "name": "CW-R3 QA Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CW-R3 judge (cycle 782)",
-   "detail": "CW-R3 judged blind: specialist win 8.25 vs 7.75. Filed by parent.",
-   "currentTask": "CW-R3 judgement filed",
-   "lastHeartbeat": "2026-11-29T00:59:50.000Z",
    "observedAt": "2026-11-29T01:05:00.000Z",
    "needsUser": false,
    "category": "ghostnam-team"
