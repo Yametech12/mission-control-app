@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T10:45:00.000Z",
- "summary": "Improvement cycle 818 in progress: sealing the Scriptwriter retest.",
+ "generatedAt": "2026-11-29T10:55:00.000Z",
+ "summary": "Cycle 819: judging the Scriptwriter retest (SW-R1 to SW-R3) blind.",
  "agents": [
   {
    "agentId": null,
@@ -983,18 +983,32 @@
    "category": "SASE"
   },
   {
+   "agentId": "chatsuki-buildplan",
+   "name": "chatsuki-build-plan",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Chatsuki build-plan pack",
+   "detail": "Started: drafting schema.sql, BUILD_PLAN.md, vertical-pages.md in chatsuki-build-plan/",
+   "currentTask": "Writing schema.sql (Supabase draft with RLS)",
+   "lastHeartbeat": "2026-11-29T10:55:58.000Z",
+   "observedAt": "2026-11-29T10:55:58.000Z",
+   "needsUser": false,
+   "category": "automation-sprints"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Team Improvement Cycle",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Improvement cycle 818: sealing Scriptwriter retest",
-   "detail": "Cycle 818 sealing Scriptwriter retest SW-R1 to SW-R3: neutralizing side markers, randomizing A/B mapping for judging 819.",
-   "currentTask": "Cycle 818: sealing the Scriptwriter retest pairs SW-R1 to SW-R3",
-   "lastHeartbeat": "2026-11-29T10:45:00.000Z",
-   "observedAt": "2026-11-29T10:45:00.000Z",
+   "title": "Ghostname Team Improvement Cycle 819",
+   "detail": "Cycle 819 judging Scriptwriter retest: 3 fresh-context QA judges scoring SW-R1, SW-R2, SW-R3 blind.",
+   "currentTask": "Cycle 819: judging the Scriptwriter retest SW-R1 to SW-R3 blind",
+   "lastHeartbeat": "2026-11-29T10:55:00.000Z",
+   "observedAt": "2026-11-29T10:55:00.000Z",
    "needsUser": false,
-   "category": "ghostanme-team"
+   "category": "ghostnameteam"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
