@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T04:20:30.000Z",
- "summary": "Cycle 792 complete: VE-R3 pair collected and verified, sealing 793, judging 794",
+ "generatedAt": "2026-11-29T04:31:16.000Z",
+ "summary": "Cycle 793: sealing the Video Editor retest pairs VE-R1, VE-R2, VE-R3 for blind judging.",
  "agents": [
   {
    "agentId": null,
@@ -995,6 +995,118 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team validation loop, cycle 793",
+   "detail": "Sealing Video Editor retest VE-R1 to VE-R3 into neutral A/B inputs with the mapping sealed, for judging cycle 794.",
+   "currentTask": "Sealing VE retest pairs for judging",
+   "lastHeartbeat": "2026-11-29T04:31:16.000Z",
+   "observedAt": "2026-11-29T04:31:16.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "gt-228-coordinator",
+   "name": "gt-228-coordinator",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-228 Pro Max team pass",
+   "detail": "Coordinator started GT-228; audit phase fanning out to six specialists (posted by job lead)",
+   "currentTask": "Phase 1 audit: briefing specialists",
+   "lastHeartbeat": "2026-11-29T04:29:22.000Z",
+   "observedAt": "2026-11-29T04:29:22.000Z",
+   "needsUser": false,
+   "category": "trading"
+  },
+  {
+   "agentId": "gt-228-qa-tester",
+   "name": "gt-228-qa-tester",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-228 QA Tester audit",
+   "detail": "Exercising every published action on the Pro Max console (posted by job lead)",
+   "currentTask": "Action exercise and error hunt",
+   "lastHeartbeat": "2026-11-29T04:29:22.000Z",
+   "observedAt": "2026-11-29T04:29:22.000Z",
+   "needsUser": false,
+   "category": "trading"
+  },
+  {
+   "agentId": "gt-228-live-verifier",
+   "name": "gt-228-live-verifier",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-228 Live Verifier audit",
+   "detail": "Comparing lane status figures against official source files (posted by job lead)",
+   "currentTask": "Figure comparison vs official sources",
+   "lastHeartbeat": "2026-11-29T04:29:22.000Z",
+   "observedAt": "2026-11-29T04:29:22.000Z",
+   "needsUser": false,
+   "category": "trading"
+  },
+  {
+   "agentId": "gt-228-web-perf",
+   "name": "gt-228-web-perf",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-228 Web Performance audit",
+   "detail": "Measuring payload sizes, load order, polling and caching (posted by job lead)",
+   "currentTask": "Payload and load order measurement",
+   "lastHeartbeat": "2026-11-29T04:29:22.000Z",
+   "observedAt": "2026-11-29T04:29:22.000Z",
+   "needsUser": false,
+   "category": "trading"
+  },
+  {
+   "agentId": "gt-228-design-auditor",
+   "name": "gt-228-design-auditor",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-228 Design Auditor check",
+   "detail": "Phone readability and simulation labelling audit, no redesign (posted by job lead)",
+   "currentTask": "Labelling and readability audit",
+   "lastHeartbeat": "2026-11-29T04:29:22.000Z",
+   "observedAt": "2026-11-29T04:29:22.000Z",
+   "needsUser": false,
+   "category": "trading"
+  },
+  {
+   "agentId": "gt-228-fresh-eye",
+   "name": "gt-228-fresh-eye",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-228 Fresh-Eye Review",
+   "detail": "First-time reader pass: honesty of presentation and confusing figures (posted by job lead)",
+   "currentTask": "Fresh-eye honesty review",
+   "lastHeartbeat": "2026-11-29T04:29:22.000Z",
+   "observedAt": "2026-11-29T04:29:22.000Z",
+   "needsUser": false,
+   "category": "trading"
+  },
+  {
+   "agentId": "gt-228-watcher",
+   "name": "gt-228-watcher",
+   "role": "monitor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-228 Watcher ops check",
+   "detail": "Verifying the 4h lane status refresh job and snapshot freshness (posted by job lead)",
+   "currentTask": "Refresh cron and snapshot age check",
+   "lastHeartbeat": "2026-11-29T04:29:22.000Z",
+   "observedAt": "2026-11-29T04:29:22.000Z",
+   "needsUser": false,
+   "category": "trading"
   },
   {
    "agentId": "team-audio-engineer",
@@ -2803,20 +2915,6 @@
    "category": "ghostnameteam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team validation loop cycle 792",
-   "detail": "Cycle 792 done: VE-R3 pair collected, both gates exit 0, 12/12 cuts on plan both sides",
-   "currentTask": "Cycle 792 complete: VE-R3 pair collected",
-   "lastHeartbeat": "2026-11-29T04:20:30.000Z",
-   "observedAt": "2026-11-29T04:20:30.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
    "agentId": "ve-r3-generic",
    "name": "VE-R3 generic solver",
    "role": "builder",
@@ -4187,6 +4285,20 @@
    "observedAt": "2026-11-28T11:41:10.000Z",
    "needsUser": false,
    "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-improvement-cycle-iid-s1-generic",
+   "name": "IID-S1 generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "IID-S1 generic solver",
+   "detail": "IID-S1 generic: 6,654 bytes / 1,183 words, gate 11/11, READ-BACK PASS. Posted by cycle lead.",
+   "currentTask": "IID-S1 generic run complete",
+   "lastHeartbeat": "2026-11-28T11:34:30.000Z",
+   "observedAt": "2026-11-28T11:34:30.000Z",
+   "needsUser": false,
+   "category": "ghostnam team"
   }
  ]
 }
