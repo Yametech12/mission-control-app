@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-11-29T13:46:25.000Z",
- "summary": "GT-234 Chatsuki backend build started: Phase B wiring, keep-alive activation, RLS gate, Phase C dashboard on branch backend/phase-b-c.",
+ "generatedAt": "2026-11-29T13:50:00.000Z",
+ "summary": "GT-234: keep-alive workflow proof blocked on missing table GRANTs for the anon role (42501, proven twice). Fix SQL prepared as an exact parent step. Phase B wiring builder in flight.",
  "agents": [
+  {
+   "agentId": "team:gt-234-backend",
+   "name": "GT-234 Backend Coordinator",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "attention",
+   "title": "GT-234 Chatsuki backend build",
+   "detail": "Keep-alive workflow runs failed twice: 42501 permission denied on public.keepalive (RLS policies exist, table GRANTs missing). 002_grants.sql prepared for parent to run in SQL Editor after schema.sql. Systems Builder wiring Phase B now.",
+   "currentTask": "Keep-alive proof waiting on grants fix; Phase B wiring in flight",
+   "lastHeartbeat": "2026-11-29T13:50:00.000Z",
+   "observedAt": "2026-11-29T13:50:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki-backend"
+  },
   {
    "agentId": null,
    "name": "Chatsuki x Manus keep-alive",
@@ -983,18 +997,18 @@
    "category": "SASE"
   },
   {
-   "agentId": "team:gt-234-backend",
-   "name": "GT-234 Backend Coordinator",
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "GT-234 Chatsuki backend build",
-   "detail": "Coordinator started. Reading specs done; creating branch backend/phase-b-c from redesign/buhay and dispatching builders.",
-   "currentTask": "Branch setup and builder dispatch for Phase B wiring",
-   "lastHeartbeat": "2026-11-29T13:46:25.000Z",
-   "observedAt": "2026-11-29T13:46:25.000Z",
+   "title": "Improvement cycle 830: routing check",
+   "detail": "Cycle 830 routing check started: VERITY snapshot 59, MONTRA, BULLA, F6 seq 84, health cycle 283rd pass.",
+   "currentTask": "Cycle 830 routing check (138th): 5 fresh Nov 29 legs",
+   "lastHeartbeat": "2026-11-29T13:47:27.000Z",
+   "observedAt": "2026-11-29T13:47:27.000Z",
    "needsUser": false,
-   "category": "chatsuki-backend"
+   "category": "ghostnam-team"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2803,20 +2817,6 @@
    "category": "chatsuki"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 829: SW2-R3 collected",
-   "detail": "Cycle 829 done: SW2-R3 pair collected and verified (specialist gate 58/58, generic 60/60; K1-K5 pass both, K6 shared miss). All 3 SW2 pairs collected.",
-   "currentTask": "Cycle 829 complete: SW2-R3 pair collected and verified",
-   "lastHeartbeat": "2026-11-29T13:40:00.000Z",
-   "observedAt": "2026-11-29T13:40:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
    "agentId": "team-sw2-r3-specialist",
    "name": "SW2-R3 Specialist",
    "role": "builder",
@@ -4185,6 +4185,20 @@
    "currentTask": "CW-R3 captions done",
    "lastHeartbeat": "2026-11-29T00:27:53.000Z",
    "observedAt": "2026-11-29T00:27:53.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
+   "agentId": "team:cw-r1-generic",
+   "name": "CW-R1 generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CW-R1 generic solver",
+   "detail": "CW-R1 generic: 1,441 bytes, 233 words, gate 37/37 exit 0, 164s. Posted by cycle parent.",
+   "currentTask": "CW-R1 generic solve complete",
+   "lastHeartbeat": "2026-11-28T23:53:28.000Z",
+   "observedAt": "2026-11-28T23:58:00.000Z",
    "needsUser": false,
    "category": "ghostnam-team"
   }
