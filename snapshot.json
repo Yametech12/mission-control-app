@@ -1,7 +1,49 @@
 {
- "generatedAt": "2026-11-29T20:16:43.000Z",
- "summary": "Cycle 851: Panel Simulator judged 8.42/7.83, card rewritten.",
+ "generatedAt": "2026-11-29T20:21:06.000Z",
+ "summary": "Cycle 852: Document Auditor validation opening, DA-T1 solvers running.",
  "agents": [
+  {
+   "agentId": null,
+   "name": "Chatsuki x Manus keep-alive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Chatsuki x Manus keep-alive",
+   "detail": "Paused: required device offline, 6 consecutive failures; last success 03:26 PST. Retries automatically when the device is back.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-29T20:16:58.000Z",
+   "needsUser": true,
+   "category": "Chatsuki"
+  },
+  {
+   "agentId": null,
+   "name": "Zulti Monday promo code check",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Zulti Monday promo code check",
+   "detail": "3 consecutive failures; last run Nov 23 failed and last success was Nov 4. Next check due Mon 09:00 PST.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-29T20:16:58.000Z",
+   "needsUser": false,
+   "category": "Zulti"
+  },
+  {
+   "agentId": null,
+   "name": "1-week training sprint daily checkpoint",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "1-week training sprint daily checkpoint",
+   "detail": "2 consecutive failures; last run Sun 08:08 PST failed and the job has no recorded success yet.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-29T20:16:58.000Z",
+   "needsUser": false,
+   "category": "Trading"
+  },
   {
    "agentId": null,
    "name": "CSE Page comment watch",
@@ -15,20 +57,6 @@
    "observedAt": "2026-11-29T18:49:30.000Z",
    "needsUser": false,
    "category": "CSE"
-  },
-  {
-   "agentId": null,
-   "name": "Chatsuki x Manus keep-alive exchange",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: device offline, 3 consecutive failures. Last failure 02:25 PHT; last success 01:52 PHT. Retries when the device is back.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T18:25:43.000Z",
-   "needsUser": true,
-   "category": "Chatsuki"
   },
   {
    "agentId": null,
@@ -129,20 +157,6 @@
    "category": "api-trading"
   },
   {
-   "agentId": null,
-   "name": "1-week training sprint daily checkpoint",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "1-week training sprint daily checkpoint",
-   "detail": "2 consecutive failures; last run failed at 08:08 PHT Nov 29 and has never succeeded. Next run 08:04 PHT today.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T00:08:50.000Z",
-   "needsUser": false,
-   "category": "Trading"
-  },
-  {
    "agentId": "cse-quick-check-6h",
    "name": "CSE Quick Check 06:30",
    "role": "poster",
@@ -163,7 +177,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "CSE Quick Check morning 06:30",
-   "detail": "Nov 29 run failed: Page post live, but group copy was removed within ~2 min. Group treated as banned pending owner decision.",
+   "detail": "Nov 29 run failed: Page post went live but the group copy was removed within about 2 minutes; group treated as banned pending owner decision.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-11-28T22:35:29.000Z",
@@ -995,6 +1009,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Cycle 852: Document Auditor validation",
+   "detail": "Opening first test for Document Auditor (row 54, P3); DA-T1 audit pair running.",
+   "currentTask": "Cycle 852: filing DA tasks and keys, dispatching DA-T1 solvers",
+   "lastHeartbeat": "2026-11-29T20:21:06.000Z",
+   "observedAt": "2026-11-29T20:21:06.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2789,30 +2817,16 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle-psim-t1-judge",
-   "name": "PSIM-T1 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "PSIM-T1 Judge",
-   "detail": "PSIM-T1 judged (posted by cycle lead): Side B wins 8.75 vs 7.5. Start snapshot failed once on schema; completion posted.",
-   "currentTask": "PSIM-T1 judging complete: Side B wins 8.75 vs 7.5",
-   "lastHeartbeat": "2026-11-29T20:11:01.000Z",
-   "observedAt": "2026-11-29T20:16:43.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
    "agentId": "chatsuki-lead-alert",
    "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new leads, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-11-29T20:12:10.000Z",
-   "observedAt": "2026-11-29T20:12:10.000Z",
+   "detail": "Check ran OK, 0 new leads, 0 rows fetched. No alerts sent.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-29T20:17:30.000Z",
+   "observedAt": "2026-11-29T20:17:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4184,6 +4198,20 @@
    "detail": "TD-R2 generic: CSE QUICK CHECK cover, gate 51 exit 0, 556s. Posted by cycle parent.",
    "currentTask": "TD-R2 cover complete",
    "lastHeartbeat": "2026-11-29T05:49:34.000Z",
+   "observedAt": "2026-11-29T05:55:48.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "td-r2-specialist",
+   "name": "TD-R2 Specialist",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "TD-R2 specialist solver",
+   "detail": "TD-R2 specialist: SUMBONG WALL 108px cover, gate 53 exit 0, 794s. Posted by cycle parent.",
+   "currentTask": "TD-R2 cover complete",
+   "lastHeartbeat": "2026-11-29T05:53:56.000Z",
    "observedAt": "2026-11-29T05:55:48.000Z",
    "needsUser": false,
    "category": "ghostname-team"
