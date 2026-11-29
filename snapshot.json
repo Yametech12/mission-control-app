@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T14:04:00.000Z",
- "summary": "GT-234: Phase B wiring verified (33 tests, lint and build green). Phase C builder in flight. Keep-alive: workflow in repo, cron ping registered, anon key extracted to kit .env; live proof still blocked on 002_grants.sql (three workflow runs, 42501). RLS gate test pack written.",
+ "generatedAt": "2026-11-29T14:09:00.000Z",
+ "summary": "GT-234 complete: Phase B wiring and Phase C dashboard built on branch backend/phase-b-c, QA verdict PASS (44 tests, lint and build green). RLS gate static PASS, live run and keep-alive proof wait on parent steps (grants first), all listed exactly in the backend report.",
  "agents": [
   {
    "agentId": null,
@@ -981,34 +981,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team:gt-234-backend",
-   "name": "GT-234 Backend Coordinator",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-234 Chatsuki backend build",
-   "detail": "Phase B verified by coordinator. Phase C (dashboard on Supabase) in flight. Keep-alive proof awaits parent running 002_grants.sql; RLS test pack ready at GT-20261129-234-reports/rls-gate.",
-   "currentTask": "Coordinating Phase C build; RLS pack and keep-alive activation done up to the grants step",
-   "lastHeartbeat": "2026-11-29T14:04:00.000Z",
-   "observedAt": "2026-11-29T14:04:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki-backend"
-  },
-  {
-   "agentId": "team:gt-234-site-builder",
-   "name": "GT-234 Site Builder",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-234 Site Builder (Phase C dashboard)",
-   "detail": "In flight: dashboard backed by Supabase (business profile, connections records, price sheet editor, bookings view) plus single-source sheet for the demo and site bot, demo fallback preserved.",
-   "currentTask": "Building Phase C dashboard on the data layer",
-   "lastHeartbeat": "2026-11-29T14:04:00.000Z",
-   "observedAt": "2026-11-29T14:04:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki-backend"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2817,16 +2789,58 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team:gt-234-backend",
+   "name": "GT-234 Backend Coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-234 Chatsuki backend build",
+   "detail": "Complete. Backend report filed. Open parent steps: run 002_grants.sql, configure the Google provider, create RLS test users; then the gate live run and keep-alive proof follow.",
+   "currentTask": "Done: final report at GT-20261129-234-reports/backend-report.md",
+   "lastHeartbeat": "2026-11-29T14:09:00.000Z",
+   "observedAt": "2026-11-29T14:09:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki-backend"
+  },
+  {
    "agentId": "team:gt-234-systems-builder",
    "name": "GT-234 Systems Builder",
    "role": "builder",
    "agentStatus": "offline",
    "status": "completed",
    "title": "GT-234 Systems Builder (Phase B wiring)",
-   "detail": "Completed and coordinator-verified: supabase-js client, auth helpers, typed data layer, session restore and dashboard guard. 33 tests pass, lint and build green. Posted by the job lead; the builder session had no savesnapshot access.",
-   "currentTask": "Done: Phase B wiring (commits 0d89718, 4706b61, a4fae8d)",
-   "lastHeartbeat": "2026-11-29T14:04:00.000Z",
-   "observedAt": "2026-11-29T14:04:00.000Z",
+   "detail": "Completed and verified: supabase-js client, auth helpers, typed data layer, session restore, dashboard guard. Posted by the job lead; the builder session had no savesnapshot access.",
+   "currentTask": "Done: Phase B wiring (0d89718, 4706b61, a4fae8d)",
+   "lastHeartbeat": "2026-11-29T14:09:00.000Z",
+   "observedAt": "2026-11-29T14:09:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki-backend"
+  },
+  {
+   "agentId": "team:gt-234-site-builder",
+   "name": "GT-234 Site Builder",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-234 Site Builder (Phase C dashboard)",
+   "detail": "Completed and QA-verified: real-mode dashboard, connections records, price sheet editor, bookings view, single-source sheet; demo mode untouched. Posted by the job lead; the builder session had no savesnapshot access.",
+   "currentTask": "Done: Phase C (48b7255, a90ab09, 066b630)",
+   "lastHeartbeat": "2026-11-29T14:09:00.000Z",
+   "observedAt": "2026-11-29T14:09:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki-backend"
+  },
+  {
+   "agentId": "team:gt-234-qa",
+   "name": "GT-234 QA Tester and Live Verifier",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-234 QA verification",
+   "detail": "Completed: full pass plus D1 re-check. One defect found (unscoped price update), fixed in 679b49c, re-verified FIXED. Overall branch verdict PASS. Posted by the job lead.",
+   "currentTask": "Done: qa-verification.md, overall PASS",
+   "lastHeartbeat": "2026-11-29T14:09:00.000Z",
+   "observedAt": "2026-11-29T14:09:00.000Z",
    "needsUser": false,
    "category": "chatsuki-backend"
   },
@@ -4173,48 +4187,6 @@
    "observedAt": "2026-11-29T01:03:00.000Z",
    "needsUser": false,
    "category": "shadow-army research"
-  },
-  {
-   "agentId": "shadow-army-improvement-gt227",
-   "name": "shadow-army-improvement-gt227",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Shadow Army Improvement (GT-227)",
-   "detail": "GT-227 complete: GT-221/222 closed; all GT-223 P1 fixes already landed by GT-226 and independently verified (suite 269 passed, live exits 2, all ledgers integrity OK). One item queued for parent: F-08 cron-body change.",
-   "currentTask": "GT-227 complete: verification pass done, report filed",
-   "lastHeartbeat": "2026-11-29T00:58:00.000Z",
-   "observedAt": "2026-11-29T00:58:00.000Z",
-   "needsUser": false,
-   "category": "trading"
-  },
-  {
-   "agentId": "team-routing-panel-cycle-780",
-   "name": "Routing Check Panel 780",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check panel 780",
-   "detail": "Panel 780 done (posted by cycle lead): picks filed, 0 em dashes, no sealed-pick read.",
-   "currentTask": "Panel voting complete: Watcher 7-1, 8-0, 8-0, 7-1; Data Integrity Auditor 7-1",
-   "lastHeartbeat": "2026-11-29T00:37:15.000Z",
-   "observedAt": "2026-11-29T00:37:15.000Z",
-   "needsUser": false,
-   "category": "ghosting-name-team"
-  },
-  {
-   "agentId": "team:cw-r3-generic",
-   "name": "CW-R3 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CW-R3 generic solver",
-   "detail": "CW-R3 generic done: 7,837 bytes, 1,262 words, 412s, gate 98/98 exit 0 (posted by cycle lead).",
-   "currentTask": "CW-R3 captions done",
-   "lastHeartbeat": "2026-11-29T00:27:53.000Z",
-   "observedAt": "2026-11-29T00:27:53.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
   }
  ]
 }
