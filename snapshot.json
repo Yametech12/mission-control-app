@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T10:10:06.000Z",
- "summary": "Routing check 815 panel voting complete: Watcher x3, Automation Engineer, Data Integrity Auditor",
+ "generatedAt": "2026-11-29T10:13:09.000Z",
+ "summary": "Improvement cycle 815: routing check 135 scored 4 of 5; no rule fixes; scoreboard still 38 validated, 12 flagged, 29 unvalidated of 79.",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 815",
-   "detail": "Routing check 135 running: 5 fresh Nov 29 legs (VERITY 55, MONTRA, BULLA, F6 17:10, health 17:27).",
-   "currentTask": "Routing check 815: freshness verification and sealed picks",
-   "lastHeartbeat": "2026-11-29T10:07:14.000Z",
-   "observedAt": "2026-11-29T10:07:14.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2789,6 +2775,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 815",
+   "detail": "Routing check 135 done: 4 of 5. Matches Watcher x3, Data Integrity Auditor; miss RC-T4 (ML Engineer correct, panel Automation Engineer 5-2-1, new shape). No rule fixes.",
+   "currentTask": "Cycle 815 complete",
+   "lastHeartbeat": "2026-11-29T10:13:09.000Z",
+   "observedAt": "2026-11-29T10:13:09.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-routing-panel-815",
+   "name": "Routing panel 815",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing panel 815",
+   "detail": "Panel voting complete: Watcher x3, Automation Engineer, Data Integrity Auditor. Posted by cycle parent.",
+   "currentTask": "Panel voting complete",
+   "lastHeartbeat": "2026-11-29T10:13:09.000Z",
+   "observedAt": "2026-11-29T10:13:09.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "gt230-coordinator",
    "name": "gt230-coordinator",
    "role": "coordinator",
@@ -4157,34 +4171,6 @@
    "currentTask": "Complete: specs filed, both agents integrated, suite 252 passed, drills 14/14",
    "lastHeartbeat": "2026-11-28T16:12:00.000Z",
    "observedAt": "2026-11-28T16:12:00.000Z",
-   "needsUser": false,
-   "category": "trading"
-  },
-  {
-   "agentId": "team-mexc-shadow-training-gt222",
-   "name": "shadow-army-training-gt222",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Shadow Army skill training (GT-222)",
-   "detail": "GT-222 complete. Drills baseline 47/50, final 50/50. One real fix: SimBeru cash could go negative by rounding dust, fixed at cause. Full suite 234 passed. LiveBeru still refuses on every path.",
-   "currentTask": "GT-222 complete: drills 50 of 50, suite 234 passed",
-   "lastHeartbeat": "2026-11-28T16:12:00.000Z",
-   "observedAt": "2026-11-28T16:12:00.000Z",
-   "needsUser": false,
-   "category": "trading"
-  },
-  {
-   "agentId": "team-mexc-shadow-upgrade-gt221",
-   "name": "Shadow Army Upgrade Coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-221 Shadow Army pilot upgrade",
-   "detail": "GT-221 complete. Blocker 7 closed: no documented REST spot stop placement (UI only). Runbook and empty approval template written. 234 tests passed, live exits 2.",
-   "currentTask": "Complete: report filed at GT-20261128-221-reports/upgrade-report.md",
-   "lastHeartbeat": "2026-11-28T16:04:04.000Z",
-   "observedAt": "2026-11-28T16:04:04.000Z",
    "needsUser": false,
    "category": "trading"
   }
