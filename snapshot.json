@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T03:53:07.000Z",
- "summary": "VE-R2 generic solver started: GT101 caption audit and 15s proof",
+ "generatedAt": "2026-11-29T04:06:18.000Z",
+ "summary": "Cycle 792: VE-R3 solver pair running",
  "agents": [
   {
    "agentId": null,
@@ -997,32 +997,18 @@
    "category": "SASE"
   },
   {
-   "agentId": "team-ve-r2-generic",
-   "name": "VE-R2 generic solver",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "VE-R2 generic solver: GT101 caption audit",
-   "detail": "Started: probing GT101 final, auditing captions word for word, building proof clip.",
-   "currentTask": "Probing GT101 final and auditing captions",
-   "lastHeartbeat": "2026-11-29T03:53:07.000Z",
-   "observedAt": "2026-11-29T03:53:07.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
    "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
+   "name": "Team Improvement Cycle",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Ghostname Team improvement cycle 791",
-   "detail": "Cycle 791 started: VE-R2 solver pair (GT101 caption audit plus 15s proof).",
-   "currentTask": "Cycle 791: VE-R2 solvers (Video Editor retest)",
-   "lastHeartbeat": "2026-11-29T03:52:00.000Z",
-   "observedAt": "2026-11-29T03:52:00.000Z",
+   "title": "Ghostname Team validation loop cycle 792",
+   "detail": "Cycle 792 running: VE-R3 solver pair (Video Editor retest, cut verification)",
+   "currentTask": "Cycle 792: VE-R3 solver pair",
+   "lastHeartbeat": "2026-11-29T04:06:18.000Z",
+   "observedAt": "2026-11-29T04:06:18.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
+   "category": "ghostnameteam"
   },
   {
    "agentId": "team-audio-engineer",
@@ -2831,6 +2817,34 @@
    "category": "ghostnameteam"
   },
   {
+   "agentId": "team-ve-r2-generic",
+   "name": "VE-R2 generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "VE-R2 generic solver",
+   "detail": "Posted by job lead: VE-R2 generic done, gate 33/33, 294s. Its completion post failed once; carried here.",
+   "currentTask": "VE-R2 generic run complete",
+   "lastHeartbeat": "2026-11-29T03:58:00.000Z",
+   "observedAt": "2026-11-29T04:04:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-ve-r2-specialist",
+   "name": "VE-R2 specialist solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "VE-R2 specialist solver",
+   "detail": "Posted by job lead: VE-R2 specialist done, gate 41/41, 413s. Its dashboard posts failed; carried here.",
+   "currentTask": "VE-R2 specialist run complete",
+   "lastHeartbeat": "2026-11-29T04:01:00.000Z",
+   "observedAt": "2026-11-29T04:04:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "ve-r1-generic",
    "name": "Video Editor retest generic",
    "role": "builder",
@@ -4185,34 +4199,6 @@
    "currentTask": "TYPO-S3 generic run complete",
    "lastHeartbeat": "2026-11-28T10:44:00.000Z",
    "observedAt": "2026-11-28T10:44:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "team-typography-specialist",
-   "name": "Typography Specialist",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "TYPO-S3 specialist solver",
-   "detail": "TYPO-S3 specialist run complete (posted by cycle lead): 14,559 bytes / 2,548 words, gate 7/7 exit 0.",
-   "currentTask": "TYPO-S3 specialist run complete",
-   "lastHeartbeat": "2026-11-28T10:44:00.000Z",
-   "observedAt": "2026-11-28T10:44:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "team-typography-specialist",
-   "name": "Typography Specialist",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "TYPO-S1 Typography Specialist",
-   "detail": "TYPO-S1 done: type record shipped, 6 faces 61,640 B, gate 7/7 exit 0, read-back PASS.",
-   "currentTask": "TYPO-S1 record done: gate 7/7, read-back PASS",
-   "lastHeartbeat": "2026-11-28T10:17:50.000Z",
-   "observedAt": "2026-11-28T10:17:50.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
   }
