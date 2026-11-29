@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T10:55:00.000Z",
- "summary": "Cycle 819: judging the Scriptwriter retest (SW-R1 to SW-R3) blind.",
+ "generatedAt": "2026-11-29T10:57:42.000Z",
+ "summary": "Chatsuki build-plan pack complete: schema.sql, BUILD_PLAN.md, vertical-pages.md written to chatsuki-build-plan/.",
  "agents": [
   {
    "agentId": null,
@@ -981,20 +981,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "chatsuki-buildplan",
-   "name": "chatsuki-build-plan",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Chatsuki build-plan pack",
-   "detail": "Started: drafting schema.sql, BUILD_PLAN.md, vertical-pages.md in chatsuki-build-plan/",
-   "currentTask": "Writing schema.sql (Supabase draft with RLS)",
-   "lastHeartbeat": "2026-11-29T10:55:58.000Z",
-   "observedAt": "2026-11-29T10:55:58.000Z",
-   "needsUser": false,
-   "category": "automation-sprints"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2817,6 +2803,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-buildplan",
+   "name": "chatsuki-build-plan",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki build-plan pack",
+   "detail": "Complete: schema.sql (RLS draft), BUILD_PLAN.md (Phases A to D), vertical-pages.md (cafes + pickleball) in chatsuki-build-plan/",
+   "currentTask": "Done: build-plan pack delivered",
+   "lastHeartbeat": "2026-11-29T10:57:42.000Z",
+   "observedAt": "2026-11-29T10:57:42.000Z",
+   "needsUser": false,
+   "category": "automation-sprints"
+  },
+  {
    "agentId": "sw-r3-generic",
    "name": "SW-R3 generic solver",
    "role": "builder",
@@ -4201,20 +4201,6 @@
    "observedAt": "2026-11-28T16:36:14.000Z",
    "needsUser": false,
    "category": "ghostnam-team"
-  },
-  {
-   "agentId": "team-mexc-shadow-hardening-gt226",
-   "name": "Shadow Army Hardening Coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-226 Shadow Army hardening (GT-223 fix list)",
-   "detail": "GT-226 done: 14 of 14 GT-223 items applied (F-08 cron step flagged for parent), final suite 269 passed, live mode still exits 2. Report: ghostname-team/jobs/GT-20261128-226-reports/hardening-report.md",
-   "currentTask": "GT-226 complete: all 14 GT-223 fixes applied and verified, suite 269 passed",
-   "lastHeartbeat": "2026-11-28T16:25:28.000Z",
-   "observedAt": "2026-11-28T16:25:28.000Z",
-   "needsUser": false,
-   "category": "mexc"
   }
  ]
 }
