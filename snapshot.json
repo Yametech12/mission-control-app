@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T10:34:25.000Z",
- "summary": "SW-R3 specialist run complete: 22 demo prices swept, gate 36 of 36 passed, exit 0.",
+ "generatedAt": "2026-11-29T10:37:00.000Z",
+ "summary": "Cycle 817 complete: Scriptwriter retest SW-R3 pair collected and parent-verified; sealing 818, judging 819.",
  "agents": [
   {
    "agentId": null,
@@ -981,20 +981,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 817: Scriptwriter retest SW-R3 solvers",
-   "detail": "Cycle 817 running SW-R3 solvers (ClinicFlow price sweep): specialist and generic dispatched; sealing 818, judging 819.",
-   "currentTask": "Cycle 817: dispatch SW-R3 specialist and generic solvers",
-   "lastHeartbeat": "2026-11-29T10:30:00.000Z",
-   "observedAt": "2026-11-29T10:30:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2803,6 +2789,48 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 817: Scriptwriter retest SW-R3 collected",
+   "detail": "Cycle 817 done: SW-R3 pair verified (specialist 226s gate 36/36, generic 182s gate 39/39, all md5s match, 0 em dashes). K6 fails both; K4 key error found, solvers right. Sealing 818, judging 819.",
+   "currentTask": "Cycle 817 complete: SW-R3 pair collected and verified",
+   "lastHeartbeat": "2026-11-29T10:37:00.000Z",
+   "observedAt": "2026-11-29T10:37:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "sw-r3-generic",
+   "name": "SW-R3 generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SW-R3 generic solver",
+   "detail": "SW-R3 generic done: sweep-report 6629 bytes, fact-check 3202, gate 39/39 exit 0, 182s. Posted by parent (cycle 817).",
+   "currentTask": "SW-R3 generic run complete",
+   "lastHeartbeat": "2026-11-29T10:37:00.000Z",
+   "observedAt": "2026-11-29T10:37:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "sw-r3-specialist",
+   "name": "SW-R3 specialist solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SW-R3 specialist solver",
+   "detail": "SW-R3 specialist done: sweep-report 9304 bytes, fact-check 5404, gate 36/36 exit 0, 226s. Posted by parent (cycle 817).",
+   "currentTask": "SW-R3 specialist run complete",
+   "lastHeartbeat": "2026-11-29T10:37:00.000Z",
+   "observedAt": "2026-11-29T10:37:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-research-courts",
    "name": "chatsuki-courts-research",
    "role": "researcher",
@@ -4159,48 +4187,6 @@
    "observedAt": "2026-11-28T16:36:14.000Z",
    "needsUser": false,
    "category": "ghostnam-team"
-  },
-  {
-   "agentId": "team-mexc-shadow-hardening-gt226",
-   "name": "Shadow Army Hardening Coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-226 Shadow Army hardening (GT-223 fix list)",
-   "detail": "GT-226 done: 14 of 14 GT-223 items applied (F-08 cron step flagged for parent), final suite 269 passed, live mode still exits 2. Report: ghostname-team/jobs/GT-20261128-226-reports/hardening-report.md",
-   "currentTask": "GT-226 complete: all 14 GT-223 fixes applied and verified, suite 269 passed",
-   "lastHeartbeat": "2026-11-28T16:25:28.000Z",
-   "observedAt": "2026-11-28T16:25:28.000Z",
-   "needsUser": false,
-   "category": "mexc"
-  },
-  {
-   "agentId": "pd-t1-generic",
-   "name": "PD-T1 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "PD-T1 generic solver",
-   "detail": "PD-T1 generic poster done: 1080x1080, gate.js 64/64 pass. Numeral defect found: visible numeral reads as cropped 0, 1 fully off canvas.",
-   "currentTask": "PD-T1 poster done, gate 64/64 pass",
-   "lastHeartbeat": "2026-11-28T16:20:00.000Z",
-   "observedAt": "2026-11-28T16:20:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "pd-t1-specialist",
-   "name": "PD-T1 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "PD-T1 Sumbong Wall poster",
-   "detail": "PD-T1 done: Sumbong Wall poster C1-V021 built, viewed, gate.js 58/58 pass, exit 0.",
-   "currentTask": "PD-T1 poster complete, gate 58/58 pass",
-   "lastHeartbeat": "2026-11-28T16:19:00.000Z",
-   "observedAt": "2026-11-28T16:19:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   }
  ]
 }
