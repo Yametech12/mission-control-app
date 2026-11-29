@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T00:20:00.000Z",
- "summary": "Training sprint Day 2 checkpoint done: Kronos verdict blocked on both paths; dataset re-verified intact; owner input still needed.",
+ "generatedAt": "2026-11-29T00:20:30.000Z",
+ "summary": "CW-R3 solver started the three-caption buyer-hook set.",
  "agents": [
   {
    "agentId": "sprint-daily-checkpoint",
@@ -18,44 +18,30 @@
   },
   {
    "agentId": null,
-   "name": "Memory daily backup to Google Drive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Memory daily backup to Google Drive",
-   "detail": "25 consecutive failures; last success Nov 4. Latest failure is a platform spawn error (binding_retired), not a completed backup.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-28T23:17:18.000Z",
-   "needsUser": false,
-   "category": "Backup"
-  },
-  {
-   "agentId": null,
    "name": "Zulti Monday promo code check",
    "role": null,
    "agentStatus": null,
    "status": "attention",
    "title": "Zulti Monday promo code check",
-   "detail": "3 consecutive failures with the same platform spawn error; last success Nov 4, last failed Nov 23.",
+   "detail": "Last run Nov 23 failed; 3 consecutive failures and no success since Nov 4. Next run is Monday 09:00 Manila time.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-28T23:17:18.000Z",
+   "observedAt": "2026-11-29T00:16:32.000Z",
    "needsUser": false,
    "category": "Zulti"
   },
   {
    "agentId": null,
-   "name": "1-week training sprint daily checkpoint",
+   "name": "Training sprint daily checkpoint (Kronos)",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "1-week training sprint daily checkpoint",
-   "detail": "Last run failed Nov 28 08:07 PHT and has never succeeded. Next checkpoint due 08:04 PHT today.",
+   "title": "Training sprint daily checkpoint (Kronos)",
+   "detail": "Day 2 checkpoint failed: Kronos verdict not deliverable, no gauntlet results; VM path blocked pending owner go-ahead and Colab results unverified.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-28T23:17:18.000Z",
-   "needsUser": false,
+   "observedAt": "2026-11-29T00:08:50.000Z",
+   "needsUser": true,
    "category": "Trading"
   },
   {
@@ -79,7 +65,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "CSE Quick Check morning 06:30",
-   "detail": "Failed 06:35 PHT: Page post live, but group copy was removed within ~2 min. Group treated as banned pending owner decision; answer drop due 12:15 on Page only.",
+   "detail": "06:30 run failed after the Page post went live: a group copy was removed within about 2 minutes. Treat that group as banned pending owner decision.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-11-28T22:35:29.000Z",
@@ -141,6 +127,20 @@
    "observedAt": "2026-11-28T16:00:00.000Z",
    "needsUser": true,
    "category": "mexc-trading"
+  },
+  {
+   "agentId": null,
+   "name": "Memory daily backup to Google Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "Failed again Nov 28 at 23:30 with a spawn/binding error; 25 consecutive failures, last success Nov 4. Backup is not running.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-28T15:26:47.000Z",
+   "needsUser": false,
+   "category": "Backup"
   },
   {
    "agentId": null,
@@ -995,6 +995,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle 779",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 779: CW-R3 solvers",
+   "detail": "Cycle 779 running: CW-R3 solver pair (Caption Writer retest, 3-caption buyer-hook set with sweep).",
+   "currentTask": "CW-R3 solvers: Caption Writer retest task 3",
+   "lastHeartbeat": "2026-11-29T00:16:31.000Z",
+   "observedAt": "2026-11-29T00:16:31.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
   },
   {
    "agentId": "team-audio-engineer",
@@ -2675,6 +2689,34 @@
    "observedAt": null,
    "needsUser": false,
    "category": "Audit"
+  },
+  {
+   "agentId": "team:cw-r3-specialist",
+   "name": "CW-R3 specialist solver",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CW-R3 captions in progress",
+   "detail": "CW-R3 solver started: writing three clean captions, sweep note, answer notes, drops, gate.",
+   "currentTask": "CW-R3 three-caption buyer-hook set",
+   "lastHeartbeat": "2026-11-29T00:20:30.000Z",
+   "observedAt": null,
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
+   "agentId": "team:cw-r3-generic",
+   "name": "CW-R3 generic solver",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CW-R3 generic solver started",
+   "detail": "Writing three captions, sweep note, answer notes, and draft drops for C1-V001, C1-N001, C1-N020.",
+   "currentTask": "CW-R3 three-caption buyer-hook set",
+   "lastHeartbeat": "2026-11-29T00:20:30.000Z",
+   "observedAt": null,
+   "needsUser": false,
+   "category": "ghostnam-team"
   },
   {
    "agentId": "gt186-raw-archive",
