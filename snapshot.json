@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T17:44:19.000Z",
- "summary": "Cycle 843 sealed Livestream Producer pairs; judging cycle 844. Scoreboard 39 validated, 13 flagged, 27 unvalidated.",
+ "generatedAt": "2026-11-29T17:47:00.000Z",
+ "summary": "Chatsuki lead alert check ran clean: 0 new leads, no alerts needed.",
  "agents": [
   {
    "agentId": null,
@@ -2775,6 +2775,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check complete: 0 new leads, 0 alerts sent. Exit 0.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-29T17:47:00.000Z",
+   "observedAt": "2026-11-29T17:47:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt-242-coordinator",
    "name": "gt-242-coordinator",
    "role": "coordinator",
@@ -2801,20 +2815,6 @@
    "observedAt": "2026-11-29T17:44:19.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran 01:41 PHT: 0 new leads, 0 alerts sent. Lead feed healthy.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-29T17:42:04.000Z",
-   "observedAt": "2026-11-29T17:42:04.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "gt-241-coordinator",
