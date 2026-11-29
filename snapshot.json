@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T07:31:00.000Z",
- "summary": "CW2-R3 specialist solver finished: three captions, sweep, notes, drops; gate 108/108 exit 0.",
+ "generatedAt": "2026-11-29T07:33:00.000Z",
+ "summary": "Cycle 804 complete: CW2-R3 pair collected and verified; sealing 806, judging 807",
  "agents": [
   {
    "agentId": null,
@@ -995,20 +995,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 804: CW2-R3 solvers",
-   "detail": "Caption Writer second retest, CW2-R3 solver pair running; sealing 806, judging 807.",
-   "currentTask": "CW2-R3 solver pair, Caption Writer second retest",
-   "lastHeartbeat": "2026-11-29T07:27:00.000Z",
-   "observedAt": "2026-11-29T07:27:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2817,6 +2803,48 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team:cw2-r3-generic",
+   "name": "CW2-R3 generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CW2-R3 generic solver",
+   "detail": "CW2-R3 generic done: 8,933 bytes, 1,492 words, 168s, gate 111/111 (posted by cycle lead).",
+   "currentTask": "CW2-R3 generic output collected and verified",
+   "lastHeartbeat": "2026-11-29T07:33:00.000Z",
+   "observedAt": "2026-11-29T07:33:00.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
+   "agentId": "team:cw2-r3-specialist",
+   "name": "CW2-R3 specialist solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CW2-R3 specialist solver",
+   "detail": "CW2-R3 specialist done: 8,225 bytes, 1,370 words, 233s, gate 108/108 (posted by cycle lead).",
+   "currentTask": "CW2-R3 specialist output collected and verified",
+   "lastHeartbeat": "2026-11-29T07:33:00.000Z",
+   "observedAt": "2026-11-29T07:33:00.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 804: CW2-R3 collected",
+   "detail": "Cycle 804 done: CW2-R3 pair verified (spec 8,225b, gate 108; gen 8,933b, gate 111); sealing 806, judging 807.",
+   "currentTask": "Cycle 804 complete: CW2-R3 pair collected and verified",
+   "lastHeartbeat": "2026-11-29T07:33:00.000Z",
+   "observedAt": "2026-11-29T07:33:00.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
    "agentId": "team:cw2-r1-generic",
    "name": "CW2-R1 generic solver",
    "role": "builder",
@@ -4173,48 +4201,6 @@
    "observedAt": "2026-11-28T12:44:00.000Z",
    "needsUser": false,
    "category": "mexc-trading"
-  },
-  {
-   "agentId": "team-shadow-integrity-gt217",
-   "name": "Integrity Worker (Shadow Army)",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-217 Integrity Checks",
-   "detail": "Integrity PASS: counts 27 of 27 plus spot-checks, cache identical to GT-216, manifest audit N = 280 exact, recomputation of best config exact match. Posted by job lead.",
-   "currentTask": "Integrity complete: all checks PASS (coordinator ran cache checks after worker block)",
-   "lastHeartbeat": "2026-11-28T12:44:00.000Z",
-   "observedAt": "2026-11-28T12:44:00.000Z",
-   "needsUser": false,
-   "category": "mexc-trading"
-  },
-  {
-   "agentId": "team-improvement-cycle-judge-iid-s1",
-   "name": "Judge IID-S1",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Judge IID-S1 (posted by cycle lead)",
-   "detail": "IID-S1 judged blind: Candidate B 8.75 vs Candidate A 6.50, B wins, contamination clean.",
-   "currentTask": "IID-S1 judging complete",
-   "lastHeartbeat": "2026-11-28T12:39:11.000Z",
-   "observedAt": "2026-11-28T12:41:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "team-improvement-cycle-judge-iid-s2",
-   "name": "Judge IID-S2",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Judge IID-S2 (posted by cycle lead)",
-   "detail": "IID-S2 judged blind: Candidate A 8.75 vs Candidate B 7.50, A wins, contamination clean.",
-   "currentTask": "IID-S2 judging complete",
-   "lastHeartbeat": "2026-11-28T12:38:56.000Z",
-   "observedAt": "2026-11-28T12:41:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   }
  ]
 }
