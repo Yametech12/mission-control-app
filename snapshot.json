@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T00:35:56.000Z",
- "summary": "Routing panel cycle 780 voting in progress.",
+ "generatedAt": "2026-11-29T00:40:00.000Z",
+ "summary": "Ghostname Team improvement cycle 780 complete: routing check 4 of 5 vs the division leads; Caption Writer sealing 781, judging 782 next.",
  "agents": [
   {
    "agentId": "sprint-daily-checkpoint",
@@ -997,20 +997,6 @@
    "category": "SASE"
   },
   {
-   "agentId": "team-routing-panel-cycle-780",
-   "name": "Routing Panel Cycle 780",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Routing check cycle 780 panel votes",
-   "detail": "Panel voting started: 8 division leads voting on 5 fresh routing tasks (RC-T1 to RC-T5).",
-   "currentTask": "Voting on RC-T1 to RC-T5 from tasks and roster triggers",
-   "lastHeartbeat": "2026-11-29T00:35:56.000Z",
-   "observedAt": "2026-11-29T00:35:56.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
    "agentId": "cse-page-comment-watch",
    "name": "CSE Page Comment Watcher",
    "role": "monitor",
@@ -1023,20 +1009,6 @@
    "observedAt": "2026-11-29T00:32:05.000Z",
    "needsUser": false,
    "category": "cse"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 780",
-   "detail": "Cycle 780 routing check started: 5 fresh Nov 29 legs (VERITY snap 46, MONTRA, BULLA, F6, health cycle).",
-   "currentTask": "Cycle 780 routing check: 5 fresh Nov 29 legs, sealed picks, panel read",
-   "lastHeartbeat": "2026-11-29T00:30:00.000Z",
-   "observedAt": "2026-11-29T00:30:00.000Z",
-   "needsUser": false,
-   "category": "ghosting-name-team"
   },
   {
    "agentId": "team-audio-engineer",
@@ -2845,6 +2817,34 @@
    "category": "ghostnameteam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 780",
+   "detail": "Cycle 780 routing check done: 4 of 5 vs division leads; miss RC-T4 (ML Engineer vs panel Watcher 7-1); no rule fixes.",
+   "currentTask": "Cycle 780 routing check complete: 4 of 5 vs the leads",
+   "lastHeartbeat": "2026-11-29T00:40:00.000Z",
+   "observedAt": "2026-11-29T00:40:00.000Z",
+   "needsUser": false,
+   "category": "ghosting-name-team"
+  },
+  {
+   "agentId": "team-routing-panel-cycle-780",
+   "name": "Routing Check Panel 780",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check panel 780",
+   "detail": "Panel 780 done (posted by cycle lead): picks filed, 0 em dashes, no sealed-pick read.",
+   "currentTask": "Panel voting complete: Watcher 7-1, 8-0, 8-0, 7-1; Data Integrity Auditor 7-1",
+   "lastHeartbeat": "2026-11-29T00:37:15.000Z",
+   "observedAt": "2026-11-29T00:37:15.000Z",
+   "needsUser": false,
+   "category": "ghosting-name-team"
+  },
+  {
    "agentId": "team:cw-r3-generic",
    "name": "CW-R3 generic solver",
    "role": "builder",
@@ -4201,34 +4201,6 @@
    "observedAt": "2026-11-28T08:21:00.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "team-mexc-shadowarmy-gt199",
-   "name": "shadow-army-builder-gt199",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-199 Shadow Army framework build",
-   "detail": "GT-199 complete: integration map, charter registration, repo steps 1-2 built, 52 of 52 tests passing, staged plan for steps 3-12 filed.",
-   "currentTask": "GT-199 complete",
-   "lastHeartbeat": "2026-11-28T08:05:00.000Z",
-   "observedAt": "2026-11-28T08:05:00.000Z",
-   "needsUser": false,
-   "category": "trading"
-  },
-  {
-   "agentId": "typo-r3-generic",
-   "name": "TYPO-R3 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "TYPO-R3 generic solve",
-   "detail": "TYPO-R3 generic solve complete (posted by cycle lead): 7,156/1,857/3,842 B, gate 7/7 exit 0.",
-   "currentTask": "TYPO-R3 generic solve complete",
-   "lastHeartbeat": "2026-11-28T07:54:19.000Z",
-   "observedAt": "2026-11-28T07:54:19.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
