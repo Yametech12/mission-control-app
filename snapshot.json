@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T08:13:07.000Z",
- "summary": "Cycle 807 complete: Caption Writer FLAGGED after second failed retest",
+ "generatedAt": "2026-11-29T08:17:47.000Z",
+ "summary": "3 runs working now; recent CSE, Shadow Army and trading cycles completed. 5 items need attention, including the failed 06:30 CSE run, blocked Kronos sprint, and repeated backup and keep-alive failures.",
  "agents": [
   {
    "agentId": null,
@@ -31,76 +31,6 @@
    "category": "Messaging"
   },
   {
-   "agentId": null,
-   "name": "1-week training sprint daily checkpoint",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "1-week training sprint daily checkpoint",
-   "detail": "2 consecutive failures and no successful run recorded; last run today 08:08 PHT failed with no recorded reason. Next run Mon 08:04 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T07:16:53.000Z",
-   "needsUser": false,
-   "category": "Trading"
-  },
-  {
-   "agentId": null,
-   "name": "Memory daily backup to Google Drive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Memory daily backup to Google Drive",
-   "detail": "25 consecutive failures; last run Nov 28 failed with no recorded reason, last success Nov 4. Next run 23:30 PHT tonight.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T07:16:35.000Z",
-   "needsUser": false,
-   "category": "Backup"
-  },
-  {
-   "agentId": null,
-   "name": "Zulti Monday promo code check",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Zulti Monday promo code check",
-   "detail": "3 consecutive failures; last run Nov 23 failed with no recorded reason, last success Nov 4. Next run Mon 09:00 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T07:16:35.000Z",
-   "needsUser": false,
-   "category": "Zulti"
-  },
-  {
-   "agentId": null,
-   "name": "CSE Quick Check morning 06:30",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE Quick Check morning 06:30",
-   "detail": "Today's 06:30 run failed with no recorded reason; last success Nov 28. Next run Mon 06:30 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T07:16:26.000Z",
-   "needsUser": false,
-   "category": "CSE"
-  },
-  {
-   "agentId": null,
-   "name": "Epimetheus Supabase keep-alive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Epimetheus Supabase keep-alive",
-   "detail": "Attention: 8 consecutive failures; last success 2026-11-02. Last run failed without a recorded reason.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T04:16:36.000Z",
-   "needsUser": false,
-   "category": "Epimetheus"
-  },
-  {
    "agentId": "sprint-daily-checkpoint",
    "name": "Sprint Daily Checkpoint",
    "role": "monitor",
@@ -113,6 +43,20 @@
    "observedAt": "2026-11-29T00:20:00.000Z",
    "needsUser": true,
    "category": "api-trading"
+  },
+  {
+   "agentId": null,
+   "name": "Training sprint daily checkpoint blocked",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Training sprint daily checkpoint blocked",
+   "detail": "Day 2 checkpoint failed (2nd straight): Kronos verdict not deliverable; owner step pending, Colab results or plain-words VM go-ahead.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-29T00:08:50.000Z",
+   "needsUser": true,
+   "category": "Trading"
   },
   {
    "agentId": "cse-quick-check-6h",
@@ -129,6 +73,20 @@
    "category": "cse"
   },
   {
+   "agentId": null,
+   "name": "CSE Quick Check morning 06:30 failed",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE Quick Check morning 06:30 failed",
+   "detail": "06:30 run failed: Page post live, but group copy was removed within about 2 minutes; that group treated as banned pending owner decision.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-28T22:35:29.000Z",
+   "needsUser": true,
+   "category": "CSE Reviewer"
+  },
+  {
    "agentId": "team-mexc-kronos-k3-gt220",
    "name": "kronos-k3-coordinator",
    "role": "coordinator",
@@ -141,6 +99,20 @@
    "observedAt": "2026-11-28T16:00:00.000Z",
    "needsUser": true,
    "category": "mexc-trading"
+  },
+  {
+   "agentId": null,
+   "name": "Memory Drive backup failing",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory Drive backup failing",
+   "detail": "Daily memory backup to Drive failed Nov 28, 25th consecutive failure; last success was Nov 4.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-28T15:26:47.000Z",
+   "needsUser": false,
+   "category": "Operations"
   },
   {
    "agentId": null,
@@ -981,6 +953,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 808",
+   "detail": "Cycle 808 started: Audio Engineer retest opening (row 26, P3, rewrite 1, judged 769 at 8.29/7.46). Filing AE-R1 to AE-R3 tasks with sealed keys.",
+   "currentTask": "Cycle 808: Audio Engineer retest opening, AE-R1 pair",
+   "lastHeartbeat": "2026-11-29T08:18:04.000Z",
+   "observedAt": "2026-11-29T08:18:04.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2831,20 +2817,6 @@
    "category": "ghostnam-team"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 807",
-   "detail": "Cycle 807 judged Caption Writer second retest 8.17 vs 7.67, 2W 1L, not a clear win; Caption Writer FLAGGED, scoreboard 37/12/30",
-   "currentTask": "Cycle 807 complete: Caption Writer FLAGGED",
-   "lastHeartbeat": "2026-11-29T08:13:07.000Z",
-   "observedAt": "2026-11-29T08:13:07.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
-  },
-  {
    "agentId": "cse-quick-check-1600",
    "name": "CSE Quick Check 16:00",
    "role": "poster",
@@ -4187,6 +4159,20 @@
    "observedAt": "2026-11-28T13:03:00.000Z",
    "needsUser": false,
    "category": "validation"
+  },
+  {
+   "agentId": "team-mexc-hunt2-gt217",
+   "name": "Config Hunt 2 Coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-217 Config Hunt Round 2 (Coordinator)",
+   "detail": "GT-217 complete. 280 trials, zero survivors, no candidate. Best corrected t 3.5797 cleared the Bonferroni bar (3.5699) but failed trade count and train bars; recorded as a research lead only.",
+   "currentTask": "GT-217 complete: hunt report filed, verdict zero survivors",
+   "lastHeartbeat": "2026-11-28T12:44:00.000Z",
+   "observedAt": "2026-11-28T12:44:00.000Z",
+   "needsUser": false,
+   "category": "mexc-trading"
   }
  ]
 }
