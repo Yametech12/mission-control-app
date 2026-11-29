@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T23:00:00.000Z",
- "summary": "Improvement cycle 860 complete: routing check 5 of 5, clean sweep.",
+ "generatedAt": "2026-11-29T23:06:21.000Z",
+ "summary": "Cycle 861: Defense Coach validation opened; DC-T1 solver pair dispatched.",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 861: Defense Coach validation",
+   "detail": "Cycle 861 started: Defense Coach validation opened (row 55, P3, first test); DC-T1 drill plan solver pair dispatched.",
+   "currentTask": "Cycle 861: Defense Coach validation opened, DC-T1 pair dispatched",
+   "lastHeartbeat": "2026-11-29T23:06:21.000Z",
+   "observedAt": "2026-11-29T23:06:21.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-da-t1-generic",
@@ -2775,30 +2789,16 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 860: routing check",
-   "detail": "Cycle 860 complete: routing check 144, 5 of 5 CLEAN SWEEP (Watcher x3, ML Engineer, Data Integrity Auditor); stale rules 54/56 citation struck. Scoreboard 40/13/26.",
-   "currentTask": "Cycle 860 complete; next cycle 861 validates Defense Coach",
-   "lastHeartbeat": "2026-11-29T23:00:00.000Z",
-   "observedAt": "2026-11-29T23:00:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Watermark unchanged.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-11-29T22:57:00.000Z",
-   "observedAt": "2026-11-29T22:57:00.000Z",
+   "detail": "Check ran OK: 0 new leads, 0 alerts sent.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-29T23:02:30.000Z",
+   "observedAt": "2026-11-29T23:02:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4171,6 +4171,20 @@
    "currentTask": "CW2-R3 specialist output collected and verified",
    "lastHeartbeat": "2026-11-29T07:33:00.000Z",
    "observedAt": "2026-11-29T07:33:00.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
+   "agentId": "team:cw2-r1-generic",
+   "name": "CW2-R1 generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CW2-R1 generic solver",
+   "detail": "Posted by job lead: CW2-R1 generic done (1387B, 254 words, 96s, gate 40/40). Its start snapshot failed on schema; completion posted cleanly.",
+   "currentTask": "CW2-R1 generic run complete",
+   "lastHeartbeat": "2026-11-29T07:04:00.000Z",
+   "observedAt": "2026-11-29T07:04:00.000Z",
    "needsUser": false,
    "category": "ghostnam-team"
   }
