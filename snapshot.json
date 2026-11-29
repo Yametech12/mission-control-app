@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T05:53:10.000Z",
- "summary": "TD-R2 specialist run complete: QC1 cover for C1-V025 built, gate 53/53 exit 0.",
+ "generatedAt": "2026-11-29T05:58:00.000Z",
+ "summary": "Improvement cycle 798 running: Thumbnail Designer TD-R3 solver pair in flight.",
  "agents": [
   {
    "agentId": null,
@@ -998,17 +998,17 @@
   },
   {
    "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
+   "name": "Improvement cycle",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Ghostname Team improvement cycle 797",
-   "detail": "Cycle 797: Thumbnail Designer retest TD-R2 solver pair running (specialist + generic).",
-   "currentTask": "Cycle 797: TD-R2 solver pair running",
-   "lastHeartbeat": "2026-11-29T05:38:48.000Z",
-   "observedAt": "2026-11-29T05:38:48.000Z",
+   "title": "Improvement cycle 798: Thumbnail Designer TD-R3",
+   "detail": "Cycle 798 started: running TD-R3 solver pair (SASE Page cover rebuild 1640x630, specialist vs generic).",
+   "currentTask": "TD-R3 solvers: SASE cover rebuild, specialist vs generic",
+   "lastHeartbeat": "2026-11-29T05:58:00.000Z",
+   "observedAt": "2026-11-29T05:58:00.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
+   "category": "ghostnam team"
   },
   {
    "agentId": "team-audio-engineer",
@@ -2803,30 +2803,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "td-r2-generic",
+   "name": "TD-R2 Generic",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "TD-R2 generic solver",
+   "detail": "TD-R2 generic: CSE QUICK CHECK cover, gate 51 exit 0, 556s. Posted by cycle parent.",
+   "currentTask": "TD-R2 cover complete",
+   "lastHeartbeat": "2026-11-29T05:49:34.000Z",
+   "observedAt": "2026-11-29T05:55:48.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "td-r2-specialist",
    "name": "TD-R2 Specialist",
    "role": "builder",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "TD-R2 specialist cover build complete",
-   "detail": "TD-R2 specialist done. Covers 1080x1920 plus 108x192 previews, gate 53/53 exit 0. Question not word-readable at 10pct, choices readable.",
-   "currentTask": "TD-R2 cover build complete, gate 53/53 exit 0",
-   "lastHeartbeat": "2026-11-29T05:53:10.000Z",
-   "observedAt": "2026-11-29T05:53:10.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "td-r2-generic",
-   "name": "TD-R2 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "TD-R2 generic solver",
-   "detail": "Done. Gate 51/51 passed, exit 0. Covers 1080x1920, previews true 10 percent downscales, wall 556s.",
-   "currentTask": "TD-R2 generic run complete",
-   "lastHeartbeat": "2026-11-29T05:49:00.000Z",
-   "observedAt": "2026-11-29T05:49:00.000Z",
+   "title": "TD-R2 specialist solver",
+   "detail": "TD-R2 specialist: SUMBONG WALL 108px cover, gate 53 exit 0, 794s. Posted by cycle parent.",
+   "currentTask": "TD-R2 cover complete",
+   "lastHeartbeat": "2026-11-29T05:53:56.000Z",
+   "observedAt": "2026-11-29T05:55:48.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   },
