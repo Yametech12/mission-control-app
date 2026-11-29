@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T05:26:15.000Z",
- "summary": "TD-R1 specialist run in progress.",
+ "generatedAt": "2026-11-29T05:30:25.000Z",
+ "summary": "TD-R1 generic solver complete: gate 40/40, exit 0.",
  "agents": [
   {
    "agentId": null,
@@ -995,20 +995,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-thumbnail-designer-td-r1-specialist",
-   "name": "Thumbnail Designer TD-R1 specialist",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "TD-R1 Thumbnail Designer retest (specialist)",
-   "detail": "TD-R1 specialist run started: probing GT112 master, extracting a real frame, building primary plus variant.",
-   "currentTask": "Probing GT112 source master and reading script",
-   "lastHeartbeat": "2026-11-29T05:26:15.000Z",
-   "observedAt": "2026-11-29T05:26:15.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-generic-solver-td-r1",
@@ -2831,6 +2817,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-generic-solver-td-r1",
+   "name": "Generic Solver TD-R1",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "TD-R1 Generic Solver (Thumbnail Designer retest)",
+   "detail": "TD-R1 generic run done: GT112 thumbnail primary plus variant, gate 40/40 exit 0, 217s",
+   "currentTask": "TD-R1 generic thumbnail run complete, gate 40/40",
+   "lastHeartbeat": "2026-11-29T05:30:25.000Z",
+   "observedAt": "2026-11-29T05:30:25.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "team-improvement-cycle-panel-795",
    "name": "Routing check 795 panel",
    "role": "coordinator",
@@ -4213,20 +4213,6 @@
    "currentTask": "Complete: waiver recorded, Step 12 verified, gate review pack filed",
    "lastHeartbeat": "2026-11-28T12:13:00.000Z",
    "observedAt": "2026-11-28T12:13:00.000Z",
-   "needsUser": false,
-   "category": "trading"
-  },
-  {
-   "agentId": "team-mexc-liveberu-gt215",
-   "name": "step12-liveberu-builder",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-215 Step 12 LiveBeru (disabled)",
-   "detail": "Step 12 LiveBeru implemented behind the live gate plus owner approval file check; refusal matrix and paper harness proven by tests; no transport, no keys (carried by job lead)",
-   "currentTask": "Complete: LiveBeru built disabled, suite green (carried by job lead)",
-   "lastHeartbeat": "2026-11-28T12:05:00.000Z",
-   "observedAt": "2026-11-28T12:05:00.000Z",
    "needsUser": false,
    "category": "trading"
   }
