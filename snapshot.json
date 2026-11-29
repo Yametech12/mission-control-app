@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T10:37:00.000Z",
- "summary": "Cycle 817 complete: Scriptwriter retest SW-R3 pair collected and parent-verified; sealing 818, judging 819.",
+ "generatedAt": "2026-11-29T10:45:00.000Z",
+ "summary": "Improvement cycle 818 in progress: sealing the Scriptwriter retest.",
  "agents": [
   {
    "agentId": null,
@@ -981,6 +981,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 818: sealing Scriptwriter retest",
+   "detail": "Cycle 818 sealing Scriptwriter retest SW-R1 to SW-R3: neutralizing side markers, randomizing A/B mapping for judging 819.",
+   "currentTask": "Cycle 818: sealing the Scriptwriter retest pairs SW-R1 to SW-R3",
+   "lastHeartbeat": "2026-11-29T10:45:00.000Z",
+   "observedAt": "2026-11-29T10:45:00.000Z",
+   "needsUser": false,
+   "category": "ghostanme-team"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2789,20 +2803,6 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 817: Scriptwriter retest SW-R3 collected",
-   "detail": "Cycle 817 done: SW-R3 pair verified (specialist 226s gate 36/36, generic 182s gate 39/39, all md5s match, 0 em dashes). K6 fails both; K4 key error found, solvers right. Sealing 818, judging 819.",
-   "currentTask": "Cycle 817 complete: SW-R3 pair collected and verified",
-   "lastHeartbeat": "2026-11-29T10:37:00.000Z",
-   "observedAt": "2026-11-29T10:37:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
    "agentId": "sw-r3-generic",
    "name": "SW-R3 generic solver",
    "role": "builder",
@@ -4187,6 +4187,20 @@
    "observedAt": "2026-11-28T16:36:14.000Z",
    "needsUser": false,
    "category": "ghostnam-team"
+  },
+  {
+   "agentId": "team-mexc-shadow-hardening-gt226",
+   "name": "Shadow Army Hardening Coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-226 Shadow Army hardening (GT-223 fix list)",
+   "detail": "GT-226 done: 14 of 14 GT-223 items applied (F-08 cron step flagged for parent), final suite 269 passed, live mode still exits 2. Report: ghostname-team/jobs/GT-20261128-226-reports/hardening-report.md",
+   "currentTask": "GT-226 complete: all 14 GT-223 fixes applied and verified, suite 269 passed",
+   "lastHeartbeat": "2026-11-28T16:25:28.000Z",
+   "observedAt": "2026-11-28T16:25:28.000Z",
+   "needsUser": false,
+   "category": "mexc"
   }
  ]
 }
