@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T07:39:55.000Z",
- "summary": "Routing check 805 panel: votes filed, Watcher 8-0 x3, Data Integrity Auditor majority on RC-T4 and RC-T5",
+ "generatedAt": "2026-11-29T07:42:00.000Z",
+ "summary": "Cycle 805 routing check complete: 4 of 5. Clean sweeps stay at 33 in 133. Scoreboard still 37 validated, 11 flagged, 31 unvalidated of 79.",
  "agents": [
   {
    "agentId": null,
@@ -995,20 +995,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 805",
-   "detail": "Cycle 805 routing check started: 5 fresh Nov 29 legs (VERITY 53, MONTRA 15:28, BULLA 15:28, F6 15:10, health 15:27).",
-   "currentTask": "Cycle 805 routing check: harvesting 5 fresh Nov 29 legs",
-   "lastHeartbeat": "2026-11-29T07:37:01.000Z",
-   "observedAt": "2026-11-29T07:37:01.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2817,16 +2803,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 805",
+   "detail": "Cycle 805 routing check complete: 4 of 5 (Watcher 8-0 x3, DIA 5-1-1-1; miss RC-T4 ML Engineer vs panel DIA). No rule fixes.",
+   "currentTask": "Cycle 805 routing check complete: 4 of 5",
+   "lastHeartbeat": "2026-11-29T07:42:00.000Z",
+   "observedAt": "2026-11-29T07:42:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "team-improvement-cycle-panel",
    "name": "Routing Check Panel",
    "role": "auditor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Routing check 805 panel",
-   "detail": "Panel filed: RC-T1 Watcher 8-0, RC-T2 Watcher 8-0, RC-T3 Watcher 8-0, RC-T4 DIA 5-2-1, RC-T5 DIA 5-1-1-1.",
-   "currentTask": "Routing check 805 panel votes filed",
+   "detail": "Routing check 805 panel complete (posted by parent): Watcher 8-0 x3, DIA 5-2-1 and 5-1-1-1.",
+   "currentTask": "Routing check 805 panel complete",
    "lastHeartbeat": "2026-11-29T07:39:55.000Z",
-   "observedAt": "2026-11-29T07:39:55.000Z",
+   "observedAt": "2026-11-29T07:42:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   },
@@ -4197,20 +4197,6 @@
    "title": "GT-217 Family G4 BRKF",
    "detail": "G4 BRKF done: 60 trials, 55 fully evaluated, 51 validation-negative, best t 0.266. Zero survivors. Posted by job lead.",
    "currentTask": "G4 complete: zero survivors (posted by job lead)",
-   "lastHeartbeat": "2026-11-28T12:44:00.000Z",
-   "observedAt": "2026-11-28T12:44:00.000Z",
-   "needsUser": false,
-   "category": "mexc-trading"
-  },
-  {
-   "agentId": "team-shadow-integrity-gt217",
-   "name": "Integrity Worker (Shadow Army)",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-217 Integrity Checks",
-   "detail": "Integrity PASS: counts 27 of 27 plus spot-checks, cache identical to GT-216, manifest audit N = 280 exact, recomputation of best config exact match. Posted by job lead.",
-   "currentTask": "Integrity complete: all checks PASS (coordinator ran cache checks after worker block)",
    "lastHeartbeat": "2026-11-28T12:44:00.000Z",
    "observedAt": "2026-11-28T12:44:00.000Z",
    "needsUser": false,
