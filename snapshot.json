@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T00:01:41.000Z",
- "summary": "CW-R2 specialist solver started drafting JK2 and JK3 caption table.",
+ "generatedAt": "2026-11-29T00:12:00.000Z",
+ "summary": "Training sprint Day 2 checkpoint running: GT-179 dataset re-verified, Kronos verdict still blocked on both paths.",
  "agents": [
   {
    "agentId": null,
@@ -155,20 +155,6 @@
    "observedAt": "2026-11-28T08:08:04.000Z",
    "needsUser": false,
    "category": "Trading"
-  },
-  {
-   "agentId": "sprint-daily-checkpoint",
-   "name": "Sprint Daily Checkpoint",
-   "role": "monitor",
-   "agentStatus": "error",
-   "status": "attention",
-   "title": "Training sprint Day 1 checkpoint",
-   "detail": "Day 1 done: GT-179 hashes verified frozen; Kronos gauntlet blocked (VM security check, needs owner go-ahead); Colab results not arrived.",
-   "currentTask": "Checkpoint complete; blocker reported for owner",
-   "lastHeartbeat": "2026-11-28T00:12:00.000Z",
-   "observedAt": "2026-11-28T00:12:00.000Z",
-   "needsUser": true,
-   "category": "trading"
   },
   {
    "agentId": null,
@@ -997,18 +983,18 @@
    "category": "SASE"
   },
   {
-   "agentId": "team:cw-r2-generic",
-   "name": "CW-R2 generic solver",
-   "role": "builder",
+   "agentId": "sprint-daily-checkpoint",
+   "name": "Sprint Daily Checkpoint",
+   "role": "monitor",
    "agentStatus": "active",
    "status": "working",
-   "title": "CW-R2 generic solver: Jo Koy JK2/JK3 captions",
-   "detail": "Started caption table for JK2 and JK3 across TikTok, Instagram, YouTube.",
-   "currentTask": "Writing captions.md for JK2 and JK3",
-   "lastHeartbeat": "2026-11-29T00:01:22.000Z",
-   "observedAt": "2026-11-29T00:01:22.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
+   "title": "Training sprint Day 2 checkpoint",
+   "detail": "Day 2 (Nov 29): Kronos verdict due. GT-179 dataset re-verified, hashes match. GT-180 VM gauntlet still BLOCKED; no Colab results in Drive or workspace.",
+   "currentTask": "Verifying Kronos gauntlet state from files and Drive",
+   "lastHeartbeat": "2026-11-29T00:12:00.000Z",
+   "observedAt": "2026-11-29T00:12:00.000Z",
+   "needsUser": true,
+   "category": "api-trading"
   },
   {
    "agentId": "team-audio-engineer",
