@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T22:34:13.000Z",
- "summary": "CSE Quick Check 06:30 Nov 30 done: Verbal C1-V017 (answer A, lessen) live on Page; both group copies posted-pending admin approval; answer drop due 12:15.",
+ "generatedAt": "2026-11-29T22:41:00.000Z",
+ "summary": "Cycle 859 in progress: Document Auditor judging.",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team validation loop cycle 858",
-   "detail": "Cycle 858 sealing Document Auditor pairs DA-T1, DA-T2, DA-T3; judging lands cycle 859.",
-   "currentTask": "Cycle 858: sealing DA-T1, DA-T2, DA-T3 pairs",
-   "lastHeartbeat": "2026-11-29T22:25:34.000Z",
-   "observedAt": "2026-11-29T22:25:34.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-da-t1-generic",
@@ -2579,6 +2565,20 @@
    "category": "pandorabook"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Cycle 859: Document Auditor judging",
+   "detail": "Cycle 859 judging Document Auditor DA-T1, DA-T2, DA-T3 blind with three fresh QA judges.",
+   "currentTask": "Cycle 859: Document Auditor judging",
+   "lastHeartbeat": "2026-11-29T22:41:00.000Z",
+   "observedAt": null,
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "sase-landing-portal-audit",
    "name": "Audit Coordinator",
    "role": "coordinator",
@@ -2789,6 +2789,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran OK at 06:36 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Lead alert check done: 0 new leads",
+   "lastHeartbeat": "2026-11-29T22:38:00.000Z",
+   "observedAt": "2026-11-29T22:38:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "cse-quick-check-6h",
    "name": "CSE Quick Check 06:30",
    "role": "poster",
@@ -2801,20 +2815,6 @@
    "observedAt": "2026-11-29T22:34:13.000Z",
    "needsUser": false,
    "category": "cse"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran 06:31 PHT: 0 new leads, 0 alerts sent, exit 0.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-11-29T22:33:00.000Z",
-   "observedAt": "2026-11-29T22:33:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "da-t3-generic",
