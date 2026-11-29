@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T09:59:50.000Z",
- "summary": "Scriptwriter generic solver finished SW-R1 (cycle 814): EP4 structure sheet and fact check complete, gate exit 0, 4 guide-vs-script flags recorded.",
+ "generatedAt": "2026-11-29T10:05:55.000Z",
+ "summary": "GT-20261129-230 GhostLabs AI Phase 1 3D hero started: coordinator staffing build, design, QA on branch gt230-3d-hero-phase1. Preview only, no production deploy.",
  "agents": [
   {
    "agentId": null,
@@ -969,18 +969,46 @@
    "category": "SASE"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
+   "agentId": "gt230-coordinator",
+   "name": "gt230-coordinator",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Ghostname Team improvement cycle 814",
-   "detail": "Cycle 814 opening Scriptwriter retest (row 27, rewrite 1); filing tasks SW-R1 to SW-R3, collecting SW-R1 pair",
-   "currentTask": "Cycle 814: open Scriptwriter retest, file SW-R1 to SW-R3",
-   "lastHeartbeat": "2026-11-29T09:52:00.000Z",
-   "observedAt": "2026-11-29T09:52:00.000Z",
+   "title": "GT-230 Coordinator: GhostLabs 3D hero Phase 1",
+   "detail": "Job started. Staffing Site Builder, Motion and 3D, QA Tester. Base: live Release 2 GT84 design on main. Branch gt230-3d-hero-phase1, preview only.",
+   "currentTask": "Intake done; spawning specialists",
+   "lastHeartbeat": "2026-11-29T10:05:55.000Z",
+   "observedAt": "2026-11-29T10:05:55.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
+   "category": "ghostlabs"
+  },
+  {
+   "agentId": "gt230-builder",
+   "name": "gt230-builder",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-230 Site Builder: 3D hero implementation",
+   "detail": "Posted by job lead. Tasked: branch gt230-3d-hero-phase1, add lazy-loaded Three.js hero scene to index.html only, GT84 design unchanged, push for preview.",
+   "currentTask": "Starting: inspect hero markup, create branch",
+   "lastHeartbeat": "2026-11-29T10:05:55.000Z",
+   "observedAt": "2026-11-29T10:05:55.000Z",
+   "needsUser": false,
+   "category": "ghostlabs"
+  },
+  {
+   "agentId": "gt230-motion3d",
+   "name": "gt230-motion3d",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-230 Motion and 3D: scene design spec",
+   "detail": "Posted by job lead. Tasked: extract GT84 palette and fonts from index.html, write scene spec and fidelity checklist for QA.",
+   "currentTask": "Starting: read GT84 hero CSS",
+   "lastHeartbeat": "2026-11-29T10:05:55.000Z",
+   "observedAt": "2026-11-29T10:05:55.000Z",
+   "needsUser": false,
+   "category": "ghostlabs"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2733,6 +2761,20 @@
    "category": "validation"
   },
   {
+   "agentId": "gt230-qa",
+   "name": "gt230-qa",
+   "role": "auditor",
+   "agentStatus": "waiting",
+   "status": "scheduled",
+   "title": "GT-230 QA Tester: widths, screenshots, perf",
+   "detail": "Posted by job lead. Queued until build lands: test 360px, 390px, desktop; capture hero screenshots light and dark at phone size.",
+   "currentTask": "Waiting for builder commit",
+   "lastHeartbeat": "2026-11-29T10:05:55.000Z",
+   "observedAt": "2026-11-29T10:05:55.000Z",
+   "needsUser": false,
+   "category": "ghostlabs"
+  },
+  {
    "agentId": "gt88-jokoy-posting",
    "name": "clipp-team-poster",
    "role": "poster",
@@ -2789,18 +2831,46 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 814",
+   "detail": "Cycle 814 complete: Scriptwriter retest opened, SW-R1 pair verified (specialist 127s gate 35, generic 260s gate 73); SW-R2 cycle 816, SW-R3 817, sealing 818, judging 819",
+   "currentTask": "Cycle 814 complete: SW-R1 pair collected and verified",
+   "lastHeartbeat": "2026-11-29T10:02:00.000Z",
+   "observedAt": "2026-11-29T10:02:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-scriptwriter-generic",
+   "name": "Scriptwriter generic",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Scriptwriter SW-R1 generic",
+   "detail": "SW-R1 generic: structure sheet + fact check, gate 73/73 exit 0, 260s (posted by cycle parent)",
+   "currentTask": "SW-R1 generic run complete (posted by cycle parent)",
+   "lastHeartbeat": "2026-11-29T10:00:08.000Z",
+   "observedAt": "2026-11-29T10:00:08.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "team-scriptwriter",
    "name": "Scriptwriter",
    "role": "builder",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Scriptwriter retest SW-R1 EP4 structure sheet",
-   "detail": "SW-R1 specialist done: gate exit 0, 35/35 checks, fact-check 10 PASS and 4 FLAG.",
-   "currentTask": "SW-R1 specialist run complete",
-   "lastHeartbeat": "2026-11-29T09:58:17.000Z",
-   "observedAt": "2026-11-29T09:58:17.000Z",
+   "title": "Scriptwriter SW-R1 specialist",
+   "detail": "SW-R1 specialist: structure sheet + fact check, gate 35/35 exit 0, 127s (posted by cycle parent)",
+   "currentTask": "SW-R1 specialist run complete (posted by cycle parent)",
+   "lastHeartbeat": "2026-11-29T09:58:37.000Z",
+   "observedAt": "2026-11-29T09:58:37.000Z",
    "needsUser": false,
-   "category": "ghostnames-team"
+   "category": "ghostname-team"
   },
   {
    "agentId": "ae-r3-generic",
@@ -4159,34 +4229,6 @@
    "observedAt": "2026-11-28T15:14:14.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "cw-t2-generic",
-   "name": "CW-T2 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CW-T2 generic solver",
-   "detail": "CW-T2 generic complete (posted by cycle lead): 1568 bytes, 223 words, 71s, gate 20 checks exit 0.",
-   "currentTask": "CW-T2 generic solve complete",
-   "lastHeartbeat": "2026-11-28T14:54:29.000Z",
-   "observedAt": "2026-11-28T14:54:29.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "cw-t2-specialist",
-   "name": "CW-T2 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CW-T2 specialist solver",
-   "detail": "CW-T2 specialist complete (posted by cycle lead): 1476 bytes, 212 words, 63s, gate 31 checks exit 0.",
-   "currentTask": "CW-T2 specialist solve complete",
-   "lastHeartbeat": "2026-11-28T14:54:29.000Z",
-   "observedAt": "2026-11-28T14:54:29.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
