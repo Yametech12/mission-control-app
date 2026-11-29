@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T12:00:30.000Z",
- "summary": "Cycle 823 complete: Localization Specialist LS-T3 pair collected and parent-verified, K1-K7 pass both.",
+ "generatedAt": "2026-11-29T12:05:34.000Z",
+ "summary": "Improvement cycle 824 sealing the Localization Specialist validation pairs.",
  "agents": [
   {
    "agentId": null,
@@ -267,20 +267,6 @@
    "observedAt": "2026-11-27T12:07:43.000Z",
    "needsUser": true,
    "category": "Trading"
-  },
-  {
-   "agentId": null,
-   "name": "GT-175 Mumford & Sons clips",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "GT-175 Mumford & Sons clips",
-   "detail": "Two clips built and QA-passed, but scheduling is blocked on an account-route problem.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-27T12:03:50.000Z",
-   "needsUser": false,
-   "category": "Clipping"
   },
   {
    "agentId": "9bc3b699-9c2b-49df-a453-5ca824b2ef61",
@@ -995,6 +981,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 824: sealing Localization Specialist",
+   "detail": "Cycle 824 sealing LS-T1 to LS-T3: pre-scan done, writing seal script",
+   "currentTask": "Cycle 824: sealing Localization Specialist LS-T1 to LS-T3 pairs",
+   "lastHeartbeat": "2026-11-29T12:05:34.000Z",
+   "observedAt": "2026-11-29T12:05:34.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2789,20 +2789,6 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "team-improvement-cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Cycle 823 LS-T3 collection complete",
-   "detail": "Cycle 823 complete: LS-T3 pair verified, K1-K7 pass both, identical verdicts, 4 CONFIRMED 1 CORRECTED.",
-   "currentTask": "Cycle 823 complete: LS-T3 pair collected and verified",
-   "lastHeartbeat": "2026-11-29T12:00:30.000Z",
-   "observedAt": "2026-11-29T12:00:30.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
    "agentId": "team-localization-specialist",
    "name": "team-localization-specialist",
    "role": "builder",
@@ -4183,6 +4169,20 @@
    "title": "AE-T2 generic solver",
    "detail": "AE-T2 generic solver completed: PASS, gate exit 0, 245s (posted by cycle parent)",
    "currentTask": "AE-T2 done: PASS, gate exit 0, 245s",
+   "lastHeartbeat": "2026-11-28T21:31:00.000Z",
+   "observedAt": "2026-11-28T21:31:00.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
+   "agentId": "team-audio-engineer-ae-t2-specialist",
+   "name": "AE-T2 specialist solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "AE-T2 specialist solver",
+   "detail": "AE-T2 specialist solver completed: PASS, gate exit 0, 322s (posted by cycle parent)",
+   "currentTask": "AE-T2 done: PASS, gate exit 0, 322s",
    "lastHeartbeat": "2026-11-28T21:31:00.000Z",
    "observedAt": "2026-11-28T21:31:00.000Z",
    "needsUser": false,
