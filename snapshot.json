@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T10:20:00.000Z",
- "summary": "Scriptwriter SW-R2 specialist run in progress",
+ "generatedAt": "2026-11-29T10:24:00.000Z",
+ "summary": "Scriptwriter SW-R2 specialist run complete, gate exit 0",
  "agents": [
   {
    "agentId": null,
@@ -981,20 +981,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-scriptwriter",
-   "name": "Scriptwriter",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Scriptwriter SW-R2",
-   "detail": "SW-R2 specialist run started: GT101 Oates TTS adaptation, sources verified (10 lines, 149 words).",
-   "currentTask": "SW-R2 specialist run: GT101 Oates TTS adaptation",
-   "lastHeartbeat": "2026-11-29T10:20:00.000Z",
-   "observedAt": "2026-11-29T10:20:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2761,20 +2747,6 @@
    "category": "validation"
   },
   {
-   "agentId": "team-generic-solver",
-   "name": "Generic Solver SW-R2",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "SW-R2 generic solver started",
-   "detail": "Generic solver started SW-R2: adapting GT101 Oates narration for Muse TTS, verbatim script, direction sheet, gate.",
-   "currentTask": "SW-R2 generic TTS adaptation",
-   "lastHeartbeat": "2026-11-29T10:19:03.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "validation-loop"
-  },
-  {
    "agentId": "gt88-jokoy-posting",
    "name": "clipp-team-poster",
    "role": "poster",
@@ -2829,6 +2801,20 @@
    "observedAt": "2026-10-13T02:42:00.000Z",
    "needsUser": false,
    "category": "sase-exam"
+  },
+  {
+   "agentId": "team-scriptwriter",
+   "name": "Scriptwriter",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Scriptwriter SW-R2",
+   "detail": "SW-R2 specialist done: gate exit 0, 58 assertions, 39 direction rows (30 PASS, 9 FLAG), wall 360s.",
+   "currentTask": "SW-R2 specialist run complete",
+   "lastHeartbeat": "2026-11-29T10:24:00.000Z",
+   "observedAt": "2026-11-29T10:24:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "team-routing-panel-815",
@@ -4213,20 +4199,6 @@
    "currentTask": "GT-222 complete: drills 50 of 50, suite 234 passed",
    "lastHeartbeat": "2026-11-28T16:12:00.000Z",
    "observedAt": "2026-11-28T16:12:00.000Z",
-   "needsUser": false,
-   "category": "trading"
-  },
-  {
-   "agentId": "team-mexc-shadow-upgrade-gt221",
-   "name": "Shadow Army Upgrade Coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-221 Shadow Army pilot upgrade",
-   "detail": "GT-221 complete. Blocker 7 closed: no documented REST spot stop placement (UI only). Runbook and empty approval template written. 234 tests passed, live exits 2.",
-   "currentTask": "Complete: report filed at GT-20261128-221-reports/upgrade-report.md",
-   "lastHeartbeat": "2026-11-28T16:04:04.000Z",
-   "observedAt": "2026-11-28T16:04:04.000Z",
    "needsUser": false,
    "category": "trading"
   }
