@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T22:22:05.000Z",
- "summary": "Chatsuki lead alert check done: no new leads.",
+ "generatedAt": "2026-11-29T22:30:03.000Z",
+ "summary": "CSE Quick Check 06:30 Nov 30: pack day 5 (C1-V017 Verbal) posted to Page, hook comment verified; group copies in progress.",
  "agents": [
   {
    "agentId": null,
@@ -141,20 +141,6 @@
    "observedAt": "2026-11-29T00:20:00.000Z",
    "needsUser": true,
    "category": "api-trading"
-  },
-  {
-   "agentId": "cse-quick-check-6h",
-   "name": "CSE Quick Check 06:30",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "attention",
-   "title": "CSE Quick Check 06:30",
-   "detail": "Analytical C1-A002 posted live on Page; STOP RULE: cscreviewer copy removed within ~2 min, CSExamReview skipped. Answer drop due 12:15.",
-   "currentTask": "06:30 Quick Check done; answer drop due at 12:15",
-   "lastHeartbeat": "2026-11-28T22:36:00.000Z",
-   "observedAt": "2026-11-28T22:36:00.000Z",
-   "needsUser": true,
-   "category": "cse"
   },
   {
    "agentId": "team-mexc-kronos-k3-gt220",
@@ -981,6 +967,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "cse-quick-check-6h",
+   "name": "CSE Quick Check 06:30",
+   "role": "poster",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CSE Quick Check 06:30",
+   "detail": "Page post live (C1-V017, answer A lessen); hook comment 9 verified; group copies in progress.",
+   "currentTask": "Group copies to 959140462089787 and 1874873903166428",
+   "lastHeartbeat": "2026-11-29T22:30:03.000Z",
+   "observedAt": "2026-11-29T22:30:03.000Z",
+   "needsUser": false,
+   "category": "cse"
   },
   {
    "agentId": "team-da-t1-generic",
@@ -2790,15 +2790,15 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alert(s), 0 row(s) fetched. Exit 0.",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-11-29T22:22:05.000Z",
-   "observedAt": "2026-11-29T22:22:05.000Z",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. No Telegram message needed.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-29T22:28:00.000Z",
+   "observedAt": "2026-11-29T22:28:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
