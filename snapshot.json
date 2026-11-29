@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T16:16:54.000Z",
- "summary": "PS-T3 judging started: blind scoring of candidates A and B on accuracy, depth, usefulness, originality.",
+ "generatedAt": "2026-11-29T16:18:00.000Z",
+ "summary": "PS-T2 judging complete: B wins 7.25 vs A 6.75. A invented the fabric field; B got it right as UNSTATED.",
  "agents": [
   {
    "agentId": null,
@@ -9,10 +9,10 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: owner Chrome device offline; 5 consecutive failures, 30th blocked run in a row. Owner must open Chrome with the Manus session to unblock.",
+   "detail": "Blocked: owner browser/device offline, no Manus interaction occurred; 32nd consecutive blocked run reported. Next probe 01:12 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-29T15:16:14.000Z",
+   "observedAt": "2026-11-29T16:12:44.000Z",
    "needsUser": true,
    "category": "Chatsuki"
   },
@@ -23,40 +23,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Google Drive",
-   "detail": "Daily backup failed 25 times in a row; last success Nov 4. Next attempt tonight 23:30.",
+   "detail": "Attention: 26 consecutive failures, last failed Nov 29 at 23:26 PHT; last success was Nov 4. No reason recorded.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-29T15:16:14.000Z",
+   "observedAt": "2026-11-29T15:26:47.000Z",
    "needsUser": false,
    "category": "Backup"
-  },
-  {
-   "agentId": null,
-   "name": "Zulti Monday promo code check",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Zulti Monday promo code check",
-   "detail": "Weekly promo check failed 3 times in a row; last success Nov 4. Next run Mon 09:00.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T15:16:14.000Z",
-   "needsUser": false,
-   "category": "Zulti"
-  },
-  {
-   "agentId": null,
-   "name": "CSE Quick Check morning 06:30",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE Quick Check morning 06:30",
-   "detail": "Morning Quick Check run failed today; last success Nov 28. Next run Mon 06:30.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T15:16:14.000Z",
-   "needsUser": false,
-   "category": "CSE"
   },
   {
    "agentId": null,
@@ -169,6 +141,20 @@
    "observedAt": "2026-11-28T22:36:00.000Z",
    "needsUser": true,
    "category": "cse"
+  },
+  {
+   "agentId": null,
+   "name": "CSE Quick Check morning 06:30",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE Quick Check morning 06:30",
+   "detail": "Nov 29 run failed: Page post live, but group copy was removed within about 2 minutes; cscreviewer treated as banned pending owner decision.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-28T22:35:29.000Z",
+   "needsUser": true,
+   "category": "CSE"
   },
   {
    "agentId": "team-mexc-kronos-k3-gt220",
@@ -995,20 +981,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "shadow-army-scout-chatsuki-gap",
-   "name": "Scout-Research",
-   "role": "researcher",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Chatsuki competitor gap scout",
-   "detail": "Started: mapping Messenger/SMB chat-automation rivals (ManyChat, Chatfuel, Respond.io, SleekFlow, Wati, Interakt, PH locals) and hunting big-gap additions for Chatsuki.",
-   "currentTask": "Reading Chatsuki baseline and competitor pricing pages",
-   "lastHeartbeat": "2026-11-29T16:15:23.000Z",
-   "observedAt": "2026-11-29T16:15:23.000Z",
-   "needsUser": false,
-   "category": "shadow-army research"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2747,34 +2719,6 @@
    "category": "SASE portal"
   },
   {
-   "agentId": "team-improvement-cycle-judge-ps-t2",
-   "name": "PS-T2 Judge",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "PS-T2 judging",
-   "detail": "Blind judging of PS-T2 candidates A and B against the brief, four scores each.",
-   "currentTask": "Score PS-T2 candidates A and B blind",
-   "lastHeartbeat": "2026-11-29T16:16:46.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-improvement-cycle-judge-ps-t3",
-   "name": "PS-T3 Judge",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "PS-T3 judging",
-   "detail": "Blind judging of PS-T3 candidates A and B against the brief, scoring accuracy, depth, usefulness, originality.",
-   "currentTask": "Score PS-T3 candidates A and B blind from task file and candidate files only.",
-   "lastHeartbeat": "2026-11-29T16:16:54.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
    "agentId": "team-site-builder-retest-specialist",
    "name": "Site Builder retest specialist",
    "role": "builder",
@@ -2845,6 +2789,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Lead alert check done: 0 new leads, 0 alerts sent. Exit 0.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-29T16:18:00.000Z",
+   "observedAt": "2026-11-29T16:18:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt-238-coordinator",
    "name": "gt-238-coordinator",
    "role": "coordinator",
@@ -2873,18 +2831,18 @@
    "category": "chatsuki"
   },
   {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
+   "agentId": "shadow-army-scout-chatsuki-gap",
+   "name": "Scout-Research",
+   "role": "researcher",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-29T16:12:00.000Z",
-   "observedAt": "2026-11-29T16:12:00.000Z",
+   "title": "Chatsuki competitor gap scout",
+   "detail": "Done: report at shadow-army/research/chatsuki-gap-scout-2026-11-30.md. Top picks: GCash/Maya deposit-confirmed bookings, Bisaya-first front desk, try-it-with-your-own-price-list website demo.",
+   "currentTask": "Report delivered: chatsuki-gap-scout-2026-11-30.md",
+   "lastHeartbeat": "2026-11-29T16:17:45.000Z",
+   "observedAt": "2026-11-29T16:17:45.000Z",
    "needsUser": false,
-   "category": "chatsuki"
+   "category": "shadow-army research"
   },
   {
    "agentId": "gt-238-design",
@@ -4226,20 +4184,6 @@
    "detail": "Posted by job lead: VE-R2 generic done, gate 33/33, 294s. Its completion post failed once; carried here.",
    "currentTask": "VE-R2 generic run complete",
    "lastHeartbeat": "2026-11-29T03:58:00.000Z",
-   "observedAt": "2026-11-29T04:04:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-ve-r2-specialist",
-   "name": "VE-R2 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "VE-R2 specialist solver",
-   "detail": "Posted by job lead: VE-R2 specialist done, gate 41/41, 413s. Its dashboard posts failed; carried here.",
-   "currentTask": "VE-R2 specialist run complete",
-   "lastHeartbeat": "2026-11-29T04:01:00.000Z",
    "observedAt": "2026-11-29T04:04:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
