@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T15:22:00.000Z",
- "summary": "Chatsuki lead alert check: 1 new lead alerted.",
+ "generatedAt": "2026-11-29T15:31:24.000Z",
+ "summary": "Routing panel cycle 835 complete: Watcher for RC-T1 to RC-T4, Data Integrity Auditor for RC-T5.",
  "agents": [
   {
    "agentId": null,
@@ -995,6 +995,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 835",
+   "detail": "Routing check 139: 5 fresh Nov 29 legs (VERITY snapshot 60, MONTRA, BULLA, F6 seq 86, health cycle 23:24).",
+   "currentTask": "Routing check 139: gathering fresh legs and verifying freshness",
+   "lastHeartbeat": "2026-11-29T15:28:00.000Z",
+   "observedAt": "2026-11-29T15:28:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "gt-237-coordinator",
@@ -2804,31 +2818,17 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "1 new lead alerted via Telegram (message 1133); watermark advanced.",
+   "detail": "Check ran OK at 23:26 PHT: 0 new leads, 0 alerts sent.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-11-29T15:22:00.000Z",
-   "observedAt": "2026-11-29T15:22:00.000Z",
+   "lastHeartbeat": "2026-11-29T15:27:00.000Z",
+   "observedAt": "2026-11-29T15:27:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement Cycle 834",
-   "detail": "Cycle 834 done: PS-T1 verified late, PS-T2 pair collected and verified (K1 fails specialist on fabric fact). Scoreboard 39/13/27.",
-   "currentTask": "Cycle 834 complete",
-   "lastHeartbeat": "2026-11-29T15:21:40.000Z",
-   "observedAt": "2026-11-29T15:21:40.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-product-shot-specialist-ps-t2-generic",
@@ -4201,6 +4201,20 @@
    "observedAt": "2026-11-29T02:37:25.000Z",
    "needsUser": false,
    "category": "ghostnam-team-validation"
+  },
+  {
+   "agentId": "routing-check-panel-785",
+   "name": "Routing Check Panel",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check panel 785",
+   "detail": "Panel done: Watcher 8-0 on RC-T1 to RC-T4, Data Integrity Auditor 6-2 on RC-T5.",
+   "currentTask": "Panel voting complete",
+   "lastHeartbeat": "2026-11-29T02:15:00.000Z",
+   "observedAt": "2026-11-29T02:19:03.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   }
  ]
 }
