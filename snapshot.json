@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T15:57:30.000Z",
- "summary": "Chatsuki lead alert check: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-11-29T16:06:00.000Z",
+ "summary": "GT-238 Chatsuki improvement pass started on the redesign preview branch: hero grade, rhythm and depth, demo life, widget polish, pricing and footer finish.",
  "agents": [
   {
    "agentId": null,
@@ -995,6 +995,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "gt-238-coordinator",
+   "name": "gt-238-coordinator",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-238 Chatsuki site improvement pass (preview)",
+   "detail": "Coordinator started: GT-237 state read, specialist split planned (design system, demo, widget). Preview only, no production deploy.",
+   "currentTask": "Briefing design specialist for hero and rhythm pass",
+   "lastHeartbeat": "2026-11-29T16:06:00.000Z",
+   "observedAt": "2026-11-29T16:06:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 837: sealing Product Shot Specialist",
+   "detail": "Cycle 837 sealing Product Shot Specialist PS-T1 to PS-T3 for blind judging in 838.",
+   "currentTask": "Sealing Product Shot Specialist PS-T1 to PS-T3 pairs for blind judging",
+   "lastHeartbeat": "2026-11-29T15:55:00.000Z",
+   "observedAt": "2026-11-29T15:55:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2790,31 +2818,17 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK at 23:56 PHT: 0 new leads, 0 alerts sent, watermark unchanged.",
+   "detail": "Check ran OK at 00:01 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
    "currentTask": "Lead alert check complete, no new leads",
-   "lastHeartbeat": "2026-11-29T15:57:30.000Z",
-   "observedAt": "2026-11-29T15:57:30.000Z",
+   "lastHeartbeat": "2026-11-29T16:03:00.000Z",
+   "observedAt": "2026-11-29T16:03:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-product-shot-generic",
-   "name": "Generic Solver PS-T3",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "PS-T3 generic solver (posted by cycle lead)",
-   "detail": "Generic PS-T3 run complete: 4,579/6,962 bytes, gate 55/55 exit 0, 230s. Start snapshot failed once on schema; carried here by the cycle lead.",
-   "currentTask": "PS-T3 generic run complete",
-   "lastHeartbeat": "2026-11-29T15:45:00.000Z",
-   "observedAt": "2026-11-29T15:45:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "team-routing-panel-835",
@@ -4187,6 +4201,20 @@
    "observedAt": "2026-11-29T02:41:03.000Z",
    "needsUser": false,
    "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-poster-designer",
+   "name": "Poster Designer PD-R3 specialist",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "PD-R3 Poster Designer specialist",
+   "detail": "PD-R3 specialist done: Target Practice poster C1-V024 built, gate.js 68 checks 0 failures exit 0, viewed PNG, 6 first-draft corrections logged.",
+   "currentTask": "PD-R3 Target Practice poster complete, gate 68/68 pass",
+   "lastHeartbeat": "2026-11-29T02:37:25.000Z",
+   "observedAt": "2026-11-29T02:37:25.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team-validation"
   }
  ]
 }
