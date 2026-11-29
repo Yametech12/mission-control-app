@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T11:46:27.000Z",
- "summary": "Cycle 822 running: LS-T2 solver pair for Localization Specialist validation.",
+ "generatedAt": "2026-11-29T11:50:02.000Z",
+ "summary": "Cycle 822 complete: LS-T2 pair collected and parent-verified. Scoreboard still 38 validated, 12 flagged, 29 unvalidated of 79.",
  "agents": [
   {
    "agentId": null,
@@ -995,20 +995,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 822: LS-T2 solvers",
-   "detail": "Cycle 822 started: LS-T2 solver pair for Localization Specialist validation (per-lane voice table).",
-   "currentTask": "Cycle 822: LS-T2 solver pair (Localization Specialist voice table)",
-   "lastHeartbeat": "2026-11-29T11:46:27.000Z",
-   "observedAt": "2026-11-29T11:46:27.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2803,6 +2789,48 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 822: LS-T2 collected",
+   "detail": "Cycle 822 complete: LS-T2 pair verified (specialist 104s gate 46, generic 114s gate 38, K1-K6/K8-K11 pass both).",
+   "currentTask": "Cycle 822 complete: LS-T2 pair collected and verified",
+   "lastHeartbeat": "2026-11-29T11:50:02.000Z",
+   "observedAt": "2026-11-29T11:50:02.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-localization-specialist",
+   "name": "Localization Specialist (LS-T2 generic)",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "LS-T2 generic solver",
+   "detail": "LS-T2 generic solver complete: voice table 3742 bytes, gate 38/38, 114s.",
+   "currentTask": "LS-T2 voice table complete",
+   "lastHeartbeat": "2026-11-29T11:49:03.000Z",
+   "observedAt": "2026-11-29T11:49:03.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-localization-specialist",
+   "name": "Localization Specialist (LS-T2 specialist)",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "LS-T2 specialist solver",
+   "detail": "LS-T2 specialist solver complete: voice table 3747 bytes, gate 46/46, 104s.",
+   "currentTask": "LS-T2 voice table complete",
+   "lastHeartbeat": "2026-11-29T11:48:47.000Z",
+   "observedAt": "2026-11-29T11:48:47.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "validation-generic-ls-t1",
    "name": "LS-T1 generic solver",
    "role": "builder",
@@ -4159,48 +4187,6 @@
    "observedAt": "2026-11-28T20:03:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-thumbnail-designer",
-   "name": "Thumbnail Designer TD-T3 specialist",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "TD-T3 specialist run complete",
-   "detail": "TD-T3 specialist complete (posted by cycle lead): 68,195/68,467-byte covers, gate 43 passed, 430s, radial rays, contrast-only variable.",
-   "currentTask": "TD-T3 specialist run complete",
-   "lastHeartbeat": "2026-11-28T20:03:00.000Z",
-   "observedAt": "2026-11-28T20:03:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-thumbnail-designer",
-   "name": "team-thumbnail-designer",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Thumbnail Designer TD-T1 specialist",
-   "detail": "TD-T1 specialist done, gate 37/37, 395s; carried by parent",
-   "currentTask": "TD-T1 complete",
-   "lastHeartbeat": "2026-11-28T19:24:00.000Z",
-   "observedAt": "2026-11-28T19:24:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team-validation"
-  },
-  {
-   "agentId": "team-routing-panel-755",
-   "name": "Routing Panel 755",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check 755 panel",
-   "detail": "Panel item posted by cycle parent: panel filed votes 5-1-1-1 x3 Watcher, 5-1-1-1 auditor, 4-2-1-1 auditor; its own snapshot attempt failed on schema.",
-   "currentTask": "Panel votes filed: Watcher x3, Data Integrity Auditor x2",
-   "lastHeartbeat": "2026-11-28T18:31:40.000Z",
-   "observedAt": "2026-11-28T18:31:40.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   }
  ]
 }
