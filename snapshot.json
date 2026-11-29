@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T20:06:00.000Z",
- "summary": "Chatsuki lead alert check complete: 0 new leads.",
+ "generatedAt": "2026-11-29T20:11:58.000Z",
+ "summary": "PSIM-T2 blind judging complete: Side A wins 8.5 to 7.5.",
  "agents": [
   {
    "agentId": null,
@@ -2789,32 +2789,32 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle-psim-t2-judge",
+   "name": "PSIM-T2 judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "PSIM-T2 blind judge (cycle 851)",
+   "detail": "Judged: Side A wins 8.5 to 7.5. Both gates exit 0 (184 vs 158 assertions). Deciding splits: 40 vs 30 questions, 41 vs 16 anchor rows, 20 vs 10 fix items, full vs thin DRCW checkpoint.",
+   "currentTask": "Judgement filed",
+   "lastHeartbeat": "2026-11-29T20:11:58.000Z",
+   "observedAt": "2026-11-29T20:11:58.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-11-29T20:06:00.000Z",
-   "observedAt": "2026-11-29T20:06:00.000Z",
+   "detail": "Check done, 0 new leads, no alerts sent.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-29T20:07:00.000Z",
+   "observedAt": "2026-11-29T20:07:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 850",
-   "detail": "Cycle 850 routing check done: 4 of 5 on 5 fresh Nov 30 legs. Watcher x3 unanimous, Data Integrity Auditor 6-2; miss RC-T4 panel-only (ML Engineer vs Watcher 7-1). No rule fixes.",
-   "currentTask": "Cycle 850 routing check complete: 4 of 5, no rule fixes",
-   "lastHeartbeat": "2026-11-29T19:55:30.000Z",
-   "observedAt": "2026-11-29T19:55:30.000Z",
-   "needsUser": false,
-   "category": "ghostnames"
   },
   {
    "agentId": "team-panel-simulator-psim-t3-generic",
