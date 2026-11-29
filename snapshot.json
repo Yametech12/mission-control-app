@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T19:03:38.000Z",
- "summary": "Cycle 847: PSIM-T2 specialist solver",
+ "generatedAt": "2026-11-29T19:10:56.000Z",
+ "summary": "PSIM-T3 specialist solver started panel simulation for the PalayLens AI manuscript.",
  "agents": [
   {
    "agentId": null,
@@ -981,6 +981,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 848",
+   "detail": "Cycle 848 running: Panel Simulator PSIM-T3 solver pair dispatched (PalayLens AI manuscript).",
+   "currentTask": "Cycle 848: PSIM-T3 solver pair running",
+   "lastHeartbeat": "2026-11-29T19:09:00.000Z",
+   "observedAt": "2026-11-29T19:09:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2705,6 +2719,20 @@
    "category": "SASE portal"
   },
   {
+   "agentId": "team-panel-simulator-psim-t3-specialist",
+   "name": "PSIM-T3 specialist solver",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "PSIM-T3 specialist solver",
+   "detail": "PSIM-T3 specialist solver started: manuscript read in full, writing panel simulation with anchored answers.",
+   "currentTask": "PSIM-T3 panel simulation from PalayLens AI manuscript",
+   "lastHeartbeat": "2026-11-29T19:10:56.000Z",
+   "observedAt": null,
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "team-site-builder-retest-specialist",
    "name": "Site Builder retest specialist",
    "role": "builder",
@@ -2776,31 +2804,17 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK at 03:01 PHT Nov 30: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-29T19:05:00.000Z",
-   "observedAt": "2026-11-29T19:05:00.000Z",
+   "detail": "Check complete: 0 new leads, 0 alerts sent. Exit 0.",
+   "currentTask": "Check complete, no new leads",
+   "lastHeartbeat": "2026-11-29T19:07:00.000Z",
+   "observedAt": "2026-11-29T19:07:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle-psim-t2-specialist",
-   "name": "PSIM-T2 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "PSIM-T2 specialist solver",
-   "detail": "PSIM-T2 specialist run complete: 40 questions, 41 anchor rows, 20 fix items, gate 184 assertions PASS, 512 s.",
-   "currentTask": "PSIM-T2 specialist run",
-   "lastHeartbeat": "2026-11-29T19:03:38.000Z",
-   "observedAt": "2026-11-29T19:03:38.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team-validation"
   },
   {
    "agentId": "team-panel-simulator-psim-t1-generic",
@@ -4173,6 +4187,20 @@
    "observedAt": "2026-11-29T05:55:48.000Z",
    "needsUser": false,
    "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-generic-solver-td-r1",
+   "name": "Generic solver TD-R1",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "TD-R1 generic solver",
+   "detail": "TD-R1 generic complete: 30s two figures, ALL WELL? bottom, 217s, gate 40 (posted by the cycle lead).",
+   "currentTask": "TD-R1 complete",
+   "lastHeartbeat": "2026-11-29T05:37:00.000Z",
+   "observedAt": "2026-11-29T05:37:00.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
   }
  ]
 }
