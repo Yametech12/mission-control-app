@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T20:58:48.000Z",
- "summary": "DA-T2 specialist solver auditing v8 Chapters 1 to 3",
+ "generatedAt": "2026-11-29T21:06:27.000Z",
+ "summary": "DA-T2 specialist solver complete: 32 defects found in v8 Chapters 1 to 3",
  "agents": [
   {
    "agentId": null,
@@ -1009,20 +1009,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "da-t2-specialist",
-   "name": "DA-T2 specialist solver",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "DA-T2 specialist solver",
-   "detail": "Auditing v8 drone thesis Chapters 1 to 3 for consistency, DRCW mechanics, figures, numbers, citations",
-   "currentTask": "Writing DA-T2 findings, gate, and delivery note",
-   "lastHeartbeat": "2026-11-29T20:58:48.000Z",
-   "observedAt": "2026-11-29T20:58:48.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   },
   {
    "agentId": "team-da-t1-generic",
@@ -2831,16 +2817,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "da-t2-specialist",
+   "name": "DA-T2 specialist solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DA-T2 specialist solver",
+   "detail": "v8 audit done: 2 High, 16 Medium, 14 Low defects; 6 placeholders open; gate 250 assertions passed",
+   "currentTask": "DA-T2 audit complete, deliverables filed",
+   "lastHeartbeat": "2026-11-29T21:06:27.000Z",
+   "observedAt": "2026-11-29T21:06:27.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check completed 04:56 PHT: 0 new leads, 0 alerts sent, exit 0.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-11-29T20:57:30.000Z",
-   "observedAt": "2026-11-29T20:57:30.000Z",
+   "detail": "Check done, 0 new leads, 0 rows fetched. No alerts needed.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-29T21:02:00.000Z",
+   "observedAt": "2026-11-29T21:02:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4215,20 +4215,6 @@
    "observedAt": "2026-11-29T06:11:00.000Z",
    "needsUser": false,
    "category": "ghostnam team"
-  },
-  {
-   "agentId": "td-r2-generic",
-   "name": "TD-R2 Generic",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "TD-R2 generic solver",
-   "detail": "TD-R2 generic: CSE QUICK CHECK cover, gate 51 exit 0, 556s. Posted by cycle parent.",
-   "currentTask": "TD-R2 cover complete",
-   "lastHeartbeat": "2026-11-29T05:49:34.000Z",
-   "observedAt": "2026-11-29T05:55:48.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
