@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T23:06:21.000Z",
- "summary": "Cycle 861: Defense Coach validation opened; DC-T1 solver pair dispatched.",
+ "generatedAt": "2026-11-29T23:10:42.000Z",
+ "summary": "DC-T1 generic solver running: defense drill plan for December 2026 proposal defense",
  "agents": [
   {
    "agentId": null,
@@ -197,20 +197,6 @@
    "observedAt": "2026-11-28T00:08:57.000Z",
    "needsUser": false,
    "category": "trading"
-  },
-  {
-   "agentId": null,
-   "name": "Shadow training track freshness",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Shadow training track freshness",
-   "detail": "No shadow cycle since 04:10 PHT. All 30 candidate-b pairs are 3 hourly candles behind with no GAP rows; ledger, reconciliation and parity still pass.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-27T23:07:46.000Z",
-   "needsUser": false,
-   "category": "Trading"
   },
   {
    "agentId": "gt180-kronos-execution",
@@ -967,6 +953,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "dc-t1-generic",
+   "name": "DC-T1 generic solver",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "DC-T1 generic solver: defense drill plan",
+   "detail": "DC-T1 generic solver started: writing drill-plan.md, gate.js, delivery-note.md",
+   "currentTask": "Writing drill plan for defense task DC-T1",
+   "lastHeartbeat": "2026-11-29T23:10:42.000Z",
+   "observedAt": "2026-11-29T23:10:42.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2795,10 +2795,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK: 0 new leads, 0 alerts sent.",
+   "detail": "Check done 07:06 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
    "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-29T23:02:30.000Z",
-   "observedAt": "2026-11-29T23:02:30.000Z",
+   "lastHeartbeat": "2026-11-29T23:07:30.000Z",
+   "observedAt": "2026-11-29T23:07:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
