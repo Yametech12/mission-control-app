@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T08:59:32.000Z",
- "summary": "Routing panel cycle 840 started: 8 division leads voting on 5 routing check tasks.",
+ "generatedAt": "2026-11-29T17:03:00.000Z",
+ "summary": "Chatsuki lead alert check completed: 0 new leads, no alerts sent.",
  "agents": [
   {
    "agentId": null,
@@ -169,6 +169,62 @@
    "observedAt": "2026-11-28T16:00:00.000Z",
    "needsUser": true,
    "category": "mexc-trading"
+  },
+  {
+   "agentId": null,
+   "name": "Disk quota blocking workspace writes",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Disk quota blocking workspace writes",
+   "detail": "Disk quota exceeded blocked ledger and log writes around 16:56-17:02 PHT; scalping cycle failed and Shadow Army bookkeeping failed, with a staged copy in /tmp.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-28T08:59:05.000Z",
+   "needsUser": true,
+   "category": "Infrastructure"
+  },
+  {
+   "agentId": null,
+   "name": "Shadow Army 1h track freshness failing",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Shadow Army 1h track freshness failing",
+   "detail": "Check 3 failed 7 times in a row (15:07-16:05 PHT): candidate-b 1h track 4 hourly candles behind, 0 GAP rows; 4h tracks fine. Owner alert already due.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-28T08:08:04.000Z",
+   "needsUser": false,
+   "category": "Trading"
+  },
+  {
+   "agentId": null,
+   "name": "Shadow track freshness stale",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Shadow track freshness stale",
+   "detail": "Candidate-b 1h track is 4 hourly candles behind on all 30 pairs; no training shadow cycle has run since 04:10 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-28T00:08:57.000Z",
+   "needsUser": false,
+   "category": "trading"
+  },
+  {
+   "agentId": null,
+   "name": "Shadow training track freshness",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Shadow training track freshness",
+   "detail": "No shadow cycle since 04:10 PHT. All 30 candidate-b pairs are 3 hourly candles behind with no GAP rows; ledger, reconciliation and parity still pass.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-27T23:07:46.000Z",
+   "needsUser": false,
+   "category": "Trading"
   },
   {
    "agentId": "gt180-kronos-execution",
@@ -2663,20 +2719,6 @@
    "category": "SASE portal"
   },
   {
-   "agentId": "team-routing-panel-840",
-   "name": "Routing Panel 840",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Routing panel cycle 840",
-   "detail": "Panel started. 8 leads voting independently on RC-T1 to RC-T5 from tasks.md and ROSTER_INDEX.md only.",
-   "currentTask": "Voting on 5 routing check tasks",
-   "lastHeartbeat": "2026-11-30T08:59:32.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "Ghostname Team"
-  },
-  {
    "agentId": "team-site-builder-retest-specialist",
    "name": "Site Builder retest specialist",
    "role": "builder",
@@ -2748,15 +2790,15 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done 00:56 PHT: 0 new leads, 0 rows fetched, exit 0. No alerts sent.",
+   "detail": "Check ran OK: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
    "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-29T16:58:30.000Z",
-   "observedAt": "2026-11-29T16:58:30.000Z",
+   "lastHeartbeat": "2026-11-29T17:03:00.000Z",
+   "observedAt": "2026-11-29T17:03:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
