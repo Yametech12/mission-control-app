@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T15:21:40.000Z",
- "summary": "Ghostname Team improvement cycle 834 complete",
+ "generatedAt": "2026-11-29T15:22:00.000Z",
+ "summary": "Chatsuki lead alert check: 1 new lead alerted.",
  "agents": [
   {
    "agentId": null,
@@ -2803,6 +2803,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "1 new lead alerted via Telegram (message 1133); watermark advanced.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-11-29T15:22:00.000Z",
+   "observedAt": "2026-11-29T15:22:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Improvement Cycle",
    "role": "coordinator",
@@ -2843,20 +2857,6 @@
    "observedAt": "2026-11-29T15:21:40.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki Lead Alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki Lead Alert Check",
-   "detail": "Lead alert check done: 0 new leads, 0 rows fetched, exit 0.",
-   "currentTask": "Lead alert check done: 0 new leads",
-   "lastHeartbeat": "2026-11-29T15:17:00.000Z",
-   "observedAt": "2026-11-29T15:17:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team:gt-236-conversion-fix",
