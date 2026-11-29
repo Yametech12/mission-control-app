@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T10:05:55.000Z",
- "summary": "GT-20261129-230 GhostLabs AI Phase 1 3D hero started: coordinator staffing build, design, QA on branch gt230-3d-hero-phase1. Preview only, no production deploy.",
+ "generatedAt": "2026-11-29T10:10:06.000Z",
+ "summary": "Routing check 815 panel voting complete: Watcher x3, Automation Engineer, Data Integrity Auditor",
  "agents": [
   {
    "agentId": null,
@@ -969,46 +969,18 @@
    "category": "SASE"
   },
   {
-   "agentId": "gt230-coordinator",
-   "name": "gt230-coordinator",
+   "agentId": "team-improvement-cycle",
+   "name": "Team improvement cycle",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "GT-230 Coordinator: GhostLabs 3D hero Phase 1",
-   "detail": "Job started. Staffing Site Builder, Motion and 3D, QA Tester. Base: live Release 2 GT84 design on main. Branch gt230-3d-hero-phase1, preview only.",
-   "currentTask": "Intake done; spawning specialists",
-   "lastHeartbeat": "2026-11-29T10:05:55.000Z",
-   "observedAt": "2026-11-29T10:05:55.000Z",
+   "title": "Ghostname Team improvement cycle 815",
+   "detail": "Routing check 135 running: 5 fresh Nov 29 legs (VERITY 55, MONTRA, BULLA, F6 17:10, health 17:27).",
+   "currentTask": "Routing check 815: freshness verification and sealed picks",
+   "lastHeartbeat": "2026-11-29T10:07:14.000Z",
+   "observedAt": "2026-11-29T10:07:14.000Z",
    "needsUser": false,
-   "category": "ghostlabs"
-  },
-  {
-   "agentId": "gt230-builder",
-   "name": "gt230-builder",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-230 Site Builder: 3D hero implementation",
-   "detail": "Posted by job lead. Tasked: branch gt230-3d-hero-phase1, add lazy-loaded Three.js hero scene to index.html only, GT84 design unchanged, push for preview.",
-   "currentTask": "Starting: inspect hero markup, create branch",
-   "lastHeartbeat": "2026-11-29T10:05:55.000Z",
-   "observedAt": "2026-11-29T10:05:55.000Z",
-   "needsUser": false,
-   "category": "ghostlabs"
-  },
-  {
-   "agentId": "gt230-motion3d",
-   "name": "gt230-motion3d",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-230 Motion and 3D: scene design spec",
-   "detail": "Posted by job lead. Tasked: extract GT84 palette and fonts from index.html, write scene spec and fidelity checklist for QA.",
-   "currentTask": "Starting: read GT84 hero CSS",
-   "lastHeartbeat": "2026-11-29T10:05:55.000Z",
-   "observedAt": "2026-11-29T10:05:55.000Z",
-   "needsUser": false,
-   "category": "ghostlabs"
+   "category": "ghostname-team"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2761,20 +2733,6 @@
    "category": "validation"
   },
   {
-   "agentId": "gt230-qa",
-   "name": "gt230-qa",
-   "role": "auditor",
-   "agentStatus": "waiting",
-   "status": "scheduled",
-   "title": "GT-230 QA Tester: widths, screenshots, perf",
-   "detail": "Posted by job lead. Queued until build lands: test 360px, 390px, desktop; capture hero screenshots light and dark at phone size.",
-   "currentTask": "Waiting for builder commit",
-   "lastHeartbeat": "2026-11-29T10:05:55.000Z",
-   "observedAt": "2026-11-29T10:05:55.000Z",
-   "needsUser": false,
-   "category": "ghostlabs"
-  },
-  {
    "agentId": "gt88-jokoy-posting",
    "name": "clipp-team-poster",
    "role": "poster",
@@ -2831,18 +2789,60 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
+   "agentId": "gt230-coordinator",
+   "name": "gt230-coordinator",
    "role": "coordinator",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Ghostname Team improvement cycle 814",
-   "detail": "Cycle 814 complete: Scriptwriter retest opened, SW-R1 pair verified (specialist 127s gate 35, generic 260s gate 73); SW-R2 cycle 816, SW-R3 817, sealing 818, judging 819",
-   "currentTask": "Cycle 814 complete: SW-R1 pair collected and verified",
-   "lastHeartbeat": "2026-11-29T10:02:00.000Z",
-   "observedAt": "2026-11-29T10:02:00.000Z",
+   "title": "GT-230 Coordinator: GhostLabs 3D hero Phase 1",
+   "detail": "Job stopped by owner redirect to Google AI Studio. Specialists halted, repo verified untouched: no branch, no commits, nothing pushed, no deploy.",
+   "currentTask": "Closed: job stopped by owner redirect",
+   "lastHeartbeat": "2026-11-29T10:07:35.000Z",
+   "observedAt": "2026-11-29T10:07:35.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
+   "category": "ghostlabs"
+  },
+  {
+   "agentId": "gt230-builder",
+   "name": "gt230-builder",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-230 Site Builder: 3D hero implementation",
+   "detail": "Posted by job lead. Stopped by owner redirect to AI Studio before any work landed: no branch created, no files changed, nothing pushed.",
+   "currentTask": "Closed: stopped by owner redirect",
+   "lastHeartbeat": "2026-11-29T10:07:35.000Z",
+   "observedAt": "2026-11-29T10:07:35.000Z",
+   "needsUser": false,
+   "category": "ghostlabs"
+  },
+  {
+   "agentId": "gt230-motion3d",
+   "name": "gt230-motion3d",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-230 Motion and 3D: scene design spec",
+   "detail": "Posted by job lead. Stopped by owner redirect to AI Studio before any deliverable: no spec file written, repo untouched.",
+   "currentTask": "Closed: stopped by owner redirect",
+   "lastHeartbeat": "2026-11-29T10:07:35.000Z",
+   "observedAt": "2026-11-29T10:07:35.000Z",
+   "needsUser": false,
+   "category": "ghostlabs"
+  },
+  {
+   "agentId": "gt230-qa",
+   "name": "gt230-qa",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-230 QA Tester: widths, screenshots, perf",
+   "detail": "Posted by job lead. Never spawned: job stopped by owner redirect to AI Studio before the build step. No QA run, no screenshots.",
+   "currentTask": "Closed: stopped by owner redirect",
+   "lastHeartbeat": "2026-11-29T10:07:35.000Z",
+   "observedAt": "2026-11-29T10:07:35.000Z",
+   "needsUser": false,
+   "category": "ghostlabs"
   },
   {
    "agentId": "team-scriptwriter-generic",
@@ -4187,48 +4187,6 @@
    "observedAt": "2026-11-28T16:04:04.000Z",
    "needsUser": false,
    "category": "trading"
-  },
-  {
-   "agentId": "team-mexc-pilot-overview-data-gt224",
-   "name": "pilot-overview-data-gt224",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-224 Pilot Overview data pack",
-   "detail": "GT-224 complete: pilot-overview-data.json compiled from primary sources (8 blockers, gate counters, K3 state) and artifact-upgrade-brief.md filed. Noted: approval file now exists as an empty GT-221 template; blocker 7 in progress.",
-   "currentTask": "Complete: data pack and upgrade brief filed",
-   "lastHeartbeat": "2026-11-28T16:02:42.000Z",
-   "observedAt": "2026-11-28T16:02:42.000Z",
-   "needsUser": false,
-   "category": "trading"
-  },
-  {
-   "agentId": "cw-t3-generic-solver",
-   "name": "CW-T3 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CW-T3 generic solver",
-   "detail": "CW-T3 generic done: 6193 bytes, 992 words, 252s, gate 65 exit 0 (posted by cycle parent).",
-   "currentTask": "CW-T3 done: 6193 bytes, 992 words, gate 65 exit 0",
-   "lastHeartbeat": "2026-11-28T15:14:14.000Z",
-   "observedAt": "2026-11-28T15:14:14.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "cw-t3-specialist-solver",
-   "name": "CW-T3 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CW-T3 specialist solver",
-   "detail": "CW-T3 specialist done: 5850 bytes, 927 words, 159s, gate 29 exit 0 (posted by cycle parent).",
-   "currentTask": "CW-T3 done: 5850 bytes, 927 words, gate 29 exit 0",
-   "lastHeartbeat": "2026-11-28T15:14:14.000Z",
-   "observedAt": "2026-11-28T15:14:14.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   }
  ]
 }
