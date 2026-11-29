@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T13:50:00.000Z",
- "summary": "GT-234: keep-alive workflow proof blocked on missing table GRANTs for the anon role (42501, proven twice). Fix SQL prepared as an exact parent step. Phase B wiring builder in flight.",
+ "generatedAt": "2026-11-29T13:53:33.000Z",
+ "summary": "Cycle 830 routing check complete: 4 of 5.",
  "agents": [
   {
    "agentId": "team:gt-234-backend",
@@ -995,20 +995,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 830: routing check",
-   "detail": "Cycle 830 routing check started: VERITY snapshot 59, MONTRA, BULLA, F6 seq 84, health cycle 283rd pass.",
-   "currentTask": "Cycle 830 routing check (138th): 5 fresh Nov 29 legs",
-   "lastHeartbeat": "2026-11-29T13:47:27.000Z",
-   "observedAt": "2026-11-29T13:47:27.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2803,6 +2789,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 830: routing check",
+   "detail": "Cycle 830 routing check done: 4 of 5. Watcher 8-0 x3, Data Integrity Auditor 6-1-1; miss RC-T4 (ML Engineer vs Watcher 5-2-1). No rule fixes.",
+   "currentTask": "Cycle 830 routing check complete: 4 of 5",
+   "lastHeartbeat": "2026-11-29T13:53:33.000Z",
+   "observedAt": "2026-11-29T13:53:33.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
+   "agentId": "team-routing-panel-830",
+   "name": "Routing Panel 830",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing panel 830",
+   "detail": "Routing panel 830 complete (posted by cycle parent): picks filed, Watcher 8-0 x3, Watcher 5-2-1, Data Integrity Auditor 6-1-1.",
+   "currentTask": "Panel picks filed: Watcher x4, Data Integrity Auditor x1",
+   "lastHeartbeat": "2026-11-29T13:49:33.000Z",
+   "observedAt": "2026-11-29T13:53:33.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
    "agentId": "team:gt-233-redesign",
    "name": "gt-233-redesign",
    "role": "builder",
@@ -4171,34 +4185,6 @@
    "currentTask": "CW-R3 captions done",
    "lastHeartbeat": "2026-11-29T00:27:53.000Z",
    "observedAt": "2026-11-29T00:27:53.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
-  },
-  {
-   "agentId": "team:cw-r3-specialist",
-   "name": "CW-R3 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CW-R3 specialist solver",
-   "detail": "CW-R3 specialist done: 7,332 bytes, 1,205 words, 414s, gate 111/111 exit 0 (posted by cycle lead).",
-   "currentTask": "CW-R3 captions done",
-   "lastHeartbeat": "2026-11-29T00:27:53.000Z",
-   "observedAt": "2026-11-29T00:27:53.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
-  },
-  {
-   "agentId": "team:cw-r1-generic",
-   "name": "CW-R1 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CW-R1 generic solver",
-   "detail": "CW-R1 generic: 1,441 bytes, 233 words, gate 37/37 exit 0, 164s. Posted by cycle parent.",
-   "currentTask": "CW-R1 generic solve complete",
-   "lastHeartbeat": "2026-11-28T23:53:28.000Z",
-   "observedAt": "2026-11-28T23:58:00.000Z",
    "needsUser": false,
    "category": "ghostnam-team"
   }
