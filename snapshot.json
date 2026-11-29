@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T18:45:00.000Z",
- "summary": "Chatsuki lead alert check 02:41 PHT: 0 new leads, 0 alerts sent, check OK.",
+ "generatedAt": "2026-11-29T18:47:30.000Z",
+ "summary": "CSE comment watch Nov 30 02:32 PHT done: 16 Page posts Nov 23-30 plus group-shared threads checked, no new genuine comments, 0 hearts, 0 replies, no payment claims or order intent.",
  "agents": [
   {
    "agentId": null,
@@ -995,20 +995,6 @@
    "observedAt": "2026-11-29T18:35:00.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
-  },
-  {
-   "agentId": "cse-page-comment-watch",
-   "name": "CSE comment watcher",
-   "role": "monitor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "CSE Page comment watch",
-   "detail": "Run started, checking CSE Page posts Nov 23-30 for new comments to heart and answer.",
-   "currentTask": "Checking CSE Page posts Nov 23-30 for new comments",
-   "lastHeartbeat": "2026-11-29T18:32:30.000Z",
-   "observedAt": "2026-11-29T18:32:30.000Z",
-   "needsUser": false,
-   "category": "cse"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2804,17 +2790,59 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "02:41 PHT check OK: 0 new leads, 0 alerts sent.",
-   "currentTask": "Lead alert check done, no new leads",
-   "lastHeartbeat": "2026-11-29T18:45:00.000Z",
-   "observedAt": "2026-11-29T18:45:00.000Z",
+   "detail": "Check done 02:46 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-29T18:48:00.000Z",
+   "observedAt": "2026-11-29T18:48:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-panel-simulator-psim-t1-generic",
+   "name": "PSIM-T1 generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "PSIM-T1 generic solver",
+   "detail": "PSIM-T1 generic done: 36 anchors, 30 questions, 11 fixes, gate 359 assertions passed.",
+   "currentTask": "PSIM-T1 generic simulation complete: 30 questions, gate 359 assertions passed",
+   "lastHeartbeat": "2026-11-29T18:47:40.000Z",
+   "observedAt": "2026-11-29T18:47:40.000Z",
+   "needsUser": false,
+   "category": "ghosting-validation"
+  },
+  {
+   "agentId": "team-panel-simulator-psim-t1-specialist",
+   "name": "PSIM-T1 specialist solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "PSIM-T1 panel simulation (specialist)",
+   "detail": "PSIM-T1 done: 50 anchored questions, 30-item fix list, gate 195 assertions pass.",
+   "currentTask": "PSIM-T1 complete: 50 questions, 30 fixes, gate 195 assertions pass",
+   "lastHeartbeat": "2026-11-29T18:47:36.000Z",
+   "observedAt": "2026-11-29T18:47:36.000Z",
+   "needsUser": false,
+   "category": "ghosting"
+  },
+  {
+   "agentId": "cse-page-comment-watch",
+   "name": "CSE comment watcher",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CSE Page comment watch",
+   "detail": "Run complete: 16 Page posts Nov 23-30 checked, no new genuine comments, 0 hearts, 0 replies, no flags.",
+   "currentTask": "Run complete, no new comments",
+   "lastHeartbeat": "2026-11-29T18:47:30.000Z",
+   "observedAt": "2026-11-29T18:47:30.000Z",
+   "needsUser": false,
+   "category": "cse"
   },
   {
    "agentId": "6cca378f-e7cf-4e82-92c2-6f8030a1c17f",
@@ -4159,48 +4187,6 @@
    "observedAt": "2026-11-29T05:37:00.000Z",
    "needsUser": false,
    "category": "ghostnam-team"
-  },
-  {
-   "agentId": "team-thumbnail-designer-td-r1-specialist",
-   "name": "Thumbnail Designer TD-R1 specialist",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "TD-R1 specialist solver",
-   "detail": "TD-R1 specialist complete: 22s single Franklin, ALL WELL. top, 539s, gate 36 (posted by the cycle lead).",
-   "currentTask": "TD-R1 complete",
-   "lastHeartbeat": "2026-11-29T05:37:00.000Z",
-   "observedAt": "2026-11-29T05:37:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
-  },
-  {
-   "agentId": "gt-228-coordinator",
-   "name": "gt-228-coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-228 Pro Max team pass",
-   "detail": "Closed: all High findings fixed and verified except market cache durability (partial, accepted with follow-up recorded). Team report written (posted by job lead)",
-   "currentTask": "Job closed, team report delivered",
-   "lastHeartbeat": "2026-11-29T05:16:03.000Z",
-   "observedAt": "2026-11-29T05:16:03.000Z",
-   "needsUser": false,
-   "category": "trading"
-  },
-  {
-   "agentId": "gt-228-qa-verifier-2",
-   "name": "gt-228-qa-verifier-2",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-228 fresh QA verification, pass 2",
-   "detail": "Done: persistence PASS, batch deadline PASS, no nulls PASS, figures PASS, market cache PARTIAL (served table empty). Em dash count 0 (posted by job lead)",
-   "currentTask": "Verification complete, report filed",
-   "lastHeartbeat": "2026-11-29T05:16:03.000Z",
-   "observedAt": "2026-11-29T05:16:03.000Z",
-   "needsUser": false,
-   "category": "trading"
   }
  ]
 }
