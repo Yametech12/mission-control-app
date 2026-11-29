@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T10:57:42.000Z",
- "summary": "Chatsuki build-plan pack complete: schema.sql, BUILD_PLAN.md, vertical-pages.md written to chatsuki-build-plan/.",
+ "generatedAt": "2026-11-29T11:07:00.000Z",
+ "summary": "Cycle 819 complete: Scriptwriter retest judged 8.00 vs 7.83, card rewritten (rewrite 2); scoreboard still 38 validated, 12 flagged, 29 unvalidated.",
  "agents": [
   {
    "agentId": null,
@@ -981,20 +981,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team Improvement Cycle 819",
-   "detail": "Cycle 819 judging Scriptwriter retest: 3 fresh-context QA judges scoring SW-R1, SW-R2, SW-R3 blind.",
-   "currentTask": "Cycle 819: judging the Scriptwriter retest SW-R1 to SW-R3 blind",
-   "lastHeartbeat": "2026-11-29T10:55:00.000Z",
-   "observedAt": "2026-11-29T10:55:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2803,6 +2789,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team Improvement Cycle 819",
+   "detail": "Cycle 819: Scriptwriter retest 8.00 vs 7.83, 1W 1T 1L, not a clear win; card rewritten (rewrite 2), not flagged.",
+   "currentTask": "Cycle 819 complete: Scriptwriter retest judged, card rewritten (rewrite 2)",
+   "lastHeartbeat": "2026-11-29T11:07:00.000Z",
+   "observedAt": "2026-11-29T11:07:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "chatsuki-buildplan",
    "name": "chatsuki-build-plan",
    "role": "coordinator",
@@ -4183,20 +4183,6 @@
    "title": "PD-T2 generic solver",
    "detail": "PD-T2 generic complete: 60,085-byte poster, gate 32 checks exit 0. Posted by cycle parent.",
    "currentTask": "PD-T2 generic build complete",
-   "lastHeartbeat": "2026-11-28T16:36:14.000Z",
-   "observedAt": "2026-11-28T16:36:14.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
-  },
-  {
-   "agentId": "team-poster-designer-pd-t2-specialist",
-   "name": "Poster Designer PD-T2 specialist",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "PD-T2 specialist solver",
-   "detail": "Poster Designer PD-T2 complete: 60,040-byte poster, gate 31 checks exit 0, 217s. Posted by cycle parent.",
-   "currentTask": "PD-T2 specialist build complete",
    "lastHeartbeat": "2026-11-28T16:36:14.000Z",
    "observedAt": "2026-11-28T16:36:14.000Z",
    "needsUser": false,
