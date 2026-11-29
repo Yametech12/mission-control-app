@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T16:47:00.000Z",
- "summary": "Improvement cycle 839 complete: Livestream Producer LP-T1 pair collected and verified.",
+ "generatedAt": "2026-11-29T16:56:11.000Z",
+ "summary": "Ghostname Team improvement cycle 840 running: 140th routing check on 5 fresh Nov 30 legs.",
  "agents": [
   {
    "agentId": null,
@@ -981,6 +981,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Cycle 840 routing check started",
+   "detail": "Cycle 840 started: 140th routing check on 5 fresh Nov 30 legs (VERITY snapshot 62, MONTRA, BULLA, F6 seq 87, health cycle).",
+   "currentTask": "Cycle 840: 140th routing check, gathering 5 fresh legs",
+   "lastHeartbeat": "2026-11-29T16:56:11.000Z",
+   "observedAt": "2026-11-29T16:56:11.000Z",
+   "needsUser": false,
+   "category": "Ghostname Team"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2809,26 +2823,12 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new leads, 0 rows fetched, no Telegram alert needed.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-29T16:47:30.000Z",
-   "observedAt": "2026-11-29T16:47:30.000Z",
+   "detail": "Check complete: 0 new lead alerts, 0 rows fetched. No action needed.",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-11-29T16:52:00.000Z",
+   "observedAt": "2026-11-29T16:52:00.000Z",
    "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 839 complete: LP-T1 collected",
-   "detail": "Cycle 839 complete: Livestream Producer LP-T1 pair verified (specialist gate 59/59, generic 45/45; K1, K2, K4, K5, K7 pass both). LP-T2 cycle 841, sealing 843, judging 844.",
-   "currentTask": "Cycle 839 complete: LP-T1 pair collected and verified",
-   "lastHeartbeat": "2026-11-29T16:47:00.000Z",
-   "observedAt": "2026-11-29T16:47:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
+   "category": "automation-sprints"
   },
   {
    "agentId": "team-lp-t1-generic",
@@ -4168,6 +4168,20 @@
    "status": "completed",
    "title": "GT-228 Design Auditor check",
    "detail": "Done: 2 High, 6 Medium, 3 Low. Gate Board missing as-of line, hardcoded target fallback, Plan B block unlabelled, Phase 0 figures unsourced (posted by job lead)",
+   "currentTask": "Audit complete, findings filed",
+   "lastHeartbeat": "2026-11-29T04:33:37.000Z",
+   "observedAt": "2026-11-29T04:33:37.000Z",
+   "needsUser": false,
+   "category": "trading"
+  },
+  {
+   "agentId": "gt-228-fresh-eye",
+   "name": "gt-228-fresh-eye",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-228 Fresh-Eye Review",
+   "detail": "Done: 3 High, 6 Medium, 3 Low. ARMED wording, unqualified NEAR and net figures, unexplained pooled counts (posted by job lead)",
    "currentTask": "Audit complete, findings filed",
    "lastHeartbeat": "2026-11-29T04:33:37.000Z",
    "observedAt": "2026-11-29T04:33:37.000Z",
