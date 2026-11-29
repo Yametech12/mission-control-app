@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T18:06:00.000Z",
- "summary": "Cycle 844: Livestream Producer judged blind, run score tied 7.83/7.83, card rewritten (rewrite 1).",
+ "generatedAt": "2026-11-29T18:10:00.000Z",
+ "summary": "Cycle 845: routing check 141 in progress.",
  "agents": [
   {
    "agentId": null,
@@ -981,6 +981,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 845: routing check 141",
+   "detail": "Routing check 141 running: 5 fresh Nov 30 legs (VERITY 63, MONTRA, BULLA, F6 seq 88, health 01:53).",
+   "currentTask": "Routing check 141: sealing Coordinator picks, dispatching panel",
+   "lastHeartbeat": "2026-11-29T18:10:00.000Z",
+   "observedAt": "2026-11-29T18:10:00.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2775,18 +2789,18 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki Lead Alert",
+   "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Improvement cycle 844: Livestream Producer judging",
-   "detail": "Cycle 844 done: Livestream Producer judged 7.83/7.83 tie, 2 wins 1 loss, not validated; card rewritten (rewrite 1).",
-   "currentTask": "Cycle 844 done: Livestream Producer judged, card rewritten",
-   "lastHeartbeat": "2026-11-29T18:06:00.000Z",
-   "observedAt": "2026-11-29T18:06:00.000Z",
+   "title": "Chatsuki lead alert check",
+   "detail": "Lead alert check ran clean: 0 new leads, 0 alerts sent, exit 0.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-29T18:07:30.000Z",
+   "observedAt": "2026-11-29T18:07:30.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
+   "category": "chatsuki"
   },
   {
    "agentId": "lp-judge-t1",
@@ -2829,20 +2843,6 @@
    "observedAt": "2026-11-29T18:06:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran 02:01 PHT: 0 new leads, 0 rows fetched, no alerts needed.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-11-29T18:02:00.000Z",
-   "observedAt": "2026-11-29T18:02:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "gt-242-coordinator",
@@ -4169,6 +4169,20 @@
    "title": "GT-228 Pro Max team pass",
    "detail": "Closed: all High findings fixed and verified except market cache durability (partial, accepted with follow-up recorded). Team report written (posted by job lead)",
    "currentTask": "Job closed, team report delivered",
+   "lastHeartbeat": "2026-11-29T05:16:03.000Z",
+   "observedAt": "2026-11-29T05:16:03.000Z",
+   "needsUser": false,
+   "category": "trading"
+  },
+  {
+   "agentId": "gt-228-qa-verifier-2",
+   "name": "gt-228-qa-verifier-2",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-228 fresh QA verification, pass 2",
+   "detail": "Done: persistence PASS, batch deadline PASS, no nulls PASS, figures PASS, market cache PARTIAL (served table empty). Em dash count 0 (posted by job lead)",
+   "currentTask": "Verification complete, report filed",
    "lastHeartbeat": "2026-11-29T05:16:03.000Z",
    "observedAt": "2026-11-29T05:16:03.000Z",
    "needsUser": false,
