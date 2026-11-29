@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T23:41:32.000Z",
- "summary": "DC-T3 generic solver working on timed rehearsal plan.",
+ "generatedAt": "2026-11-29T23:45:50.000Z",
+ "summary": "DC-T3 generic solver complete: timing plan and passing gate filed.",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-improvement-cycle-dc-t3-generic",
-   "name": "DC-T3 generic solver",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "DC-T3 generic solver",
-   "detail": "DC-T3 generic solver started: timing plan for ChapterSplit v2 deck, recorded total 17:28 of 20:00.",
-   "currentTask": "DC-T3 generic run: building timed rehearsal plan from scripts and deck",
-   "lastHeartbeat": "2026-11-29T23:41:32.000Z",
-   "observedAt": "2026-11-29T23:41:32.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-da-t1-generic",
@@ -2789,16 +2775,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle-dc-t3-generic",
+   "name": "DC-T3 generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DC-T3 generic solver",
+   "detail": "DC-T3 generic done: plan 14324 bytes, gate 129 assertions PASS exit 0, recorded total 17:28 of 20:00.",
+   "currentTask": "DC-T3 generic run complete: timing plan, gate.js, delivery note filed",
+   "lastHeartbeat": "2026-11-29T23:45:50.000Z",
+   "observedAt": "2026-11-29T23:45:50.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-29T23:37:00.000Z",
-   "observedAt": "2026-11-29T23:37:00.000Z",
+   "detail": "Check ran OK at 07:41 PHT: 0 new leads, 0 alerts sent.",
+   "currentTask": "Lead alert check complete, no new leads",
+   "lastHeartbeat": "2026-11-29T23:41:49.000Z",
+   "observedAt": "2026-11-29T23:41:49.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4173,20 +4173,6 @@
    "observedAt": "2026-11-29T08:13:07.000Z",
    "needsUser": false,
    "category": "ghostnam-team"
-  },
-  {
-   "agentId": "cse-quick-check-1600",
-   "name": "CSE Quick Check 16:00",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Quick Check 16:00",
-   "detail": "C1-G002 (D Filipino) live on Page; hook 7 verified; groups: 1462849333798229 pending, 832426539069120 live. Answer drop due 19:30.",
-   "currentTask": "Done: C1-G002 posted, groups done, logged",
-   "lastHeartbeat": "2026-11-29T08:06:30.000Z",
-   "observedAt": "2026-11-29T08:06:30.000Z",
-   "needsUser": false,
-   "category": "cse"
   }
  ]
 }
