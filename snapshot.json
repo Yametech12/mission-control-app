@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T21:22:32.000Z",
- "summary": "DA-T2 generic solver auditing v8 Chapters 1 to 3",
+ "generatedAt": "2026-11-29T21:30:42.000Z",
+ "summary": "Improvement cycle 854 complete: DA-T2 pair collected and verified. Scoreboard 39 validated, 13 flagged, 27 unvalidated of 79.",
  "agents": [
   {
    "agentId": null,
@@ -1009,20 +1009,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "da-t2-generic-solver",
-   "name": "DA-T2 generic solver",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "DA-T2 generic audit in progress",
-   "detail": "Generic solver auditing v8 Chapters 1 to 3 for consistency, DRCW mechanics, figures, numbers, citations, placeholders.",
-   "currentTask": "DA-T2 generic audit of v8 Chapters 1 to 3",
-   "lastHeartbeat": "2026-11-29T21:22:32.000Z",
-   "observedAt": "2026-11-29T21:22:32.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "team-da-t1-generic",
@@ -2831,18 +2817,18 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
+   "agentId": "da-t2-generic-solver",
+   "name": "DA-T2 generic solver",
+   "role": "auditor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Supabase feed OK.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-29T21:22:00.000Z",
-   "observedAt": "2026-11-29T21:22:00.000Z",
+   "title": "DA-T2 generic solver (cycle 854 re-run)",
+   "detail": "DA-T2 generic solver done (cycle 854 re-run, gate 106/106); parent carries this item, solver posted its own snapshots too.",
+   "currentTask": "DA-T2 generic audit complete, parent-verified",
+   "lastHeartbeat": "2026-11-29T21:30:42.000Z",
+   "observedAt": "2026-11-29T21:30:42.000Z",
    "needsUser": false,
-   "category": "chatsuki"
+   "category": "ghostnameteam"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2850,13 +2836,27 @@
    "role": "coordinator",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Improvement cycle 854: Document Auditor DA-T2 generic re-run",
-   "detail": "Cycle 854 done: DA-T2 generic re-dispatched after 853 timeout; specialist verified (gate 250/250, 1017s). Collection cycle 855.",
-   "currentTask": "Cycle 854 done: DA-T2 generic re-run dispatched, specialist pair verified",
-   "lastHeartbeat": "2026-11-29T21:15:00.000Z",
-   "observedAt": "2026-11-29T21:15:00.000Z",
+   "title": "Improvement cycle 854: Document Auditor DA-T2 collected",
+   "detail": "Cycle 854 done: DA-T2 pair collected (generic 106/106, specialist 250/250); K1 specialist PASS, generic FAIL; K6 specialist PASS, generic FAIL. DA-T3 cycle 856.",
+   "currentTask": "Cycle 854 done: DA-T2 pair collected and verified",
+   "lastHeartbeat": "2026-11-29T21:30:42.000Z",
+   "observedAt": "2026-11-29T21:30:42.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Done: 0 new lead alert(s), 0 row(s) fetched. Exit 0.",
+   "currentTask": "Check complete, no new leads",
+   "lastHeartbeat": "2026-11-29T21:27:00.000Z",
+   "observedAt": "2026-11-29T21:27:00.000Z",
+   "needsUser": false,
+   "category": "automation-sprints"
   },
   {
    "agentId": "team-da-t1-specialist",
@@ -4211,20 +4211,6 @@
    "title": "TD-R3 generic solver",
    "detail": "Generic solver posted its own start and completion snapshots. TD-R3 generic done, gate 33 exit 0.",
    "currentTask": "TD-R3 generic complete",
-   "lastHeartbeat": "2026-11-29T06:11:00.000Z",
-   "observedAt": "2026-11-29T06:11:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam team"
-  },
-  {
-   "agentId": "team-thumbnail-designer",
-   "name": "Thumbnail Designer",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "TD-R3 specialist solver",
-   "detail": "Carried by cycle parent: specialist start snapshot (its own start post failed once on invalid args; completion succeeded). TD-R3 specialist done, gate 36 exit 0.",
-   "currentTask": "TD-R3 specialist complete",
    "lastHeartbeat": "2026-11-29T06:11:00.000Z",
    "observedAt": "2026-11-29T06:11:00.000Z",
    "needsUser": false,
