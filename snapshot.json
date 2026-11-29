@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T13:31:16.000Z",
- "summary": "SW2-R3 generic solver active: writing the Chatsuki positioning one-pager.",
+ "generatedAt": "2026-11-29T13:36:44.000Z",
+ "summary": "SW2-R3 specialist solver complete: Chatsuki one-pager, fact-check, and gate written; gate exits 0 with 58 checks passing.",
  "agents": [
   {
    "agentId": null,
@@ -983,20 +983,6 @@
    "category": "SASE"
   },
   {
-   "agentId": "team-sw2-r3-generic",
-   "name": "SW2-R3 generic solver",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "SW2-R3 generic solver",
-   "detail": "SW2-R3 generic solver started: writing Chatsuki positioning one-pager from competitor research and build plan.",
-   "currentTask": "Writing SW2-R3 one-pager, fact-check, gate, delivery note",
-   "lastHeartbeat": "2026-11-29T13:31:16.000Z",
-   "observedAt": "2026-11-29T13:31:16.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
    "agentId": "team-improvement-cycle",
    "name": "Team Improvement Cycle",
    "role": "coordinator",
@@ -1009,20 +995,6 @@
    "observedAt": "2026-11-29T13:29:00.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "team:gt-233-redesign",
-   "name": "gt-233-redesign",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-233 Chatsuki clone redesign, living front desk",
-   "detail": "Started: baseline checks on main, then redesign on branch redesign/buhay",
-   "currentTask": "Baseline lint, test, build on main",
-   "lastHeartbeat": "2026-11-29T13:21:30.000Z",
-   "observedAt": "2026-11-29T13:21:30.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2817,6 +2789,48 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team:gt-233-redesign",
+   "name": "gt-233-redesign",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-233 Chatsuki clone redesign, living front desk",
+   "detail": "Done: living hero loop, 4 sweep defects fixed, Gemini widget with rule-based fallback; lint 0, tests 26/26, build 0; branch redesign/buhay @ bb3d0d9 pushed, not merged, not deployed; Gemini live path unverified until preview deploy",
+   "currentTask": "Complete",
+   "lastHeartbeat": "2026-11-29T13:52:00.000Z",
+   "observedAt": "2026-11-29T13:52:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-sw2-r3-specialist",
+   "name": "SW2-R3 specialist solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SW2-R3 specialist: Chatsuki one-pager",
+   "detail": "SW2-R3 done: one-pager, 38-row fact-check, gate exits 0 with 58 checks pass. Two discrepancies flagged.",
+   "currentTask": "SW2-R3 done: gate exits 0, 58 checks pass",
+   "lastHeartbeat": "2026-11-29T13:36:44.000Z",
+   "observedAt": "2026-11-29T13:36:44.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "team-sw2-r3-generic",
+   "name": "SW2-R3 generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SW2-R3 generic solver",
+   "detail": "SW2-R3 generic done: one-pager, fact-check, gate.js (exit 0, 60 checks), delivery note; 265s wall time.",
+   "currentTask": "SW2-R3 generic run complete: gate exit 0, 60 checks passed",
+   "lastHeartbeat": "2026-11-29T13:34:56.000Z",
+   "observedAt": "2026-11-29T13:34:56.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
    "agentId": "sw2-r2-generic",
    "name": "SW2-R2 generic solver",
    "role": "builder",
@@ -4173,48 +4187,6 @@
    "observedAt": "2026-11-28T23:58:00.000Z",
    "needsUser": false,
    "category": "ghostnam-team"
-  },
-  {
-   "agentId": "team:cw-r1-specialist",
-   "name": "CW-R1 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CW-R1 specialist solver",
-   "detail": "CW-R1 specialist: 1,539 bytes, 266 words, gate 69/69 exit 0, 251s. Posted by cycle parent.",
-   "currentTask": "CW-R1 specialist solve complete",
-   "lastHeartbeat": "2026-11-28T23:56:24.000Z",
-   "observedAt": "2026-11-28T23:58:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
-  },
-  {
-   "agentId": "team-scriptwriter-judge-t1",
-   "name": "SW-T1 QA judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "SW-T1 judge",
-   "detail": "SW-T1 judged: Candidate A 8.25 vs Candidate B 8.75, B wins; contamination check clean. Posted by cycle parent.",
-   "currentTask": "SW-T1 judging complete",
-   "lastHeartbeat": "2026-11-28T23:43:14.000Z",
-   "observedAt": "2026-11-28T23:43:14.000Z",
-   "needsUser": false,
-   "category": "ghostnam team validation"
-  },
-  {
-   "agentId": "team-scriptwriter-judge-t2",
-   "name": "SW-T2 QA judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "SW-T2 judge",
-   "detail": "SW-T2 judged: Candidate A 8.50 vs Candidate B 8.75, B wins; contamination check clean. Posted by cycle parent.",
-   "currentTask": "SW-T2 judging complete",
-   "lastHeartbeat": "2026-11-28T23:43:14.000Z",
-   "observedAt": "2026-11-28T23:43:14.000Z",
-   "needsUser": false,
-   "category": "ghostnam team validation"
   }
  ]
 }
