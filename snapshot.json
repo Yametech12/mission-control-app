@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-11-29T13:14:30.000Z",
- "summary": "SW2-R2 generic solver started: Lesson 01 TTS adaptation.",
+ "generatedAt": "2026-11-29T13:21:30.000Z",
+ "summary": "GT-233 Chatsuki redesign started",
  "agents": [
+  {
+   "agentId": null,
+   "name": "Chatsuki x Manus keep-alive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Chatsuki x Manus keep-alive",
+   "detail": "Failed 6 times in a row; blocked because no owner Chrome browser with the Manus session was available. Open Chrome with Manus signed in.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-29T13:04:27.000Z",
+   "needsUser": true,
+   "category": "Chatsuki"
+  },
   {
    "agentId": "team-typography-specialist",
    "name": "team-typography-specialist",
@@ -18,20 +32,6 @@
   },
   {
    "agentId": null,
-   "name": "Chatsuki x Manus keep-alive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki x Manus keep-alive",
-   "detail": "Blocked: 20th consecutive blocked run. Device browser unavailable, Manus thread unreachable. Owner must open Chrome with the Manus session.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T12:16:32.000Z",
-   "needsUser": true,
-   "category": "Chatsuki"
-  },
-  {
-   "agentId": null,
    "name": "Memory daily backup to Google Drive",
    "role": null,
    "agentStatus": null,
@@ -43,34 +43,6 @@
    "observedAt": "2026-11-29T12:16:32.000Z",
    "needsUser": false,
    "category": "Backup"
-  },
-  {
-   "agentId": null,
-   "name": "1-week training sprint daily checkpoint",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "1-week training sprint daily checkpoint",
-   "detail": "Attention: 2 consecutive failures, last failed today 08:08 PHT, and no successful run on record. No reason recorded in status.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T12:16:32.000Z",
-   "needsUser": false,
-   "category": "Trading"
-  },
-  {
-   "agentId": null,
-   "name": "Zulti Monday promo code check",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Zulti Monday promo code check",
-   "detail": "Attention: 3 consecutive failures, last failed Nov 23, last success Nov 4. No reason recorded in status.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T12:16:32.000Z",
-   "needsUser": false,
-   "category": "Zulti"
   },
   {
    "agentId": null,
@@ -143,6 +115,20 @@
    "category": "api-trading"
   },
   {
+   "agentId": null,
+   "name": "1-week training sprint daily checkpoint",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "1-week training sprint daily checkpoint",
+   "detail": "Failed twice in a row, most recently Nov 29 at 08:08 PHT, with no successful run recorded.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-29T00:08:50.000Z",
+   "needsUser": false,
+   "category": "Trading"
+  },
+  {
    "agentId": "cse-quick-check-6h",
    "name": "CSE Quick Check 06:30",
    "role": "poster",
@@ -158,17 +144,17 @@
   },
   {
    "agentId": null,
-   "name": "CSE Quick Check morning 06:30 failed",
+   "name": "CSE Quick Check morning 06:30",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "CSE Quick Check morning 06:30 failed",
-   "detail": "06:30 run failed: Page post live, but group copy was removed within about 2 minutes; that group treated as banned pending owner decision.",
+   "title": "CSE Quick Check morning 06:30",
+   "detail": "Nov 29 run failed: Page post went live, but the group copy was removed within about 2 minutes. Treat that group as banned pending owner decision.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-11-28T22:35:29.000Z",
    "needsUser": true,
-   "category": "CSE Reviewer"
+   "category": "CSE"
   },
   {
    "agentId": "team-mexc-kronos-k3-gt220",
@@ -997,32 +983,18 @@
    "category": "SASE"
   },
   {
-   "agentId": "sw2-r2-generic",
-   "name": "SW2-R2 generic solver",
+   "agentId": "team:gt-233-redesign",
+   "name": "gt-233-redesign",
    "role": "builder",
    "agentStatus": "active",
    "status": "working",
-   "title": "SW2-R2 generic solver",
-   "detail": "Generic solver started SW2-R2 Lesson 01 TTS adaptation, 9 narration blocks, 491 words.",
-   "currentTask": "SW2-R2 generic solver: Lesson 01 TTS adaptation",
-   "lastHeartbeat": "2026-11-29T13:14:30.000Z",
-   "observedAt": "2026-11-29T13:14:30.000Z",
+   "title": "GT-233 Chatsuki clone redesign, living front desk",
+   "detail": "Started: baseline checks on main, then redesign on branch redesign/buhay",
+   "currentTask": "Baseline lint, test, build on main",
+   "lastHeartbeat": "2026-11-29T13:21:30.000Z",
+   "observedAt": "2026-11-29T13:21:30.000Z",
    "needsUser": false,
-   "category": "validation-loop"
-  },
-  {
-   "agentId": "sw2-r2-specialist",
-   "name": "SW2-R2 specialist solver",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "SW2-R2 specialist solver",
-   "detail": "Adapting Lesson 01 narration verbatim for Muse TTS; verifying 4 bank examples and counts.",
-   "currentTask": "SW2-R2 specialist solver: Lesson 01 TTS adaptation",
-   "lastHeartbeat": "2026-11-29T13:10:30.000Z",
-   "observedAt": "2026-11-29T13:10:30.000Z",
-   "needsUser": false,
-   "category": "validation-loop"
+   "category": "chatsuki"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2831,6 +2803,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "sw2-r2-generic",
+   "name": "SW2-R2 generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SW2-R2 generic solver",
+   "detail": "SW2-R2 generic solver done: 4 files, gate 0 with 70 assertions, 4 source flags recorded.",
+   "currentTask": "SW2-R2 generic solver: Lesson 01 TTS adaptation",
+   "lastHeartbeat": "2026-11-29T13:19:30.000Z",
+   "observedAt": "2026-11-29T13:19:30.000Z",
+   "needsUser": false,
+   "category": "validation-loop"
+  },
+  {
+   "agentId": "sw2-r2-specialist",
+   "name": "SW2-R2 specialist solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SW2-R2 specialist solver",
+   "detail": "Done: 491-word verbatim TTS script, 35-row direction sheet, gate exit 0 with 105 assertions.",
+   "currentTask": "SW2-R2 specialist solver: Lesson 01 TTS adaptation",
+   "lastHeartbeat": "2026-11-29T13:19:13.000Z",
+   "observedAt": "2026-11-29T13:19:13.000Z",
+   "needsUser": false,
+   "category": "validation-loop"
+  },
+  {
    "agentId": "gt232-coordinator",
    "name": "gt232-coordinator",
    "role": "coordinator",
@@ -4201,34 +4201,6 @@
    "observedAt": "2026-11-28T23:43:14.000Z",
    "needsUser": false,
    "category": "ghostnam team validation"
-  },
-  {
-   "agentId": "team-scriptwriter-judge-t3",
-   "name": "SW-T3 QA judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "SW-T3 judge",
-   "detail": "SW-T3 judged: Candidate A 8.25 vs Candidate B 7.75, A wins; contamination check clean. Posted by cycle parent.",
-   "currentTask": "SW-T3 judging complete",
-   "lastHeartbeat": "2026-11-28T23:43:14.000Z",
-   "observedAt": "2026-11-28T23:43:14.000Z",
-   "needsUser": false,
-   "category": "ghostnam team validation"
-  },
-  {
-   "agentId": "routing-panel-775",
-   "name": "Routing Panel 775",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing panel 775: picks filed",
-   "detail": "Routing panel 775 picks filed by the job lead: RC-T1 to RC-T3 Watcher 8-0, RC-T4 Watcher 6-2, RC-T5 Data Integrity Auditor 6-2.",
-   "currentTask": "Panel picks filed: Watcher x4, Data Integrity Auditor x1",
-   "lastHeartbeat": "2026-11-28T23:29:48.000Z",
-   "observedAt": "2026-11-28T23:29:48.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
