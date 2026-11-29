@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T19:19:49.000Z",
- "summary": "PSIM-T3 generic solver complete: 30 questions, 12 fixes, gate 242 assertions pass.",
+ "generatedAt": "2026-11-29T19:23:00.000Z",
+ "summary": "Cycle 848 complete: PSIM-T3 pair verified; all three Panel Simulator pairs collected, sealing 849, judging 851.",
  "agents": [
   {
    "agentId": null,
@@ -995,20 +995,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 848",
-   "detail": "Cycle 848 running: Panel Simulator PSIM-T3 solver pair dispatched (PalayLens AI manuscript).",
-   "currentTask": "Cycle 848: PSIM-T3 solver pair running",
-   "lastHeartbeat": "2026-11-29T19:09:00.000Z",
-   "observedAt": "2026-11-29T19:09:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2804,17 +2790,45 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Lead alert check complete, no new leads",
-   "lastHeartbeat": "2026-11-29T19:17:30.000Z",
-   "observedAt": "2026-11-29T19:17:30.000Z",
+   "detail": "Check ran OK at 03:21 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-29T19:23:00.000Z",
+   "observedAt": "2026-11-29T19:23:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 848",
+   "detail": "Cycle 848 complete: PSIM-T3 pair verified (specialist 30,416B gate 92, generic 41,574B gate 242). All 3 PSIM pairs collected; sealing 849, judging 851.",
+   "currentTask": "Cycle 848 complete: PSIM-T3 pair verified",
+   "lastHeartbeat": "2026-11-29T19:23:00.000Z",
+   "observedAt": "2026-11-29T19:23:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-panel-simulator-psim-t3-generic",
+   "name": "PSIM-T3 generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "PSIM-T3 generic solver",
+   "detail": "PSIM-T3 generic solver start item carried by parent: start snapshot failed twice on schema, completion posted by solver.",
+   "currentTask": "PSIM-T3 generic solver start (carried by parent; solver start snapshot failed on schema)",
+   "lastHeartbeat": "2026-11-29T19:23:00.000Z",
+   "observedAt": "2026-11-29T19:23:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-panel-simulator-psim-t1-generic",
@@ -4173,34 +4187,6 @@
    "observedAt": "2026-11-29T05:55:48.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "td-r2-specialist",
-   "name": "TD-R2 Specialist",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "TD-R2 specialist solver",
-   "detail": "TD-R2 specialist: SUMBONG WALL 108px cover, gate 53 exit 0, 794s. Posted by cycle parent.",
-   "currentTask": "TD-R2 cover complete",
-   "lastHeartbeat": "2026-11-29T05:53:56.000Z",
-   "observedAt": "2026-11-29T05:55:48.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-generic-solver-td-r1",
-   "name": "Generic solver TD-R1",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "TD-R1 generic solver",
-   "detail": "TD-R1 generic complete: 30s two figures, ALL WELL? bottom, 217s, gate 40 (posted by the cycle lead).",
-   "currentTask": "TD-R1 complete",
-   "lastHeartbeat": "2026-11-29T05:37:00.000Z",
-   "observedAt": "2026-11-29T05:37:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
   }
  ]
 }
