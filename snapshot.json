@@ -1,7 +1,63 @@
 {
- "generatedAt": "2026-11-29T12:12:22.000Z",
- "summary": "Improvement cycle 824 sealed the Localization Specialist validation pairs; judging lands cycle 826.",
+ "generatedAt": "2026-11-29T12:21:51.000Z",
+ "summary": "Routing panel cycle 825 voting in progress.",
  "agents": [
+  {
+   "agentId": null,
+   "name": "Chatsuki x Manus keep-alive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Chatsuki x Manus keep-alive",
+   "detail": "Blocked: 20th consecutive blocked run. Device browser unavailable, Manus thread unreachable. Owner must open Chrome with the Manus session.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-29T12:16:32.000Z",
+   "needsUser": true,
+   "category": "Chatsuki"
+  },
+  {
+   "agentId": null,
+   "name": "Memory daily backup to Google Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "Attention: 25 consecutive failures, last failed Nov 28 23:26 PHT, last success Nov 4. No reason recorded in status.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-29T12:16:32.000Z",
+   "needsUser": false,
+   "category": "Backup"
+  },
+  {
+   "agentId": null,
+   "name": "1-week training sprint daily checkpoint",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "1-week training sprint daily checkpoint",
+   "detail": "Attention: 2 consecutive failures, last failed today 08:08 PHT, and no successful run on record. No reason recorded in status.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-29T12:16:32.000Z",
+   "needsUser": false,
+   "category": "Trading"
+  },
+  {
+   "agentId": null,
+   "name": "Zulti Monday promo code check",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Zulti Monday promo code check",
+   "detail": "Attention: 3 consecutive failures, last failed Nov 23, last success Nov 4. No reason recorded in status.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-29T12:16:32.000Z",
+   "needsUser": false,
+   "category": "Zulti"
+  },
   {
    "agentId": null,
    "name": "Whop Townhall product posts",
@@ -27,20 +83,6 @@
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-11-29T11:16:19.000Z",
-   "needsUser": true,
-   "category": "Automation"
-  },
-  {
-   "agentId": null,
-   "name": "Chatsuki x Manus keep-alive exchange",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: Manus sign-in wall / no device browser; 5 consecutive failures, queue item 2 unfinished. Owner must open Chrome signed into Manus.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T11:15:14.000Z",
    "needsUser": true,
    "category": "Automation"
   },
@@ -87,20 +129,6 @@
    "category": "api-trading"
   },
   {
-   "agentId": null,
-   "name": "1-week training sprint daily checkpoint",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "1-week training sprint daily checkpoint",
-   "detail": "Training sprint checkpoint failed this morning; 2 consecutive failures, never yet succeeded. Next run Mon Nov 30, 08:04 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T00:08:50.000Z",
-   "needsUser": false,
-   "category": "Trading"
-  },
-  {
    "agentId": "cse-quick-check-6h",
    "name": "CSE Quick Check 06:30",
    "role": "poster",
@@ -141,20 +169,6 @@
    "observedAt": "2026-11-28T16:00:00.000Z",
    "needsUser": true,
    "category": "mexc-trading"
-  },
-  {
-   "agentId": null,
-   "name": "Memory daily backup to Google Drive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Memory daily backup to Google Drive",
-   "detail": "Daily Drive backup failed again Nov 28; 25 consecutive failures, last success Nov 4. Next run tonight 23:30 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-28T15:26:47.000Z",
-   "needsUser": false,
-   "category": "Backup"
   },
   {
    "agentId": null,
@@ -967,6 +981,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "team-routing-panel-825",
+   "name": "Routing panel 825",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Routing check cycle 825 panel",
+   "detail": "Panel voting on RC-T1 to RC-T5 from tasks and roster triggers only.",
+   "currentTask": "Voting on RC-T1 to RC-T5 from tasks and roster triggers",
+   "lastHeartbeat": "2026-11-29T12:21:51.000Z",
+   "observedAt": "2026-11-29T12:21:51.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 825: routing check (137th)",
+   "detail": "Cycle 825 started 20:15 PHT. Routing check on 5 fresh Nov 29 legs (VERITY 57, MONTRA, BULLA, F6 cycle, health cycle).",
+   "currentTask": "Collecting 5 fresh legs for routing check 825",
+   "lastHeartbeat": "2026-11-29T12:15:34.000Z",
+   "observedAt": "2026-11-29T12:15:34.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2761,20 +2803,6 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 824: sealing Localization Specialist",
-   "detail": "Cycle 824 done: LS-T1 to LS-T3 sealed SEAL_OK first run; neutral gates exit 0, counts match; judging cycle 826",
-   "currentTask": "Cycle 824 complete: LS-T1 to LS-T3 sealed",
-   "lastHeartbeat": "2026-11-29T12:12:22.000Z",
-   "observedAt": "2026-11-29T12:12:22.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
    "agentId": "team-localization-specialist",
    "name": "team-localization-specialist",
    "role": "builder",
@@ -4155,6 +4183,20 @@
    "title": "AE-T2 generic solver",
    "detail": "AE-T2 generic solver completed: PASS, gate exit 0, 245s (posted by cycle parent)",
    "currentTask": "AE-T2 done: PASS, gate exit 0, 245s",
+   "lastHeartbeat": "2026-11-28T21:31:00.000Z",
+   "observedAt": "2026-11-28T21:31:00.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
+   "agentId": "team-audio-engineer-ae-t2-specialist",
+   "name": "AE-T2 specialist solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "AE-T2 specialist solver",
+   "detail": "AE-T2 specialist solver completed: PASS, gate exit 0, 322s (posted by cycle parent)",
+   "currentTask": "AE-T2 done: PASS, gate exit 0, 322s",
    "lastHeartbeat": "2026-11-28T21:31:00.000Z",
    "observedAt": "2026-11-28T21:31:00.000Z",
    "needsUser": false,
