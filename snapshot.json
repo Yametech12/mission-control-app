@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T18:27:30.000Z",
- "summary": "Chatsuki lead alert check complete: 0 new leads.",
+ "generatedAt": "2026-11-29T18:35:00.000Z",
+ "summary": "Cycle 846: Panel Simulator validation opened (row 53, P3, first test); PSIM-T1 solver pair running.",
  "agents": [
   {
    "agentId": null,
@@ -981,6 +981,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 846: Panel Simulator validation",
+   "detail": "Cycle 846: Panel Simulator validation opened (row 53, P3, first test); PSIM-T1 solver pair running on the v5 drone proposal sim.",
+   "currentTask": "Cycle 846: Panel Simulator validation opened, PSIM-T1 solvers running",
+   "lastHeartbeat": "2026-11-29T18:35:00.000Z",
+   "observedAt": "2026-11-29T18:35:00.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
+   "agentId": "cse-page-comment-watch",
+   "name": "CSE comment watcher",
+   "role": "monitor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CSE Page comment watch",
+   "detail": "Run started, checking CSE Page posts Nov 23-30 for new comments to heart and answer.",
+   "currentTask": "Checking CSE Page posts Nov 23-30 for new comments",
+   "lastHeartbeat": "2026-11-29T18:32:30.000Z",
+   "observedAt": "2026-11-29T18:32:30.000Z",
+   "needsUser": false,
+   "category": "cse"
   },
   {
    "agentId": "1d9f7f21-19e0-4fc1-a5dd-4923ba802718",
@@ -2776,31 +2804,17 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK at 02:26 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-29T18:27:30.000Z",
-   "observedAt": "2026-11-29T18:27:30.000Z",
+   "detail": "Check done 02:31 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-11-29T18:32:00.000Z",
+   "observedAt": "2026-11-29T18:32:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 845: routing check 141",
-   "detail": "Routing check 141 done: 4 of 5. Matches Watcher x3, Data Integrity Auditor; miss RC-T4 panel-only (ML Engineer vs Watcher 6-2). No rule fixes.",
-   "currentTask": "Cycle 845 complete: routing check 141 scored 4 of 5",
-   "lastHeartbeat": "2026-11-29T18:14:00.000Z",
-   "observedAt": "2026-11-29T18:14:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   },
   {
    "agentId": "6cca378f-e7cf-4e82-92c2-6f8030a1c17f",
@@ -3417,20 +3431,6 @@
    "observedAt": "2026-11-29T12:59:30.000Z",
    "needsUser": false,
    "category": "automation-sprints"
-  },
-  {
-   "agentId": "cse-page-comment-watch",
-   "name": "CSE Comment Watcher",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Page Comment Watch",
-   "detail": "Done: 18 Page posts Nov 25-29 checked, 0 hearts, 0 replies, no new comments, no flags.",
-   "currentTask": "Run complete: no new comments needed action",
-   "lastHeartbeat": "2026-11-29T12:41:00.000Z",
-   "observedAt": "2026-11-29T12:41:00.000Z",
-   "needsUser": false,
-   "category": "cse"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -4173,6 +4173,34 @@
    "observedAt": "2026-11-29T05:37:00.000Z",
    "needsUser": false,
    "category": "ghostnam-team"
+  },
+  {
+   "agentId": "gt-228-coordinator",
+   "name": "gt-228-coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-228 Pro Max team pass",
+   "detail": "Closed: all High findings fixed and verified except market cache durability (partial, accepted with follow-up recorded). Team report written (posted by job lead)",
+   "currentTask": "Job closed, team report delivered",
+   "lastHeartbeat": "2026-11-29T05:16:03.000Z",
+   "observedAt": "2026-11-29T05:16:03.000Z",
+   "needsUser": false,
+   "category": "trading"
+  },
+  {
+   "agentId": "gt-228-qa-verifier-2",
+   "name": "gt-228-qa-verifier-2",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-228 fresh QA verification, pass 2",
+   "detail": "Done: persistence PASS, batch deadline PASS, no nulls PASS, figures PASS, market cache PARTIAL (served table empty). Em dash count 0 (posted by job lead)",
+   "currentTask": "Verification complete, report filed",
+   "lastHeartbeat": "2026-11-29T05:16:03.000Z",
+   "observedAt": "2026-11-29T05:16:03.000Z",
+   "needsUser": false,
+   "category": "trading"
   }
  ]
 }
