@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T22:50:00.000Z",
- "summary": "Improvement cycle 860: routing check in progress.",
+ "generatedAt": "2026-11-29T22:56:12.000Z",
+ "summary": "Routing check 860 panel done: Watcher x3, ML Engineer, Data Integrity Auditor.",
  "agents": [
   {
    "agentId": null,
@@ -2789,16 +2789,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "routing-check-860-panel",
+   "name": "Routing check 860 panel",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check 860 panel (144th check)",
+   "detail": "Done. RC-T1/T2/T3 Watcher 8-0; RC-T4 ML Engineer 6-2; RC-T5 Data Integrity Auditor 6-1-1.",
+   "currentTask": "Panel votes filed for routing check 860",
+   "lastHeartbeat": "2026-11-29T22:56:12.000Z",
+   "observedAt": "2026-11-29T22:56:12.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alert(s), 0 row(s) fetched. No new Chatsuki leads.",
-   "currentTask": "Lead check complete, no new leads",
-   "lastHeartbeat": "2026-11-29T22:47:30.000Z",
-   "observedAt": "2026-11-29T22:47:30.000Z",
+   "detail": "Check ran 06:51 PHT: 0 new leads, 0 alerts sent. Lead feed healthy.",
+   "currentTask": "Lead alert check done",
+   "lastHeartbeat": "2026-11-29T22:52:30.000Z",
+   "observedAt": "2026-11-29T22:52:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4169,20 +4183,6 @@
    "title": "CW2-R1 generic solver",
    "detail": "Posted by job lead: CW2-R1 generic done (1387B, 254 words, 96s, gate 40/40). Its start snapshot failed on schema; completion posted cleanly.",
    "currentTask": "CW2-R1 generic run complete",
-   "lastHeartbeat": "2026-11-29T07:04:00.000Z",
-   "observedAt": "2026-11-29T07:04:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
-  },
-  {
-   "agentId": "team:cw2-r1-specialist",
-   "name": "CW2-R1 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CW2-R1 specialist solver",
-   "detail": "Posted by job lead: CW2-R1 specialist done (1516B, 276 words, 116s, gate 37/37). Its own completion snapshot failed on schema; lead carries the item.",
-   "currentTask": "CW2-R1 specialist run complete",
    "lastHeartbeat": "2026-11-29T07:04:00.000Z",
    "observedAt": "2026-11-29T07:04:00.000Z",
    "needsUser": false,
