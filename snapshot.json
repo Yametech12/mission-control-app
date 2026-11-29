@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T05:05:00.000Z",
- "summary": "Cycle 794: Video Editor retest VALIDATED 8.75 vs 7.58. Scoreboard now 36 validated, 11 flagged, 32 unvalidated of 79.",
+ "generatedAt": "2026-11-29T05:11:31.000Z",
+ "summary": "Ghostname Team validation loop cycle 795 running: 131st routing check.",
  "agents": [
   {
    "agentId": null,
@@ -995,6 +995,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "SASE"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team validation loop, cycle 795",
+   "detail": "Routing check 131: 5 fresh Nov 29 legs (VERITY snapshot 50, MONTRA, BULLA, F6 12:10, health cycle 13:03). Coordinator picks sealed, panel reading next.",
+   "currentTask": "Routing check cycle 795: sealing Coordinator picks, dispatching leads panel",
+   "lastHeartbeat": "2026-11-29T05:11:31.000Z",
+   "observedAt": "2026-11-29T05:11:31.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
   },
   {
    "agentId": "gt-228-coordinator",
@@ -2803,20 +2817,6 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team validation loop cycle 794",
-   "detail": "Cycle 794 done: Video Editor VALIDATED 8.75 vs 7.58, 3 wins 0 losses; scoreboard 36 of 79",
-   "currentTask": "Cycle 794 complete: Video Editor retest VALIDATED 8.75 vs 7.58",
-   "lastHeartbeat": "2026-11-29T05:05:00.000Z",
-   "observedAt": "2026-11-29T05:05:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
    "agentId": "gt-228-qa-verifier",
    "name": "gt-228-qa-verifier",
    "role": "auditor",
@@ -4201,6 +4201,20 @@
    "observedAt": "2026-11-28T12:03:16.000Z",
    "needsUser": false,
    "category": "mexc-trading"
+  },
+  {
+   "agentId": "team-mexc-testread-gt212",
+   "name": "mexc-test-read-coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-212 GT-191 winner test-split read",
+   "detail": "GT-212 COMPLETE. Verdict FAIL: test net +112,518 PF 1.1444 passes bars 1-2, but correction bar fails (Bonferroni adj p 1.0, DSR 0.512). Nothing promoted.",
+   "currentTask": "Complete: test-read-report.md filed with verdict FAIL against the frozen bars",
+   "lastHeartbeat": "2026-11-28T12:01:31.000Z",
+   "observedAt": "2026-11-28T12:01:31.000Z",
+   "needsUser": false,
+   "category": "trading"
   }
  ]
 }
