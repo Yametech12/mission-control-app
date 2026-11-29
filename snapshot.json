@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T16:18:00.000Z",
- "summary": "PS-T2 judging complete: B wins 7.25 vs A 6.75. A invented the fabric field; B got it right as UNSTATED.",
+ "generatedAt": "2026-11-29T16:23:04.000Z",
+ "summary": "PS-T1 blind judging complete: A 6.75, B 6.75, winner A on accuracy tiebreak.",
  "agents": [
   {
    "agentId": null,
@@ -2789,16 +2789,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle-judge-ps-t1",
+   "name": "PS-T1 Judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "PS-T1 judging",
+   "detail": "PS-T1 judged blind: A 6.75, B 6.75, winner A on accuracy tiebreak. Judgement filed.",
+   "currentTask": "PS-T1 judging complete",
+   "lastHeartbeat": "2026-11-29T16:23:04.000Z",
+   "observedAt": "2026-11-29T16:23:04.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check done: 0 new leads, 0 alerts sent. Exit 0.",
+   "detail": "Check done: 0 new lead alert(s), 0 row(s) fetched. Exit 0.",
    "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-29T16:18:00.000Z",
-   "observedAt": "2026-11-29T16:18:00.000Z",
+   "lastHeartbeat": "2026-11-29T16:23:00.000Z",
+   "observedAt": "2026-11-29T16:23:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4173,20 +4187,6 @@
    "observedAt": "2026-11-29T04:16:00.000Z",
    "needsUser": false,
    "category": "cse"
-  },
-  {
-   "agentId": "team-ve-r2-generic",
-   "name": "VE-R2 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "VE-R2 generic solver",
-   "detail": "Posted by job lead: VE-R2 generic done, gate 33/33, 294s. Its completion post failed once; carried here.",
-   "currentTask": "VE-R2 generic run complete",
-   "lastHeartbeat": "2026-11-29T03:58:00.000Z",
-   "observedAt": "2026-11-29T04:04:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
