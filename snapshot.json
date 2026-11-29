@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T22:05:00.000Z",
- "summary": "DA-T3 generic solver done: 18 findings (High 3, Medium 5, Low 10), 20 placeholders, gate passed 101 assertions.",
+ "generatedAt": "2026-11-29T22:07:00.000Z",
+ "summary": "Chatsuki lead alert check 06:06 PHT: 0 new leads, 0 alerts sent.",
  "agents": [
   {
    "agentId": null,
@@ -2831,6 +2831,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran OK at 06:06 PHT: 0 new leads, 0 alerts sent, watermark unchanged.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-29T22:07:00.000Z",
+   "observedAt": "2026-11-29T22:07:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "da-t3-generic",
    "name": "DA-T3 generic solver",
    "role": "auditor",
@@ -2857,20 +2871,6 @@
    "observedAt": "2026-11-29T22:03:00.000Z",
    "needsUser": false,
    "category": "validation-loop"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new lead alerts, 0 rows fetched. No new Chatsuki leads.",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-11-29T22:02:00.000Z",
-   "observedAt": "2026-11-29T22:02:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "routing-check-855-panel",
