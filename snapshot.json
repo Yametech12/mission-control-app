@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T02:10:00.000Z",
- "summary": "Chatsuki lead alert check completed: 0 new leads, 0 alerts sent.",
+ "generatedAt": "2026-11-30T02:12:00.000Z",
+ "summary": "Improvement cycle 871 started: sealing the Citation and Reference Auditor run for judging on cycle 872.",
  "agents": [
   {
    "agentId": null,
@@ -953,6 +953,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "gt-243-frontend",
+   "name": "gt-243-frontend",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Chatsuki front-end improvement pass 2 (GT-243)",
+   "detail": "GT-243 front-end improvement pass 2 started on branch redesign/brand-mark at dbf13c1. Preview only, production untouched.",
+   "currentTask": "Reading GT-242 state, exploring source for improvement pass 2",
+   "lastHeartbeat": "2026-11-30T02:14:00.000Z",
+   "observedAt": "2026-11-30T02:14:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 871: sealing Citation Auditor",
+   "detail": "Cycle 871 started: sealing CA-T1, CA-T2, CA-T3 pairs under the cycle 199 differential rule; judging cycle 872.",
+   "currentTask": "Cycle 871: sealing the Citation and Reference Auditor run",
+   "lastHeartbeat": "2026-11-30T02:12:00.000Z",
+   "observedAt": "2026-11-30T02:12:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "team-da-t1-generic",
@@ -2767,26 +2795,12 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK at 10:06 PHT: 0 new leads, 0 alerts sent, watermark unchanged.",
-   "currentTask": "Lead alert check complete, no new leads",
-   "lastHeartbeat": "2026-11-30T02:10:00.000Z",
-   "observedAt": "2026-11-30T02:10:00.000Z",
+   "detail": "Check done, exit 0: 0 new leads, 0 rows fetched. No Telegram alert needed.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-30T02:12:00.000Z",
+   "observedAt": "2026-11-30T02:12:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 870: routing check",
-   "detail": "Cycle 870 routing check done: 4 of 5, miss RC-T4, rule 71 added; clean sweeps 36 in 146",
-   "currentTask": "Cycle 870 routing check complete: 4 of 5, rule 71 added",
-   "lastHeartbeat": "2026-11-30T02:05:00.000Z",
-   "observedAt": "2026-11-30T02:05:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "routing-panel-870",
@@ -4155,6 +4169,20 @@
    "title": "AE-R2 generic solver",
    "detail": "AE-R2 generic solver done (posted by cycle lead).",
    "currentTask": "AE-R2 generic done, gate 37/37 exit 0",
+   "lastHeartbeat": "2026-11-29T08:56:23.000Z",
+   "observedAt": "2026-11-29T08:56:23.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "ae-r2-specialist",
+   "name": "AE-R2 specialist solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "AE-R2 specialist solver",
+   "detail": "AE-R2 specialist solver done (posted by cycle lead).",
+   "currentTask": "AE-R2 specialist done, gate 67/67 exit 0",
    "lastHeartbeat": "2026-11-29T08:56:23.000Z",
    "observedAt": "2026-11-29T08:56:23.000Z",
    "needsUser": false,
