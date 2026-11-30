@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T12:08:30.000Z",
- "summary": "Cycle 904 complete: Coursework Planner judged 8.17 vs 8.25, not validated; card rewritten.",
+ "generatedAt": "2026-11-30T12:12:30.000Z",
+ "summary": "Chatsuki lead alert check 20:11 PHT: exit 0, 0 new leads, no alerts sent.",
  "agents": [
   {
    "agentId": null,
@@ -2775,6 +2775,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki Lead Alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
+   "currentTask": "Lead alert check done, 0 new leads",
+   "lastHeartbeat": "2026-11-30T12:12:30.000Z",
+   "observedAt": "2026-11-30T12:12:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-cpw-judge-t1",
    "name": "CPW-T1 Judge",
    "role": "auditor",
@@ -2829,20 +2843,6 @@
    "observedAt": "2026-11-30T12:08:30.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK at 20:06 PHT: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Lead alert check complete, no new leads",
-   "lastHeartbeat": "2026-11-30T12:07:30.000Z",
-   "observedAt": "2026-11-30T12:07:30.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "cpw-t2-specialist",
