@@ -1,21 +1,7 @@
 {
- "generatedAt": "2026-11-30T17:12:00.000Z",
- "summary": "Chatsuki lead alert check complete: no new leads.",
+ "generatedAt": "2026-11-30T17:17:30.000Z",
+ "summary": "Chatsuki lead alert check completed: 0 new leads.",
  "agents": [
-  {
-   "agentId": null,
-   "name": "Chatsuki x Manus keep-alive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki x Manus keep-alive",
-   "detail": "Blocked: owner's device browser offline for 114 consecutive runs; queue unchanged, next item is vertical copy drafts.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-30T15:48:48.000Z",
-   "needsUser": true,
-   "category": "Chatsuki"
-  },
   {
    "agentId": null,
    "name": "Memory daily backup to Google Drive",
@@ -23,26 +9,26 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Google Drive",
-   "detail": "Failed 27 times in a row; last failure Nov 30 at 23:26 PHT was a spawn error, last success was Nov 4.",
+   "detail": "Failed 27 consecutive times; last success Nov 4. Latest failure was a spawn/database admission error before the run could finish.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-30T15:26:47.000Z",
+   "observedAt": "2026-11-30T17:17:35.000Z",
    "needsUser": false,
    "category": "Backup"
   },
   {
    "agentId": null,
-   "name": "Whop Townhall product posts",
+   "name": "Epimetheus Supabase keep-alive",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Whop Townhall product posts",
-   "detail": "Blocked: destination chat can no longer receive results; 109 consecutive failures, last success Nov 3.",
+   "title": "Epimetheus Supabase keep-alive",
+   "detail": "Failed 9 consecutive times; last success Nov 2. Latest failure was a spawn/database admission error before the run could finish.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-30T14:35:20.000Z",
-   "needsUser": true,
-   "category": "Whop"
+   "observedAt": "2026-11-30T17:17:35.000Z",
+   "needsUser": false,
+   "category": "Epimetheus"
   },
   {
    "agentId": null,
@@ -51,12 +37,40 @@
    "agentStatus": null,
    "status": "attention",
    "title": "TG session watchdog",
-   "detail": "Blocked: destination chat can no longer receive results; 111 consecutive failures, last success Oct 6.",
+   "detail": "Failed 111 consecutive times and paused: the chat it posts to can no longer receive results (account action required).",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-30T13:46:35.000Z",
+   "observedAt": "2026-11-30T17:17:35.000Z",
    "needsUser": true,
-   "category": "Telegram"
+   "category": "Messaging"
+  },
+  {
+   "agentId": null,
+   "name": "Whop Townhall product posts",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Whop Townhall product posts",
+   "detail": "Failed 109 consecutive times and paused: the chat it posts to can no longer receive results (account action required).",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-30T17:17:35.000Z",
+   "needsUser": true,
+   "category": "Whop"
+  },
+  {
+   "agentId": null,
+   "name": "Chatsuki x Manus keep-alive exchange",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Chatsuki x Manus keep-alive exchange",
+   "detail": "Blocked: owner's device browser offline for the 115th consecutive run; queue unchanged, next item is vertical copy drafts. Owner must open Chrome with the Manus session.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-30T17:17:03.000Z",
+   "needsUser": true,
+   "category": "Chatsuki"
   },
   {
    "agentId": null,
@@ -85,20 +99,6 @@
    "observedAt": "2026-11-29T13:00:30.000Z",
    "needsUser": false,
    "category": "automation-sprints"
-  },
-  {
-   "agentId": null,
-   "name": "Epimetheus Supabase keep-alive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Epimetheus Supabase keep-alive",
-   "detail": "Failed 9 times in a row; last failure Nov 29 at 19:05 PHT, last success Nov 2, next run Dec 2.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T11:05:58.000Z",
-   "needsUser": false,
-   "category": "Epimetheus"
   },
   {
    "agentId": "sprint-daily-checkpoint",
@@ -2809,10 +2809,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alert(s), 0 row(s) fetched. No new leads.",
-   "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-11-30T17:12:00.000Z",
-   "observedAt": "2026-11-30T17:12:00.000Z",
+   "detail": "Lead check done: 0 new leads, 0 rows fetched, exit 0.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-30T17:17:30.000Z",
+   "observedAt": "2026-11-30T17:17:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
