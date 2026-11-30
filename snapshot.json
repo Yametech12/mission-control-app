@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T08:12:00.000Z",
- "summary": "Chatsuki lead alert check completed: 0 new leads.",
+ "generatedAt": "2026-11-30T08:45:00.000Z",
+ "summary": "GT-257 Phase 1 core implementation complete, tests in progress",
  "agents": [
   {
    "agentId": null,
@@ -9,10 +9,10 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: device browser offline, no Manus session reachable. 81st consecutive blocked run reported; owner must open Chrome with the Manus session.",
+   "detail": "Blocked: device_offline on device_browser; 2 consecutive failures, last failed 15:54 Manila. Retries when the device is back online.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-30T07:05:31.000Z",
+   "observedAt": "2026-11-30T07:54:07.000Z",
    "needsUser": true,
    "category": "Chatsuki"
   },
@@ -23,7 +23,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Whop Townhall product posts",
-   "detail": "Blocked: the WhatsApp chat it posts to can no longer receive results. 107 consecutive failures; last success Nov 3.",
+   "detail": "Blocked: account_action_required on the chat it posts to; 107 consecutive failures, last failed 10:35 Manila, last success Nov 3.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-11-30T02:35:20.000Z",
@@ -51,11 +51,11 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Zulti Monday promo code check",
-   "detail": "Failed today at 08:56 PHT; 4 consecutive failures with no recorded reason. Last success Nov 4.",
+   "detail": "4 consecutive failures, last failed 08:56 Manila today, last success Nov 4. No reason recorded.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-11-30T00:56:30.000Z",
-   "needsUser": false,
+   "needsUser": true,
    "category": "Zulti"
   },
   {
@@ -65,11 +65,11 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Google Drive",
-   "detail": "Failed again Nov 29; 26 consecutive failures with no recorded reason. Last success Nov 4.",
+   "detail": "26 consecutive failures, last failed Nov 29 at 23:26 Manila, last success Nov 4. No reason recorded.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-11-29T15:26:47.000Z",
-   "needsUser": false,
+   "needsUser": true,
    "category": "Backup"
   },
   {
@@ -93,11 +93,11 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Epimetheus Supabase keep-alive",
-   "detail": "Failed Nov 29; 9 consecutive failures with no recorded reason. Last success Nov 2.",
+   "detail": "9 consecutive failures, last failed Nov 29 at 19:05 Manila, last success Nov 2. No reason recorded.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-11-29T11:05:58.000Z",
-   "needsUser": false,
+   "needsUser": true,
    "category": "Epimetheus"
   },
   {
@@ -939,6 +939,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "gt-chatsuki-phase1",
+   "name": "gt-chatsuki-phase1",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Chatsuki Rebuild Phase 1",
+   "detail": "Core code done: chat timeouts, grounding topics, price validation, pricing clarity, 3-day removal, mobile nav, sign-in prefill",
+   "currentTask": "Writing Phase 1 tests (chat timeout, grounding parity, price validation)",
+   "lastHeartbeat": "2026-11-30T08:45:00.000Z",
+   "observedAt": "2026-11-30T08:45:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "gt-250-redesign-explore-2",
@@ -2789,6 +2803,20 @@
    "category": "chatsuki"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki Lead Alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Lead check exit 0: 0 new leads, 0 rows fetched. No alerts sent.",
+   "currentTask": "Lead alert check done, no new leads",
+   "lastHeartbeat": "2026-11-30T08:17:30.000Z",
+   "observedAt": "2026-11-30T08:17:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "kogama-remotion-engine",
    "name": "kogama-remotion-engine",
    "role": "builder",
@@ -2801,20 +2829,6 @@
    "observedAt": "2026-11-30T08:14:00.000Z",
    "needsUser": false,
    "category": "blocktales"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK: 0 new lead alerts, 0 rows fetched.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-30T08:12:00.000Z",
-   "observedAt": "2026-11-30T08:12:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-improvement-cycle",
