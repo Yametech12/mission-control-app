@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T03:23:15.000Z",
- "summary": "PS-R2 specialist run complete: Gate 3 FAIL for the Classic Boxy Tee, gate.js 66/66 passed.",
+ "generatedAt": "2026-11-30T03:26:30.000Z",
+ "summary": "Improvement cycle 874 complete: Product Shot Specialist retest PS-R2 pair collected and parent-verified.",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": "2026-11-30T03:24:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 874",
-   "detail": "Cycle 874 started: PS-R2 re-run dispatched (specialist + generic); PS-R3 shifts to cycle 876.",
-   "currentTask": "Cycle 874: PS-R2 clean re-run after cycle 873 timeout cut-off",
-   "lastHeartbeat": "2026-11-30T03:09:54.000Z",
-   "observedAt": "2026-11-30T03:09:54.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "gt-245-dashboard-live",
@@ -2817,6 +2803,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran OK at 11:26 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-30T03:28:00.000Z",
+   "observedAt": "2026-11-30T03:28:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 874",
+   "detail": "Cycle 874 complete: PS-R2 pair verified (specialist gate 66, generic gate 50); flat-verdict split 2 PASS+1 FAIL vs 0+3. Scoreboard 41/13/25.",
+   "currentTask": "Cycle 874 complete: PS-R2 pair verified",
+   "lastHeartbeat": "2026-11-30T03:26:30.000Z",
+   "observedAt": "2026-11-30T03:26:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "team-product-shot-specialist-ps-r2-specialist",
    "name": "Product Shot Specialist PS-R2",
    "role": "builder",
@@ -2829,20 +2843,6 @@
    "observedAt": "2026-11-30T03:23:15.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-30T03:21:49.000Z",
-   "observedAt": "2026-11-30T03:21:49.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "gt-244-deploy",
@@ -4201,20 +4201,6 @@
    "observedAt": "2026-11-29T10:07:35.000Z",
    "needsUser": false,
    "category": "ghostlabs"
-  },
-  {
-   "agentId": "team-scriptwriter-generic",
-   "name": "Scriptwriter generic",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Scriptwriter SW-R1 generic",
-   "detail": "SW-R1 generic: structure sheet + fact check, gate 73/73 exit 0, 260s (posted by cycle parent)",
-   "currentTask": "SW-R1 generic run complete (posted by cycle parent)",
-   "lastHeartbeat": "2026-11-29T10:00:08.000Z",
-   "observedAt": "2026-11-29T10:00:08.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
