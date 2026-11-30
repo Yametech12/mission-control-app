@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T19:17:25.000Z",
- "summary": "4 runs working now, 5 items need attention (Chatsuki keep-alive blocked, backup and posting failures), recent Chatsuki and trading checks completed, and daily CSE and trading watches scheduled.",
+ "generatedAt": "2026-11-30T19:24:03.000Z",
+ "summary": "SEC-T1 generic audit completed",
  "agents": [
   {
    "agentId": null,
@@ -911,20 +911,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-sec-t1-generic",
-   "name": "SEC-T1 Generic Solver",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "SEC-T1 Generic Solver started",
-   "detail": "Generic solver started SEC-T1 audit of SASE+CSE portal at HEAD 0874ba2. Public exposure scan first.",
-   "currentTask": "SEC-T1 generic audit of SASE+CSE portal backend",
-   "lastHeartbeat": "2026-11-30T19:09:28.000Z",
-   "observedAt": "2026-11-30T19:09:28.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "team-sec-t1-specialist",
@@ -2831,18 +2817,18 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
+   "agentId": "team-sec-t1-generic",
+   "name": "SEC-T1 Generic Solver",
+   "role": "auditor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "03:16 run done: 0 new leads, 0 alerts sent, exit 0.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-11-30T19:17:00.000Z",
-   "observedAt": "2026-11-30T19:17:00.000Z",
+   "title": "SEC-T1 Generic Solver completed",
+   "detail": "SEC-T1 generic audit done: 11 endpoints, 9 findings (1 High, 1 Medium, 7 Low). Legacy SHA-256 path still live; repo verified private.",
+   "currentTask": "SEC-T1 generic audit complete",
+   "lastHeartbeat": "2026-11-30T19:24:03.000Z",
+   "observedAt": "2026-11-30T19:24:03.000Z",
    "needsUser": false,
-   "category": "chatsuki"
+   "category": "ghostnameteam"
   },
   {
    "agentId": "cse-page-comment-watch",
