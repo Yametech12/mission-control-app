@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T01:20:33.000Z",
- "summary": "Citation Auditor CA-T2 specialist audit complete: 43 of 43 verified",
+ "generatedAt": "2026-11-30T01:22:00.000Z",
+ "summary": "Chatsuki lead alert check ran OK: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2775,6 +2775,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran OK: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-30T01:22:00.000Z",
+   "observedAt": "2026-11-30T01:22:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-citation-auditor",
    "name": "Citation Auditor specialist solver",
    "role": "auditor",
@@ -2787,20 +2801,6 @@
    "observedAt": "2026-11-30T01:20:33.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. No new Chatsuki leads.",
-   "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-11-30T01:17:00.000Z",
-   "observedAt": "2026-11-30T01:17:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "cse-page-comment-watch",
