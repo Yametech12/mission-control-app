@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T09:51:00.000Z",
- "summary": "PSIM-R1 specialist solver done: 40-question panel sim, gate 296 assertions passed, exit 0.",
+ "generatedAt": "2026-11-30T09:55:22.000Z",
+ "summary": "PSIM-R3 specialist solver completed: gate passed.",
  "agents": [
   {
    "agentId": null,
@@ -925,20 +925,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "psim-r3-specialist",
-   "name": "PSIM-R3 specialist solver",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "PSIM-R3 panel simulation (specialist)",
-   "detail": "PSIM-R3 started: panel simulation for v9 drone thesis, 50 questions, anchor table, fix list.",
-   "currentTask": "Writing PSIM-R3 panel simulation from v9 extraction",
-   "lastHeartbeat": "2026-11-30T09:46:16.000Z",
-   "observedAt": "2026-11-30T09:46:16.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2733,20 +2719,6 @@
    "category": "SASE portal"
   },
   {
-   "agentId": "psim-r2-specialist",
-   "name": "PSIM-R2 Specialist",
-   "role": "researcher",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "PSIM-R2 panel simulation started",
-   "detail": "PSIM-R2 specialist solver started: v10 extraction read in full, writing panel simulation.",
-   "currentTask": "Writing PSIM-R2 panel simulation for v10",
-   "lastHeartbeat": "2026-11-30T09:46:06.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "Validation"
-  },
-  {
    "agentId": "team-site-builder-retest-specialist",
    "name": "Site Builder retest specialist",
    "role": "builder",
@@ -2817,6 +2789,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "psim-r3-specialist",
+   "name": "PSIM-R3 specialist solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "PSIM-R3 panel simulation (specialist)",
+   "detail": "PSIM-R3 done: 50 questions, 90 anchors, 27 fixes, gate 478 assertions pass, exit 0.",
+   "currentTask": "PSIM-R3 complete: gate passed 478 assertions",
+   "lastHeartbeat": "2026-11-30T09:55:22.000Z",
+   "observedAt": "2026-11-30T09:55:22.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "17:51 run: exit 0, 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-30T09:52:00.000Z",
+   "observedAt": "2026-11-30T09:52:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "psim-r2-generic",
    "name": "PSIM-R2 Generic Solver",
    "role": "auditor",
@@ -2829,20 +2829,6 @@
    "observedAt": "2026-11-30T09:47:26.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK at 17:46 PHT: 0 new lead alerts, 0 rows fetched.",
-   "currentTask": "Lead alert check done, no new leads",
-   "lastHeartbeat": "2026-11-30T09:47:00.000Z",
-   "observedAt": "2026-11-30T09:47:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "lp-s2-judge",
@@ -4201,20 +4187,6 @@
    "observedAt": "2026-11-29T13:26:00.000Z",
    "needsUser": false,
    "category": "validation-loop"
-  },
-  {
-   "agentId": "gt232-coordinator",
-   "name": "gt232-coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-232 Chatsuki clone improvement pass",
-   "detail": "COMPLETE. Clone at HEAD a45592d, GT232-REPORT.md delivered. Failed item named: renders not produced (environment blocker). Owner decision pending: clone as build base vs AI Studio draft. Posted by job lead.",
-   "currentTask": "Job complete: report delivered to parent, all items closed",
-   "lastHeartbeat": "2026-11-29T13:15:00.000Z",
-   "observedAt": "2026-11-29T13:15:00.000Z",
-   "needsUser": false,
-   "category": "automation-sprints"
   }
  ]
 }
