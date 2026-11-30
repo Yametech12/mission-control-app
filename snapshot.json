@@ -1,6 +1,6 @@
 {
  "generatedAt": "2026-11-30T10:17:00.000Z",
- "summary": "1 Ghostname run working, 5 items need attention (Manus keepalive blocked on owner browser, Zulti promo failed, memory backup failing, TG session watch blocked, Epimetheus keepalive failing), recent Chatsuki, Shadow Army and CSE runs completed.",
+ "summary": "Chatsuki lead alert check done: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2789,6 +2789,20 @@
    "category": "chatsuki"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
+   "currentTask": "Check complete, no new leads",
+   "lastHeartbeat": "2026-11-30T10:17:00.000Z",
+   "observedAt": "2026-11-30T10:17:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Team Improvement Cycle",
    "role": "coordinator",
@@ -2815,20 +2829,6 @@
    "observedAt": "2026-11-30T10:15:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-30T10:12:00.000Z",
-   "observedAt": "2026-11-30T10:12:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "chatsuki-prospect-scout",
