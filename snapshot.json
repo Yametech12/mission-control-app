@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T12:37:00.000Z",
- "summary": "Chatsuki lead alert check ran clean: 0 new leads.",
+ "generatedAt": "2026-11-30T12:48:00.000Z",
+ "summary": "FE-T1 specialist solver started",
  "agents": [
   {
    "agentId": null,
@@ -925,6 +925,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-fresh-eye-t1-specialist",
+   "name": "Fresh-Eye T1 specialist solver",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "FE-T1 specialist solver",
+   "detail": "FE-T1 specialist solver started: reading task, role card, skills, brief, and 21 frames",
+   "currentTask": "Reading FE-T1 task inputs and 21 screenshots",
+   "lastHeartbeat": "2026-11-30T12:48:00.000Z",
+   "observedAt": "2026-11-30T12:48:00.000Z",
+   "needsUser": false,
+   "category": "validation"
   },
   {
    "agentId": "cse-page-comment-watch",
@@ -2795,26 +2809,12 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new leads, 0 rows fetched, no alerts sent.",
+   "detail": "Check ran clean at 20:41 PHT: 0 new leads, 0 alerts sent.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-11-30T12:37:00.000Z",
-   "observedAt": "2026-11-30T12:37:00.000Z",
+   "lastHeartbeat": "2026-11-30T12:42:00.000Z",
+   "observedAt": "2026-11-30T12:42:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 905: routing check",
-   "detail": "Cycle 905 routing check complete (153rd): score 2 of 5. Matches Watcher x2. Misses: RC-T1 tie, RC-T4 tie, RC-T5 DevOps plurality. No new rule.",
-   "currentTask": "Cycle 905 routing check complete: score 2 of 5",
-   "lastHeartbeat": "2026-11-30T12:32:24.933Z",
-   "observedAt": "2026-11-30T12:32:24.933Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-routing-panel",
@@ -4187,6 +4187,20 @@
    "observedAt": "2026-11-29T16:58:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-lp-t1-generic",
+   "name": "LP-T1 generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "LP-T1 generic solver complete",
+   "detail": "LP-T1 generic done (posted by parent): checklist 6,461 bytes, gate 45/45 exit 0, 115s.",
+   "currentTask": "LP-T1 generic checklist done",
+   "lastHeartbeat": "2026-11-29T16:44:09.000Z",
+   "observedAt": "2026-11-29T16:47:00.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
   }
  ]
 }
