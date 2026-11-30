@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T05:55:55.000Z",
- "summary": "PS2-R3 generic solver done: 20 files audited, gate 197 checks pass.",
+ "generatedAt": "2026-11-30T06:04:00.000Z",
+ "summary": "GT-252: resolution table complete, applying fallback edits.",
  "agents": [
   {
    "agentId": null,
@@ -955,18 +955,46 @@
    "category": "Trading sprint"
   },
   {
+   "agentId": "gt-252-drone-final",
+   "name": "gt-252-drone-final",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-252 Drone Thesis Finalization",
+   "detail": "Notion page fetched: all 17 Answer lines empty. Fallbacks mapped per item; 9 text edits across 6 paragraphs identified.",
+   "currentTask": "Resolution table built: 0 answered, 17 fallback. Applying edits to v10.",
+   "lastHeartbeat": "2026-11-30T06:04:00.000Z",
+   "observedAt": "2026-11-30T06:04:00.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
    "agentId": "kogama-remotion-engine",
    "name": "kogama-remotion-engine",
    "role": "builder",
    "agentStatus": "active",
    "status": "working",
    "title": "BlockTales Remotion engine test",
-   "detail": "Started: writing PLAN.md, then scaffolding Remotion project and sample scene.",
-   "currentTask": "Writing PLAN.md and checking environment",
-   "lastHeartbeat": "2026-11-30T05:55:00.000Z",
-   "observedAt": "2026-11-30T05:55:00.000Z",
+   "detail": "Plan and code written; installing Remotion dependencies, then draft render and stills QA.",
+   "currentTask": "npm install of Remotion project",
+   "lastHeartbeat": "2026-11-30T05:58:00.000Z",
+   "observedAt": "2026-11-30T05:58:00.000Z",
    "needsUser": false,
    "category": "blocktales"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement Cycle 883",
+   "detail": "Cycle 883 started: collecting PS2-R3 pair for Product Shot Specialist retest 2.",
+   "currentTask": "Cycle 883: collect PS2-R3 pair, parent K checks",
+   "lastHeartbeat": "2026-11-30T05:58:00.000Z",
+   "observedAt": "2026-11-30T05:58:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "gt-250-redesign-explore-2",
@@ -2803,6 +2831,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran clean: 0 new lead alerts, 0 rows fetched. Watermark unchanged.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-11-30T05:57:00.000Z",
+   "observedAt": "2026-11-30T05:57:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-product-shot-specialist-ps2-r3-generic",
    "name": "PS2-R3 generic solver",
    "role": "auditor",
@@ -2815,34 +2857,6 @@
    "observedAt": "2026-11-30T05:55:55.000Z",
    "needsUser": false,
    "category": "validation"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team validation loop, cycle 882",
-   "detail": "Cycle 882 done: PS2-R2 pair verified (gates 71/71 and 54/54), PS2-R3 specialist verified on delivery.",
-   "currentTask": "Cycle 882 done: PS2-R2 collected, PS2-R3 specialist verified",
-   "lastHeartbeat": "2026-11-30T05:55:39.000Z",
-   "observedAt": "2026-11-30T05:55:39.000Z",
-   "needsUser": false,
-   "category": "ghostnames"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki Lead Alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check ran clean: 0 new leads, 0 rows fetched, exit 0.",
-   "currentTask": "Lead alert check done: 0 new leads",
-   "lastHeartbeat": "2026-11-30T05:52:00.000Z",
-   "observedAt": "2026-11-30T05:52:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "shadow-scout-thesis-r6",
@@ -4199,6 +4213,20 @@
    "currentTask": "Complete: design-audit-checklist.md delivered, ready for the improvement-pass screenshots",
    "lastHeartbeat": "2026-11-29T11:16:00.000Z",
    "observedAt": "2026-11-29T11:16:00.000Z",
+   "needsUser": false,
+   "category": "automation-sprints"
+  },
+  {
+   "agentId": "team-competitor-analyst",
+   "name": "competitor-analyst",
+   "role": "researcher",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Competitor pricing deep-dive (Chatsuki)",
+   "detail": "Done: competitor-pricing.md, 25,714 bytes, 9 rivals profiled, 8 corrections to Manus notes, 0 em dashes. Posted by job lead.",
+   "currentTask": "Complete: competitor-pricing.md delivered",
+   "lastHeartbeat": "2026-11-29T11:15:00.000Z",
+   "observedAt": "2026-11-29T11:15:00.000Z",
    "needsUser": false,
    "category": "automation-sprints"
   }
