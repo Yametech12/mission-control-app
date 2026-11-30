@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T23:03:00.000Z",
- "summary": "Chatsuki lead alert check complete: 0 new leads.",
+ "generatedAt": "2026-11-30T23:11:00.000Z",
+ "summary": "RT-T2 specialist running: static attack-path review of sase-practice-hub-ph.",
  "agents": [
   {
    "agentId": null,
@@ -927,32 +927,32 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "team-rt-t2-generic",
-   "name": "RT-T2 Generic",
-   "role": "researcher",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "RT-T2 generic solver",
-   "detail": "Started static attack-path review of sase-practice-hub-ph repo, read only, no live probing.",
-   "currentTask": "Static attack-path review of portal repo",
-   "lastHeartbeat": "2026-11-30T22:55:30.000Z",
-   "observedAt": "2026-11-30T22:55:30.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
    "agentId": "team-rt-t2-specialist",
    "name": "RT-T2 Specialist",
-   "role": "researcher",
+   "role": "builder",
    "agentStatus": "active",
    "status": "working",
-   "title": "RT-T2 specialist solver",
-   "detail": "RT-T2 specialist solver started: static attack-path review of sase-practice-hub-ph repo.",
-   "currentTask": "RT-T2 static attack-path review of portal repo",
-   "lastHeartbeat": "2026-11-30T22:55:20.000Z",
-   "observedAt": "2026-11-30T22:55:20.000Z",
+   "title": "RT-T2 attack-path review",
+   "detail": "RT-T2 started: static attack-path review of the portal repo, no live probing.",
+   "currentTask": "Static attack-path review of sase-practice-hub-ph repo, RT-T2",
+   "lastHeartbeat": "2026-11-30T23:11:00.000Z",
+   "observedAt": "2026-11-30T23:11:00.000Z",
    "needsUser": false,
-   "category": "ghostnameteam"
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-rt-t2-generic",
+   "name": "RT-T2 Generic Solver",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "RT-T2 generic solver started",
+   "detail": "RT-T2 generic solver started: static attack-path review of the portal repo, no live probing.",
+   "currentTask": "RT-T2 attack-path review of sase-practice-hub-ph repo, static only",
+   "lastHeartbeat": "2026-11-30T23:09:06.000Z",
+   "observedAt": "2026-11-30T23:09:06.000Z",
+   "needsUser": false,
+   "category": "validation"
   },
   {
    "agentId": "team-improvement-cycle-th-t3-specialist",
@@ -2873,32 +2873,32 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Cycle 934 done: RT-T2 re-dispatch",
+   "detail": "RT-T2 pair re-dispatched first with write-early brief; filings done, 0 em dashes. Collection on report-back in cycle 935. Scoreboard 47 validated, 13 flagged, 19 unvalidated.",
+   "currentTask": "Cycle 934 RT-T2 re-dispatch done",
+   "lastHeartbeat": "2026-11-30T23:10:48.000Z",
+   "observedAt": "2026-11-30T23:10:48.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
    "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-30T23:03:00.000Z",
-   "observedAt": "2026-11-30T23:03:00.000Z",
+   "lastHeartbeat": "2026-11-30T23:07:30.000Z",
+   "observedAt": "2026-11-30T23:07:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Cycle 933: Red Team Operator validation",
-   "detail": "Cycle 933 done: RT-T1 pair parent-verified (K1-K10 all PASS both, zero exploitable paths); RT-T2 pair dispatched. Scoreboard 47/13/19.",
-   "currentTask": "Cycle 933 done: RT-T1 collected, RT-T2 dispatched",
-   "lastHeartbeat": "2026-11-30T22:55:34.000Z",
-   "observedAt": "2026-11-30T22:55:34.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "team-rt-t1-generic",
