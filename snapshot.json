@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T21:44:29.000Z",
- "summary": "TH-T3 specialist completed credential migration design.",
+ "generatedAt": "2026-11-30T21:47:33.000Z",
+ "summary": "Cycle 929 started: Threat Hunter TH-T3 pair collection and parent-verification.",
  "agents": [
   {
    "agentId": null,
@@ -911,6 +911,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Cycle 929: Threat Hunter TH-T3 collection",
+   "detail": "Cycle 929 started. Collecting and parent-verifying the Threat Hunter TH-T3 solver pair against key-th-t3.md; sealing 930, judging 931.",
+   "currentTask": "Cycle 929: Threat Hunter TH-T3 collection",
+   "lastHeartbeat": "2026-11-30T21:47:33.000Z",
+   "observedAt": "2026-11-30T21:47:33.000Z",
+   "needsUser": false,
+   "category": "validation"
   },
   {
    "agentId": "team-improvement-cycle-th-t3-specialist",
@@ -2831,34 +2845,6 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle-th-t3-specialist",
-   "name": "Threat Hunter TH-T3 specialist",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "TH-T3 Threat Hunter credential migration design",
-   "detail": "TH-T3 done: scrypt migration design, 8456 words, all 10 rubric checks PASS, one real gap found (empty secret still yields blind index).",
-   "currentTask": "TH-T3 design complete, files written and verified",
-   "lastHeartbeat": "2026-11-30T21:44:29.000Z",
-   "observedAt": "2026-11-30T21:44:29.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts needed.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-11-30T21:42:00.000Z",
-   "observedAt": "2026-11-30T21:42:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
    "agentId": "team-routing-panel-925",
    "name": "Routing panel 925",
    "role": "coordinator",
@@ -4229,6 +4215,34 @@
    "observedAt": "2026-11-29T21:30:42.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
+  },
+  {
+   "agentId": "team-da-t1-specialist",
+   "name": "DA-T1 specialist solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DA-T1 specialist audit",
+   "detail": "Audit done: 18 findings, High 3, Medium 10, Low 5; 6 TO CONFIRM markers; gate 71 assertions pass.",
+   "currentTask": "DA-T1 audit complete, deliverables filed",
+   "lastHeartbeat": "2026-11-29T20:39:30.000Z",
+   "observedAt": "2026-11-29T20:39:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-panel-simulator-psim-t3-generic",
+   "name": "PSIM-T3 generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "PSIM-T3 generic solver",
+   "detail": "PSIM-T3 generic solver start item carried by parent: start snapshot failed twice on schema, completion posted by solver.",
+   "currentTask": "PSIM-T3 generic solver start (carried by parent; solver start snapshot failed on schema)",
+   "lastHeartbeat": "2026-11-29T19:23:00.000Z",
+   "observedAt": "2026-11-29T19:23:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   }
  ]
 }
