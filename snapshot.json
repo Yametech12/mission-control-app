@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T22:42:00.000Z",
- "summary": "Chatsuki lead alert check ran OK: 0 new leads.",
+ "generatedAt": "2026-11-30T22:50:11.000Z",
+ "summary": "RT-T1 specialist solver done: 32 live probes all refused, zero exploitable API paths, one conditional High repo-clone exposure.",
  "agents": [
   {
    "agentId": null,
@@ -935,20 +935,6 @@
    "title": "RT-T1 generic solver",
    "detail": "RT-T1 generic solver started: static trace of exam API plus live unauthenticated probes of the portal.",
    "currentTask": "RT-T1 generic solver: static trace plus live unauthenticated probes",
-   "lastHeartbeat": "2026-11-30T22:40:34.000Z",
-   "observedAt": "2026-11-30T22:40:34.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "team-rt-t1-specialist",
-   "name": "RT-T1 Specialist",
-   "role": "researcher",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "RT-T1 specialist solver",
-   "detail": "Started RT-T1: static trace of exam API source plus live unauthenticated probes of owner portal.",
-   "currentTask": "RT-T1 static trace and live unauthenticated probes",
    "lastHeartbeat": "2026-11-30T22:40:34.000Z",
    "observedAt": "2026-11-30T22:40:34.000Z",
    "needsUser": false,
@@ -2887,16 +2873,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-rt-t1-specialist",
+   "name": "RT-T1 Specialist",
+   "role": "researcher",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "RT-T1 specialist solver",
+   "detail": "Done: 32 probes refused, 0 content served; F1 conditional High repo clone (CSE banks plus SASE 6-8 in repo, visibility unverified).",
+   "currentTask": "RT-T1 report filed",
+   "lastHeartbeat": "2026-11-30T22:50:11.000Z",
+   "observedAt": "2026-11-30T22:50:11.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK: 0 new lead alert(s), 0 row(s) fetched. No new leads.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-11-30T22:42:00.000Z",
-   "observedAt": "2026-11-30T22:42:00.000Z",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent, exit 0.",
+   "currentTask": "Lead alert check done",
+   "lastHeartbeat": "2026-11-30T22:47:30.000Z",
+   "observedAt": "2026-11-30T22:47:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4271,20 +4271,6 @@
    "observedAt": "2026-11-29T22:56:12.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "da-t3-generic",
-   "name": "DA-T3 generic solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DA-T3 generic solver",
-   "detail": "DA-T3 audit done: 18 findings (H3 M5 L10), 20 placeholders, gate 101 assertions passed.",
-   "currentTask": "DA-T3 generic audit complete",
-   "lastHeartbeat": "2026-11-29T22:05:00.000Z",
-   "observedAt": "2026-11-29T22:05:00.000Z",
-   "needsUser": false,
-   "category": "validation-loop"
   }
  ]
 }
