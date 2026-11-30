@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T02:47:00.000Z",
- "summary": "Chatsuki lead alert check completed: 0 new leads.",
+ "generatedAt": "2026-11-30T02:54:58.000Z",
+ "summary": "PS-R1 specialist run started",
  "agents": [
   {
    "agentId": null,
@@ -955,18 +955,32 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
+   "agentId": "team-product-shot-specialist-ps-r1-specialist",
+   "name": "Product Shot Specialist PS-R1",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "PS-R1 Product Shot Specialist",
+   "detail": "PS-R1 specialist run started: Barcode Boxy Tee shot record, 3 image files opened and measured.",
+   "currentTask": "PS-R1 specialist run: Barcode Boxy Tee shot record",
+   "lastHeartbeat": "2026-11-30T02:54:58.000Z",
+   "observedAt": "2026-11-30T02:54:58.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team-validation"
+  },
+  {
+   "agentId": "gt-244-deploy",
+   "name": "gt-244-deploy",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Improvement cycle 873: Product Shot Specialist retest opens",
-   "detail": "Cycle 873 opens the Product Shot Specialist retest (row 29, P3, rewrite 1) with fresh tasks PS-R1 to PS-R3; PS-R1 solver pair dispatched.",
-   "currentTask": "Opening Product Shot Specialist retest, filing PS-R1 to PS-R3",
-   "lastHeartbeat": "2026-11-30T02:44:30.000Z",
-   "observedAt": "2026-11-30T02:44:30.000Z",
+   "title": "GT-244 Chatsuki production deploy",
+   "detail": "Started: merging redesign/brand-mark (34a8e18) into main for production deploy, then renaming the Vercel project to chatsuki.",
+   "currentTask": "Merging redesign/brand-mark into main",
+   "lastHeartbeat": "2026-11-30T02:52:32.000Z",
+   "observedAt": "2026-11-30T02:52:32.000Z",
    "needsUser": false,
-   "category": "ghostnames-team"
+   "category": "chatsuki"
   },
   {
    "agentId": "team-da-t1-generic",
@@ -2775,6 +2789,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 873 complete: Product Shot retest opens",
+   "detail": "Cycle 873 done: Product Shot Specialist retest opened with PS-R1 to PS-R3 filed and sealed; PS-R1 solver pair dispatched, collection cycle 874. Scoreboard 41 validated, 13 flagged, 25 unvalidated.",
+   "currentTask": "Cycle 873 complete",
+   "lastHeartbeat": "2026-11-30T02:54:00.000Z",
+   "observedAt": "2026-11-30T02:54:00.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran OK at 10:51 PHT, 0 new leads, 0 alerts sent, watermark unchanged.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-30T02:52:00.000Z",
+   "observedAt": "2026-11-30T02:52:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt-243-frontend",
    "name": "gt-243-frontend",
    "role": "builder",
@@ -2783,20 +2825,6 @@
    "title": "Chatsuki front-end improvement pass 2 (GT-243)",
    "detail": "GT-243 complete. Head 34a8e18 on redesign/brand-mark, preview READY, prices exact, tests 40/40, lint clean, build exit 0. Greeting overlap fixed by timing. Production untouched.",
    "currentTask": "Complete: preview dpl_BRdn6pBx3nBW4dxFBYrJoUNpcQ5e READY at 34a8e18, report and screenshots filed",
-   "lastHeartbeat": "2026-11-30T02:47:00.000Z",
-   "observedAt": "2026-11-30T02:47:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Lead alert check complete",
    "lastHeartbeat": "2026-11-30T02:47:00.000Z",
    "observedAt": "2026-11-30T02:47:00.000Z",
    "needsUser": false,
@@ -4154,20 +4182,6 @@
    "status": "completed",
    "title": "AE-R3 generic solver",
    "detail": "AE-R3 generic done: FAIL on loudness (-29.19 LUFS), 0 misreads, gate exit 1 (posted by cycle parent).",
-   "currentTask": "AE-R3 complete",
-   "lastHeartbeat": "2026-11-29T09:20:40.000Z",
-   "observedAt": "2026-11-29T09:20:40.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "ae-r3-specialist",
-   "name": "ae-r3-specialist",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "AE-R3 specialist solver",
-   "detail": "AE-R3 specialist done: FAIL on loudness (-29.19 LUFS), 0 misreads, gate exit 1 (posted by cycle parent).",
    "currentTask": "AE-R3 complete",
    "lastHeartbeat": "2026-11-29T09:20:40.000Z",
    "observedAt": "2026-11-29T09:20:40.000Z",
