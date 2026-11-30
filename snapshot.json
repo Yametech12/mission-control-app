@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T20:08:00.000Z",
- "summary": "SEC-T3 specialist vetting started",
+ "generatedAt": "2026-11-30T20:15:30.000Z",
+ "summary": "SEC-T3 specialist vetting done",
  "agents": [
   {
    "agentId": null,
@@ -911,20 +911,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "sec-t3-specialist-solver",
-   "name": "SEC-T3 Specialist Solver",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "SEC-T3 specialist started",
-   "detail": "Reading ReachMora 2D kit read-only and vetting setup plus engine stages.",
-   "currentTask": "SEC-T3 ReachMora kit vetting",
-   "lastHeartbeat": "2026-11-30T20:08:00.000Z",
-   "observedAt": "2026-11-30T20:08:00.000Z",
-   "needsUser": false,
-   "category": "validation"
   },
   {
    "agentId": "team-sec-t1-specialist",
@@ -2817,16 +2803,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "sec-t3-specialist-solver",
+   "name": "SEC-T3 Specialist Solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SEC-T3 specialist done",
+   "detail": "Vetting filed: ADOPT WITH CONDITIONS, 7 findings (2 High, 1 Medium, 4 Low), 4875 words.",
+   "currentTask": "SEC-T3 ReachMora kit vetting",
+   "lastHeartbeat": "2026-11-30T20:15:30.000Z",
+   "observedAt": "2026-11-30T20:15:30.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK at 04:06 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-30T20:07:30.000Z",
-   "observedAt": "2026-11-30T20:07:30.000Z",
+   "detail": "Check done 04:11 PHT: 0 new leads, 0 rows fetched. No alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-11-30T20:14:00.000Z",
+   "observedAt": "2026-11-30T20:14:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4201,20 +4201,6 @@
    "observedAt": "2026-11-29T18:47:36.000Z",
    "needsUser": false,
    "category": "ghosting"
-  },
-  {
-   "agentId": "6cca378f-e7cf-4e82-92c2-6f8030a1c17f",
-   "name": "Routing Panel (8 division leads)",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check 141 panel (8 division leads)",
-   "detail": "Panel voted RC-T1 Watcher 6-2, RC-T2 Watcher 8-0, RC-T3 Watcher 8-0, RC-T4 Watcher 6-2, RC-T5 Data Integrity Auditor 5-2-1. Posted by parent.",
-   "currentTask": "Panel votes filed for cycle 845",
-   "lastHeartbeat": "2026-11-29T18:14:00.000Z",
-   "observedAt": "2026-11-29T18:14:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   }
  ]
 }
