@@ -1,35 +1,7 @@
 {
- "generatedAt": "2026-11-30T22:15:03.000Z",
- "summary": "Improvement cycle 930 routing check done: 4 of 5.",
+ "generatedAt": "2026-12-01T06:16:30.000Z",
+ "summary": "Improvement cycle 931 started: sealing the Threat Hunter first-validation pairs.",
  "agents": [
-  {
-   "agentId": null,
-   "name": "Chatsuki x Manus keepalive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki x Manus keepalive",
-   "detail": "Blocked for the 122nd consecutive run: owner Chrome with the Manus session is unavailable, so the exchange cannot start. Next probe 05:23 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-30T20:53:05.000Z",
-   "needsUser": true,
-   "category": "Chatsuki"
-  },
-  {
-   "agentId": null,
-   "name": "Memory daily backup to Google Drive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Memory daily backup to Google Drive",
-   "detail": "Failed Nov 30, 23:26 PHT, 27 consecutive failures. Spawn error: message admission authority unavailable (binding_retired). Last success Nov 4.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-30T15:26:23.000Z",
-   "needsUser": false,
-   "category": "Backup"
-  },
   {
    "agentId": null,
    "name": "Whop Townhall product posts",
@@ -37,12 +9,68 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Whop Townhall product posts",
-   "detail": "109 consecutive failures; blocked since Nov 3: WhatsApp chat it posts to can no longer receive results. Last run Nov 30 22:35 PHT failed.",
+   "detail": "Blocked: WhatsApp chat can no longer receive results; 110 consecutive failures, last success Nov 3. Delivery must be fixed or moved.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-30T14:35:20.000Z",
+   "observedAt": "2026-11-30T22:16:55.000Z",
    "needsUser": true,
    "category": "Whop"
+  },
+  {
+   "agentId": null,
+   "name": "Memory daily backup to Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Drive",
+   "detail": "Daily backup failed 27 consecutive times; last success Nov 4, last run Nov 30 23:26 PHT failed without a recorded reason.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-30T22:16:55.000Z",
+   "needsUser": false,
+   "category": "Backup"
+  },
+  {
+   "agentId": null,
+   "name": "Zulti Monday promo code check",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Zulti Monday promo code check",
+   "detail": "Weekly promo check failed 4 consecutive times; last success Nov 4, last run Nov 30 08:56 PHT failed.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-30T22:16:55.000Z",
+   "needsUser": false,
+   "category": "Zulti"
+  },
+  {
+   "agentId": null,
+   "name": "Chatsuki x Manus keep-alive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Chatsuki x Manus keep-alive",
+   "detail": "Blocked: owner Chrome device offline; 5 consecutive failures, last success 04:02 PHT. Retries automatically when the device is back.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-30T22:16:15.000Z",
+   "needsUser": true,
+   "category": "Chatsuki"
+  },
+  {
+   "agentId": null,
+   "name": "VERITY realtime poller stale",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "VERITY realtime poller stale",
+   "detail": "VERITY realtime poller stale for a second consecutive run in Ghostname cycle 930; poller-down note due. Watch itself last succeeded 05:30 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-30T22:15:34.000Z",
+   "needsUser": false,
+   "category": "Trading"
   },
   {
    "agentId": null,
@@ -57,20 +85,6 @@
    "observedAt": "2026-11-30T13:46:35.000Z",
    "needsUser": true,
    "category": "Messaging"
-  },
-  {
-   "agentId": null,
-   "name": "Zulti Monday promo code check",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Zulti Monday promo code check",
-   "detail": "Failed Nov 30, 09:00 PHT, 4 consecutive failures with the same spawn error (binding_retired). Last success Nov 4. Next run Dec 7, 09:00 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-30T00:56:30.000Z",
-   "needsUser": false,
-   "category": "Zulti"
   },
   {
    "agentId": "team-typography-specialist",
@@ -911,6 +925,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 931: sealing Threat Hunter",
+   "detail": "Cycle 931 started: sealing Threat Hunter TH-T1, TH-T2, TH-T3 pairs for blind judging in cycle 932.",
+   "currentTask": "Cycle 931: sealing Threat Hunter TH-T1 to TH-T3 pairs",
+   "lastHeartbeat": "2026-12-01T06:16:30.000Z",
+   "observedAt": "2026-12-01T06:16:30.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
   },
   {
    "agentId": "team-improvement-cycle-th-t3-specialist",
@@ -2831,30 +2859,16 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 930: routing check (158th)",
-   "detail": "Cycle 930 done: routing check scored 4 of 5. Miss RC-T4 (ML Engineer vs panel Data Integrity Auditor). Sealing 931, judging 932.",
-   "currentTask": "Cycle 930 complete",
-   "lastHeartbeat": "2026-11-30T22:15:03.000Z",
-   "observedAt": "2026-11-30T22:15:03.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki Lead Alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 rows fetched, exit 0.",
-   "currentTask": "Chatsuki lead alert check done",
-   "lastHeartbeat": "2026-11-30T22:12:30.000Z",
-   "observedAt": "2026-11-30T22:12:30.000Z",
+   "detail": "Lead alert check done: 0 new leads, 0 rows fetched. No alerts sent.",
+   "currentTask": "Lead alert check complete, no new leads",
+   "lastHeartbeat": "2026-11-30T22:18:00.000Z",
+   "observedAt": "2026-11-30T22:18:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4229,6 +4243,20 @@
    "observedAt": "2026-11-29T21:44:23.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
+  },
+  {
+   "agentId": "da-t2-generic-solver",
+   "name": "DA-T2 generic solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DA-T2 generic solver (cycle 854 re-run)",
+   "detail": "DA-T2 generic solver done (cycle 854 re-run, gate 106/106); parent carries this item, solver posted its own snapshots too.",
+   "currentTask": "DA-T2 generic audit complete, parent-verified",
+   "lastHeartbeat": "2026-11-29T21:30:42.000Z",
+   "observedAt": "2026-11-29T21:30:42.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   }
  ]
 }
