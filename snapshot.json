@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T11:18:35.000Z",
- "summary": "Cycle 900 routing check complete: 3 of 5.",
+ "generatedAt": "2026-11-30T11:26:00.000Z",
+ "summary": "Cycle 901 in progress: judging the Defense Coach retest.",
  "agents": [
   {
    "agentId": null,
@@ -925,6 +925,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 901: Defense Coach retest judging",
+   "detail": "Cycle 901 started: judging Defense Coach retest DC-R1 to DC-R3, 3 fresh QA judges dispatched.",
+   "currentTask": "Cycle 901: judging Defense Coach retest (DC-R1 to DC-R3)",
+   "lastHeartbeat": "2026-11-30T11:26:00.000Z",
+   "observedAt": "2026-11-30T11:26:00.000Z",
+   "needsUser": false,
+   "category": "validation-loop"
   },
   {
    "agentId": "gt-chatsuki-phase3",
@@ -2775,18 +2789,18 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Ghostname Team improvement cycle 900",
-   "detail": "Cycle 900 routing check (152nd) complete: 3 of 5, Watcher x3 matches; misses RC-T4 Data Analyst plurality and RC-T5 QA Tester majority, both firsts; no new rule.",
-   "currentTask": "Cycle 900 complete: routing check scored 3 of 5",
-   "lastHeartbeat": "2026-11-30T11:18:35.000Z",
-   "observedAt": "2026-11-30T11:18:35.000Z",
+   "title": "Chatsuki lead alert check",
+   "detail": "Done: 0 new lead alert(s), 0 row(s) fetched. Exit 0.",
+   "currentTask": "Check complete, no new leads",
+   "lastHeartbeat": "2026-11-30T11:22:00.000Z",
+   "observedAt": "2026-11-30T11:22:00.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
+   "category": "chatsuki"
   },
   {
    "agentId": "routing-panel-900",
@@ -2801,20 +2815,6 @@
    "observedAt": "2026-11-30T11:18:35.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new lead alerts, 0 rows fetched. No alerts sent.",
-   "currentTask": "Check complete, 0 new leads",
-   "lastHeartbeat": "2026-11-30T11:17:00.000Z",
-   "observedAt": "2026-11-30T11:17:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-improvement-cycle-judge-psim-r1",
@@ -4171,6 +4171,20 @@
    "currentTask": "Complete: report filed at GT-20261129-236-reports/conversion-fix-report.md",
    "lastHeartbeat": "2026-11-29T14:59:00.000Z",
    "observedAt": "2026-11-29T14:59:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team:gt-235-flow-audit",
+   "name": "gt-235-flow-auditor",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-235 Chatsuki website flow audit",
+   "detail": "Complete: flowchart.md and flow-audit-report.md filed. Verdict: structure lig-on, conversion path not complete (ends in local state; only real exit is the pricing mailto).",
+   "currentTask": "Audit complete, reports filed",
+   "lastHeartbeat": "2026-11-29T14:45:00.000Z",
+   "observedAt": "2026-11-29T14:45:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   }
