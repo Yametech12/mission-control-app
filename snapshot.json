@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T03:40:00.000Z",
- "summary": "GT-247: pass 3 merged and pushed; production deployment in progress.",
+ "generatedAt": "2026-11-30T03:41:00.000Z",
+ "summary": "Improvement cycle 875 (routing check) complete: 4 of 5.",
  "agents": [
   {
    "agentId": null,
@@ -981,20 +981,6 @@
    "observedAt": "2026-11-30T03:40:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 875",
-   "detail": "Cycle 875 routing check running: 5 fresh Nov 30 legs (VERITY snap 73, MONTRA, BULLA, F6 11:10, health 11:27); panel voting.",
-   "currentTask": "Routing check cycle 875: panel voting on 5 fresh legs",
-   "lastHeartbeat": "2026-11-30T03:36:00.000Z",
-   "observedAt": "2026-11-30T03:36:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "gt-245-dashboard-live",
@@ -2817,6 +2803,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 875",
+   "detail": "Cycle 875 routing check done: 4 of 5 (Watcher x3, Data Integrity Auditor); miss RC-T4, rule 71 already covers it. Clean sweeps 36 in 147. Scoreboard 41/13/25.",
+   "currentTask": "Cycle 875 done: routing check 147 scored 4 of 5",
+   "lastHeartbeat": "2026-11-30T03:41:00.000Z",
+   "observedAt": "2026-11-30T03:41:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done: 0 new leads, 0 rows fetched, exit 0. No alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-11-30T03:37:00.000Z",
+   "observedAt": "2026-11-30T03:37:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt-246-improve-3",
    "name": "gt-246-improve-3",
    "role": "builder",
@@ -2827,20 +2841,6 @@
    "currentTask": "Complete: preview READY and verified, report and screenshots filed",
    "lastHeartbeat": "2026-11-30T03:33:10.000Z",
    "observedAt": "2026-11-30T03:33:10.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK: 0 new leads, 0 rows fetched. No alerts needed.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-30T03:32:00.000Z",
-   "observedAt": "2026-11-30T03:32:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4196,20 +4196,6 @@
    "status": "completed",
    "title": "GT-230 Motion and 3D: scene design spec",
    "detail": "Posted by job lead. Stopped by owner redirect to AI Studio before any deliverable: no spec file written, repo untouched.",
-   "currentTask": "Closed: stopped by owner redirect",
-   "lastHeartbeat": "2026-11-29T10:07:35.000Z",
-   "observedAt": "2026-11-29T10:07:35.000Z",
-   "needsUser": false,
-   "category": "ghostlabs"
-  },
-  {
-   "agentId": "gt230-qa",
-   "name": "gt230-qa",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-230 QA Tester: widths, screenshots, perf",
-   "detail": "Posted by job lead. Never spawned: job stopped by owner redirect to AI Studio before the build step. No QA run, no screenshots.",
    "currentTask": "Closed: stopped by owner redirect",
    "lastHeartbeat": "2026-11-29T10:07:35.000Z",
    "observedAt": "2026-11-29T10:07:35.000Z",
