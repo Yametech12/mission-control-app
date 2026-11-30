@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-11-30T13:07:30.000Z",
- "summary": "Chatsuki lead alert check done: 0 new leads.",
+ "generatedAt": "2026-11-30T13:16:23.000Z",
+ "summary": "2 runs working, 5 items need attention (Manus keepalive blocked on owner Chrome; TG watchdog delivery blocked), 6 recent completions, 7 scheduled. No artifact builds or workflow runs active.",
  "agents": [
+  {
+   "agentId": null,
+   "name": "TG session watchdog",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "TG session watchdog",
+   "detail": "Blocked: 110 consecutive failures; the chat it posts to can no longer receive results. Last success Oct 6.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-30T13:16:23.000Z",
+   "needsUser": true,
+   "category": "Operations"
+  },
   {
    "agentId": null,
    "name": "Memory daily backup to Google Drive",
@@ -9,26 +23,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Google Drive",
-   "detail": "26 consecutive failures; last run Nov 29 failed with no recorded reason and last success was Nov 4.",
+   "detail": "Failed with no recorded reason; 26 consecutive failures. Last success Nov 4. Next run 23:30 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-30T12:16:14.000Z",
+   "observedAt": "2026-11-30T13:16:23.000Z",
    "needsUser": false,
    "category": "Backup"
-  },
-  {
-   "agentId": null,
-   "name": "Epimetheus Supabase keep-alive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Epimetheus Supabase keep-alive",
-   "detail": "9 consecutive failures; last run Nov 29 failed with no recorded reason and last success was Nov 2.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-30T12:16:14.000Z",
-   "needsUser": false,
-   "category": "Epimetheus"
   },
   {
    "agentId": null,
@@ -37,12 +37,26 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Zulti Monday promo code check",
-   "detail": "4 consecutive failures; last run Nov 30 at 08:56 Manila failed with no recorded reason.",
+   "detail": "Failed with no recorded reason; 4 consecutive failures. Last success Nov 4. Next run Dec 7, 09:00 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-30T12:16:14.000Z",
+   "observedAt": "2026-11-30T13:16:23.000Z",
    "needsUser": false,
    "category": "Zulti"
+  },
+  {
+   "agentId": null,
+   "name": "Epimetheus Supabase keep-alive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Epimetheus Supabase keep-alive",
+   "detail": "Failed with no recorded reason; 9 consecutive failures. Last success Nov 2. Next run Dec 2.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-30T13:16:23.000Z",
+   "needsUser": false,
+   "category": "Epimetheus"
   },
   {
    "agentId": null,
@@ -51,26 +65,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "97th consecutive blocked run at 20:02: no browser free. Owner must open Chrome with the Muse extension and sign in to Manus before it can proceed.",
+   "detail": "Failed: owner Chrome browser unavailable, Manus session not reachable. 101st consecutive blocked run; queue unchanged.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-30T12:16:06.000Z",
+   "observedAt": "2026-11-30T13:14:44.000Z",
    "needsUser": true,
    "category": "Chatsuki"
-  },
-  {
-   "agentId": null,
-   "name": "TG session watchdog",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "TG session watchdog",
-   "detail": "110 consecutive failures; blocked because the WhatsApp chat it posts to can no longer receive results. Last success Oct 6.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-30T11:16:16.000Z",
-   "needsUser": true,
-   "category": "Messaging"
   },
   {
    "agentId": null,
@@ -99,20 +99,6 @@
    "observedAt": "2026-11-29T13:00:30.000Z",
    "needsUser": false,
    "category": "automation-sprints"
-  },
-  {
-   "agentId": null,
-   "name": "VERITY Shadow Army watch",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "VERITY Shadow Army watch",
-   "detail": "Snapshot 54: price $3.5576, 24h -47.48%, no state change. Realtime poller stale for a second consecutive run; poller-down note is due.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T08:30:29.000Z",
-   "needsUser": true,
-   "category": "Trading"
   },
   {
    "agentId": "sprint-daily-checkpoint",
@@ -925,6 +911,62 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 908: FE-T3 solvers",
+   "detail": "Cycle 908 started: FE-T3 solver pair (three Scope and Build direction verdicts), Fresh-Eye Reviewer first validation.",
+   "currentTask": "Cycle 908: FE-T3 solver pair for Fresh-Eye Reviewer",
+   "lastHeartbeat": "2026-11-30T13:16:25.000Z",
+   "observedAt": "2026-11-30T13:16:25.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-fresh-eye",
+   "name": "Fresh-Eye Reviewer (FE-T3 specialist)",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "FE-T3 specialist solver",
+   "detail": "FE-T3 specialist solver started (posted by cycle lead).",
+   "currentTask": "FE-T3 specialist verdict on three Scope and Build directions",
+   "lastHeartbeat": "2026-11-30T13:16:25.000Z",
+   "observedAt": "2026-11-30T13:16:25.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-generic-solver",
+   "name": "Generic solver (FE-T3)",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "FE-T3 generic solver",
+   "detail": "FE-T3 generic solver started (posted by cycle lead).",
+   "currentTask": "FE-T3 generic verdict on three Scope and Build directions",
+   "lastHeartbeat": "2026-11-30T13:16:25.000Z",
+   "observedAt": "2026-11-30T13:16:25.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "gt-264-backend",
+   "name": "gt-264-backend",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-264 Chatsuki web desk package",
+   "detail": "Building free channel-shift web desk package: per-business /api/desk endpoint, desk page, tests, client setup pack.",
+   "currentTask": "Reading schema and chat core, creating branch backend/gt-264-web-desk",
+   "lastHeartbeat": "2026-11-30T13:14:00.000Z",
+   "observedAt": "2026-11-30T13:14:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "gt-chatsuki-phase3",
@@ -2775,6 +2817,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Exit 0.",
+   "currentTask": "Check complete, no new leads",
+   "lastHeartbeat": "2026-11-30T13:12:00.000Z",
+   "observedAt": "2026-11-30T13:12:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt-261-backend",
    "name": "gt-261-backend",
    "role": "builder",
@@ -2787,20 +2843,6 @@
    "observedAt": "2026-11-30T13:10:00.000Z",
    "needsUser": false,
    "category": "chatsuki-backend"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Check complete, 0 new leads",
-   "lastHeartbeat": "2026-11-30T13:07:30.000Z",
-   "observedAt": "2026-11-30T13:07:30.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "gt-262-research",
