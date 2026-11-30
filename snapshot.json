@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T04:40:38.000Z",
- "summary": "GT-250 follow-on: Wink Desk mockups in progress. Specs and existing e2d3 mockups read; screenshot pipeline located (Playwright headless shell, 390x844 at 2x). Building the four e2d4 screens next.",
+ "generatedAt": "2026-11-30T04:47:00.000Z",
+ "summary": "GT-250 Direction 4 (Wink Desk) phone mockups complete: hero, demo, pricing, dashboard at 390x844, strip test PASS, redesign-explore-2.md updated. Nothing merged or deployed.",
  "agents": [
   {
    "agentId": null,
@@ -953,48 +953,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "gt250-winkdesk-mockups",
-   "name": "gt250-winkdesk-mockups",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-250 Wink Desk mockups (Direction 4)",
-   "detail": "Wink Desk (Direction 4) phone mockups for GT-250 round 2: building e2d4 hero, demo, pricing, dashboard at 390x844 plus grayscale strip test, same pipeline as e2d1 to e2d3.",
-   "currentTask": "S1 done: specs read, pipeline located (headless shell). Next: build e2d4 hero/demo/pricing/dashboard HTML",
-   "lastHeartbeat": "2026-11-30T04:40:38.000Z",
-   "observedAt": "2026-11-30T04:40:38.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "shadow-scout-thesis-cpe",
-   "name": "shadow-scout-thesis-cpe",
-   "role": "researcher",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "CpE thesis scout round 2 (20 candidates)",
-   "detail": "Shadow Army Scout: CpE thesis candidates. All 20 datasets verified by web search; writing the report file now.",
-   "currentTask": "Writing thesis-scout-cpe-20 report (20 CpE candidates)",
-   "lastHeartbeat": "2026-11-30T04:40:00.000Z",
-   "observedAt": "2026-11-30T04:40:00.000Z",
-   "needsUser": false,
-   "category": "shadow-army"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 878: PS retest judging",
-   "detail": "Cycle 878 started: judging Product Shot Specialist retest, three fresh QA judges on sealed PS-R1 to PS-R3 neutrals.",
-   "currentTask": "Cycle 878: judging Product Shot Specialist retest PS-R1 to PS-R3",
-   "lastHeartbeat": "2026-11-30T04:29:00.000Z",
-   "observedAt": "2026-11-30T04:29:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "gt-250-redesign-explore-2",
@@ -2831,16 +2789,58 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 878: PS retest judging",
+   "detail": "Cycle 878 complete: Product Shot Specialist retest judged 8.92/8.21, 2W 1L, not a clear win; card rewritten (rewrite 2). Scoreboard 41/13/25.",
+   "currentTask": "Cycle 878 complete: PS retest judged, not validated, card rewritten",
+   "lastHeartbeat": "2026-11-30T04:44:00.000Z",
+   "observedAt": "2026-11-30T04:44:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-product-shot-specialist-ps-r3-judge",
+   "name": "PS-R3 Judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "PS-R3 judge (carried)",
+   "detail": "PS-R3 judge: generic win 8.63 vs 8.50, filed 6,552 bytes. Start snapshot failed on item detail; carried by parent.",
+   "currentTask": "PS-R3 judging complete (start snapshot carried by parent)",
+   "lastHeartbeat": "2026-11-30T04:44:00.000Z",
+   "observedAt": "2026-11-30T04:44:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "shadow-scout-thesis-cpe",
+   "name": "shadow-scout-thesis-cpe",
+   "role": "researcher",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CpE thesis scout round 2 (20 candidates)",
+   "detail": "Done. 20 CpE candidates, all datasets verified, report at shadow-army/research/thesis-scout-cpe-20-2026-11-30.md. Top pick: D-Fire edge fire and smoke node.",
+   "currentTask": "Complete: 20 CpE thesis candidates delivered",
+   "lastHeartbeat": "2026-11-30T04:43:00.000Z",
+   "observedAt": "2026-11-30T04:43:00.000Z",
+   "needsUser": false,
+   "category": "shadow-army"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK: 0 new leads, 0 rows fetched, no alerts sent.",
+   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts sent.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-11-30T04:37:00.000Z",
-   "observedAt": "2026-11-30T04:37:00.000Z",
+   "lastHeartbeat": "2026-11-30T04:42:16.000Z",
+   "observedAt": "2026-11-30T04:42:16.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4187,48 +4187,6 @@
    "observedAt": "2026-11-29T10:25:00.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
-  },
-  {
-   "agentId": "team-scriptwriter",
-   "name": "Scriptwriter",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Scriptwriter SW-R2 specialist run",
-   "detail": "Posted by job lead: specialist SW-R2 run complete, gate 58/58 exit 0, 360s.",
-   "currentTask": "SW-R2 specialist run complete",
-   "lastHeartbeat": "2026-11-29T10:24:18.000Z",
-   "observedAt": "2026-11-29T10:25:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
-   "agentId": "team-routing-panel-815",
-   "name": "Routing panel 815",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing panel 815",
-   "detail": "Panel voting complete: Watcher x3, Automation Engineer, Data Integrity Auditor. Posted by cycle parent.",
-   "currentTask": "Panel voting complete",
-   "lastHeartbeat": "2026-11-29T10:13:09.000Z",
-   "observedAt": "2026-11-29T10:13:09.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "gt230-coordinator",
-   "name": "gt230-coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-230 Coordinator: GhostLabs 3D hero Phase 1",
-   "detail": "Job stopped by owner redirect to Google AI Studio. Specialists halted, repo verified untouched: no branch, no commits, nothing pushed, no deploy.",
-   "currentTask": "Closed: job stopped by owner redirect",
-   "lastHeartbeat": "2026-11-29T10:07:35.000Z",
-   "observedAt": "2026-11-29T10:07:35.000Z",
-   "needsUser": false,
-   "category": "ghostlabs"
   }
  ]
 }
