@@ -1,34 +1,20 @@
 {
- "generatedAt": "2026-11-30T21:16:10.000Z",
- "summary": "Improvement cycle 926 done: Threat Hunter validation opened, TH-T1 solver pair dispatched.",
+ "generatedAt": "2026-11-30T21:18:34.000Z",
+ "summary": "TH-T1 specialist solver complete: fresh investigation of meishia.cn done, verdict AVOID, both run files written.",
  "agents": [
   {
    "agentId": null,
-   "name": "Chatsuki x Manus keep-alive exchange",
+   "name": "Chatsuki x Manus keepalive",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "120th consecutive blocked run at 04:03 PHT: owner Chrome browser unavailable, no Manus thread read or message pasted. Owner must open Chrome with the Manus session.",
+   "title": "Chatsuki x Manus keepalive",
+   "detail": "Blocked for the 122nd consecutive run: owner Chrome with the Manus session is unavailable, so the exchange cannot start. Next probe 05:23 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-30T20:05:49.000Z",
+   "observedAt": "2026-11-30T20:53:05.000Z",
    "needsUser": true,
    "category": "Chatsuki"
-  },
-  {
-   "agentId": null,
-   "name": "Epimetheus Supabase keep-alive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Epimetheus Supabase keep-alive",
-   "detail": "Attention: 9 consecutive failures, last success Nov 2; last run failed Nov 29, 19:05 PHT with no recorded reason.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-30T18:16:44.000Z",
-   "needsUser": false,
-   "category": "Epimetheus"
   },
   {
    "agentId": null,
@@ -37,10 +23,10 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Google Drive",
-   "detail": "Last run Nov 30 23:26 PHT failed with no recorded reason; 27 consecutive failures, last success Nov 4. Next run Dec 1 23:30 PHT.",
+   "detail": "Failed Nov 30, 23:26 PHT, 27 consecutive failures. Spawn error: message admission authority unavailable (binding_retired). Last success Nov 4.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-30T15:26:47.000Z",
+   "observedAt": "2026-11-30T15:26:23.000Z",
    "needsUser": false,
    "category": "Backup"
   },
@@ -79,7 +65,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Zulti Monday promo code check",
-   "detail": "Last run Mon Nov 30 08:56 PHT failed with no recorded reason; 4 consecutive failures, last success Nov 4. Next run Mon Dec 7 09:00 PHT.",
+   "detail": "Failed Nov 30, 09:00 PHT, 4 consecutive failures with the same spawn error (binding_retired). Last success Nov 4. Next run Dec 7, 09:00 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-11-30T00:56:30.000Z",
@@ -99,6 +85,20 @@
    "observedAt": "2026-11-29T13:00:30.000Z",
    "needsUser": false,
    "category": "automation-sprints"
+  },
+  {
+   "agentId": null,
+   "name": "Epimetheus Supabase keepalive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Epimetheus Supabase keepalive",
+   "detail": "Failed Nov 29, 19:05 PHT, 9 consecutive failures with the same spawn error (binding_retired). Last success Nov 2. Next run Dec 2, 19:05 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-29T11:05:58.000Z",
+   "needsUser": false,
+   "category": "Keepalive"
   },
   {
    "agentId": "sprint-daily-checkpoint",
@@ -911,34 +911,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-th-t1-generic",
-   "name": "TH-T1 Generic",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "TH-T1 generic solver",
-   "detail": "TH-T1 generic solver running (posted by parent; solver posts its own snapshots on start and completion).",
-   "currentTask": "TH-T1 meishia.cn investigation from task file only",
-   "lastHeartbeat": "2026-11-30T21:16:10.000Z",
-   "observedAt": "2026-11-30T21:16:10.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-th-t1-specialist",
-   "name": "TH-T1 Specialist",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "TH-T1 specialist solver",
-   "detail": "TH-T1 specialist solver running (posted by parent; solver posts its own snapshots on start and completion).",
-   "currentTask": "TH-T1 meishia.cn investigation from Threat Hunter card",
-   "lastHeartbeat": "2026-11-30T21:16:10.000Z",
-   "observedAt": "2026-11-30T21:16:10.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-sec-t1-specialist",
@@ -2831,6 +2803,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done, 0 new leads, 0 rows fetched. No alerts needed.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-30T21:17:30.000Z",
+   "observedAt": "2026-11-30T21:17:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Improvement Cycle",
    "role": "coordinator",
@@ -2843,20 +2829,6 @@
    "observedAt": "2026-11-30T21:16:10.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran 05:11 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-30T21:12:00.000Z",
-   "observedAt": "2026-11-30T21:12:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-routing-panel-925",
