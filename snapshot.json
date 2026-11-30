@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T06:31:00.000Z",
- "summary": "Kogama: BlockTales Remotion sample v2 improvement pass started (real GT112 voice, music bed, motion and caption polish, full-size render).",
+ "generatedAt": "2026-11-30T06:36:00.000Z",
+ "summary": "Kogama: BlockTales Remotion sample v2: real GT112 voice and ASR timings wired, GT73 bed mixed 18 dB under voice, full-size render in progress.",
  "agents": [
   {
    "agentId": null,
@@ -961,12 +961,26 @@
    "agentStatus": "active",
    "status": "working",
    "title": "BlockTales Remotion Sample v2",
-   "detail": "v2 pass started: wiring real GT112 voice with ASR timings, GT73 music bed, crossfades, caption pagination, full 720x1280 render.",
-   "currentTask": "Building v2 timings from real GT112 ASR timing file",
-   "lastHeartbeat": "2026-11-30T06:31:00.000Z",
-   "observedAt": "2026-11-30T06:31:00.000Z",
+   "detail": "Voice excerpt (GT112 sentences 0-3) and bed prepared; SampleV2 composition built, typecheck clean; full 720x1280 render running.",
+   "currentTask": "Rendering SampleV2 at full 720x1280",
+   "lastHeartbeat": "2026-11-30T06:36:00.000Z",
+   "observedAt": "2026-11-30T06:36:00.000Z",
    "needsUser": false,
    "category": "blocktales"
+  },
+  {
+   "agentId": "cse-page-comment-watch",
+   "name": "CSE Page Comment Watcher",
+   "role": "monitor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CSE Page Comment Watch",
+   "detail": "Comment watch run started: checking CSE Page posts Nov 23-30 for new genuine comments.",
+   "currentTask": "Checking CSE Page posts Nov 23-30 for new comments",
+   "lastHeartbeat": "2026-11-30T06:32:05.000Z",
+   "observedAt": "2026-11-30T06:32:05.000Z",
+   "needsUser": false,
+   "category": "cse-reviewer"
   },
   {
    "agentId": "gt-250-redesign-explore-2",
@@ -2803,6 +2817,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. No new leads.",
+   "currentTask": "Lead check complete, no new leads",
+   "lastHeartbeat": "2026-11-30T06:32:00.000Z",
+   "observedAt": "2026-11-30T06:32:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Improvement Cycle",
    "role": "coordinator",
@@ -3163,20 +3191,6 @@
    "currentTask": "Done: C1-N003 live on Page and 2 groups; answer drop due 16:00",
    "lastHeartbeat": "2026-11-30T01:36:00.000Z",
    "observedAt": "2026-11-30T01:36:00.000Z",
-   "needsUser": false,
-   "category": "cse"
-  },
-  {
-   "agentId": "cse-page-comment-watch",
-   "name": "CSE comment watcher",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Page comment watch",
-   "detail": "Done: 4 new answers on Nov 30 mitigate Quick Check loved and replied; 17 posts checked; no flags.",
-   "currentTask": "Run complete, tracking file updated",
-   "lastHeartbeat": "2026-11-30T00:53:00.000Z",
-   "observedAt": "2026-11-30T00:53:00.000Z",
    "needsUser": false,
    "category": "cse"
   },
