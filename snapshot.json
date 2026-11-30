@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T10:00:52.000Z",
- "summary": "Chatsuki prospect scout verifying activity status of 74 Iligan businesses, research only.",
+ "generatedAt": "2026-11-30T10:35:00.000Z",
+ "summary": "GT-260 complete: engine built and verified, docs filed, branch unmerged.",
  "agents": [
   {
    "agentId": null,
@@ -925,34 +925,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "chatsuki-prospect-scout",
-   "name": "chatsuki-prospect-scout",
-   "role": "researcher",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Iligan prospect activity scout",
-   "detail": "Scout pass started: verifying activity status of all 74 Iligan prospects from the Nov 29 list. Research only, no outreach.",
-   "currentTask": "Verifying current activity status of 74 Iligan prospects, research only",
-   "lastHeartbeat": "2026-11-30T10:00:52.000Z",
-   "observedAt": "2026-11-30T10:00:52.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-260-backend-prep",
-   "name": "gt-260-backend-prep",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-260 Chatsuki backend prep",
-   "detail": "GT-260 started: Messenger bot engine core, Meta checklist, PayMongo requirements on branch backend/gt-260-messenger-engine.",
-   "currentTask": "Reading gap plan, chat engine, and schema; setting up branch",
-   "lastHeartbeat": "2026-11-30T10:00:00.000Z",
-   "observedAt": "2026-11-30T10:00:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "gt-chatsuki-phase3",
@@ -2803,6 +2775,48 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt-260-backend-prep",
+   "name": "gt-260-backend-prep",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-260 Chatsuki backend prep",
+   "detail": "GT-260 complete: Messenger engine core on branch backend/gt-260-messenger-engine (0c0a7e2), 115 tests pass, tsc clean, Meta checklist and PayMongo docs filed. Not merged, not deployed.",
+   "currentTask": "Complete; branch awaits parent verification",
+   "lastHeartbeat": "2026-11-30T10:35:00.000Z",
+   "observedAt": "2026-11-30T10:35:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "chatsuki-prospect-scout",
+   "name": "chatsuki-prospect-scout",
+   "role": "researcher",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Iligan prospect activity scout",
+   "detail": "Scout complete: 46 of 74 ACTIVE, 22 DORMANT, 6 UNVERIFIED, 0 closed. Fish Head confirmed reopened and ACTIVE. Report: chatsuki-iligan-prospect-scout-2026-11-30.md. No outreach made.",
+   "currentTask": "Complete: scout report written",
+   "lastHeartbeat": "2026-11-30T10:03:35.000Z",
+   "observedAt": "2026-11-30T10:03:35.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check complete: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-11-30T10:03:00.000Z",
+   "observedAt": "2026-11-30T10:03:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Improvement Cycle",
    "role": "coordinator",
@@ -2899,20 +2913,6 @@
    "observedAt": "2026-11-30T09:58:35.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean at 17:56 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-11-30T09:57:00.000Z",
-   "observedAt": "2026-11-30T09:57:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "lp-s2-judge",
@@ -4173,34 +4173,6 @@
    "observedAt": "2026-11-29T14:09:00.000Z",
    "needsUser": false,
    "category": "chatsuki-backend"
-  },
-  {
-   "agentId": "team:gt-234-qa",
-   "name": "GT-234 QA Tester and Live Verifier",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-234 QA verification",
-   "detail": "Completed: full pass plus D1 re-check. One defect found (unscoped price update), fixed in 679b49c, re-verified FIXED. Overall branch verdict PASS. Posted by the job lead.",
-   "currentTask": "Done: qa-verification.md, overall PASS",
-   "lastHeartbeat": "2026-11-29T14:09:00.000Z",
-   "observedAt": "2026-11-29T14:09:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki-backend"
-  },
-  {
-   "agentId": "team-routing-panel-830",
-   "name": "Routing Panel 830",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing panel 830",
-   "detail": "Routing panel 830 complete (posted by cycle parent): picks filed, Watcher 8-0 x3, Watcher 5-2-1, Data Integrity Auditor 6-1-1.",
-   "currentTask": "Panel picks filed: Watcher x4, Data Integrity Auditor x1",
-   "lastHeartbeat": "2026-11-29T13:49:33.000Z",
-   "observedAt": "2026-11-29T13:53:33.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
   }
  ]
 }
