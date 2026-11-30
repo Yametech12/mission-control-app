@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T11:52:00.000Z",
- "summary": "Cycle 903 sealing Coursework Planner first validation.",
+ "generatedAt": "2026-11-30T11:57:00.000Z",
+ "summary": "Cycle 903 complete: Coursework Planner sealed, judging 904.",
  "agents": [
   {
    "agentId": null,
@@ -925,20 +925,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 903: seal Coursework Planner",
-   "detail": "Sealing CPW-T1 to CPW-T3 pairs under the cycle 199 differential rule; judging lands cycle 904.",
-   "currentTask": "Sealing Coursework Planner pairs CPW-T1 to CPW-T3",
-   "lastHeartbeat": "2026-11-30T11:52:00.000Z",
-   "observedAt": "2026-11-30T11:52:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "gt-chatsuki-phase3",
@@ -2790,17 +2776,31 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new leads, 0 alerts sent. No new leads on Chatsuki.",
+   "detail": "Check ran OK at 19:56 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-11-30T11:52:30.000Z",
-   "observedAt": "2026-11-30T11:52:30.000Z",
+   "lastHeartbeat": "2026-11-30T11:57:00.000Z",
+   "observedAt": "2026-11-30T11:57:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 903: seal Coursework Planner",
+   "detail": "Coursework Planner sealed: SEAL_OK first run, 18 neutral files, all six neutral gates exit 0 at collection counts. Judging 904.",
+   "currentTask": "Cycle 903 sealed; judging lands cycle 904",
+   "lastHeartbeat": "2026-11-30T11:57:00.000Z",
+   "observedAt": "2026-11-30T11:57:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "cpw-t2-specialist",
@@ -4173,20 +4173,6 @@
    "observedAt": "2026-11-29T16:28:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "gt-238-coordinator",
-   "name": "gt-238-coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-238 Chatsuki site improvement pass (preview)",
-   "detail": "Complete: head 222f214 pushed, preview dpl_DzpZhN9j88mXEH9L7iAzW47XJco1 READY and HTTP verified, tests 40/40, lint clean, build exit 0, report filed.",
-   "currentTask": "Complete: improvement-report.md filed",
-   "lastHeartbeat": "2026-11-29T16:18:00.000Z",
-   "observedAt": "2026-11-29T16:18:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   }
  ]
 }
