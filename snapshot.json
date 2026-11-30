@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T11:16:30.000Z",
- "summary": "Routing panel 900 complete: majority picks Watcher, Watcher, Watcher, Data Analyst, QA Tester.",
+ "generatedAt": "2026-11-30T11:18:35.000Z",
+ "summary": "Cycle 900 routing check complete: 3 of 5.",
  "agents": [
   {
    "agentId": null,
@@ -9,12 +9,68 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: owner device browser offline, 87th consecutive blocked run. Last success 15:37 PHT; queue unchanged, next item is vertical copy drafts.",
+   "detail": "Blocked: device browser offline, 5 consecutive failures. Last success 15:37 PHT; no Manus thread opened and queue unchanged. Owner must open Chrome with the Manus session.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-30T09:26:10.000Z",
+   "observedAt": "2026-11-30T11:16:16.000Z",
    "needsUser": true,
    "category": "Chatsuki"
+  },
+  {
+   "agentId": null,
+   "name": "Memory daily backup to Google Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "26 consecutive failures; last success Nov 4. Last run Nov 29 failed at spawn with a binding_retired database error. No backup completed.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-30T11:16:16.000Z",
+   "needsUser": false,
+   "category": "Backup"
+  },
+  {
+   "agentId": null,
+   "name": "TG session watchdog",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "TG session watchdog",
+   "detail": "110 consecutive failures; blocked because the WhatsApp chat it posts to can no longer receive results. Last success Oct 6.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-30T11:16:16.000Z",
+   "needsUser": true,
+   "category": "Messaging"
+  },
+  {
+   "agentId": null,
+   "name": "Epimetheus Supabase keep-alive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Epimetheus Supabase keep-alive",
+   "detail": "9 consecutive failures; last success Nov 2. Last run Nov 29 failed without a recorded reason.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-30T11:16:16.000Z",
+   "needsUser": false,
+   "category": "Epimetheus"
+  },
+  {
+   "agentId": null,
+   "name": "Zulti Monday promo code check",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Zulti Monday promo code check",
+   "detail": "4 consecutive failures; last run today 08:56 PHT failed without a recorded reason. Last success Nov 4.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-30T11:16:16.000Z",
+   "needsUser": false,
+   "category": "Zulti"
   },
   {
    "agentId": null,
@@ -31,48 +87,6 @@
    "category": "Whop"
   },
   {
-   "agentId": null,
-   "name": "TG session watchdog",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "TG session watchdog",
-   "detail": "Blocked: account action required, the chat it posts to can no longer receive results. 110 consecutive failures; last success Oct 6.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-30T07:46:35.000Z",
-   "needsUser": true,
-   "category": "Messaging"
-  },
-  {
-   "agentId": null,
-   "name": "Zulti Monday promo code check",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Zulti Monday promo code check",
-   "detail": "Failed at 09:00 PHT today: spawn error, message admission authority unavailable (binding_retired). 4 consecutive failures; last success Nov 4.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-30T00:56:30.000Z",
-   "needsUser": false,
-   "category": "Zulti"
-  },
-  {
-   "agentId": null,
-   "name": "Memory daily backup to Google Drive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Memory daily backup to Google Drive",
-   "detail": "26 consecutive failures; last run Nov 29 failed with no recorded reason. Last success Nov 4. Next run tonight 23:30 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T15:26:47.000Z",
-   "needsUser": false,
-   "category": "Backup"
-  },
-  {
    "agentId": "team-typography-specialist",
    "name": "team-typography-specialist",
    "role": "builder",
@@ -85,20 +99,6 @@
    "observedAt": "2026-11-29T13:00:30.000Z",
    "needsUser": false,
    "category": "automation-sprints"
-  },
-  {
-   "agentId": null,
-   "name": "Epimetheus Supabase keep-alive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Epimetheus Supabase keep-alive",
-   "detail": "9 consecutive failures; last run Nov 29 failed with no recorded reason. Last success Nov 2. Next run Dec 2.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T11:05:58.000Z",
-   "needsUser": false,
-   "category": "Epimetheus"
   },
   {
    "agentId": null,
@@ -925,20 +925,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "routing-panel-900",
-   "name": "Routing Panel",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Routing panel cycle 900",
-   "detail": "Routing panel 900 voting on 5 fresh Nov 30 legs (VERITY 80, MONTRA, BULLA, F6, health).",
-   "currentTask": "Voting on 5 routing tasks from ROSTER_INDEX.md triggers only",
-   "lastHeartbeat": "2026-11-30T11:15:00.000Z",
-   "observedAt": "2026-11-30T11:15:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "gt-chatsuki-phase3",
@@ -2789,16 +2775,44 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 900",
+   "detail": "Cycle 900 routing check (152nd) complete: 3 of 5, Watcher x3 matches; misses RC-T4 Data Analyst plurality and RC-T5 QA Tester majority, both firsts; no new rule.",
+   "currentTask": "Cycle 900 complete: routing check scored 3 of 5",
+   "lastHeartbeat": "2026-11-30T11:18:35.000Z",
+   "observedAt": "2026-11-30T11:18:35.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "routing-panel-900",
+   "name": "Routing Panel",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing panel cycle 900",
+   "detail": "Routing panel 900 complete (posted by parent): Watcher 5/6/6 on RC-T1/2/3, Data Analyst 3 on RC-T4, QA Tester 4 on RC-T5.",
+   "currentTask": "Panel voting complete: Watcher x3, Data Analyst RC-T4, QA Tester RC-T5",
+   "lastHeartbeat": "2026-11-30T11:18:35.000Z",
+   "observedAt": "2026-11-30T11:18:35.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK: 0 new leads, 0 alerts sent.",
-   "currentTask": "Lead alert check done",
-   "lastHeartbeat": "2026-11-30T11:13:00.000Z",
-   "observedAt": "2026-11-30T11:13:00.000Z",
+   "detail": "Check done: 0 new lead alerts, 0 rows fetched. No alerts sent.",
+   "currentTask": "Check complete, 0 new leads",
+   "lastHeartbeat": "2026-11-30T11:17:00.000Z",
+   "observedAt": "2026-11-30T11:17:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4159,34 +4173,6 @@
    "observedAt": "2026-11-29T14:59:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team:gt-235-flow-audit",
-   "name": "gt-235-flow-auditor",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-235 Chatsuki website flow audit",
-   "detail": "Complete: flowchart.md and flow-audit-report.md filed. Verdict: structure lig-on, conversion path not complete (ends in local state; only real exit is the pricing mailto).",
-   "currentTask": "Audit complete, reports filed",
-   "lastHeartbeat": "2026-11-29T14:45:00.000Z",
-   "observedAt": "2026-11-29T14:45:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "judge-sw2-r2",
-   "name": "SW2-R2 blind judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "SW2-R2 blind judge",
-   "detail": "SW2-R2 judged: A wins 8.75 to 7.75. Gates re-run: A 105/105 pass, B 70/70 in place (crashes in neutral folder). Judgement filed.",
-   "currentTask": "SW2-R2 blind judging complete, A wins 8.75 to 7.75",
-   "lastHeartbeat": "2026-11-29T14:20:00.000Z",
-   "observedAt": "2026-11-29T14:20:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
