@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T21:22:00.000Z",
- "summary": "Chatsuki lead alert check complete: 0 new leads, 0 alerts sent.",
+ "generatedAt": "2026-11-30T21:31:27.000Z",
+ "summary": "TH-T2 specialist run completed, verdict AVOID",
  "agents": [
   {
    "agentId": null,
@@ -2803,32 +2803,32 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "th-t2-specialist",
+   "name": "TH-T2 specialist",
+   "role": "researcher",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "TH-T2 specialist run",
+   "detail": "TH-T2 complete: VeloxProps unverifiable, no rules or payouts found, verdict AVOID, do not pay.",
+   "currentTask": "TH-T2 investigation complete, verdict AVOID",
+   "lastHeartbeat": "2026-11-30T21:31:27.000Z",
+   "observedAt": "2026-11-30T21:31:27.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 alerts sent, exit 0.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-11-30T21:22:00.000Z",
-   "observedAt": "2026-11-30T21:22:00.000Z",
+   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Chatsuki lead alert check complete, no new leads",
+   "lastHeartbeat": "2026-11-30T21:27:30.000Z",
+   "observedAt": "2026-11-30T21:27:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 926: Threat Hunter validation",
-   "detail": "Cycle 926 done: Threat Hunter validation opened, TH-T1 to TH-T3 filed with sealed keys, TH-T1 solver pair dispatched. Scoreboard 46 validated, 13 flagged, 20 unvalidated.",
-   "currentTask": "Cycle 926 done: TH-T1 solver pair dispatched",
-   "lastHeartbeat": "2026-11-30T21:16:10.000Z",
-   "observedAt": "2026-11-30T21:16:10.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-routing-panel-925",
