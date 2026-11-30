@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T09:02:00.000Z",
- "summary": "Chatsuki lead alert check completed: 0 new leads, 0 alerts sent.",
+ "generatedAt": "2026-11-30T09:06:49.000Z",
+ "summary": "Chatsuki lead alert check completed: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2789,6 +2789,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran OK: 0 new lead alerts, 0 rows fetched.",
+   "currentTask": "Chatsuki new-lead alert check",
+   "lastHeartbeat": "2026-11-30T09:06:49.000Z",
+   "observedAt": "2026-11-30T09:06:49.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt-chatsuki-phase1",
    "name": "gt-chatsuki-phase1",
    "role": "builder",
@@ -4169,20 +4183,6 @@
    "title": "QA Tester: Chatsuki verification",
    "detail": "Complete under lead takeover: final gate green (build, lint, tests 10 of 10), scans clean, i18n complete. Screenshots not produced (environment blocker, recorded). Posted by job lead.",
    "currentTask": "Phase 4 done under lead takeover: QA record delivered with named render failure",
-   "lastHeartbeat": "2026-11-29T13:15:00.000Z",
-   "observedAt": "2026-11-29T13:15:00.000Z",
-   "needsUser": false,
-   "category": "automation-sprints"
-  },
-  {
-   "agentId": "team-fresh-eye",
-   "name": "team-fresh-eye",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Fresh-Eye Reviewer: Chatsuki verdict",
-   "detail": "Complete under lead takeover: verdict ship-worthy as build base, render check owed; input substitution and independence loss stated. Posted by job lead.",
-   "currentTask": "Phase 4 done under lead takeover: verdict delivered",
    "lastHeartbeat": "2026-11-29T13:15:00.000Z",
    "observedAt": "2026-11-29T13:15:00.000Z",
    "needsUser": false,
