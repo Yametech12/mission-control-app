@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T14:52:30.000Z",
- "summary": "Chatsuki lead alert check completed: 0 new leads.",
+ "generatedAt": "2026-11-30T15:02:30.000Z",
+ "summary": "Cycle 910 routing check complete: 3 of 5. Next cycle 911 judges the Fresh-Eye Reviewer validation.",
  "agents": [
   {
    "agentId": null,
@@ -913,18 +913,18 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
+   "agentId": "gt-265-merge-deploy",
+   "name": "gt-265-merge-deploy",
+   "role": "builder",
    "agentStatus": "active",
    "status": "working",
-   "title": "Ghostname Team improvement cycle 910",
-   "detail": "Cycle 910 routing check (154th) resumed; panel votes filed, scoring 3 of 5 so far.",
-   "currentTask": "Cycle 910 routing check: panel votes in, scoring now",
-   "lastHeartbeat": "2026-11-30T14:52:54.000Z",
-   "observedAt": "2026-11-30T14:52:54.000Z",
+   "title": "GT-265 Chatsuki backend merge and deploy",
+   "detail": "Merges done: 19ba4e8c (GT-260), 087db0ba (GT-261), b14a89e4 (GT-264). Zero conflicts. Running test suite, tsc, and vite build.",
+   "currentTask": "Running tests, tsc, and build",
+   "lastHeartbeat": "2026-11-30T15:08:00.000Z",
+   "observedAt": "2026-11-30T15:08:00.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
+   "category": "chatsuki"
   },
   {
    "agentId": "gt-chatsuki-phase3",
@@ -2775,16 +2775,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 910",
+   "detail": "Cycle 910 routing check (154th) complete: 3 of 5, Watcher x3; RC-T4 and RC-T5 missed, no new rule. Scoreboard 45/13/21.",
+   "currentTask": "Cycle 910 routing check complete: 3 of 5",
+   "lastHeartbeat": "2026-11-30T15:02:30.000Z",
+   "observedAt": "2026-11-30T15:02:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki Lead Alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done 22:51 PHT: 0 new leads, 0 rows fetched, exit 0. No alerts sent.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-30T14:52:30.000Z",
-   "observedAt": "2026-11-30T14:52:30.000Z",
+   "detail": "Check ran 22:56 PHT: 0 new leads, 0 alerts sent, exit 0.",
+   "currentTask": "Chatsuki new-lead check complete",
+   "lastHeartbeat": "2026-11-30T14:57:00.000Z",
+   "observedAt": "2026-11-30T14:57:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4159,20 +4173,6 @@
    "observedAt": "2026-11-29T18:06:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "gt-242-coordinator",
-   "name": "gt-242-coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-242 Chatsuki front-end elevation",
-   "detail": "Completed: head dbf13c1 pushed, preview dpl_Cs3SAh2bgBCVSdr4Qc2CZAP3mgnW READY, tests 40/40, lint clean, build exit 0, report and 6 screenshots filed. Awaiting owner deploy verdict.",
-   "currentTask": "GT-242 delivered; preview awaiting owner verdict",
-   "lastHeartbeat": "2026-11-29T17:47:00.000Z",
-   "observedAt": "2026-11-29T17:47:00.000Z",
-   "needsUser": true,
-   "category": "chatsuki"
   }
  ]
 }
