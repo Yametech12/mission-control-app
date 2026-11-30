@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T02:59:01.000Z",
- "summary": "PS-R1 generic solver completed: Barcode Boxy Tee Gate 3 FAIL, gate 51/51 exit 0.",
+ "generatedAt": "2026-11-30T03:05:00.000Z",
+ "summary": "GT-244 step 1 verified, rename in progress",
  "agents": [
   {
    "agentId": null,
@@ -961,10 +961,24 @@
    "agentStatus": "active",
    "status": "working",
    "title": "GT-244 Chatsuki production deploy",
-   "detail": "Started: merging redesign/brand-mark (34a8e18) into main for production deploy, then renaming the Vercel project to chatsuki.",
-   "currentTask": "Merging redesign/brand-mark into main",
-   "lastHeartbeat": "2026-11-30T02:52:32.000Z",
-   "observedAt": "2026-11-30T02:52:32.000Z",
+   "detail": "Step 1 done: main fast-forwarded to 34a8e18, production deployment dpl_GfNk2gXyTpoQVXj5nnJ63n6x7emQ READY, HTTP and browser smoke test passed. Step 2 in progress: renaming the project to chatsuki.",
+   "currentTask": "Renaming Vercel project to chatsuki",
+   "lastHeartbeat": "2026-11-30T03:05:00.000Z",
+   "observedAt": "2026-11-30T03:05:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "gt-245-dashboard-live",
+   "name": "gt-245-dashboard-live",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-245 Chatsuki client dashboard go-live",
+   "detail": "GT-245 started. Gate check: main already at GT-243 head 34a8e18; GT-244 report not yet filed, so prep only, no merge or deploy yet.",
+   "currentTask": "Prep: conflict map done (3 files), studying RLS pack and backend branch",
+   "lastHeartbeat": "2026-11-30T03:02:43.000Z",
+   "observedAt": "2026-11-30T03:02:43.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -2775,32 +2789,32 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 873 complete: PS-R1 verified, PS-R2 running",
+   "detail": "Cycle 873 done: PS-R1 pair collected and verified (specialist gate 70, generic gate 51, both exit 0); PS-R2 solvers dispatched. Scoreboard 41 validated, 13 flagged, 25 unvalidated.",
+   "currentTask": "Cycle 873 complete",
+   "lastHeartbeat": "2026-11-30T03:03:00.000Z",
+   "observedAt": "2026-11-30T03:03:00.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check complete: 0 new leads, 0 rows fetched, exit 0.",
-   "currentTask": "Chatsuki lead alert check complete, 0 new leads",
-   "lastHeartbeat": "2026-11-30T02:56:49.000Z",
-   "observedAt": "2026-11-30T02:56:49.000Z",
+   "detail": "Check ran 11:01 PHT: 0 new leads, 0 rows fetched. No alerts needed.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-30T03:02:00.000Z",
+   "observedAt": "2026-11-30T03:02:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 873 complete: Product Shot retest opens",
-   "detail": "Cycle 873 done: Product Shot Specialist retest opened with PS-R1 to PS-R3 filed and sealed; PS-R1 solver pair dispatched, collection cycle 874. Scoreboard 41 validated, 13 flagged, 25 unvalidated.",
-   "currentTask": "Cycle 873 complete",
-   "lastHeartbeat": "2026-11-30T02:54:00.000Z",
-   "observedAt": "2026-11-30T02:54:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   },
   {
    "agentId": "gt-243-frontend",
