@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T10:52:00.000Z",
- "summary": "DC-R2 specialist: drilling worst ten Q1 to Q10",
+ "generatedAt": "2026-11-30T10:56:20.000Z",
+ "summary": "DC-R3 specialist: complete, gate 255 assertions exit 0",
  "agents": [
   {
    "agentId": null,
@@ -925,20 +925,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "dc-r2-specialist",
-   "name": "DC-R2 specialist solver",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "DC-R2 specialist solver",
-   "detail": "DC-R2 specialist started: drilling PSIM-R1 worst ten Q1 to Q10 against v11 manuscript.",
-   "currentTask": "Writing drill record for Q1 to Q10",
-   "lastHeartbeat": "2026-11-30T10:52:00.000Z",
-   "observedAt": "2026-11-30T10:52:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
   },
   {
    "agentId": "gt-chatsuki-phase3",
@@ -2789,6 +2775,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "dc-r3-specialist",
+   "name": "DC-R3 specialist solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DC-R3 specialist solver",
+   "detail": "DC-R3 done: timing plan 18,252 bytes, gate 255 assertions exit 0, notes conflict flagged (20:00 vs 17:28).",
+   "currentTask": "DC-R3 done: plan, gate, delivery note delivered",
+   "lastHeartbeat": "2026-11-30T10:56:20.000Z",
+   "observedAt": "2026-11-30T10:56:20.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done, 0 new leads, 0 alerts sent. Exit 0.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-30T10:52:30.000Z",
+   "observedAt": "2026-11-30T10:52:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle-judge-psim-r1",
    "name": "PSIM-R1 Judge",
    "role": "auditor",
@@ -4159,34 +4173,6 @@
    "observedAt": "2026-11-29T14:45:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "judge-sw2-r2",
-   "name": "SW2-R2 blind judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "SW2-R2 blind judge",
-   "detail": "SW2-R2 judged: A wins 8.75 to 7.75. Gates re-run: A 105/105 pass, B 70/70 in place (crashes in neutral folder). Judgement filed.",
-   "currentTask": "SW2-R2 blind judging complete, A wins 8.75 to 7.75",
-   "lastHeartbeat": "2026-11-29T14:20:00.000Z",
-   "observedAt": "2026-11-29T14:20:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team:gt-234-backend",
-   "name": "GT-234 Backend Coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-234 Chatsuki backend build",
-   "detail": "Complete. Backend report filed. Open parent steps: run 002_grants.sql, configure the Google provider, create RLS test users; then the gate live run and keep-alive proof follow.",
-   "currentTask": "Done: final report at GT-20261129-234-reports/backend-report.md",
-   "lastHeartbeat": "2026-11-29T14:09:00.000Z",
-   "observedAt": "2026-11-29T14:09:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki-backend"
   }
  ]
 }
