@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T19:27:00.000Z",
- "summary": "Chatsuki lead alert check ran clean: 0 new leads.",
+ "generatedAt": "2026-11-30T19:36:11.000Z",
+ "summary": "Cycle 920 in progress: routing check 156 plus SEC-T1 collection.",
  "agents": [
   {
    "agentId": null,
@@ -923,20 +923,6 @@
    "currentTask": "SEC-T1 backend/API security audit of SASE+CSE portal at HEAD 0874ba2",
    "lastHeartbeat": "2026-11-30T19:09:28.000Z",
    "observedAt": "2026-11-30T19:09:28.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 919: Security Auditor validation",
-   "detail": "Cycle 919 started: Security Auditor first validation (re-run from rewritten card); filing 3 real tasks, dispatching SEC-T1 pair.",
-   "currentTask": "Cycle 919: Security Auditor validation, SEC-T1 solver pair",
-   "lastHeartbeat": "2026-11-30T19:06:00.000Z",
-   "observedAt": "2026-11-30T19:06:00.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
   },
@@ -2817,16 +2803,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "sec-t1-generic",
+   "name": "SEC-T1 generic solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SEC-T1 generic audit collected",
+   "detail": "SEC-T1 generic audit collected: 26,374 bytes, 3,913 words, 9 findings (H1 M1 L7), 826s; note on disk.",
+   "currentTask": "SEC-T1 audit complete",
+   "lastHeartbeat": "2026-11-30T19:36:11.000Z",
+   "observedAt": "2026-11-30T19:36:11.000Z",
+   "needsUser": false,
+   "category": "ghostnames"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Lead alert check done",
-   "lastHeartbeat": "2026-11-30T19:27:00.000Z",
-   "observedAt": "2026-11-30T19:27:00.000Z",
+   "detail": "Lead alert check OK: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-30T19:32:00.000Z",
+   "observedAt": "2026-11-30T19:32:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4201,20 +4201,6 @@
    "observedAt": "2026-11-29T18:47:36.000Z",
    "needsUser": false,
    "category": "ghosting"
-  },
-  {
-   "agentId": "6cca378f-e7cf-4e82-92c2-6f8030a1c17f",
-   "name": "Routing Panel (8 division leads)",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check 141 panel (8 division leads)",
-   "detail": "Panel voted RC-T1 Watcher 6-2, RC-T2 Watcher 8-0, RC-T3 Watcher 8-0, RC-T4 Watcher 6-2, RC-T5 Data Integrity Auditor 5-2-1. Posted by parent.",
-   "currentTask": "Panel votes filed for cycle 845",
-   "lastHeartbeat": "2026-11-29T18:14:00.000Z",
-   "observedAt": "2026-11-29T18:14:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   }
  ]
 }
