@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T12:50:30.000Z",
- "summary": "FE-T1 specialist solver completed: PASS WITH NOTES",
+ "generatedAt": "2026-11-30T12:55:01.000Z",
+ "summary": "Cycle 906 complete: Fresh-Eye Reviewer first validation opened, FE-T1 pair collected and parent-verified (specialist PASS WITH NOTES vs generic KILL). Scoreboard still 45 validated, 13 flagged, 21 unvalidated of 79.",
  "agents": [
   {
    "agentId": null,
@@ -925,6 +925,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "gt-261-backend",
+   "name": "gt-261-backend",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-261 Chatsuki backend phase 2",
+   "detail": "Started: reading GT-260 code, branching backend/gt-261-messenger-phase2.",
+   "currentTask": "Reading GT-260 code and setting up branch",
+   "lastHeartbeat": "2026-11-30T12:56:00.000Z",
+   "observedAt": "2026-11-30T12:56:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki-backend"
   },
   {
    "agentId": "gt-chatsuki-phase3",
@@ -2775,18 +2789,32 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-fresh-eye-t1-specialist",
-   "name": "Fresh-Eye T1 specialist solver",
-   "role": "auditor",
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "FE-T1 specialist solver",
-   "detail": "FE-T1 done: PASS WITH NOTES, 21 frames, Critical 0, Major 2, Minor 5, gate 139 assertions exit 0",
-   "currentTask": "FE-T1 verdict filed: PASS WITH NOTES",
-   "lastHeartbeat": "2026-11-30T12:50:30.000Z",
-   "observedAt": "2026-11-30T12:50:30.000Z",
+   "title": "Improvement cycle 906: Fresh-Eye Reviewer validation",
+   "detail": "Cycle 906 complete: FE-T1 specialist PASS WITH NOTES (gate 139) vs generic KILL (gate 129). Deciding split is engine naming. FE-T2 runs cycle 907.",
+   "currentTask": "Cycle 906 complete: FE-T1 pair collected and parent-verified",
+   "lastHeartbeat": "2026-11-30T12:55:01.000Z",
+   "observedAt": "2026-11-30T12:55:01.000Z",
    "needsUser": false,
    "category": "validation"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Lead alert check ran clean: 0 new leads, 0 rows fetched, exit 0.",
+   "currentTask": "Chatsuki new-lead alert check complete",
+   "lastHeartbeat": "2026-11-30T12:53:00.000Z",
+   "observedAt": "2026-11-30T12:53:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "cse-page-comment-watch",
@@ -2801,20 +2829,6 @@
    "observedAt": "2026-11-30T12:47:00.000Z",
    "needsUser": false,
    "category": "cse"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-30T12:47:00.000Z",
-   "observedAt": "2026-11-30T12:47:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-routing-panel",
