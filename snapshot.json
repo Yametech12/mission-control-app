@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T10:35:00.000Z",
- "summary": "GT-260 complete: engine built and verified, docs filed, branch unmerged.",
+ "generatedAt": "2026-11-30T10:08:00.000Z",
+ "summary": "Cycle 895 routing check in progress.",
  "agents": [
   {
    "agentId": null,
@@ -925,6 +925,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 895",
+   "detail": "Cycle 895 routing check started: 5 fresh Nov 30 legs (VERITY snap 79, MONTRA, BULLA, F6 17:10, health 18:03); picks sealed",
+   "currentTask": "Routing check cycle 895: 5 fresh Nov 30 legs, Coordinator picks sealed",
+   "lastHeartbeat": "2026-11-30T10:08:00.000Z",
+   "observedAt": "2026-11-30T10:08:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "gt-chatsuki-phase3",
@@ -2789,6 +2803,20 @@
    "category": "chatsuki"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "18:06 PHT check done: 0 new leads, 0 alerts sent, exit 0.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-30T10:07:00.000Z",
+   "observedAt": "2026-11-30T10:07:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "chatsuki-prospect-scout",
    "name": "chatsuki-prospect-scout",
    "role": "researcher",
@@ -2801,34 +2829,6 @@
    "observedAt": "2026-11-30T10:03:35.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-11-30T10:03:00.000Z",
-   "observedAt": "2026-11-30T10:03:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 894: Panel Simulator retest",
-   "detail": "Cycle 894 complete: Panel Simulator retest opened, all 3 pairs collected and verified, sealing 896, judging 897.",
-   "currentTask": "Cycle 894 complete: Panel Simulator retest opened and collected",
-   "lastHeartbeat": "2026-11-30T09:58:35.000Z",
-   "observedAt": "2026-11-30T09:58:35.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "psim-r1-generic",
@@ -4169,6 +4169,20 @@
    "title": "GT-234 Site Builder (Phase C dashboard)",
    "detail": "Completed and QA-verified: real-mode dashboard, connections records, price sheet editor, bookings view, single-source sheet; demo mode untouched. Posted by the job lead; the builder session had no savesnapshot access.",
    "currentTask": "Done: Phase C (48b7255, a90ab09, 066b630)",
+   "lastHeartbeat": "2026-11-29T14:09:00.000Z",
+   "observedAt": "2026-11-29T14:09:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki-backend"
+  },
+  {
+   "agentId": "team:gt-234-qa",
+   "name": "GT-234 QA Tester and Live Verifier",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-234 QA verification",
+   "detail": "Completed: full pass plus D1 re-check. One defect found (unscoped price update), fixed in 679b49c, re-verified FIXED. Overall branch verdict PASS. Posted by the job lead.",
+   "currentTask": "Done: qa-verification.md, overall PASS",
    "lastHeartbeat": "2026-11-29T14:09:00.000Z",
    "observedAt": "2026-11-29T14:09:00.000Z",
    "needsUser": false,
