@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T15:02:30.000Z",
- "summary": "Cycle 910 routing check complete: 3 of 5. Next cycle 911 judges the Fresh-Eye Reviewer validation.",
+ "generatedAt": "2026-11-30T15:15:00.000Z",
+ "summary": "GT-265: main pushed (b14a89e) and production deployment dpl_HX5t2znfYKbmZUxteqh6yaR3jB4a is READY, aliased to chatsuki.vercel.app. Running production smoke tests.",
  "agents": [
   {
    "agentId": null,
@@ -919,10 +919,10 @@
    "agentStatus": "active",
    "status": "working",
    "title": "GT-265 Chatsuki backend merge and deploy",
-   "detail": "Merges done: 19ba4e8c (GT-260), 087db0ba (GT-261), b14a89e4 (GT-264). Zero conflicts. Running test suite, tsc, and vite build.",
-   "currentTask": "Running tests, tsc, and build",
-   "lastHeartbeat": "2026-11-30T15:08:00.000Z",
-   "observedAt": "2026-11-30T15:08:00.000Z",
+   "detail": "Deployment READY and aliased to chatsuki.vercel.app. Running smoke tests: homepage, /api/chat, /desk, /api/desk 404, /api/messenger 404.",
+   "currentTask": "Running production smoke tests",
+   "lastHeartbeat": "2026-11-30T15:15:00.000Z",
+   "observedAt": "2026-11-30T15:15:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -2775,6 +2775,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran OK: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-11-30T15:03:00.000Z",
+   "observedAt": "2026-11-30T15:03:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Team Improvement Cycle",
    "role": "coordinator",
@@ -2787,20 +2801,6 @@
    "observedAt": "2026-11-30T15:02:30.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki Lead Alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran 22:56 PHT: 0 new leads, 0 alerts sent, exit 0.",
-   "currentTask": "Chatsuki new-lead check complete",
-   "lastHeartbeat": "2026-11-30T14:57:00.000Z",
-   "observedAt": "2026-11-30T14:57:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-fresh-eye",
