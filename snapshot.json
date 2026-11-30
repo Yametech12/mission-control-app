@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T04:14:00.000Z",
- "summary": "GT-250 Chatsuki redesign exploration round 2 started: three brand-native directions, phone mockups, owner pick gates any build.",
+ "generatedAt": "2026-11-30T04:26:00.000Z",
+ "summary": "GT-250 round 2: all 12 phone mockups built and screenshot-reviewed (3 directions x hero, demo, pricing, dashboard); grayscale strip test passed on all three heroes; writing the exploration report now.",
  "agents": [
   {
    "agentId": null,
@@ -9,12 +9,40 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "66th consecutive blocked run: no owner Chrome browser free, Manus thread not opened, queue unchanged at item 2. Owner must open Chrome with Manus signed in.",
+   "detail": "Blocked: owner Chrome with Manus session is offline; 75th consecutive blocked run, queue unchanged.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-30T03:03:08.000Z",
+   "observedAt": "2026-11-30T04:17:41.000Z",
    "needsUser": true,
    "category": "Chatsuki"
+  },
+  {
+   "agentId": null,
+   "name": "Memory daily backup to Google Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "Failed 26 runs in a row; last success Nov 4. No reason recorded.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-30T04:17:41.000Z",
+   "needsUser": false,
+   "category": "backup"
+  },
+  {
+   "agentId": null,
+   "name": "TG session watchdog",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "TG session watchdog",
+   "detail": "Blocked 109 runs: the chat it posts to can no longer receive results; last success Oct 6.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-30T04:17:41.000Z",
+   "needsUser": true,
+   "category": "monitoring"
   },
   {
    "agentId": null,
@@ -23,10 +51,10 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Zulti Monday promo code check",
-   "detail": "Failed today at 08:56 PHT, 4th consecutive failure; last success Nov 4. Next run Dec 7, 09:00 PHT.",
+   "detail": "Failed 4 runs in a row; last success Nov 4. No reason recorded.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-30T00:56:30.000Z",
+   "observedAt": "2026-11-30T04:17:41.000Z",
    "needsUser": false,
    "category": "Zulti"
   },
@@ -43,48 +71,6 @@
    "observedAt": "2026-11-29T20:35:19.000Z",
    "needsUser": true,
    "category": "Whop"
-  },
-  {
-   "agentId": null,
-   "name": "TG session watchdog",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "TG session watchdog",
-   "detail": "Blocked 108 runs in a row: the WhatsApp chat it posts to can no longer receive results; account action required. Last success Oct 6.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T19:46:32.000Z",
-   "needsUser": true,
-   "category": "messaging"
-  },
-  {
-   "agentId": null,
-   "name": "CSE Page comment watch",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE Page comment watch",
-   "detail": "Last run Nov 30 02:49 PHT failed with no recorded reason (1 consecutive failure). Last success Nov 29 20:43 PHT. Next run 08:32 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T18:49:30.000Z",
-   "needsUser": false,
-   "category": "CSE"
-  },
-  {
-   "agentId": null,
-   "name": "Memory daily backup to Google Drive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Memory daily backup to Google Drive",
-   "detail": "26 consecutive failures; last run failed Nov 29, 23:26 PHT and last success was Nov 4. No reason recorded.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-29T15:26:47.000Z",
-   "needsUser": false,
-   "category": "Operations"
   },
   {
    "agentId": "team-typography-specialist",
@@ -967,6 +953,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "cse-qc-reel-1215",
+   "name": "CSE Quick Check Reel 12:15",
+   "role": "poster",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CSE Quick Check 12:15 — Day 4 reel + morning answer",
+   "detail": "12:15 run: C1-V017 answer dropped on Page (verified); Day 4 reel C1-G003 live at facebook.com/reel/1193691233357541; group copies check in progress",
+   "currentTask": "Morning answer drop posted; Day 4 reel live; checking group copies in browser",
+   "lastHeartbeat": "2026-11-30T04:19:01.000Z",
+   "observedAt": "2026-11-30T04:19:01.000Z",
+   "needsUser": false,
+   "category": "cse"
   },
   {
    "agentId": "gt-250-redesign-explore-2",
@@ -2705,6 +2705,20 @@
    "category": "Audit"
   },
   {
+   "agentId": "gt-250-redesign-explore-2",
+   "name": "GT-250 Explorer",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Chatsuki redesign exploration round 2",
+   "detail": "Milestone: 12 of 12 mockups done and reviewed. Directions: Take the Chat, One Eye Open, The Night Desk. Strip test passed. Report writing in progress.",
+   "currentTask": "Writing redesign-explore-2.md report",
+   "lastHeartbeat": "2026-11-30T04:26:00.000Z",
+   "observedAt": null,
+   "needsUser": false,
+   "category": "Design"
+  },
+  {
    "agentId": "gt186-raw-archive",
    "name": "GT-186 Raw Archive",
    "role": "builder",
@@ -2815,6 +2829,20 @@
    "observedAt": "2026-10-13T02:42:00.000Z",
    "needsUser": false,
    "category": "sase-exam"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Lead alert check done: 0 new leads, 0 rows fetched, exit 0.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-30T04:18:30.000Z",
+   "observedAt": "2026-11-30T04:18:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "gt-248-redesign-directions",
@@ -4197,20 +4225,6 @@
    "title": "GT-230 Coordinator: GhostLabs 3D hero Phase 1",
    "detail": "Job stopped by owner redirect to Google AI Studio. Specialists halted, repo verified untouched: no branch, no commits, nothing pushed, no deploy.",
    "currentTask": "Closed: job stopped by owner redirect",
-   "lastHeartbeat": "2026-11-29T10:07:35.000Z",
-   "observedAt": "2026-11-29T10:07:35.000Z",
-   "needsUser": false,
-   "category": "ghostlabs"
-  },
-  {
-   "agentId": "gt230-builder",
-   "name": "gt230-builder",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-230 Site Builder: 3D hero implementation",
-   "detail": "Posted by job lead. Stopped by owner redirect to AI Studio before any work landed: no branch created, no files changed, nothing pushed.",
-   "currentTask": "Closed: stopped by owner redirect",
    "lastHeartbeat": "2026-11-29T10:07:35.000Z",
    "observedAt": "2026-11-29T10:07:35.000Z",
    "needsUser": false,
