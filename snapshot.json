@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T07:17:00.000Z",
- "summary": "LP-R1 specialist started: building Lacy livestream source checklist from the Nov 20 source hunt.",
+ "generatedAt": "2026-11-30T07:21:40.000Z",
+ "summary": "LP-R2 specialist run started: building the Lacy marathon live show-flow plan.",
  "agents": [
   {
    "agentId": null,
@@ -9,10 +9,10 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: owner Chrome device offline for 78th consecutive run; no Manus thread access, queue item 2 unfinished.",
+   "detail": "Blocked: device browser offline, no Manus session reachable. 81st consecutive blocked run reported; owner must open Chrome with the Manus session.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-30T06:16:14.000Z",
+   "observedAt": "2026-11-30T07:05:31.000Z",
    "needsUser": true,
    "category": "Chatsuki"
   },
@@ -23,54 +23,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Whop Townhall product posts",
-   "detail": "107 consecutive failures; paused because the WhatsApp chat it posts to can no longer receive results.",
+   "detail": "Blocked: the WhatsApp chat it posts to can no longer receive results. 107 consecutive failures; last success Nov 3.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-30T06:16:14.000Z",
+   "observedAt": "2026-11-30T02:35:20.000Z",
    "needsUser": true,
    "category": "Whop"
-  },
-  {
-   "agentId": null,
-   "name": "Memory daily backup to Google Drive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Memory daily backup to Google Drive",
-   "detail": "26 consecutive failures; last run Nov 29 failed with no recorded reason, last success Nov 4.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-30T06:16:14.000Z",
-   "needsUser": false,
-   "category": "Backup"
-  },
-  {
-   "agentId": null,
-   "name": "Zulti Monday promo code check",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Zulti Monday promo code check",
-   "detail": "Failed this morning with no recorded reason; 4 consecutive failures, last success Nov 4.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-30T06:16:14.000Z",
-   "needsUser": false,
-   "category": "Zulti"
-  },
-  {
-   "agentId": null,
-   "name": "Epimetheus Supabase keep-alive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Epimetheus Supabase keep-alive",
-   "detail": "9 consecutive failures; last run Nov 29 failed with no recorded reason, last success Nov 2.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-30T06:16:14.000Z",
-   "needsUser": false,
-   "category": "Epimetheus"
   },
   {
    "agentId": null,
@@ -87,6 +45,34 @@
    "category": "Messaging"
   },
   {
+   "agentId": null,
+   "name": "Zulti Monday promo code check",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Zulti Monday promo code check",
+   "detail": "Failed today at 08:56 PHT; 4 consecutive failures with no recorded reason. Last success Nov 4.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-30T00:56:30.000Z",
+   "needsUser": false,
+   "category": "Zulti"
+  },
+  {
+   "agentId": null,
+   "name": "Memory daily backup to Google Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "Failed again Nov 29; 26 consecutive failures with no recorded reason. Last success Nov 4.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-29T15:26:47.000Z",
+   "needsUser": false,
+   "category": "Backup"
+  },
+  {
    "agentId": "team-typography-specialist",
    "name": "team-typography-specialist",
    "role": "builder",
@@ -99,6 +85,20 @@
    "observedAt": "2026-11-29T13:00:30.000Z",
    "needsUser": false,
    "category": "automation-sprints"
+  },
+  {
+   "agentId": null,
+   "name": "Epimetheus Supabase keep-alive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Epimetheus Supabase keep-alive",
+   "detail": "Failed Nov 29; 9 consecutive failures with no recorded reason. Last success Nov 2.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-29T11:05:58.000Z",
+   "needsUser": false,
+   "category": "Epimetheus"
   },
   {
    "agentId": null,
@@ -955,18 +955,18 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
+   "agentId": "kogama-remotion-engine",
+   "name": "kogama-remotion-engine",
+   "role": "builder",
    "agentStatus": "active",
    "status": "working",
-   "title": "Cycle 887: Livestream Producer retest opens",
-   "detail": "Retest opens for Livestream Producer (row 30, P3, rewrite 1). LP-R1 Lacy source checklist solvers dispatched.",
-   "currentTask": "Filing LP-R1 to LP-R3 tasks and keys, dispatching LP-R1 solvers",
-   "lastHeartbeat": "2026-11-30T07:13:08.000Z",
-   "observedAt": "2026-11-30T07:13:08.000Z",
+   "title": "BlockTales Remotion sample v3",
+   "detail": "v3 pass started: reading v2 code and GT112 assets, cross-checking captions against the narration script.",
+   "currentTask": "Inventory GT112 art and verify caption text against script",
+   "lastHeartbeat": "2026-11-30T07:20:00.000Z",
+   "observedAt": "2026-11-30T07:20:00.000Z",
    "needsUser": false,
-   "category": "validation"
+   "category": "blocktales"
   },
   {
    "agentId": "gt-250-redesign-explore-2",
@@ -2705,20 +2705,6 @@
    "category": "MEXC Team"
   },
   {
-   "agentId": "team-livestream-producer-specialist",
-   "name": "Livestream Producer specialist (LP-R1)",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "LP-R1 Lacy source checklist",
-   "detail": "Specialist solver started LP-R1; building source-checklist.md from the Lacy source hunt and playbook.",
-   "currentTask": "Build Lacy livestream source checklist",
-   "lastHeartbeat": "2026-11-30T07:17:00.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "Validation"
-  },
-  {
    "agentId": "sase-landing-portal-audit",
    "name": "Audit Coordinator",
    "role": "coordinator",
@@ -2817,32 +2803,32 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "kogama-remotion-engine",
-   "name": "kogama-remotion-engine",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "BlockTales Remotion Sample v2",
-   "detail": "Complete: out/sample-v2.mp4, 60.885 s, 720x1280, H.264 plus AAC, minus 16.44 LUFS measured. Addendum appended to BUILD-REPORT.md. Sample only, nothing posted.",
-   "currentTask": "v2 complete: full 60 s sample delivered with report addendum",
-   "lastHeartbeat": "2026-11-30T07:32:00.000Z",
-   "observedAt": "2026-11-30T07:32:00.000Z",
-   "needsUser": false,
-   "category": "blocktales"
-  },
-  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK at 15:11 PHT: 0 new leads, 0 alerts sent.",
+   "detail": "Check ran OK: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
    "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-30T07:12:00.000Z",
-   "observedAt": "2026-11-30T07:12:00.000Z",
+   "lastHeartbeat": "2026-11-30T07:17:00.000Z",
+   "observedAt": "2026-11-30T07:17:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Cycle 887 complete: Livestream Producer retest opens",
+   "detail": "Retest opened (row 30, P3, rewrite 1). LP-R1 to LP-R3 tasks and sealed keys filed from real Lacy work; LP-R1 solver pair dispatched, collection cycle 888.",
+   "currentTask": "Cycle 887 done; LP-R1 pair in flight",
+   "lastHeartbeat": "2026-11-30T07:15:00.000Z",
+   "observedAt": "2026-11-30T07:15:00.000Z",
+   "needsUser": false,
+   "category": "validation"
   },
   {
    "agentId": "ps2-judge-r1",
