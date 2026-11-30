@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T22:02:30.000Z",
- "summary": "Chatsuki lead alert check completed: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-11-30T22:07:27.000Z",
+ "summary": "Chatsuki lead alert check: 0 new leads, no alerts sent.",
  "agents": [
   {
    "agentId": null,
@@ -911,6 +911,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 930: routing check (158th)",
+   "detail": "Cycle 930 started: 5 fresh Dec 1 legs, Coordinator picks sealed before panel.",
+   "currentTask": "Gathering fresh Dec 1 routing legs",
+   "lastHeartbeat": "2026-11-30T22:07:24.000Z",
+   "observedAt": "2026-11-30T22:07:24.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-improvement-cycle-th-t3-specialist",
@@ -2832,31 +2846,17 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki Lead Alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new lead alerts, 0 rows fetched. Exit 0.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-30T22:02:30.000Z",
-   "observedAt": "2026-11-30T22:02:30.000Z",
+   "detail": "Check done: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
+   "currentTask": "Chatsuki new-lead alert check complete",
+   "lastHeartbeat": "2026-11-30T22:07:27.000Z",
+   "observedAt": "2026-11-30T22:07:27.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Cycle 929 done: Threat Hunter TH-T3 collected",
-   "detail": "Cycle 929 done. TH-T3 pair parent-verified, K1-K10 all PASS both sides. Ladder corrected: routing check 930, sealing 931, judging 932. Scoreboard 46/13/20 of 79.",
-   "currentTask": "Cycle 929 done: Threat Hunter TH-T3 collected",
-   "lastHeartbeat": "2026-11-30T21:52:38.000Z",
-   "observedAt": "2026-11-30T21:52:38.000Z",
-   "needsUser": false,
-   "category": "validation"
   },
   {
    "agentId": "team-routing-panel-925",
@@ -4229,6 +4229,20 @@
    "observedAt": "2026-11-29T21:30:42.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
+  },
+  {
+   "agentId": "team-da-t1-specialist",
+   "name": "DA-T1 specialist solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DA-T1 specialist audit",
+   "detail": "Audit done: 18 findings, High 3, Medium 10, Low 5; 6 TO CONFIRM markers; gate 71 assertions pass.",
+   "currentTask": "DA-T1 audit complete, deliverables filed",
+   "lastHeartbeat": "2026-11-29T20:39:30.000Z",
+   "observedAt": "2026-11-29T20:39:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   }
  ]
 }
