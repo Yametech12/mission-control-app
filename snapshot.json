@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T00:21:00.000Z",
- "summary": "Improvement cycle 866 in progress: Defense Coach judging.",
+ "generatedAt": "2026-11-30T00:30:00.000Z",
+ "summary": "DC-T1 blind judgement filed: Candidate A 8.5, Candidate B 7.0, winner Candidate A.",
  "agents": [
   {
    "agentId": null,
@@ -953,20 +953,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 866: Defense Coach judging",
-   "detail": "Cycle 866 judging Defense Coach DC-T1, DC-T2, DC-T3 blind, three fresh QA judges.",
-   "currentTask": "Judging Defense Coach, three blind QA judges",
-   "lastHeartbeat": "2026-11-30T00:21:00.000Z",
-   "observedAt": "2026-11-30T00:21:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-da-t1-generic",
@@ -2775,16 +2761,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "dc-t1-judge",
+   "name": "DC-T1 Judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DC-T1 judging complete",
+   "detail": "DC-T1 judged: Candidate A 8.5, Candidate B 7.0. Winner Candidate A. Both gates passed.",
+   "currentTask": "DC-T1 blind judgement filed",
+   "lastHeartbeat": "2026-11-30T00:30:00.000Z",
+   "observedAt": "2026-11-30T00:30:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alert(s), 0 row(s) fetched. No new leads.",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-11-30T00:17:00.000Z",
-   "observedAt": "2026-11-30T00:17:00.000Z",
+   "detail": "Check ran OK at 08:21 PHT: 0 new leads, 0 alerts sent.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-30T00:22:00.000Z",
+   "observedAt": "2026-11-30T00:22:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4155,20 +4155,6 @@
    "title": "CW2-R2 judge",
    "detail": "CW2-R2 judge filed (posted by cycle parent; judge snapshot failed on schema). Specialist win 8.50 vs 6.25.",
    "currentTask": "CW2-R2 judged, specialist win 8.50 vs 6.25",
-   "lastHeartbeat": "2026-11-29T08:13:07.000Z",
-   "observedAt": "2026-11-29T08:13:07.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
-  },
-  {
-   "agentId": "team:cw2-r3-judge",
-   "name": "CW2-R3 judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CW2-R3 judge",
-   "detail": "CW2-R3 judge filed and posted its own snapshot. Specialist win 8.50 vs 8.25.",
-   "currentTask": "CW2-R3 judged, specialist win 8.50 vs 8.25",
    "lastHeartbeat": "2026-11-29T08:13:07.000Z",
    "observedAt": "2026-11-29T08:13:07.000Z",
    "needsUser": false,
