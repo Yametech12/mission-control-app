@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T07:01:38.000Z",
- "summary": "PS2-R1 blind judging started.",
+ "generatedAt": "2026-11-30T07:05:00.000Z",
+ "summary": "PS2-R3 blind judging complete: A wins 8.25 to 7.00. Detail-coverage error and delete-hero advice decided it for A; B won the Made heart split.",
  "agents": [
   {
    "agentId": null,
@@ -2747,20 +2747,6 @@
    "category": "SASE portal"
   },
   {
-   "agentId": "ps2-judge-r1",
-   "name": "PS2 Judge R1",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "PS2-R1 blind judging started",
-   "detail": "Blind judging PS2-R1 started: scoring candidates A and B against the brief and sources.",
-   "currentTask": "Blind judging PS2-R1",
-   "lastHeartbeat": "2026-11-30T07:01:38.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "Validation"
-  },
-  {
    "agentId": "team-site-builder-retest-specialist",
    "name": "Site Builder retest specialist",
    "role": "builder",
@@ -2831,6 +2817,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done: 0 new lead alerts, 0 rows fetched. No new leads.",
+   "currentTask": "Lead check complete, no new leads",
+   "lastHeartbeat": "2026-11-30T07:02:00.000Z",
+   "observedAt": "2026-11-30T07:02:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "cse-page-comment-watch",
    "name": "CSE Page Comment Watcher",
    "role": "monitor",
@@ -2843,20 +2843,6 @@
    "observedAt": "2026-11-30T07:00:00.000Z",
    "needsUser": false,
    "category": "cse-reviewer"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-11-30T06:57:30.000Z",
-   "observedAt": "2026-11-30T06:57:30.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-improvement-cycle-panel-885",
