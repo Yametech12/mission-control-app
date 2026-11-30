@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T12:27:00.000Z",
- "summary": "Chatsuki lead alert check complete: no new leads.",
+ "generatedAt": "2026-11-30T12:32:05.000Z",
+ "summary": "CSE comment watch 20:32 run started.",
  "agents": [
   {
    "agentId": null,
@@ -927,18 +927,18 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
+   "agentId": "cse-page-comment-watch",
+   "name": "CSE Page Comment Watcher",
+   "role": "monitor",
    "agentStatus": "active",
    "status": "working",
-   "title": "Improvement cycle 905: routing check",
-   "detail": "Cycle 905 routing check started (153rd check): 5 fresh Nov 30 legs, VERITY snap 81, MONTRA, BULLA at 19:28, F6 20:10, health 20:11.",
-   "currentTask": "Cycle 905 routing check: gathering 5 fresh Nov 30 legs",
-   "lastHeartbeat": "2026-11-30T12:19:44.187Z",
-   "observedAt": "2026-11-30T12:19:44.187Z",
+   "title": "CSE Page Comment Watch",
+   "detail": "CSE comment watch 20:32 run started: checking Page posts from the last 7 days for new comments.",
+   "currentTask": "Checking CSE Page posts Nov 23-30 for new comments",
+   "lastHeartbeat": "2026-11-30T12:32:05.000Z",
+   "observedAt": "2026-11-30T12:32:05.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
+   "category": "cse"
   },
   {
    "agentId": "gt-chatsuki-phase3",
@@ -2795,12 +2795,40 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-11-30T12:27:00.000Z",
-   "observedAt": "2026-11-30T12:27:00.000Z",
+   "detail": "Lead alert check done: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Chatsuki new-lead alert check complete",
+   "lastHeartbeat": "2026-11-30T12:33:00.000Z",
+   "observedAt": "2026-11-30T12:33:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 905: routing check",
+   "detail": "Cycle 905 routing check complete (153rd): score 2 of 5. Matches Watcher x2. Misses: RC-T1 tie, RC-T4 tie, RC-T5 DevOps plurality. No new rule.",
+   "currentTask": "Cycle 905 routing check complete: score 2 of 5",
+   "lastHeartbeat": "2026-11-30T12:32:24.933Z",
+   "observedAt": "2026-11-30T12:32:24.933Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-routing-panel",
+   "name": "Routing Panel",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check 905: panel votes",
+   "detail": "Panel votes filed by the panel (posted by the cycle lead): RC-T1 tie Watcher 2 / Live Verifier 2, RC-T2 Watcher 3, RC-T3 Watcher 3, RC-T4 tie DIA 3 / DA 3, RC-T5 DevOps 3.",
+   "currentTask": "Routing check 905 panel voting complete",
+   "lastHeartbeat": "2026-11-30T12:22:38.000Z",
+   "observedAt": "2026-11-30T12:32:24.933Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-cpw-judge-t1",
@@ -3445,20 +3473,6 @@
    "observedAt": "2026-11-30T07:09:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "cse-page-comment-watch",
-   "name": "CSE Page Comment Watcher",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Page Comment Watch",
-   "detail": "Comment watch done: 2 new answers loved and replied (Zal Dy Oniluap, Manirul Islam). No payment claims or order intent. Unread inbox clear.",
-   "currentTask": "Run complete: 2 new comments hearted and replied, no flags",
-   "lastHeartbeat": "2026-11-30T07:00:00.000Z",
-   "observedAt": "2026-11-30T07:00:00.000Z",
-   "needsUser": false,
-   "category": "cse-reviewer"
   },
   {
    "agentId": "team-improvement-cycle-panel-885",
@@ -4173,20 +4187,6 @@
    "observedAt": "2026-11-29T16:58:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-lp-t1-generic",
-   "name": "LP-T1 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "LP-T1 generic solver complete",
-   "detail": "LP-T1 generic done (posted by parent): checklist 6,461 bytes, gate 45/45 exit 0, 115s.",
-   "currentTask": "LP-T1 generic checklist done",
-   "lastHeartbeat": "2026-11-29T16:44:09.000Z",
-   "observedAt": "2026-11-29T16:47:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   }
  ]
 }
