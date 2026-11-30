@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T11:02:00.000Z",
- "summary": "Chatsuki lead alert check done: no new leads.",
+ "generatedAt": "2026-11-30T11:10:40.000Z",
+ "summary": "Cycle 899 complete: Defense Coach retest sealed; judging cycle 901.",
  "agents": [
   {
    "agentId": null,
@@ -925,20 +925,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 899: sealing Defense Coach retest",
-   "detail": "Cycle 899 sealing Defense Coach retest DC-R1 to DC-R3; judging lands cycle 901.",
-   "currentTask": "Cycle 899: sealing the Defense Coach retest (DC-R1 to DC-R3)",
-   "lastHeartbeat": "2026-11-30T11:01:30.000Z",
-   "observedAt": "2026-11-30T11:01:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "gt-chatsuki-phase3",
@@ -2789,16 +2775,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 899: Defense Coach retest sealed",
+   "detail": "Cycle 899 sealed Defense Coach retest DC-R1 to DC-R3: SEAL_OK first run, 92 changed lines, 19 neutral files, 0 identity hits; all 6 neutral gates exit 0.",
+   "currentTask": "Cycle 899 complete: Defense Coach retest sealed, judging lands cycle 901",
+   "lastHeartbeat": "2026-11-30T11:10:40.000Z",
+   "observedAt": "2026-11-30T11:10:40.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. No new leads.",
-   "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-11-30T11:02:00.000Z",
-   "observedAt": "2026-11-30T11:02:00.000Z",
+   "detail": "Check done, exit 0: 0 new leads, 0 rows fetched. No alerts needed.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-11-30T11:08:00.000Z",
+   "observedAt": "2026-11-30T11:08:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4173,20 +4173,6 @@
    "observedAt": "2026-11-29T14:45:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "judge-sw2-r2",
-   "name": "SW2-R2 blind judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "SW2-R2 blind judge",
-   "detail": "SW2-R2 judged: A wins 8.75 to 7.75. Gates re-run: A 105/105 pass, B 70/70 in place (crashes in neutral folder). Judgement filed.",
-   "currentTask": "SW2-R2 blind judging complete, A wins 8.75 to 7.75",
-   "lastHeartbeat": "2026-11-29T14:20:00.000Z",
-   "observedAt": "2026-11-29T14:20:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
