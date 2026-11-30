@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T01:52:15.000Z",
- "summary": "Chatsuki lead alert check 09:51 PHT: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-11-30T01:58:33.000Z",
+ "summary": "Routing panel cycle 870 complete: 5 picks filed, 3 unanimous or near-unanimous for Watcher, RC-T5 to Data Integrity Auditor.",
  "agents": [
   {
    "agentId": null,
@@ -2775,16 +2775,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "routing-panel-870",
+   "name": "Routing Panel 870",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check cycle 870 panel",
+   "detail": "Done. Picks: T1 Watcher 6-1-1, T2 Watcher 8-0, T3 Watcher 8-0, T4 Watcher 6-2, T5 Data Integrity Auditor 6-2. Files filed.",
+   "currentTask": "Panel complete, files filed",
+   "lastHeartbeat": "2026-11-30T01:58:33.000Z",
+   "observedAt": "2026-11-30T01:58:33.000Z",
+   "needsUser": false,
+   "category": "ghostnam team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran 09:51 PHT: 0 new leads, 0 rows fetched. No alerts needed.",
-   "currentTask": "Lead alert check complete, no new leads",
-   "lastHeartbeat": "2026-11-30T01:52:15.000Z",
-   "observedAt": "2026-11-30T01:52:15.000Z",
+   "detail": "Check complete: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-11-30T01:57:00.000Z",
+   "observedAt": "2026-11-30T01:57:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4159,20 +4173,6 @@
    "observedAt": "2026-11-29T08:56:23.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "team:cw2-r1-judge",
-   "name": "CW2-R1 judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CW2-R1 judge",
-   "detail": "CW2-R1 judge filed (posted by cycle parent; judge snapshot failed on schema). Generic win 8.50 vs 7.50.",
-   "currentTask": "CW2-R1 judged, generic win 8.50 vs 7.50",
-   "lastHeartbeat": "2026-11-29T08:13:07.000Z",
-   "observedAt": "2026-11-29T08:13:07.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
   }
  ]
 }
