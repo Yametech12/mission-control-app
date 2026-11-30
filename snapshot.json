@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T03:44:12.000Z",
- "summary": "Cycle 876 started: PS-R3 solvers dispatched for the Product Shot Specialist retest.",
+ "generatedAt": "2026-11-30T03:52:00.000Z",
+ "summary": "PS-R3 generic solver complete: 7-image audit done, gate 59 checks exit 0.",
  "agents": [
   {
    "agentId": null,
@@ -981,20 +981,6 @@
    "observedAt": "2026-11-30T03:44:12.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "gt-247-deploy-3",
-   "name": "gt-247-deploy-3",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Chatsuki pass 3 production deploy",
-   "detail": "Merge clean (no conflicts), 64/64 tests, tsc clean, build exit 0. Pushed main at 388fb88; watching for the production deployment.",
-   "currentTask": "Merged and pushed (388fb88); checking Vercel production deployment",
-   "lastHeartbeat": "2026-11-30T03:40:00.000Z",
-   "observedAt": "2026-11-30T03:40:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "gt-245-dashboard-live",
@@ -2817,16 +2803,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt-247-deploy-3",
+   "name": "gt-247-deploy-3",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki pass 3 production deploy",
+   "detail": "GT-247 complete: pass 3 merged into main at 388fb88, production dpl_8UqxRKQiic2s9MPREYhA5dFKM7Qf READY at chatsuki.vercel.app, 64/64 tests, smoke test passed.",
+   "currentTask": "Complete: pass 3 live on production",
+   "lastHeartbeat": "2026-11-30T03:56:00.000Z",
+   "observedAt": "2026-11-30T03:56:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 rows fetched. No Telegram alert needed.",
+   "detail": "Check ran clean: 0 new lead alert(s), 0 row(s) fetched. No Telegram alert needed.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-11-30T03:42:13.000Z",
-   "observedAt": "2026-11-30T03:42:13.000Z",
+   "lastHeartbeat": "2026-11-30T03:48:00.000Z",
+   "observedAt": "2026-11-30T03:48:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -2843,20 +2843,6 @@
    "observedAt": "2026-11-30T03:33:10.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-product-shot-specialist-ps-r2-specialist",
-   "name": "Product Shot Specialist PS-R2",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "PS-R2 Product Shot Specialist",
-   "detail": "PS-R2 done: 4 files written, Gate 3 FAIL for gt-classic-tee (render shows different artwork), gate.js 66 assertions passed, exit 0.",
-   "currentTask": "PS-R2 specialist run complete: Gate 3 FAIL, gate.js 66/66, exit 0",
-   "lastHeartbeat": "2026-11-30T03:23:15.000Z",
-   "observedAt": "2026-11-30T03:23:15.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "gt-244-deploy",
