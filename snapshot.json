@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T04:35:12.000Z",
- "summary": "PS-R2 blind judging complete. Candidate A wins 8.88 vs 7.50; both gates re-run exit 0; contamination check clean.",
+ "generatedAt": "2026-11-30T04:40:38.000Z",
+ "summary": "GT-250 follow-on: Wink Desk mockups in progress. Specs and existing e2d3 mockups read; screenshot pipeline located (Playwright headless shell, 390x844 at 2x). Building the four e2d4 screens next.",
  "agents": [
   {
    "agentId": null,
@@ -953,6 +953,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "gt250-winkdesk-mockups",
+   "name": "gt250-winkdesk-mockups",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-250 Wink Desk mockups (Direction 4)",
+   "detail": "Wink Desk (Direction 4) phone mockups for GT-250 round 2: building e2d4 hero, demo, pricing, dashboard at 390x844 plus grayscale strip test, same pipeline as e2d1 to e2d3.",
+   "currentTask": "S1 done: specs read, pipeline located (headless shell). Next: build e2d4 hero/demo/pricing/dashboard HTML",
+   "lastHeartbeat": "2026-11-30T04:40:38.000Z",
+   "observedAt": "2026-11-30T04:40:38.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "shadow-scout-thesis-cpe",
+   "name": "shadow-scout-thesis-cpe",
+   "role": "researcher",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CpE thesis scout round 2 (20 candidates)",
+   "detail": "Shadow Army Scout: CpE thesis candidates. All 20 datasets verified by web search; writing the report file now.",
+   "currentTask": "Writing thesis-scout-cpe-20 report (20 CpE candidates)",
+   "lastHeartbeat": "2026-11-30T04:40:00.000Z",
+   "observedAt": "2026-11-30T04:40:00.000Z",
+   "needsUser": false,
+   "category": "shadow-army"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2804,15 +2832,15 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK at 12:31 PHT: 0 new leads, 0 alerts sent.",
+   "detail": "Check ran OK: 0 new leads, 0 rows fetched, no alerts sent.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-11-30T04:32:00.000Z",
-   "observedAt": "2026-11-30T04:32:00.000Z",
+   "lastHeartbeat": "2026-11-30T04:37:00.000Z",
+   "observedAt": "2026-11-30T04:37:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
