@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T20:55:18.000Z",
- "summary": "Cycle 924 done: Security Auditor judged blind, card rewritten (rewrite 2).",
+ "generatedAt": "2026-11-30T20:57:00.000Z",
+ "summary": "Chatsuki lead alert check completed: no new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2803,6 +2803,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki Lead Alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Lead alert check done: 0 new leads, 0 rows fetched, exit 0",
+   "currentTask": "Check complete: 0 new leads",
+   "lastHeartbeat": "2026-11-30T20:57:00.000Z",
+   "observedAt": "2026-11-30T20:57:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Team Improvement Cycle",
    "role": "coordinator",
@@ -2857,20 +2871,6 @@
    "observedAt": "2026-11-30T20:55:18.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Lead alert check done",
-   "lastHeartbeat": "2026-11-30T20:52:00.000Z",
-   "observedAt": "2026-11-30T20:52:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-sec-t1-generic",
