@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-11-30T03:15:23.000Z",
- "summary": "PS-R2 generic solver running: Classic Boxy Tee shot record, clean re-run for cycle 874.",
+ "generatedAt": "2026-11-30T03:24:00.000Z",
+ "summary": "GT-246 audit filed; ranked fixes under way, demo first.",
  "agents": [
   {
    "agentId": null,
-   "name": "Chatsuki x Manus keep-alive",
+   "name": "Chatsuki x Manus keep-alive exchange",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Chatsuki x Manus keep-alive",
-   "detail": "Blocked: owner browser unavailable, no Manus session reachable. 59th consecutive blocked run, 13 consecutive failures; last run failed 01:54:06Z.",
+   "title": "Chatsuki x Manus keep-alive exchange",
+   "detail": "66th consecutive blocked run: no owner Chrome browser free, Manus thread not opened, queue unchanged at item 2. Owner must open Chrome with Manus signed in.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-11-30T01:54:06.000Z",
+   "observedAt": "2026-11-30T03:03:08.000Z",
    "needsUser": true,
    "category": "Chatsuki"
   },
@@ -23,7 +23,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Zulti Monday promo code check",
-   "detail": "Failed today at 00:56:30Z with a spawn error before finishing. 4 consecutive failures; last success Nov 4.",
+   "detail": "Failed today at 08:56 PHT, 4th consecutive failure; last success Nov 4. Next run Dec 7, 09:00 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-11-30T00:56:30.000Z",
@@ -79,12 +79,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Google Drive",
-   "detail": "Failed last night at 15:26:47Z. 26 consecutive failures; last success Nov 4.",
+   "detail": "26 consecutive failures; last run failed Nov 29, 23:26 PHT and last success was Nov 4. No reason recorded.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-11-29T15:26:47.000Z",
    "needsUser": false,
-   "category": "Backup"
+   "category": "Operations"
   },
   {
    "agentId": "team-typography-specialist",
@@ -955,30 +955,16 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "team-product-shot-specialist-ps-r2-generic",
-   "name": "PS-R2 generic solver",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "PS-R2 generic solver (cycle 874)",
-   "detail": "Re-running PS-R2 generic from scratch: reading task inputs and inspecting the three Classic Boxy Tee images.",
-   "currentTask": "Inspecting Classic Boxy Tee images and writing shot-record.md",
-   "lastHeartbeat": "2026-11-30T03:15:23.000Z",
-   "observedAt": "2026-11-30T03:15:23.000Z",
-   "needsUser": false,
-   "category": "ghostnam team validation"
-  },
-  {
    "agentId": "gt-246-improve-3",
    "name": "gt-246-improve-3",
    "role": "builder",
    "agentStatus": "active",
    "status": "working",
    "title": "Chatsuki front-end improvement pass 3 (GT-246)",
-   "detail": "GT-246 front-end improvement pass 3 started: audit of live production at phone viewport, then deep fixes, preview only.",
-   "currentTask": "Reading prior reports, setting up branch redesign/improve-3",
-   "lastHeartbeat": "2026-11-30T03:11:55.000Z",
-   "observedAt": "2026-11-30T03:11:55.000Z",
+   "detail": "Audit of live production at 390x844 filed in the GT-246 report: demo split across stacked cards ranked weakest, then hero wash, pricing burying its number, grid monotony. Fixes under way in that order.",
+   "currentTask": "Audit filed; implementing ranked fixes, demo console first",
+   "lastHeartbeat": "2026-11-30T03:24:00.000Z",
+   "observedAt": "2026-11-30T03:24:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -2719,6 +2705,20 @@
    "category": "MEXC Team"
   },
   {
+   "agentId": "gt-245-dashboard-live",
+   "name": "GT-245 Dashboard Live",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-245 Chatsuki client dashboard go-live",
+   "detail": "Merge verified in trial: 64/64 tests, tsc clean, build 0. Bot wired to live Supabase sheet, static fallback. Sign-in gate honest while Google provider is off. main pushed at c7d524d; production deploy next.",
+   "currentTask": "Deploying merged dashboard build to production",
+   "lastHeartbeat": "2026-11-30T03:20:00.000Z",
+   "observedAt": null,
+   "needsUser": false,
+   "category": "Chatsuki"
+  },
+  {
    "agentId": "sase-landing-portal-audit",
    "name": "Audit Coordinator",
    "role": "coordinator",
@@ -2817,16 +2817,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-product-shot-specialist-ps-r2-generic",
+   "name": "PS-R2 generic solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "PS-R2 generic solver (cycle 874)",
+   "detail": "Done: 4 files in runs/ps-r2-generic. Gate 3 FAIL, all 3 files FAIL, set INCOMPLETE, gate.js 50/50 exit 0.",
+   "currentTask": "PS-R2 generic run complete",
+   "lastHeartbeat": "2026-11-30T03:19:11.000Z",
+   "observedAt": "2026-11-30T03:19:11.000Z",
+   "needsUser": false,
+   "category": "ghostnam team validation"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new lead alerts, 0 rows fetched. No new leads.",
-   "currentTask": "Lead check complete",
-   "lastHeartbeat": "2026-11-30T03:12:00.000Z",
-   "observedAt": "2026-11-30T03:12:00.000Z",
+   "detail": "Check ran OK at 11:17 PHT: 0 new leads, 0 rows fetched, no alerts needed.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-30T03:17:17.000Z",
+   "observedAt": "2026-11-30T03:17:17.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4199,20 +4213,6 @@
    "currentTask": "SW-R1 generic run complete (posted by cycle parent)",
    "lastHeartbeat": "2026-11-29T10:00:08.000Z",
    "observedAt": "2026-11-29T10:00:08.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "ae-r3-generic",
-   "name": "ae-r3-generic",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "AE-R3 generic solver",
-   "detail": "AE-R3 generic done: FAIL on loudness (-29.19 LUFS), 0 misreads, gate exit 1 (posted by cycle parent).",
-   "currentTask": "AE-R3 complete",
-   "lastHeartbeat": "2026-11-29T09:20:40.000Z",
-   "observedAt": "2026-11-29T09:20:40.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   }
