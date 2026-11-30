@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T03:26:30.000Z",
- "summary": "Improvement cycle 874 complete: Product Shot Specialist retest PS-R2 pair collected and parent-verified.",
+ "generatedAt": "2026-11-30T03:40:00.000Z",
+ "summary": "GT-247: pass 3 merged and pushed; production deployment in progress.",
  "agents": [
   {
    "agentId": null,
@@ -871,6 +871,20 @@
    "category": "CSE Reviewer"
   },
   {
+   "agentId": "gt-245-dashboard-live",
+   "name": "GT-245 Dashboard Live",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "attention",
+   "title": "GT-245 Chatsuki client dashboard go-live",
+   "detail": "Dashboard merged and LIVE (dpl_Gni7ed2JDMhvh91W7xvCXHcPeSsc, main c7d524d, 64/64 tests). Blocked on dashboard steps: Google activation, 005 Vault run, JWT RLS users. Sign-in honestly disabled until then.",
+   "currentTask": "GT-245 complete; activation steps handed to parent",
+   "lastHeartbeat": "2026-11-30T03:26:00.000Z",
+   "observedAt": null,
+   "needsUser": true,
+   "category": "Chatsuki"
+  },
+  {
    "agentId": "gt88-jokoy-posting",
    "name": "GT88 Jo Koy Posting",
    "role": "poster",
@@ -955,18 +969,32 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "gt-246-improve-3",
-   "name": "gt-246-improve-3",
+   "agentId": "gt-247-deploy-3",
+   "name": "gt-247-deploy-3",
    "role": "builder",
    "agentStatus": "active",
    "status": "working",
-   "title": "Chatsuki front-end improvement pass 3 (GT-246)",
-   "detail": "Audit of live production at 390x844 filed in the GT-246 report: demo split across stacked cards ranked weakest, then hero wash, pricing burying its number, grid monotony. Fixes under way in that order.",
-   "currentTask": "Audit filed; implementing ranked fixes, demo console first",
-   "lastHeartbeat": "2026-11-30T03:24:00.000Z",
-   "observedAt": "2026-11-30T03:24:00.000Z",
+   "title": "Chatsuki pass 3 production deploy",
+   "detail": "Merge clean (no conflicts), 64/64 tests, tsc clean, build exit 0. Pushed main at 388fb88; watching for the production deployment.",
+   "currentTask": "Merged and pushed (388fb88); checking Vercel production deployment",
+   "lastHeartbeat": "2026-11-30T03:40:00.000Z",
+   "observedAt": "2026-11-30T03:40:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 875",
+   "detail": "Cycle 875 routing check running: 5 fresh Nov 30 legs (VERITY snap 73, MONTRA, BULLA, F6 11:10, health 11:27); panel voting.",
+   "currentTask": "Routing check cycle 875: panel voting on 5 fresh legs",
+   "lastHeartbeat": "2026-11-30T03:36:00.000Z",
+   "observedAt": "2026-11-30T03:36:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "gt-245-dashboard-live",
@@ -2691,20 +2719,6 @@
    "category": "MEXC Team"
   },
   {
-   "agentId": "gt-245-dashboard-live",
-   "name": "GT-245 Dashboard Live",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-245 Chatsuki client dashboard go-live",
-   "detail": "Merge verified in trial: 64/64 tests, tsc clean, build 0. Bot wired to live Supabase sheet, static fallback. Sign-in gate honest while Google provider is off. main pushed at c7d524d; production deploy next.",
-   "currentTask": "Deploying merged dashboard build to production",
-   "lastHeartbeat": "2026-11-30T03:20:00.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "Chatsuki"
-  },
-  {
    "agentId": "sase-landing-portal-audit",
    "name": "Audit Coordinator",
    "role": "coordinator",
@@ -2803,32 +2817,32 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt-246-improve-3",
+   "name": "gt-246-improve-3",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki front-end improvement pass 3 (GT-246)",
+   "detail": "GT-246 pass 3 complete: demo is now one console, hero showcase separates from its backdrop, pricing leads with the panel on phone, grid calmed. Preview dpl_7xJa3SLx6tdijs5vE55Ek9Porck4 READY, tests 40/40, production untouched.",
+   "currentTask": "Complete: preview READY and verified, report and screenshots filed",
+   "lastHeartbeat": "2026-11-30T03:33:10.000Z",
+   "observedAt": "2026-11-30T03:33:10.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK at 11:26 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
+   "detail": "Check ran OK: 0 new leads, 0 rows fetched. No alerts needed.",
    "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-30T03:28:00.000Z",
-   "observedAt": "2026-11-30T03:28:00.000Z",
+   "lastHeartbeat": "2026-11-30T03:32:00.000Z",
+   "observedAt": "2026-11-30T03:32:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 874",
-   "detail": "Cycle 874 complete: PS-R2 pair verified (specialist gate 66, generic gate 50); flat-verdict split 2 PASS+1 FAIL vs 0+3. Scoreboard 41/13/25.",
-   "currentTask": "Cycle 874 complete: PS-R2 pair verified",
-   "lastHeartbeat": "2026-11-30T03:26:30.000Z",
-   "observedAt": "2026-11-30T03:26:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-product-shot-specialist-ps-r2-specialist",
