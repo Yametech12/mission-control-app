@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T12:55:01.000Z",
- "summary": "Cycle 906 complete: Fresh-Eye Reviewer first validation opened, FE-T1 pair collected and parent-verified (specialist PASS WITH NOTES vs generic KILL). Scoreboard still 45 validated, 13 flagged, 21 unvalidated of 79.",
+ "generatedAt": "2026-11-30T13:02:17.000Z",
+ "summary": "FE-T2 generic solver started: verifying Liquid Premium landing fixes",
  "agents": [
   {
    "agentId": null,
@@ -927,18 +927,18 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "gt-261-backend",
-   "name": "gt-261-backend",
-   "role": "builder",
+   "agentId": "gt-263-research",
+   "name": "gt-263-research",
+   "role": "researcher",
    "agentStatus": "active",
    "status": "working",
-   "title": "GT-261 Chatsuki backend phase 2",
-   "detail": "Started: reading GT-260 code, branching backend/gt-261-messenger-phase2.",
-   "currentTask": "Reading GT-260 code and setting up branch",
-   "lastHeartbeat": "2026-11-30T12:56:00.000Z",
-   "observedAt": "2026-11-30T12:56:00.000Z",
+   "title": "GT-263 More Messenger routes research",
+   "detail": "GT-263 started: second-wave routes research (more platforms, agency programs, Meta programs, channel-shift brainstorm, Chatfuel gap, gray routes).",
+   "currentTask": "Researching second-wave Messenger routes beyond GT-262",
+   "lastHeartbeat": "2026-11-30T13:02:00.000Z",
+   "observedAt": "2026-11-30T13:02:00.000Z",
    "needsUser": false,
-   "category": "chatsuki-backend"
+   "category": "chatsuki"
   },
   {
    "agentId": "gt-chatsuki-phase3",
@@ -2677,6 +2677,20 @@
    "category": "Audit"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "FE-T2 generic solver",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "FE-T2 generic solver",
+   "detail": "FE-T2 generic solver started: scoped re-check of Liquid Premium fixes",
+   "currentTask": "FE-T2 generic: verifying Liquid Premium landing fixes",
+   "lastHeartbeat": "2026-11-30T13:02:17.000Z",
+   "observedAt": null,
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "gt186-raw-archive",
    "name": "GT-186 Raw Archive",
    "role": "builder",
@@ -2789,18 +2803,32 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
+   "agentId": "gt-261-backend",
+   "name": "gt-261-backend",
+   "role": "builder",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Improvement cycle 906: Fresh-Eye Reviewer validation",
-   "detail": "Cycle 906 complete: FE-T1 specialist PASS WITH NOTES (gate 139) vs generic KILL (gate 129). Deciding split is engine naming. FE-T2 runs cycle 907.",
-   "currentTask": "Cycle 906 complete: FE-T1 pair collected and parent-verified",
-   "lastHeartbeat": "2026-11-30T12:55:01.000Z",
-   "observedAt": "2026-11-30T12:55:01.000Z",
+   "title": "GT-261 Chatsuki backend phase 2",
+   "detail": "Completed: persona, history store plus 006 migration, booking drafts, hold expiry, Graph adapter. 138 tests pass, commit de63008.",
+   "currentTask": "Done: report at GT-20261130-261-reports/gt-261-report.md",
+   "lastHeartbeat": "2026-11-30T13:10:00.000Z",
+   "observedAt": "2026-11-30T13:10:00.000Z",
    "needsUser": false,
-   "category": "validation"
+   "category": "chatsuki-backend"
+  },
+  {
+   "agentId": "gt-262-research",
+   "name": "gt-262-research",
+   "role": "researcher",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-262 Meta workaround routes research",
+   "detail": "Report delivered: dev mode pilot limits, six providers checked, four WhatsApp BSPs, Business Suite fallbacks, ranked recommendation with costs.",
+   "currentTask": "Complete: meta-workaround-routes.md delivered",
+   "lastHeartbeat": "2026-11-30T13:00:00.000Z",
+   "observedAt": "2026-11-30T13:00:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "chatsuki-lead-alert",
@@ -2809,10 +2837,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check ran clean: 0 new leads, 0 rows fetched, exit 0.",
-   "currentTask": "Chatsuki new-lead alert check complete",
-   "lastHeartbeat": "2026-11-30T12:53:00.000Z",
-   "observedAt": "2026-11-30T12:53:00.000Z",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-30T12:57:00.000Z",
+   "observedAt": "2026-11-30T12:57:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4173,20 +4201,6 @@
    "observedAt": "2026-11-29T17:13:23.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "gt-239-coordinator",
-   "name": "gt-239-coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-239 Chatsuki white theme (preview only)",
-   "detail": "Done: white theme, flat deep purple and blue palette, bubble-only logo. Head a310a27, preview READY, tests 40/40. Awaiting owner verdict, no production deploy.",
-   "currentTask": "Complete: preview dpl_4z1aNrvsoUjX8dmSEQaZi8drpmZ6 READY",
-   "lastHeartbeat": "2026-11-29T16:58:00.000Z",
-   "observedAt": "2026-11-29T16:58:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   }
  ]
 }
