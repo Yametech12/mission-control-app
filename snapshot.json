@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T17:23:00.000Z",
- "summary": "Chatsuki lead alert check completed: 0 new leads.",
+ "generatedAt": "2026-11-30T17:27:00.000Z",
+ "summary": "Chatsuki lead alert check ran clean: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -911,20 +911,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 915",
-   "detail": "Cycle 915 routing check started: 5 fresh legs sealed, Coordinator picks sealed, panel dispatched.",
-   "currentTask": "Routing check cycle 915: panel scoring 5 fresh Nov 30 legs",
-   "lastHeartbeat": "2026-12-01T00:55:00.000Z",
-   "observedAt": "2026-12-01T00:55:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   },
   {
    "agentId": "lv-t2-generic",
@@ -2803,16 +2789,44 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 915",
+   "detail": "Routing check 155: score 4 of 5. Matches Watcher x3 and Data Integrity Auditor; miss RC-T4 (ML Engineer, panel Watcher 5-3). No new rule. Scoreboard 45 validated, 13 flagged, 21 unvalidated.",
+   "currentTask": "Cycle 915 filed; next cycle 916 resumes Live Verifier validation",
+   "lastHeartbeat": "2026-11-30T17:28:55.000Z",
+   "observedAt": "2026-11-30T17:28:55.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "team-routing-panel",
+   "name": "Routing Panel",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check 915 panel votes",
+   "detail": "Panel votes filed: Watcher 7-1, 7-1, 8-0; Watcher 5-3 on RC-T4; Data Integrity Auditor 6-2 on RC-T5. Posted by the cycle parent.",
+   "currentTask": "Panel votes filed for cycle 915",
+   "lastHeartbeat": "2026-11-30T17:28:55.000Z",
+   "observedAt": "2026-11-30T17:28:55.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead check done: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
+   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts sent.",
    "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-30T17:23:00.000Z",
-   "observedAt": "2026-11-30T17:23:00.000Z",
+   "lastHeartbeat": "2026-11-30T17:27:00.000Z",
+   "observedAt": "2026-11-30T17:27:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4173,34 +4187,6 @@
    "observedAt": "2026-11-29T18:14:00.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
-  },
-  {
-   "agentId": "lp-judge-t1",
-   "name": "LP Judge T1",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "LP-T1 judge",
-   "detail": "LP-T1 judge done (carried by parent): B wins 8.75 vs 7.75, judgement filed.",
-   "currentTask": "LP-T1 judgement filed: B wins 8.75 vs 7.75",
-   "lastHeartbeat": "2026-11-29T18:06:00.000Z",
-   "observedAt": "2026-11-29T18:06:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "lp-judge-t2",
-   "name": "LP Judge T2",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "LP-T2 judge",
-   "detail": "LP-T2 judge done (carried by parent): A wins 8.75 vs 6.00, judgement filed.",
-   "currentTask": "LP-T2 judgement filed: A wins 8.75 vs 6.00",
-   "lastHeartbeat": "2026-11-29T18:06:00.000Z",
-   "observedAt": "2026-11-29T18:06:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
