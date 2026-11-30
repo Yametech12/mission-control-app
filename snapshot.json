@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T21:47:33.000Z",
- "summary": "Cycle 929 started: Threat Hunter TH-T3 pair collection and parent-verification.",
+ "generatedAt": "2026-11-30T21:52:38.000Z",
+ "summary": "Cycle 929 done: Threat Hunter TH-T3 pair collected and parent-verified; sealing 931, judging 932.",
  "agents": [
   {
    "agentId": null,
@@ -911,20 +911,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Cycle 929: Threat Hunter TH-T3 collection",
-   "detail": "Cycle 929 started. Collecting and parent-verifying the Threat Hunter TH-T3 solver pair against key-th-t3.md; sealing 930, judging 931.",
-   "currentTask": "Cycle 929: Threat Hunter TH-T3 collection",
-   "lastHeartbeat": "2026-11-30T21:47:33.000Z",
-   "observedAt": "2026-11-30T21:47:33.000Z",
-   "needsUser": false,
-   "category": "validation"
   },
   {
    "agentId": "team-improvement-cycle-th-t3-specialist",
@@ -2845,6 +2831,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Cycle 929 done: Threat Hunter TH-T3 collected",
+   "detail": "Cycle 929 done. TH-T3 pair parent-verified, K1-K10 all PASS both sides. Ladder corrected: routing check 930, sealing 931, judging 932. Scoreboard 46/13/20 of 79.",
+   "currentTask": "Cycle 929 done: Threat Hunter TH-T3 collected",
+   "lastHeartbeat": "2026-11-30T21:52:38.000Z",
+   "observedAt": "2026-11-30T21:52:38.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done 05:51 PHT: 0 new leads, 0 alerts sent. Supabase leads table polled, watermark unchanged.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-30T21:52:00.000Z",
+   "observedAt": "2026-11-30T21:52:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-routing-panel-925",
    "name": "Routing panel 925",
    "role": "coordinator",
@@ -4215,34 +4229,6 @@
    "observedAt": "2026-11-29T21:30:42.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "team-da-t1-specialist",
-   "name": "DA-T1 specialist solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DA-T1 specialist audit",
-   "detail": "Audit done: 18 findings, High 3, Medium 10, Low 5; 6 TO CONFIRM markers; gate 71 assertions pass.",
-   "currentTask": "DA-T1 audit complete, deliverables filed",
-   "lastHeartbeat": "2026-11-29T20:39:30.000Z",
-   "observedAt": "2026-11-29T20:39:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-panel-simulator-psim-t3-generic",
-   "name": "PSIM-T3 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "PSIM-T3 generic solver",
-   "detail": "PSIM-T3 generic solver start item carried by parent: start snapshot failed twice on schema, completion posted by solver.",
-   "currentTask": "PSIM-T3 generic solver start (carried by parent; solver start snapshot failed on schema)",
-   "lastHeartbeat": "2026-11-29T19:23:00.000Z",
-   "observedAt": "2026-11-29T19:23:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
