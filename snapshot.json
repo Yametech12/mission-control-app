@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T03:05:00.000Z",
- "summary": "GT-244 step 1 verified, rename in progress",
+ "generatedAt": "2026-11-30T03:09:54.000Z",
+ "summary": "Improvement cycle 874 running: Product Shot Specialist retest PS-R2 clean re-run.",
  "agents": [
   {
    "agentId": null,
@@ -955,18 +955,18 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "gt-244-deploy",
-   "name": "gt-244-deploy",
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "GT-244 Chatsuki production deploy",
-   "detail": "Step 1 done: main fast-forwarded to 34a8e18, production deployment dpl_GfNk2gXyTpoQVXj5nnJ63n6x7emQ READY, HTTP and browser smoke test passed. Step 2 in progress: renaming the project to chatsuki.",
-   "currentTask": "Renaming Vercel project to chatsuki",
-   "lastHeartbeat": "2026-11-30T03:05:00.000Z",
-   "observedAt": "2026-11-30T03:05:00.000Z",
+   "title": "Ghostname Team improvement cycle 874",
+   "detail": "Cycle 874 started: PS-R2 re-run dispatched (specialist + generic); PS-R3 shifts to cycle 876.",
+   "currentTask": "Cycle 874: PS-R2 clean re-run after cycle 873 timeout cut-off",
+   "lastHeartbeat": "2026-11-30T03:09:54.000Z",
+   "observedAt": "2026-11-30T03:09:54.000Z",
    "needsUser": false,
-   "category": "chatsuki"
+   "category": "ghostname-team"
   },
   {
    "agentId": "gt-245-dashboard-live",
@@ -2789,30 +2789,30 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
+   "agentId": "gt-244-deploy",
+   "name": "gt-244-deploy",
    "role": "coordinator",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Improvement cycle 873 complete: PS-R1 verified, PS-R2 running",
-   "detail": "Cycle 873 done: PS-R1 pair collected and verified (specialist gate 70, generic gate 51, both exit 0); PS-R2 solvers dispatched. Scoreboard 41 validated, 13 flagged, 25 unvalidated.",
-   "currentTask": "Cycle 873 complete",
-   "lastHeartbeat": "2026-11-30T03:03:00.000Z",
-   "observedAt": "2026-11-30T03:03:00.000Z",
+   "title": "GT-244 Chatsuki production deploy",
+   "detail": "Done: GT-243 live in production (dpl_GfNk2gXy READY, smoke test passed). Project renamed to chatsuki; chatsuki.vercel.app serves production. Old clone domain still attached; connector has no domain removal tool.",
+   "currentTask": "Complete",
+   "lastHeartbeat": "2026-11-30T03:08:58.000Z",
+   "observedAt": "2026-11-30T03:08:58.000Z",
    "needsUser": false,
-   "category": "ghostnames-team"
+   "category": "chatsuki"
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki Lead Alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran 11:01 PHT: 0 new leads, 0 rows fetched. No alerts needed.",
+   "detail": "Checked Supabase leads feed: 0 new leads, 0 alerts sent. Watermark unchanged.",
    "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-30T03:02:00.000Z",
-   "observedAt": "2026-11-30T03:02:00.000Z",
+   "lastHeartbeat": "2026-11-30T03:07:27.000Z",
+   "observedAt": "2026-11-30T03:07:27.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
