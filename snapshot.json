@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T08:06:00.000Z",
- "summary": "CSE Quick Check 16:00 slot complete: 09:30 answer (B, 21) dropped on Page and both live group copies; new Analytical C1-A003 post live on Page and both group copies; answer drop due 19:30.",
+ "generatedAt": "2026-11-30T08:18:00.000Z",
+ "summary": "GT-256 complete: all five Chatsuki reports consolidated into one decision document with code-verified verdicts, a ranked fix list, exclusions, owner decisions D1-D8, and a draft plan skeleton.",
  "agents": [
   {
    "agentId": null,
@@ -155,20 +155,6 @@
    "observedAt": "2026-11-28T08:59:05.000Z",
    "needsUser": true,
    "category": "Infrastructure"
-  },
-  {
-   "agentId": null,
-   "name": "Shadow Army 1h track freshness failing",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Shadow Army 1h track freshness failing",
-   "detail": "Check 3 failed 7 times in a row (15:07-16:05 PHT): candidate-b 1h track 4 hourly candles behind, 0 GAP rows; 4h tracks fine. Owner alert already due.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-28T08:08:04.000Z",
-   "needsUser": false,
-   "category": "Trading"
   },
   {
    "agentId": "gt180-kronos-execution",
@@ -953,20 +939,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 890",
-   "detail": "Cycle 890 routing check started: 5 fresh Nov 30 legs filed, Coordinator picks sealed, panel voting.",
-   "currentTask": "Routing check 890: panel voting on 5 fresh Nov 30 legs",
-   "lastHeartbeat": "2026-11-30T08:02:00.000Z",
-   "observedAt": "2026-11-30T08:02:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "gt-250-redesign-explore-2",
@@ -2831,6 +2803,48 @@
    "category": "blocktales"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 890",
+   "detail": "Cycle 890 routing check (150th) complete: 4 of 5, miss RC-T4 covered by rule 71, no new rule. Panel item carried.",
+   "currentTask": "Cycle 890 routing check complete: 4 of 5",
+   "lastHeartbeat": "2026-11-30T08:08:00.000Z",
+   "observedAt": "2026-11-30T08:08:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-improvement-cycle-panel-890",
+   "name": "Routing Panel 890",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check panel 890",
+   "detail": "Panel 890 voted RC-T1 Watcher 6-1-1, RC-T2 Watcher 7-1, RC-T3 Watcher 7-1, RC-T4 Watcher 4-3-1, RC-T5 Data Integrity Auditor 4-2-1-1 (posted by parent).",
+   "currentTask": "Panel voting complete: Watcher x3, Watcher, Data Integrity Auditor",
+   "lastHeartbeat": "2026-11-30T08:08:00.000Z",
+   "observedAt": "2026-11-30T08:08:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-30T08:07:30.000Z",
+   "observedAt": "2026-11-30T08:07:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "cse-quick-check-1600",
    "name": "cse-quick-check-1600",
    "role": "poster",
@@ -2843,20 +2857,6 @@
    "observedAt": "2026-11-30T08:06:00.000Z",
    "needsUser": false,
    "category": "cse"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-11-30T08:02:00.000Z",
-   "observedAt": "2026-11-30T08:02:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "lp-r1-judge-cycle-889",
@@ -4169,34 +4169,6 @@
    "title": "LS-T1 blind judging",
    "detail": "Posted by cycle lead: LS-T1 judge filed, specialist win 8.75 vs 7.75, contamination clean.",
    "currentTask": "LS-T1 judged: specialist win 8.75 vs 7.75",
-   "lastHeartbeat": "2026-11-29T12:30:44.000Z",
-   "observedAt": "2026-11-29T12:30:44.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "QA Judge LS-T2",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "LS-T2 blind judging",
-   "detail": "Posted by cycle lead: LS-T2 judge filed, specialist win 7.50 vs 7.00, contamination clean.",
-   "currentTask": "LS-T2 judged: specialist win 7.50 vs 7.00",
-   "lastHeartbeat": "2026-11-29T12:30:44.000Z",
-   "observedAt": "2026-11-29T12:30:44.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "QA Judge LS-T3",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "LS-T3 blind judging",
-   "detail": "Posted by cycle lead: LS-T3 judge filed, specialist win 8.50 vs 8.00, contamination clean.",
-   "currentTask": "LS-T3 judged: specialist win 8.50 vs 8.00",
    "lastHeartbeat": "2026-11-29T12:30:44.000Z",
    "observedAt": "2026-11-29T12:30:44.000Z",
    "needsUser": false,
