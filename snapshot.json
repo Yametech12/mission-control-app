@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T06:23:57.000Z",
- "summary": "Improvement cycle 884 complete: Product Shot Specialist retest 2 sealed; judging cycle 886.",
+ "generatedAt": "2026-11-30T06:31:00.000Z",
+ "summary": "Kogama: BlockTales Remotion sample v2 improvement pass started (real GT112 voice, music bed, motion and caption polish, full-size render).",
  "agents": [
   {
    "agentId": null,
@@ -953,6 +953,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "kogama-remotion-engine",
+   "name": "kogama-remotion-engine",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "BlockTales Remotion Sample v2",
+   "detail": "v2 pass started: wiring real GT112 voice with ASR timings, GT73 music bed, crossfades, caption pagination, full 720x1280 render.",
+   "currentTask": "Building v2 timings from real GT112 ASR timing file",
+   "lastHeartbeat": "2026-11-30T06:31:00.000Z",
+   "observedAt": "2026-11-30T06:31:00.000Z",
+   "needsUser": false,
+   "category": "blocktales"
   },
   {
    "agentId": "gt-250-redesign-explore-2",
@@ -2789,20 +2803,6 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "kogama-remotion-engine",
-   "name": "kogama-remotion-engine",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "BlockTales Remotion engine test",
-   "detail": "Remotion engine verified: sample draft MP4 rendered (9.9s, 297 frames, H.264), 9 stills QA clean after 3 fixes. Awaiting owner script, VO, aspect ratio.",
-   "currentTask": "Complete: plan, test build, QA loop, and report delivered",
-   "lastHeartbeat": "2026-11-30T06:25:00.000Z",
-   "observedAt": "2026-11-30T06:25:00.000Z",
-   "needsUser": false,
-   "category": "blocktales"
-  },
-  {
    "agentId": "team-improvement-cycle",
    "name": "Improvement Cycle",
    "role": "coordinator",
@@ -2815,20 +2815,6 @@
    "observedAt": "2026-11-30T06:23:57.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki Lead Alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check ran clean: 0 new leads, 0 rows fetched, exit 0.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-30T06:22:30.000Z",
-   "observedAt": "2026-11-30T06:22:30.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "gt-253-drone-audit",
@@ -4187,6 +4173,34 @@
    "observedAt": "2026-11-29T11:21:00.000Z",
    "needsUser": false,
    "category": "automation-sprints"
+  },
+  {
+   "agentId": "team-fact-checker",
+   "name": "fact-checker",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Fact check: competitor pricing claims",
+   "detail": "Done: 51 claims vs 11 primary pages; 47 confirmed, 1 contradicted, 1 unverified, 2 split; 6 corrections applied by lead. Posted by job lead.",
+   "currentTask": "Complete: verification table at jobs/GT-20261129-231-reports/fact-checker.md",
+   "lastHeartbeat": "2026-11-29T11:21:00.000Z",
+   "observedAt": "2026-11-29T11:21:00.000Z",
+   "needsUser": false,
+   "category": "automation-sprints"
+  },
+  {
+   "agentId": "team-routing-panel-820",
+   "name": "Routing Panel 820",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing Panel 820",
+   "detail": "Panel picks filed by parent carry: Watcher, Watcher, Watcher, Data Integrity Auditor, QA Tester.",
+   "currentTask": "Panel 820 complete",
+   "lastHeartbeat": "2026-11-29T11:17:00.000Z",
+   "observedAt": "2026-11-29T11:17:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   }
  ]
 }
