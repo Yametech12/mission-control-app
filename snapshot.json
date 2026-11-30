@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T19:52:30.000Z",
- "summary": "Chatsuki lead alert check: 0 new leads, 0 alerts sent.",
+ "generatedAt": "2026-11-30T20:01:10.000Z",
+ "summary": "SEC-T2 specialist solver done: sweep audit delivered, CSP gap closed, 3 Medium findings",
  "agents": [
   {
    "agentId": null,
@@ -2803,32 +2803,32 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle-sec-t2-specialist",
+   "name": "SEC-T2 Specialist Solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SEC-T2 specialist solver done",
+   "detail": "Sweep audit delivered: CSP gap closed live, 3 Medium, 1 Low, 3 Informational, 0 error leaks.",
+   "currentTask": "SEC-T2 sweep audit delivered",
+   "lastHeartbeat": "2026-11-30T20:01:10.000Z",
+   "observedAt": "2026-11-30T20:01:10.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK at 03:51 PHT: 0 new leads, 0 alerts sent, watermark unchanged.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-30T19:52:30.000Z",
-   "observedAt": "2026-11-30T19:52:30.000Z",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Exit 0.",
+   "currentTask": "Lead poll complete, 0 new leads",
+   "lastHeartbeat": "2026-11-30T19:57:30.000Z",
+   "observedAt": "2026-11-30T19:57:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 921: SEC-T2 solvers",
-   "detail": "Cycle 921 done: SEC-T2 solver pair dispatched; collection in cycle 922. Scoreboard 46/13/20.",
-   "currentTask": "Cycle 921: SEC-T2 solver pair dispatched",
-   "lastHeartbeat": "2026-11-30T19:49:32.000Z",
-   "observedAt": "2026-11-30T19:49:32.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-sec-t1-generic",
