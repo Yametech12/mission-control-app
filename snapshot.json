@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T07:47:00.000Z",
- "summary": "GT-254 implementation done and verified; screenshots in progress",
+ "generatedAt": "2026-11-30T08:20:00.000Z",
+ "summary": "GT-254 complete: workbench dashboard on preview branch, verified, awaiting owner verdict",
  "agents": [
   {
    "agentId": null,
@@ -155,20 +155,6 @@
    "observedAt": "2026-11-28T08:59:05.000Z",
    "needsUser": true,
    "category": "Infrastructure"
-  },
-  {
-   "agentId": null,
-   "name": "Shadow Army 1h track freshness failing",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Shadow Army 1h track freshness failing",
-   "detail": "Check 3 failed 7 times in a row (15:07-16:05 PHT): candidate-b 1h track 4 hourly candles behind, 0 GAP rows; 4h tracks fine. Owner alert already due.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-11-28T08:08:04.000Z",
-   "needsUser": false,
-   "category": "Trading"
   },
   {
    "agentId": "gt180-kronos-execution",
@@ -955,30 +941,16 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "gt-chatsuki-workbench-build",
-   "name": "Dashboard Workbench Build",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Chatsuki dashboard workbench build (GT-254)",
-   "detail": "Workbench layout implemented in RealDashboard + demo mode; 67/67 tests pass, tsc clean, build exit 0. Screenshots next.",
-   "currentTask": "Layout implemented; tests 67/67, tsc clean, build OK; taking screenshots",
-   "lastHeartbeat": "2026-11-30T07:47:00.000Z",
-   "observedAt": "2026-11-30T07:47:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
    "agentId": "kogama-remotion-engine",
    "name": "kogama-remotion-engine",
    "role": "builder",
    "agentStatus": "active",
    "status": "working",
    "title": "BlockTales Remotion sample v3",
-   "detail": "Test stills verified: narration held until title dissolves, two map uses now different crops. Full 720x1280 render running.",
-   "currentTask": "Rendering out/sample-v3.mp4 at full size",
-   "lastHeartbeat": "2026-11-30T07:33:00.000Z",
-   "observedAt": "2026-11-30T07:33:00.000Z",
+   "detail": "10x pass implemented and still-checked: frame-1 hook plate, title over map art, per-scene motion, 9-frame crossfades, polished captions, uniform grade and vignette, GT112 SFX stem, stronger end card.",
+   "currentTask": "Rendering upgraded out/sample-v3.mp4 at full size",
+   "lastHeartbeat": "2026-11-30T07:52:00.000Z",
+   "observedAt": "2026-11-30T07:52:00.000Z",
    "needsUser": false,
    "category": "blocktales"
   },
@@ -2705,6 +2677,20 @@
    "category": "Audit"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Cycle 888 sealing LP retest",
+   "detail": "Sealing LP-R1 to LP-R3 (18 files) under the cycle 199 differential rule; judging lands cycle 889, routing check stays 890.",
+   "currentTask": "Seal Livestream Producer retest pairs",
+   "lastHeartbeat": "2026-11-30T07:36:00.000Z",
+   "observedAt": null,
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
    "agentId": "gt186-raw-archive",
    "name": "GT-186 Raw Archive",
    "role": "builder",
@@ -2817,32 +2803,32 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt-chatsuki-workbench-build",
+   "name": "Dashboard Workbench Build",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki dashboard workbench build (GT-254)",
+   "detail": "Branch workbench-dashboard @ 70741ee. Tests 67/67, tsc clean, build exit 0. Preview READY (URL in build report). 13 screenshots filed. Not merged; production untouched.",
+   "currentTask": "Complete: branch workbench-dashboard @ 70741ee, preview READY, report filed",
+   "lastHeartbeat": "2026-11-30T08:20:00.000Z",
+   "observedAt": "2026-11-30T08:20:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK at 15:31 PHT: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
+   "detail": "Check ran OK: 0 new leads, 0 rows fetched. No Telegram alert needed.",
    "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-30T07:35:00.000Z",
-   "observedAt": "2026-11-30T07:35:00.000Z",
+   "lastHeartbeat": "2026-11-30T07:37:00.000Z",
+   "observedAt": "2026-11-30T07:37:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Cycle 887 complete: LP-R2 verified, LP-R3 in flight",
-   "detail": "LP-R2 pair parent-verified (specialist gate 72/72, generic 51/51; K1 to K7 PASS both). LP-R3 solver pair dispatched; collection cycle 888.",
-   "currentTask": "Cycle 887 done; LP-R3 pair in flight",
-   "lastHeartbeat": "2026-11-30T07:26:00.000Z",
-   "observedAt": "2026-11-30T07:26:00.000Z",
-   "needsUser": false,
-   "category": "validation"
   },
   {
    "agentId": "ps2-judge-r1",
