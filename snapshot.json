@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T08:18:00.000Z",
- "summary": "GT-256 complete: all five Chatsuki reports consolidated into one decision document with code-verified verdicts, a ranked fix list, exclusions, owner decisions D1-D8, and a draft plan skeleton.",
+ "generatedAt": "2026-11-30T08:12:00.000Z",
+ "summary": "Chatsuki lead alert check completed: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2803,6 +2803,20 @@
    "category": "blocktales"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran OK: 0 new lead alerts, 0 rows fetched.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-30T08:12:00.000Z",
+   "observedAt": "2026-11-30T08:12:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Team Improvement Cycle",
    "role": "coordinator",
@@ -2829,20 +2843,6 @@
    "observedAt": "2026-11-30T08:08:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-30T08:07:30.000Z",
-   "observedAt": "2026-11-30T08:07:30.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "cse-quick-check-1600",
