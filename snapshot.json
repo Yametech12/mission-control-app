@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T06:16:30.000Z",
- "summary": "Improvement cycle 931 started: sealing the Threat Hunter first-validation pairs.",
+ "generatedAt": "2026-12-01T06:23:00.000Z",
+ "summary": "Improvement cycle 931 complete: Threat Hunter pairs sealed for blind judging in cycle 932.",
  "agents": [
   {
    "agentId": null,
@@ -925,20 +925,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 931: sealing Threat Hunter",
-   "detail": "Cycle 931 started: sealing Threat Hunter TH-T1, TH-T2, TH-T3 pairs for blind judging in cycle 932.",
-   "currentTask": "Cycle 931: sealing Threat Hunter TH-T1 to TH-T3 pairs",
-   "lastHeartbeat": "2026-12-01T06:16:30.000Z",
-   "observedAt": "2026-12-01T06:16:30.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   },
   {
    "agentId": "team-improvement-cycle-th-t3-specialist",
@@ -2859,16 +2845,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 931: Threat Hunter sealed",
+   "detail": "Cycle 931 done: Threat Hunter TH-T1, TH-T2, TH-T3 sealed (SEAL_OK, 0 identity hits); judging cycle 932. Scoreboard 46 validated, 13 flagged, 20 unvalidated.",
+   "currentTask": "Cycle 931 complete: Threat Hunter pairs sealed",
+   "lastHeartbeat": "2026-12-01T06:23:00.000Z",
+   "observedAt": "2026-12-01T06:23:00.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki Lead Alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check done: 0 new leads, 0 rows fetched. No alerts sent.",
-   "currentTask": "Lead alert check complete, no new leads",
-   "lastHeartbeat": "2026-11-30T22:18:00.000Z",
-   "observedAt": "2026-11-30T22:18:00.000Z",
+   "detail": "Lead check done: 0 new leads, 0 rows fetched, exit 0",
+   "currentTask": "Chatsuki lead alert check complete, 0 new leads",
+   "lastHeartbeat": "2026-11-30T22:22:03.000Z",
+   "observedAt": "2026-11-30T22:22:03.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4243,20 +4243,6 @@
    "observedAt": "2026-11-29T21:44:23.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
-  },
-  {
-   "agentId": "da-t2-generic-solver",
-   "name": "DA-T2 generic solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DA-T2 generic solver (cycle 854 re-run)",
-   "detail": "DA-T2 generic solver done (cycle 854 re-run, gate 106/106); parent carries this item, solver posted its own snapshots too.",
-   "currentTask": "DA-T2 generic audit complete, parent-verified",
-   "lastHeartbeat": "2026-11-29T21:30:42.000Z",
-   "observedAt": "2026-11-29T21:30:42.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   }
  ]
 }
