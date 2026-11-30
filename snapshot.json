@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T04:57:00.000Z",
- "summary": "GT-250: Wink Desk v3 deepening pass (typography-first) is underway.",
+ "generatedAt": "2026-11-30T05:01:00.000Z",
+ "summary": "Shadow Army Scout round 4: datasets verified, report being written with the new testing ease criterion applied.",
  "agents": [
   {
    "agentId": null,
@@ -955,16 +955,30 @@
    "category": "Trading sprint"
   },
   {
+   "agentId": "shadow-scout-thesis-r4",
+   "name": "shadow-scout-thesis-r4",
+   "role": "researcher",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Thesis scout round 4",
+   "detail": "Round 4: 20 datasets verified by web search; writing report with Testing ease line on every candidate per owner order",
+   "currentTask": "Writing round 4 report with testing ease scored per owner criterion",
+   "lastHeartbeat": "2026-11-30T05:01:00.000Z",
+   "observedAt": "2026-11-30T05:01:00.000Z",
+   "needsUser": false,
+   "category": "thesis-scout"
+  },
+  {
    "agentId": "gt250-winkdesk-100x",
    "name": "Wink Desk v3 lead",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
    "title": "GT-250 Chatsuki redesign exploration round 2",
-   "detail": "Wink Desk v3 deepening pass started: typography system first, then spacing, UI states, measured contrast, re-render, strip test.",
-   "currentTask": "S1 audit: inspecting font masters (Fraunces SOFT axis, JetBrains and Jakarta cmaps for U+20B1)",
-   "lastHeartbeat": "2026-11-30T04:57:00.000Z",
-   "observedAt": "2026-11-30T04:57:00.000Z",
+   "detail": "Accessibility audit: 18 text pairs, 3 fail (all #8A7CB8), replacement token computed; 9 of 14 tap targets under 44px. Peso patch renders verified.",
+   "currentTask": "Fonts engineered, accessibility audit in, typography audit running; rebuild next",
+   "lastHeartbeat": "2026-11-30T05:00:00.000Z",
+   "observedAt": "2026-11-30T05:00:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -2831,20 +2845,6 @@
    "category": "thesis"
   },
   {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran 12:51 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-11-30T04:51:49.000Z",
-   "observedAt": "2026-11-30T04:51:49.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
    "agentId": "team-product-shot-specialist-ps-r3-judge",
    "name": "PS-R3 Judge",
    "role": "auditor",
@@ -4212,6 +4212,20 @@
    "detail": "Posted by job lead: generic SW-R2 run complete, gate 46/46 exit 0, 249.7s.",
    "currentTask": "SW-R2 generic run complete",
    "lastHeartbeat": "2026-11-29T10:22:28.000Z",
+   "observedAt": "2026-11-29T10:25:00.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
+   "agentId": "team-scriptwriter",
+   "name": "Scriptwriter",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Scriptwriter SW-R2 specialist run",
+   "detail": "Posted by job lead: specialist SW-R2 run complete, gate 58/58 exit 0, 360s.",
+   "currentTask": "SW-R2 specialist run complete",
+   "lastHeartbeat": "2026-11-29T10:24:18.000Z",
    "observedAt": "2026-11-29T10:25:00.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
