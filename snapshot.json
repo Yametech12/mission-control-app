@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T11:57:00.000Z",
- "summary": "Cycle 903 complete: Coursework Planner sealed, judging 904.",
+ "generatedAt": "2026-11-30T12:05:30.000Z",
+ "summary": "CPW-T2 judging complete: B wins 8.75 vs A 8.00; both gates exit 0 (A 47, B 66 assertions).",
  "agents": [
   {
    "agentId": null,
@@ -925,6 +925,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Cycle 904: Coursework Planner judging",
+   "detail": "Cycle 904 judging Coursework Planner first validation, 3 fresh QA judges on sealed CPW pairs.",
+   "currentTask": "Cycle 904: judging Coursework Planner CPW-T1 to CPW-T3",
+   "lastHeartbeat": "2026-11-30T12:03:30.000Z",
+   "observedAt": "2026-11-30T12:03:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "gt-chatsuki-phase3",
@@ -2775,32 +2789,60 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-cpw-judge-t2",
+   "name": "CPW-T2 Judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CPW-T2 judging",
+   "detail": "CPW-T2 judged: B wins 8.75 vs A 8.00. Gates re-run clean: A 47 assertions, B 66, both exit 0. Judgement filed.",
+   "currentTask": "CPW-T2 judging complete: B wins 8.75 vs A 8.00",
+   "lastHeartbeat": "2026-11-30T12:05:30.000Z",
+   "observedAt": "2026-11-30T12:05:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-cpw-judge-t1",
+   "name": "CPW-T1 Judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CPW-T1 judging",
+   "detail": "CPW-T1 judged: A 7.75, B 8.5. B wins on verified-closed count and clear-call caution. Both gates re-run exit 0.",
+   "currentTask": "CPW-T1 judging complete",
+   "lastHeartbeat": "2026-11-30T12:04:59.000Z",
+   "observedAt": "2026-11-30T12:04:59.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-cpw-judge-t3",
+   "name": "CPW-T3 Judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CPW-T3 judging",
+   "detail": "Blind judgement done. A 8.00, B 8.25. Winner B on timeline granularity and re-audit detail. Gates re-run: A 40, B 51, both exit 0.",
+   "currentTask": "CPW-T3 judging complete",
+   "lastHeartbeat": "2026-11-30T12:04:44.000Z",
+   "observedAt": "2026-11-30T12:04:44.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK at 19:56 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-11-30T11:57:00.000Z",
-   "observedAt": "2026-11-30T11:57:00.000Z",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
+   "currentTask": "Chatsuki new-lead alert check complete",
+   "lastHeartbeat": "2026-11-30T12:02:30.000Z",
+   "observedAt": "2026-11-30T12:02:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 903: seal Coursework Planner",
-   "detail": "Coursework Planner sealed: SEAL_OK first run, 18 neutral files, all six neutral gates exit 0 at collection counts. Judging 904.",
-   "currentTask": "Cycle 903 sealed; judging lands cycle 904",
-   "lastHeartbeat": "2026-11-30T11:57:00.000Z",
-   "observedAt": "2026-11-30T11:57:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "cpw-t2-specialist",
@@ -4145,34 +4187,6 @@
    "observedAt": "2026-11-29T16:47:00.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
-  },
-  {
-   "agentId": "team-lp-t1-specialist",
-   "name": "LP-T1 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "LP-T1 specialist solver complete",
-   "detail": "LP-T1 specialist done (posted by parent): checklist 6,125 bytes, gate 59/59 exit 0, 138s.",
-   "currentTask": "LP-T1 specialist checklist done",
-   "lastHeartbeat": "2026-11-29T16:44:17.000Z",
-   "observedAt": "2026-11-29T16:47:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
-   "agentId": "team-improvement-cycle-judge-ps-t1",
-   "name": "PS-T1 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "PS-T1 judging",
-   "detail": "PS-T1 judge start item carried by parent; completion posted by the judge.",
-   "currentTask": "PS-T1 judging filed (tie 6.75 vs 6.75); start snapshot carried by parent",
-   "lastHeartbeat": "2026-11-29T16:28:00.000Z",
-   "observedAt": "2026-11-29T16:28:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
