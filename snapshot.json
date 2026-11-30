@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T10:31:30.000Z",
- "summary": "Ghostname Team validation loop cycle 897: judging the Panel Simulator retest (PSIM-R1 to R3).",
+ "generatedAt": "2026-11-30T10:36:00.000Z",
+ "summary": "Ghostname Team validation loop cycle 897 complete: Panel Simulator VALIDATED 8.75 / 7.67. Scoreboard now 44 validated, 13 flagged, 22 unvalidated of 79.",
  "agents": [
   {
    "agentId": null,
@@ -925,20 +925,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 897: PSIM retest judging",
-   "detail": "Cycle 897 judging Panel Simulator retest: 3 fresh QA judges on PSIM-R1 to R3, blind, sealed mapping unread.",
-   "currentTask": "Cycle 897: judging Panel Simulator retest PSIM-R1 to R3",
-   "lastHeartbeat": "2026-11-30T10:31:30.000Z",
-   "observedAt": "2026-11-30T10:31:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "gt-chatsuki-phase3",
@@ -2789,6 +2775,62 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 897: PSIM retest judging",
+   "detail": "Cycle 897 complete: Panel Simulator VALIDATED 8.75/7.67, 3 wins, 0 losses, net +1.08. Scoreboard now 44 validated, 13 flagged, 22 unvalidated of 79.",
+   "currentTask": "Cycle 897 complete: Panel Simulator VALIDATED 8.75 / 7.67",
+   "lastHeartbeat": "2026-11-30T10:36:00.000Z",
+   "observedAt": "2026-11-30T10:36:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-improvement-cycle-judge-psim-r1",
+   "name": "PSIM-R1 Judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Judge PSIM-R1",
+   "detail": "PSIM-R1 judged (posted by parent): candidate B wins 8.75 vs 8.00. Both gates re-ran exit 0; no identity leak.",
+   "currentTask": "PSIM-R1 judged: specialist win 8.75 vs 8.00",
+   "lastHeartbeat": "2026-11-30T10:36:00.000Z",
+   "observedAt": "2026-11-30T10:36:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-improvement-cycle-judge-psim-r2",
+   "name": "PSIM-R2 Judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Judge PSIM-R2",
+   "detail": "PSIM-R2 judged (posted by parent): candidate B wins 8.75 vs 7.50. Both gates re-ran exit 0; no identity leak.",
+   "currentTask": "PSIM-R2 judged: specialist win 8.75 vs 7.50",
+   "lastHeartbeat": "2026-11-30T10:36:00.000Z",
+   "observedAt": "2026-11-30T10:36:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-improvement-cycle-judge-psim-r3",
+   "name": "PSIM-R3 Judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Judge PSIM-R3",
+   "detail": "PSIM-R3 judged (posted by parent): candidate B wins 8.75 vs 7.50. Both gates re-ran exit 0; no identity leak.",
+   "currentTask": "PSIM-R3 judged: specialist win 8.75 vs 7.50",
+   "lastHeartbeat": "2026-11-30T10:36:00.000Z",
+   "observedAt": "2026-11-30T10:36:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "gt-260-backend-prep",
    "name": "gt-260-backend-prep",
    "role": "builder",
@@ -2809,10 +2851,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check done: 0 new leads, 0 rows fetched, exit 0. No alerts sent.",
-   "currentTask": "Chatsuki lead alert check done, 0 new leads",
-   "lastHeartbeat": "2026-11-30T10:27:05.000Z",
-   "observedAt": "2026-11-30T10:27:05.000Z",
+   "detail": "Lead alert check done: 0 new leads, 0 rows fetched, exit 0.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-11-30T10:32:11.000Z",
+   "observedAt": "2026-11-30T10:32:11.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4131,62 +4173,6 @@
    "observedAt": "2026-11-29T14:45:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "judge-sw2-r2",
-   "name": "SW2-R2 blind judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "SW2-R2 blind judge",
-   "detail": "SW2-R2 judged: A wins 8.75 to 7.75. Gates re-run: A 105/105 pass, B 70/70 in place (crashes in neutral folder). Judgement filed.",
-   "currentTask": "SW2-R2 blind judging complete, A wins 8.75 to 7.75",
-   "lastHeartbeat": "2026-11-29T14:20:00.000Z",
-   "observedAt": "2026-11-29T14:20:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team:gt-234-backend",
-   "name": "GT-234 Backend Coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-234 Chatsuki backend build",
-   "detail": "Complete. Backend report filed. Open parent steps: run 002_grants.sql, configure the Google provider, create RLS test users; then the gate live run and keep-alive proof follow.",
-   "currentTask": "Done: final report at GT-20261129-234-reports/backend-report.md",
-   "lastHeartbeat": "2026-11-29T14:09:00.000Z",
-   "observedAt": "2026-11-29T14:09:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki-backend"
-  },
-  {
-   "agentId": "team:gt-234-systems-builder",
-   "name": "GT-234 Systems Builder",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-234 Systems Builder (Phase B wiring)",
-   "detail": "Completed and verified: supabase-js client, auth helpers, typed data layer, session restore, dashboard guard. Posted by the job lead; the builder session had no savesnapshot access.",
-   "currentTask": "Done: Phase B wiring (0d89718, 4706b61, a4fae8d)",
-   "lastHeartbeat": "2026-11-29T14:09:00.000Z",
-   "observedAt": "2026-11-29T14:09:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki-backend"
-  },
-  {
-   "agentId": "team:gt-234-site-builder",
-   "name": "GT-234 Site Builder",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-234 Site Builder (Phase C dashboard)",
-   "detail": "Completed and QA-verified: real-mode dashboard, connections records, price sheet editor, bookings view, single-source sheet; demo mode untouched. Posted by the job lead; the builder session had no savesnapshot access.",
-   "currentTask": "Done: Phase C (48b7255, a90ab09, 066b630)",
-   "lastHeartbeat": "2026-11-29T14:09:00.000Z",
-   "observedAt": "2026-11-29T14:09:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki-backend"
   }
  ]
 }
