@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T16:47:00.000Z",
- "summary": "Chatsuki lead alert check complete: no new leads.",
+ "generatedAt": "2026-12-01T16:52:00.000Z",
+ "summary": "Chatsuki lead alert check done: no new leads.",
  "agents": [
   {
    "agentId": null,
@@ -897,6 +897,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team validation loop, cycle 1012",
+   "detail": "Cycle 1012: sealing Fulfillment Operator FO-T1 to FO-T3 pairs for blind judging (cycle 1013).",
+   "currentTask": "Sealing Fulfillment Operator FO-T1 to FO-T3 pairs for blind judging",
+   "lastHeartbeat": "2026-12-01T16:52:18.000Z",
+   "observedAt": "2026-12-01T16:52:18.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2832,15 +2846,15 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead check complete: 0 new leads, 0 rows fetched, exit 0.",
-   "currentTask": "Lead check complete, no new leads",
-   "lastHeartbeat": "2026-12-01T16:47:00.000Z",
-   "observedAt": "2026-12-01T16:47:00.000Z",
+   "detail": "Done: 0 new lead alert(s), 0 row(s) fetched. No new leads.",
+   "currentTask": "Lead check complete.",
+   "lastHeartbeat": "2026-12-01T16:52:00.000Z",
+   "observedAt": "2026-12-01T16:52:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -2867,20 +2881,6 @@
    "title": "FO-T3 specialist solver",
    "detail": "FO-T3 report delivered and verified: 12,208 bytes, 2,189 words, 129s. Posted by parent.",
    "currentTask": "FO-T3 report delivered",
-   "lastHeartbeat": "2026-12-01T16:43:00.000Z",
-   "observedAt": "2026-12-01T16:43:00.000Z",
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1011: FO-T3 pair collected",
-   "detail": "FO-T3 pair collected and verified (specialist 2,189 words, generic 1,628 words); no verdict; sealing cycle 1012.",
-   "currentTask": "Cycle 1011 complete",
    "lastHeartbeat": "2026-12-01T16:43:00.000Z",
    "observedAt": "2026-12-01T16:43:00.000Z",
    "needsUser": false,
@@ -4229,6 +4229,20 @@
    "observedAt": "2026-12-01T01:47:20.000Z",
    "needsUser": false,
    "category": "ghostname-team"
+  },
+  {
+   "agentId": "cse-quick-check-0930",
+   "name": "CSE Quick Check 09:30",
+   "role": "poster",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CSE Quick Check 09:30",
+   "detail": "Verbal C1-V019 live; answer C agreed by all; groups: 1181804859726035 live, CSExamReview pending.",
+   "currentTask": "Done: Page post live, hook comment verified, group copies complete",
+   "lastHeartbeat": "2026-12-01T01:35:00.000Z",
+   "observedAt": "2026-12-01T01:35:00.000Z",
+   "needsUser": false,
+   "category": "cse-posting"
   }
  ]
 }
