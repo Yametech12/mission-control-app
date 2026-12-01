@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T18:01:49.000Z",
- "summary": "Chatsuki lead alert check: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-12-01T18:05:34.000Z",
+ "summary": "Improvement cycle 1018 sealing Knowledge Manager pairs.",
  "agents": [
   {
    "agentId": null,
@@ -897,6 +897,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1018",
+   "detail": "Cycle 1018 started: sealing KM-T1, KM-T2, KM-T3 pairs for blind judging in cycle 1019.",
+   "currentTask": "Cycle 1018: sealing the three Knowledge Manager pairs",
+   "lastHeartbeat": "2026-12-01T18:05:34.000Z",
+   "observedAt": "2026-12-01T18:05:34.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2837,26 +2851,12 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T18:01:49.000Z",
-   "observedAt": "2026-12-01T18:01:49.000Z",
+   "detail": "Check done 02:06 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-01T18:08:00.000Z",
+   "observedAt": "2026-12-01T18:08:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team validation loop cycle 1017",
-   "detail": "Cycle 1017 done: KM-T3 pair collected and parent-verified, no verdict; sealing cycle 1018, judging 1019.",
-   "currentTask": "Cycle 1017 complete: KM-T3 pair collected and verified",
-   "lastHeartbeat": "2026-12-01T18:00:22.000Z",
-   "observedAt": "2026-12-01T18:00:22.000Z",
-   "needsUser": false,
-   "category": "validation"
   },
   {
    "agentId": "km-t3-generic",
@@ -4226,6 +4226,20 @@
    "detail": "AC-T2 generic: 29,649 bytes, all text pairs pass, warning clears 5.35/4.88/5.35. Posted by parent.",
    "currentTask": "AC-T2 generic run complete",
    "lastHeartbeat": "2026-12-01T04:21:19.000Z",
+   "observedAt": "2026-12-01T04:22:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-improvement-cycle-ac-t2-specialist",
+   "name": "AC-T2 Specialist Solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "AC-T2 specialist solver",
+   "detail": "AC-T2 specialist: 19,691 bytes, 26 pairs, 21 pass, warning clears 5.35/4.88/5.35. Posted by parent.",
+   "currentTask": "AC-T2 specialist run complete",
+   "lastHeartbeat": "2026-12-01T04:17:06.000Z",
    "observedAt": "2026-12-01T04:22:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
