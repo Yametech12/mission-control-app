@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T16:43:00.000Z",
- "summary": "Improvement cycle 1011 done: FO-T3 pair collected and parent-verified; no verdict; sealing cycle 1012, judging cycle 1013.",
+ "generatedAt": "2026-12-01T16:47:00.000Z",
+ "summary": "Chatsuki lead alert check complete: no new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2831,6 +2831,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Lead check complete: 0 new leads, 0 rows fetched, exit 0.",
+   "currentTask": "Lead check complete, no new leads",
+   "lastHeartbeat": "2026-12-01T16:47:00.000Z",
+   "observedAt": "2026-12-01T16:47:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "fo-t3-generic",
    "name": "FO-T3 generic solver",
    "role": "builder",
@@ -2871,20 +2885,6 @@
    "observedAt": "2026-12-01T16:43:00.000Z",
    "needsUser": false,
    "category": "validation"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. No new leads.",
-   "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-12-01T16:42:00.000Z",
-   "observedAt": "2026-12-01T16:42:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-routing-panel",
