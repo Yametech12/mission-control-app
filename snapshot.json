@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T02:47:00.000Z",
- "summary": "Chatsuki lead alert check completed: 0 new leads.",
+ "generatedAt": "2026-12-01T02:54:00.000Z",
+ "summary": "QA-T1 re-judgement cycle 947 started",
  "agents": [
   {
    "agentId": null,
@@ -928,17 +928,17 @@
   },
   {
    "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
+   "name": "Improvement cycle",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Cycle 946 started: QA-T1 re-seal",
-   "detail": "Cycle 946 started: QA-T1-only re-seal, fresh randomization, working-basis sentences neutralized.",
-   "currentTask": "Cycle 946: QA-T1-only re-seal with working-basis fix",
-   "lastHeartbeat": "2026-12-01T02:42:30.000Z",
-   "observedAt": "2026-12-01T02:42:30.000Z",
+   "title": "Improvement cycle 947",
+   "detail": "QA-T1 clean re-judgement: one fresh QA judge scores the re-sealed QA-T1 pair blind.",
+   "currentTask": "Cycle 947 QA-T1 re-judgement",
+   "lastHeartbeat": "2026-12-01T02:54:30.000Z",
+   "observedAt": "2026-12-01T02:54:30.000Z",
    "needsUser": false,
-   "category": "team"
+   "category": "ghostnames-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2874,15 +2874,15 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran 10:46 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
+   "detail": "Check ran OK: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T02:47:00.000Z",
-   "observedAt": "2026-12-01T02:47:00.000Z",
+   "lastHeartbeat": "2026-12-01T02:53:00.000Z",
+   "observedAt": "2026-12-01T02:53:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
