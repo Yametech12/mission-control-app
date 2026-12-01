@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T22:03:00.000Z",
- "summary": "Chatsuki lead alert check done: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-12-01T22:08:04.000Z",
+ "summary": "Cycle 1037 sealing Subscriptions Auditor pairs.",
  "agents": [
   {
    "agentId": null,
@@ -911,6 +911,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1037",
+   "detail": "Cycle 1037 started: sealing the three Subscriptions Auditor pairs for blind judging in cycle 1038.",
+   "currentTask": "Cycle 1037: sealing the three Subscriptions Auditor pairs",
+   "lastHeartbeat": "2026-12-01T22:08:04.000Z",
+   "observedAt": "2026-12-01T22:08:04.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2846,31 +2860,17 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alert(s), 0 row(s) fetched. No alerts needed.",
-   "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-12-01T22:03:00.000Z",
-   "observedAt": "2026-12-01T22:03:00.000Z",
+   "detail": "Check done 06:06 PHT Dec 2: 0 new leads, 0 alerts sent, exit 0.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T22:07:00.000Z",
+   "observedAt": "2026-12-01T22:07:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1036",
-   "detail": "Cycle 1036 done: SA-T3 pair verified (specialist 5,527 bytes, 911 words, 74s; generic 4,476 bytes, 764 words, 92s). No verdict; sealing cycle 1037, judging 1038.",
-   "currentTask": "Cycle 1036 complete: SA-T3 pair collected and verified",
-   "lastHeartbeat": "2026-12-01T22:00:00.000Z",
-   "observedAt": "2026-12-01T22:00:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-sa-t3-generic",
@@ -4239,6 +4239,20 @@
    "title": "DRT-T3 generic solver",
    "detail": "Generic DRT-T3 complete: 26,045 bytes, 1 Major 5 Minor, 643s; carried by parent, no solver snapshot reported.",
    "currentTask": "DRT-T3 generic report delivered and verified",
+   "lastHeartbeat": "2026-12-01T07:53:07.000Z",
+   "observedAt": "2026-12-01T07:53:07.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
+   "agentId": "team-drt-t3-specialist",
+   "name": "DRT-T3 specialist",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DRT-T3 specialist solver",
+   "detail": "Specialist DRT-T3 complete: 24,064 bytes, 2 Major 4 Minor, 839s; posted its own completion snapshot.",
+   "currentTask": "DRT-T3 specialist report delivered and verified",
    "lastHeartbeat": "2026-12-01T07:53:07.000Z",
    "observedAt": "2026-12-01T07:53:07.000Z",
    "needsUser": false,
