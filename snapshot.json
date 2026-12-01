@@ -1,76 +1,76 @@
 {
- "generatedAt": "2026-12-01T14:13:00.000Z",
- "summary": "Cycle 1001: Bookkeeper judged blind, not validated; card rewritten.",
+ "generatedAt": "2026-12-01T14:16:26.000Z",
+ "summary": "22:16 PHT check: no runs active and no artifact builds running. 5 attention items, including Manus keep-alive blocked by the offline owner browser and 3 long-running delivery or failure blocks. Frequent checks completed cleanly; scout report due 22:45.",
  "agents": [
   {
    "agentId": null,
-   "name": "TG session watchdog blocked",
+   "name": "Chatsuki x Manus keep-alive exchange",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "TG session watchdog blocked",
-   "detail": "114 consecutive failures; delivery blocked because its WhatsApp chat needs account action. Last success Oct 6.",
+   "title": "Chatsuki x Manus keep-alive exchange",
+   "detail": "Blocked: owner Chrome device browser offline, 166th consecutive blocked run. No message pasted to Manus; queue unchanged, next item vertical copy drafts.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-01T13:16:20.000Z",
+   "observedAt": "2026-12-01T14:04:23.000Z",
    "needsUser": true,
-   "category": "telegram"
+   "category": "Chatsuki"
   },
   {
    "agentId": null,
-   "name": "Zulti Monday promo check failing",
+   "name": "TG session watchdog",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Zulti Monday promo check failing",
-   "detail": "4 consecutive failures; last run Nov 30 failed with no recorded reason, last success Nov 4. Next run Mon Dec 7, 09:00 PHT.",
+   "title": "TG session watchdog",
+   "detail": "Paused: WhatsApp chat it posts to can no longer receive results; 115 consecutive failures. Last success Oct 6; latest run failed on spawn error.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-01T13:16:20.000Z",
+   "observedAt": "2026-12-01T13:46:36.000Z",
+   "needsUser": true,
+   "category": "Telegram"
+  },
+  {
+   "agentId": null,
+   "name": "Whop Townhall product posts",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Whop Townhall product posts",
+   "detail": "Paused: WhatsApp delivery chat can no longer receive results; 112 consecutive failures. Last success Nov 3; no posts delivered.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-01T08:35:21.000Z",
+   "needsUser": true,
+   "category": "Whop"
+  },
+  {
+   "agentId": null,
+   "name": "Memory daily backup to Google Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "Failed again Nov 30, 27 consecutive failures, last success Nov 4. No reason recorded in status; next attempt tonight 23:30 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-30T15:26:47.000Z",
    "needsUser": false,
-   "category": "zulti"
+   "category": "Backup"
   },
   {
    "agentId": null,
-   "name": "Memory daily backup failing",
+   "name": "Zulti Monday promo code check",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Memory daily backup failing",
-   "detail": "27 consecutive failures; last run Nov 30 failed with no recorded reason, last success Nov 4. Next attempt 23:30 PHT tonight.",
+   "title": "Zulti Monday promo code check",
+   "detail": "Failed Nov 30, 4 consecutive failures, last success Nov 4. No reason recorded; next check Mon Dec 7, 09:00 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-01T13:16:15.000Z",
-   "needsUser": true,
-   "category": "backup"
-  },
-  {
-   "agentId": null,
-   "name": "Whop Townhall posts blocked",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Whop Townhall posts blocked",
-   "detail": "112 consecutive failures; delivery blocked since Nov 3 because its WhatsApp chat needs account action. Last success Nov 3.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-01T13:16:15.000Z",
-   "needsUser": true,
-   "category": "whop"
-  },
-  {
-   "agentId": null,
-   "name": "Chatsuki x Manus keep-alive blocked",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki x Manus keep-alive blocked",
-   "detail": "Blocked: device offline since 20:46 PHT, 3 consecutive failures; last success 19:59 PHT. Retries automatically once the device is back.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-01T13:16:10.000Z",
-   "needsUser": true,
-   "category": "chatsuki"
+   "observedAt": "2026-11-30T00:56:30.000Z",
+   "needsUser": false,
+   "category": "Zulti"
   },
   {
    "agentId": "team-typography-specialist",
@@ -2831,6 +2831,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Done: 0 new lead alert(s), 0 row(s) fetched. No new leads.",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-12-01T14:17:00.000Z",
+   "observedAt": "2026-12-01T14:17:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "cc76c614-9498-4c8c-99b2-5bc1088bbfab",
+   "name": "BK-T1 QA judge",
+   "role": "auditor",
+   "agentStatus": "idle",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1001",
+   "detail": "Bookkeeper blind judging done: BK-T1/T2/T3 scored, run 8.67/8.25, 2 wins 1 loss, net +0.42, not a clear win, no VALIDATED mark. Scoreboard 49/13/17.",
+   "currentTask": "Bookkeeper BK-T1 blind judgement, cycle 1001",
+   "lastHeartbeat": "2026-12-01T14:08:35.000Z",
+   "observedAt": "2026-12-01T14:15:56.000Z",
+   "needsUser": false,
+   "category": "Ghostname Team"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Team Improvement Cycle",
    "role": "coordinator",
@@ -2843,20 +2871,6 @@
    "observedAt": "2026-12-01T14:13:00.000Z",
    "needsUser": false,
    "category": "ghostnam team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Exit 0: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Lead alert check complete, no new leads",
-   "lastHeartbeat": "2026-12-01T14:12:30.000Z",
-   "observedAt": "2026-12-01T14:12:30.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-bk-judge-t1",
@@ -2913,6 +2927,20 @@
    "observedAt": "2026-12-01T13:38:34.000Z",
    "needsUser": false,
    "category": "validation"
+  },
+  {
+   "agentId": "3dc6cf36-04c8-4a89-95c8-44f551686e16",
+   "name": "Final Exam browser task",
+   "role": "auditor",
+   "agentStatus": "idle",
+   "status": "completed",
+   "title": "Final Exam Google Form check",
+   "detail": "All 50 questions filled and double-checked 50/50 in the browser; form was not submitted.",
+   "currentTask": "Fill and double-check 50-question Final Exam form",
+   "lastHeartbeat": "2026-12-01T13:32:02.000Z",
+   "observedAt": "2026-12-01T13:31:59.000Z",
+   "needsUser": false,
+   "category": "School"
   },
   {
    "agentId": "team-bookkeeper-generic",
@@ -4201,34 +4229,6 @@
    "observedAt": "2026-11-30T22:35:25.000Z",
    "needsUser": false,
    "category": "ghost-knowledge-team validation"
-  },
-  {
-   "agentId": "cse-quick-check-6h",
-   "name": "CSE Quick Check 06:30",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Quick Check 06:30",
-   "detail": "06:30 Quick Check complete: General Information C1-G005 (President term, answer B, 6 years). Page post Public and verified; hook comment 8 posted. Groups: 959140462089787 live, 1874873903166428 pending approval. No removal or flag.",
-   "currentTask": "Done: C1-G005 live on Page + 2 group copies; answer drop due 12:15",
-   "lastHeartbeat": "2026-11-30T22:35:05.000Z",
-   "observedAt": "2026-11-30T22:35:05.000Z",
-   "needsUser": false,
-   "category": "cse-quick-check"
-  },
-  {
-   "agentId": "team-routing-panel-930",
-   "name": "Routing panel 930",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing panel cycle 930 (posted by parent)",
-   "detail": "Panel votes filed: Watcher x3, Data Integrity Auditor x2. Completion snapshot posted by panel.",
-   "currentTask": "Panel votes filed",
-   "lastHeartbeat": "2026-11-30T22:12:13.000Z",
-   "observedAt": "2026-11-30T22:12:13.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
