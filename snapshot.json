@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T18:40:50.000Z",
- "summary": "Cycle 1021: Incident Commander first validation opened (row 77, P3, rewrite 0, never tested); IC-T1 solver pair dispatched.",
+ "generatedAt": "2026-12-01T18:45:19.000Z",
+ "summary": "Cycle 1021 done: Incident Commander IC-T1 pair collected and parent-verified; IC-T2 runs cycle 1022, IC-T3 cycle 1023, sealing 1024, judging 1026. Scoreboard still 51 validated, 13 flagged, 15 unvalidated.",
  "agents": [
   {
    "agentId": null,
@@ -911,20 +911,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team validation loop cycle 1021",
-   "detail": "Cycle 1021 started: Incident Commander first validation, IC-T1 severity and escalation table solver pair dispatched.",
-   "currentTask": "Cycle 1021: Incident Commander IC-T1 solver pair",
-   "lastHeartbeat": "2026-12-01T18:40:50.000Z",
-   "observedAt": "2026-12-01T18:40:50.000Z",
-   "needsUser": false,
-   "category": "ghostnam team"
   },
   {
    "agentId": "cse-page-comment-watch",
@@ -2873,16 +2859,58 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team validation loop cycle 1021",
+   "detail": "Cycle 1021 done: Incident Commander IC-T1 pair collected and parent-verified (specialist 13,000 bytes, 85s; generic 10,601 bytes, 62s); IC-T2 runs cycle 1022.",
+   "currentTask": "Cycle 1021 complete: IC-T1 pair collected and filed",
+   "lastHeartbeat": "2026-12-01T18:45:19.000Z",
+   "observedAt": "2026-12-01T18:45:19.000Z",
+   "needsUser": false,
+   "category": "ghostnam team"
+  },
+  {
+   "agentId": "team-ic-t1-specialist",
+   "name": "IC-T1 Specialist Solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "IC-T1 specialist solver",
+   "detail": "IC-T1 specialist solver complete (posted by parent): deliverable 13,000 bytes, 2,197 words, 85s; snapshots saved.",
+   "currentTask": "IC-T1 specialist deliverable filed",
+   "lastHeartbeat": "2026-12-01T18:45:19.000Z",
+   "observedAt": "2026-12-01T18:45:19.000Z",
+   "needsUser": false,
+   "category": "ghostnam team"
+  },
+  {
+   "agentId": "team-ic-t1-generic",
+   "name": "IC-T1 Generic Solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "IC-T1 generic solver",
+   "detail": "IC-T1 generic solver complete (posted by parent): deliverable 10,601 bytes, 1,787 words, 62s; snapshots saved.",
+   "currentTask": "IC-T1 generic deliverable filed",
+   "lastHeartbeat": "2026-12-01T18:45:19.000Z",
+   "observedAt": "2026-12-01T18:45:19.000Z",
+   "needsUser": false,
+   "category": "ghostnam team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new lead alerts, 0 rows fetched. Exit 0.",
-   "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-12-01T18:37:00.000Z",
-   "observedAt": "2026-12-01T18:37:00.000Z",
+   "detail": "Checked Supabase leads feed: 0 new leads, 0 alerts sent. Watermark unchanged.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T18:42:00.000Z",
+   "observedAt": "2026-12-01T18:42:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4229,48 +4257,6 @@
    "observedAt": "2026-12-01T05:23:30.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
-  },
-  {
-   "agentId": "team-routing-panel-955",
-   "name": "Routing panel 955",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing panel cycle 955 (posted by cycle lead)",
-   "detail": "Panel picks filed: Watcher x3 unanimous, Watcher 6-2 on RC-T4, Data Integrity Auditor 5-3 on RC-T5. Panel completion snapshot posted by panel.",
-   "currentTask": "Panel complete",
-   "lastHeartbeat": "2026-12-01T05:10:05.000Z",
-   "observedAt": "2026-12-01T05:10:05.000Z",
-   "needsUser": false,
-   "category": "ghostnamem-team"
-  },
-  {
-   "agentId": "team-improvement-cycle-ac-t3-generic",
-   "name": "AC-T3 Generic Solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "AC-T3 generic solver",
-   "detail": "Generic report delivered and parent-verified: 36,896 bytes, 5,665 words, 899s. Posted by the cycle parent.",
-   "currentTask": "AC-T3 generic report delivered",
-   "lastHeartbeat": "2026-12-01T04:43:30.000Z",
-   "observedAt": "2026-12-01T04:43:30.000Z",
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
-   "agentId": "team-improvement-cycle-ac-t3-specialist",
-   "name": "AC-T3 Specialist Solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "AC-T3 specialist solver",
-   "detail": "Specialist report delivered and parent-verified: 37,402 bytes, 5,665 words, 458s. Posted by the cycle parent.",
-   "currentTask": "AC-T3 specialist report delivered",
-   "lastHeartbeat": "2026-12-01T04:43:30.000Z",
-   "observedAt": "2026-12-01T04:43:30.000Z",
-   "needsUser": false,
-   "category": "validation"
   }
  ]
 }
