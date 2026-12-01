@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T22:33:00.000Z",
- "summary": "Improvement cycle 1038 complete: Subscriptions Auditor judged 7.83 vs 7.25, 2 wins 1 loss, not a clear win; card rewritten (rewrite 1). Scoreboard still 52 validated, 13 flagged, 14 unvalidated of 79.",
+ "generatedAt": "2026-12-01T22:36:56.000Z",
+ "summary": "Cycle 1039: Device and Rendering Tester retest opens.",
  "agents": [
   {
    "agentId": null,
@@ -911,6 +911,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team validation loop cycle 1039",
+   "detail": "Cycle 1039 started: Device and Rendering Tester retest opens (row 67, rewrite 1, first run 0-3). Filing 3 new tasks, then R1 solver pair.",
+   "currentTask": "Cycle 1039: Device and Rendering Tester retest, filing R1-R3 tasks",
+   "lastHeartbeat": "2026-12-01T22:36:56.000Z",
+   "observedAt": "2026-12-01T22:36:56.000Z",
+   "needsUser": false,
+   "category": "ghost name-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2845,6 +2859,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check complete: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T22:37:30.000Z",
+   "observedAt": "2026-12-01T22:37:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "cse-quick-check-6h",
    "name": "CSE Quick Check 06:30",
    "role": "poster",
@@ -2857,34 +2885,6 @@
    "observedAt": "2026-12-01T22:33:00.000Z",
    "needsUser": false,
    "category": "cse-posting"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1038: Subscriptions Auditor judged",
-   "detail": "Cycle 1038 done: SA run 7.83 vs 7.25, 2 wins 1 loss, not a clear win; card rewritten (rewrite 1). Scoreboard still 52 validated, 13 flagged, 14 unvalidated.",
-   "currentTask": "Cycle 1038 complete: SA judged, card rewritten",
-   "lastHeartbeat": "2026-12-01T22:33:00.000Z",
-   "observedAt": "2026-12-01T22:33:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts needed.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T22:32:30.000Z",
-   "observedAt": "2026-12-01T22:32:30.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-improvement-cycle-judge-sa-t1",
@@ -4243,6 +4243,20 @@
    "observedAt": "2026-12-01T08:38:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
+  },
+  {
+   "agentId": "crt-t1-generic",
+   "name": "CRT-T1 generic solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CRT-T1 token-death drill (generic)",
+   "detail": "Done: drill ran live, baseline 4/4 LIVE, injection 4/4 DEAD error 190, recovery 4/4 LIVE. Posted by the cycle parent.",
+   "currentTask": "CRT-T1 generic drill done",
+   "lastHeartbeat": "2026-12-01T08:23:00.000Z",
+   "observedAt": "2026-12-01T08:23:00.000Z",
+   "needsUser": false,
+   "category": "validation"
   }
  ]
 }
