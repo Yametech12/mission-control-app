@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T16:04:00.000Z",
- "summary": "GT-276 complete: the official cat-only logo (no disc, no white background) now ships in every brand asset and surface. Commit d041f59 awaits the parent deploy.",
+ "generatedAt": "2026-12-01T15:52:00.000Z",
+ "summary": "GT-277 started: removing the white circle from the Chatsuki chat widget launcher so the bare cat is the button.",
  "agents": [
   {
    "agentId": null,
@@ -897,6 +897,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "gt-277-widget-cat",
+   "name": "gt-277-widget-cat",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-277 widget launcher cat-only fix",
+   "detail": "Started: stripping the white circular button body from the chat launcher and panel avatar; cat only, bob and red dot kept.",
+   "currentTask": "Inspecting ChatWidget launcher and avatar styling",
+   "lastHeartbeat": "2026-12-01T15:52:00.000Z",
+   "observedAt": "2026-12-01T15:52:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2831,6 +2845,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done 23:46 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T07:47:00.000Z",
+   "observedAt": "2026-12-02T07:47:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt-276-cat-only-logo",
    "name": "gt-276-cat-only-logo",
    "role": "builder",
@@ -2857,20 +2885,6 @@
    "observedAt": "2026-12-01T15:42:30.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new lead alert(s), 0 row(s) fetched. Exit 0.",
-   "currentTask": "Lead alert check complete, no new leads",
-   "lastHeartbeat": "2026-12-01T15:42:00.000Z",
-   "observedAt": "2026-12-01T15:42:00.000Z",
-   "needsUser": false,
-   "category": "telegram"
   },
   {
    "agentId": "gt-275-fix-pass",
