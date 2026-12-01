@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T21:21:19.000Z",
- "summary": "SA-T1 generic solver done: inventory refresh written from the task brief only, 5587 bytes, 948 words, zero em or en dashes, wall time 103 seconds.",
+ "generatedAt": "2026-12-01T21:25:29.000Z",
+ "summary": "Cycle 1033 done: Subscriptions Auditor first validation opened, SA-T1 pair collected and verified. No verdict yet.",
  "agents": [
   {
    "agentId": null,
@@ -911,20 +911,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1033",
-   "detail": "Cycle 1033 started: Subscriptions Auditor first validation (row 79, P3, never tested). Filing SA-T1 to SA-T3 from the Nov 20 cancellation records, running the SA-T1 solver pair.",
-   "currentTask": "Cycle 1033: Subscriptions Auditor first validation, SA-T1 solver pair",
-   "lastHeartbeat": "2026-12-01T21:17:00.000Z",
-   "observedAt": "2026-12-01T21:17:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2789,20 +2775,6 @@
    "category": "SASE portal"
   },
   {
-   "agentId": "team-sa-t1-specialist",
-   "name": "SA-T1 specialist solver",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "SA-T1 specialist solver",
-   "detail": "SA-T1 specialist solver started: writing the recurring-charge inventory refresh from the Nov 20, 2026 cancellation records.",
-   "currentTask": "SA-T1 recurring-charge inventory refresh, specialist side",
-   "lastHeartbeat": "2026-12-01T21:19:28.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "ghostnam-team"
-  },
-  {
    "agentId": "team-site-builder-retest-specialist",
    "name": "Site Builder retest specialist",
    "role": "builder",
@@ -2873,16 +2845,58 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1033",
+   "detail": "Cycle 1033 done: Subscriptions Auditor first validation opened; SA-T1 pair collected and parent-verified (specialist 1,201 words, 225s; generic 948 words, 103s). No verdict; scoreboard still 52 validated, 13 flagged, 14 unvalidated.",
+   "currentTask": "Cycle 1033 done: SA-T1 pair collected and verified",
+   "lastHeartbeat": "2026-12-01T21:25:29.000Z",
+   "observedAt": "2026-12-01T21:25:29.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
+   "agentId": "team-sa-t1-specialist",
+   "name": "SA-T1 specialist solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SA-T1 specialist solver",
+   "detail": "SA-T1 specialist solver (posted by cycle lead): deliverable 7,168 bytes, 1,201 words, 225s, all 7 sections in order, contamination clean.",
+   "currentTask": "SA-T1 specialist deliverable filed",
+   "lastHeartbeat": "2026-12-01T21:23:20.000Z",
+   "observedAt": "2026-12-01T21:25:29.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
+   "agentId": "team-sa-t1-generic",
+   "name": "SA-T1 generic solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SA-T1 generic solver",
+   "detail": "SA-T1 generic solver (posted by cycle lead): deliverable 5,587 bytes, 948 words, 103s, all 7 sections in order, contamination clean.",
+   "currentTask": "SA-T1 generic deliverable filed",
+   "lastHeartbeat": "2026-12-01T21:21:57.000Z",
+   "observedAt": "2026-12-01T21:25:29.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-01T21:18:00.000Z",
-   "observedAt": "2026-12-01T21:18:00.000Z",
+   "detail": "Lead alert check done: 0 new leads, 0 rows fetched, exit 0.",
+   "currentTask": "Lead alert check done, 0 new leads",
+   "lastHeartbeat": "2026-12-01T21:21:49.000Z",
+   "observedAt": "2026-12-01T21:21:49.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4229,48 +4243,6 @@
    "observedAt": "2026-12-01T07:09:30.000Z",
    "needsUser": false,
    "category": "ghostnam team validation"
-  },
-  {
-   "agentId": "team-improvement-cycle-judge-ea-t1",
-   "name": "EA-T1 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Cycle 962 judge EA-T1",
-   "detail": "Judge item carried by parent: EA-T1 judged blind, specialist win 8.75 vs 6.25.",
-   "currentTask": "EA-T1 judged: specialist win 8.75 vs 6.25",
-   "lastHeartbeat": "2026-12-01T06:35:30.000Z",
-   "observedAt": "2026-12-01T06:35:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-improvement-cycle-judge-ea-t2",
-   "name": "EA-T2 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Cycle 962 judge EA-T2",
-   "detail": "Judge item carried by parent: EA-T2 judged blind, specialist win 8.50 vs 7.25.",
-   "currentTask": "EA-T2 judged: specialist win 8.50 vs 7.25",
-   "lastHeartbeat": "2026-12-01T06:35:30.000Z",
-   "observedAt": "2026-12-01T06:35:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-improvement-cycle-judge-ea-t3",
-   "name": "EA-T3 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Cycle 962 judge EA-T3",
-   "detail": "Judge item carried by parent: EA-T3 judged blind, specialist win 8.00 vs 7.50.",
-   "currentTask": "EA-T3 judged: specialist win 8.00 vs 7.50",
-   "lastHeartbeat": "2026-12-01T06:35:30.000Z",
-   "observedAt": "2026-12-01T06:35:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
