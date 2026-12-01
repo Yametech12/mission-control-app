@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T19:55:06.000Z",
- "summary": "Cycle 1026 done: Incident Commander judged 8.25 vs 7.83, not a clear win, card rewritten.",
+ "generatedAt": "2026-12-01T19:58:27.000Z",
+ "summary": "Cycle 1027: Cron Fleet Manager first validation in progress.",
  "agents": [
   {
    "agentId": null,
@@ -911,6 +911,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 1027: Cron Fleet Manager first validation",
+   "detail": "Cycle 1027 started: Cron Fleet Manager (row 78, never tested); filing CFM-T1 to CFM-T3 tasks, dispatching CFM-T1 solver pair.",
+   "currentTask": "Cycle 1027: Cron Fleet Manager first validation, CFM-T1 solvers",
+   "lastHeartbeat": "2026-12-01T19:58:27.000Z",
+   "observedAt": "2026-12-01T19:58:27.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2845,30 +2859,16 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "idle",
-   "status": "completed",
-   "title": "Improvement cycle 1026: Incident Commander judged",
-   "detail": "Cycle 1026 done: IC 8.25 vs 7.83, 2 wins 1 loss, not a clear win, card rewritten (rewrite 1).",
-   "currentTask": "Cycle 1026 done: IC judged, card rewritten",
-   "lastHeartbeat": "2026-12-01T19:55:06.000Z",
-   "observedAt": "2026-12-01T19:55:06.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
    "agentId": "chatsuki-lead-alert",
    "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new lead alert(s), 0 row(s) fetched. No Telegram alert needed.",
-   "currentTask": "Lead alert check complete, no new leads",
-   "lastHeartbeat": "2026-12-01T19:52:00.000Z",
-   "observedAt": "2026-12-01T19:52:00.000Z",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Exit 0.",
+   "currentTask": "Check complete, no new leads",
+   "lastHeartbeat": "2026-12-01T19:57:00.000Z",
+   "observedAt": "2026-12-01T19:57:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4243,6 +4243,20 @@
    "observedAt": "2026-12-01T06:07:10.000Z",
    "needsUser": false,
    "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-evidence-auditor",
+   "name": "Evidence Auditor specialist solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "EA-T1 specialist solver",
+   "detail": "Specialist done and verified: 2 CONFIRMED 1 PARTIAL, 473s, own snapshots posted.",
+   "currentTask": "EA-T1 claim audit sheet done",
+   "lastHeartbeat": "2026-12-01T05:40:24.000Z",
+   "observedAt": "2026-12-01T05:40:24.000Z",
+   "needsUser": false,
+   "category": "validation"
   }
  ]
 }
