@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T15:10:00.000Z",
- "summary": "Cycle 1004 complete: DevOps DO-T3 pair collected and parent-verified; no verdict; scoreboard still 49 validated, 13 flagged, 17 unvalidated.",
+ "generatedAt": "2026-12-01T15:12:30.000Z",
+ "summary": "Chatsuki lead alert check: 0 new leads, no alerts sent.",
  "agents": [
   {
    "agentId": null,
@@ -2845,6 +2845,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran clean: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-01T15:12:30.000Z",
+   "observedAt": "2026-12-01T15:12:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt-273-rescout",
    "name": "gt-273-rescout",
    "role": "auditor",
@@ -2913,20 +2927,6 @@
    "observedAt": "2026-12-01T15:10:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new leads, 0 alerts sent. Exit 0.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T15:07:00.000Z",
-   "observedAt": "2026-12-01T15:07:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "gt-272-fix",
