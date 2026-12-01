@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T21:32:45.000Z",
- "summary": "Ghostname Team validation loop cycle 1034 done: SA-T2 pair collected and parent-verified for Subscriptions Auditor; no verdict yet.",
+ "generatedAt": "2026-12-01T21:37:00.000Z",
+ "summary": "Chatsuki lead alert check completed: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2845,6 +2845,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran OK at 05:36 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T21:37:00.000Z",
+   "observedAt": "2026-12-01T21:37:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Team improvement cycle",
    "role": "coordinator",
@@ -4229,20 +4243,6 @@
    "observedAt": "2026-12-01T07:26:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "drt-t1-generic",
-   "name": "DRT-T1 generic",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DRT-T1 generic solver",
-   "detail": "Posted by cycle parent: DRT-T1 generic done (22,074 bytes, 1 Major 2 Minor, 786s).",
-   "currentTask": "DRT-T1 generic complete",
-   "lastHeartbeat": "2026-12-01T07:09:30.000Z",
-   "observedAt": "2026-12-01T07:09:30.000Z",
-   "needsUser": false,
-   "category": "ghostnam team validation"
   }
  ]
 }
