@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T23:53:00.000Z",
- "summary": "Chatsuki lead alert check completed: 0 new leads, 0 rows fetched.",
+ "generatedAt": "2026-11-30T23:59:36.000Z",
+ "summary": "RT-T3 specialist run complete: F3 survives in full (Medium), F1 and F2 downgraded to defect-only, F4 bounded. Report filed.",
  "agents": [
   {
    "agentId": null,
@@ -925,34 +925,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "rt-t3-specialist",
-   "name": "RT-T3 Specialist",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "RT-T3 exploitability verification started",
-   "detail": "RT-T3 started: verifying F1-F4 exploitability in local throwaway env only, repo read-only.",
-   "currentTask": "RT-T3 exploitability verification of credential migration findings",
-   "lastHeartbeat": "2026-11-30T23:51:30.000Z",
-   "observedAt": "2026-11-30T23:51:30.000Z",
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
-   "agentId": "rt-t3-generic",
-   "name": "RT-T3 generic solver",
-   "role": "researcher",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "RT-T3 generic solver started",
-   "detail": "Generic run for Red Team Operator RT-T3 started; reading task and verifying F1-F4 in local throwaway env only.",
-   "currentTask": "RT-T3 exploitability verification, generic side",
-   "lastHeartbeat": "2026-11-30T23:50:48.000Z",
-   "observedAt": "2026-11-30T23:50:48.000Z",
-   "needsUser": false,
-   "category": "validation"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2901,6 +2873,48 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "rt-t3-specialist",
+   "name": "RT-T3 Specialist",
+   "role": "auditor",
+   "agentStatus": "idle",
+   "status": "completed",
+   "title": "RT-T3 exploitability verification complete",
+   "detail": "RT-T3 done: F1 not exploitable Low, F2 not exploitable Low, F3 exploitable Medium, F4 bounded Low. Report filed.",
+   "currentTask": "RT-T3 exploitability verification complete",
+   "lastHeartbeat": "2026-11-30T23:59:36.000Z",
+   "observedAt": "2026-11-30T23:59:36.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "rt-t3-generic",
+   "name": "RT-T3 generic solver",
+   "role": "researcher",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "RT-T3 generic solver complete",
+   "detail": "F1 Medium not exploitable, F2 Low not exploitable, F3 Medium confirmed, F4 Low confirmed bounded. 3724 words, 414s wall time.",
+   "currentTask": "RT-T3 exploitability verification, generic side",
+   "lastHeartbeat": "2026-11-30T23:58:47.000Z",
+   "observedAt": "2026-11-30T23:58:47.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran OK at 07:56 PHT: 0 new leads, 0 rows fetched, no alerts needed.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-11-30T23:57:00.000Z",
+   "observedAt": "2026-11-30T23:57:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-routing-panel-935",
    "name": "Routing Panel 935",
    "role": "coordinator",
@@ -4255,48 +4269,6 @@
    "currentTask": "Panel voting complete: 5 of 5 match, 4 dissents of 40 votes",
    "lastHeartbeat": "2026-11-30T00:17:00.000Z",
    "observedAt": "2026-11-30T00:17:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "dc-t2-generic",
-   "name": "DC-T2 Generic",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DC-T2 Generic",
-   "detail": "DC-T2 generic (posted by cycle lead): drill record 17,723 bytes, gate 78 exit 0, 300s, both snapshots posted.",
-   "currentTask": "DC-T2 drill record delivered and verified",
-   "lastHeartbeat": "2026-11-29T23:37:00.000Z",
-   "observedAt": "2026-11-29T23:37:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "dc-t2-specialist",
-   "name": "DC-T2 Specialist",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DC-T2 Specialist",
-   "detail": "DC-T2 specialist (posted by cycle lead): drill record 21,450 bytes, gate 127 exit 0, 369s, both snapshots posted.",
-   "currentTask": "DC-T2 drill record delivered and verified",
-   "lastHeartbeat": "2026-11-29T23:37:00.000Z",
-   "observedAt": "2026-11-29T23:37:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "dc-t1-specialist",
-   "name": "DC-T1 Specialist",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DC-T1 specialist run (parent-carried)",
-   "detail": "DC-T1 specialist drill plan delivered (21,567 bytes, gate 277 exit 0, 137s). Dashboard snapshots failed on schema, posted by parent.",
-   "currentTask": "DC-T1 drill plan delivered (parent-carried dashboard item)",
-   "lastHeartbeat": "2026-11-29T23:19:44.000Z",
-   "observedAt": "2026-11-29T23:19:44.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   }
