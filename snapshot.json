@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T16:22:00.000Z",
- "summary": "Chatsuki lead alert check done: no new leads.",
+ "generatedAt": "2026-12-01T16:31:00.000Z",
+ "summary": "Routing check cycle 1010 panel complete; picks filed.",
  "agents": [
   {
    "agentId": null,
@@ -897,6 +897,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1010",
+   "detail": "Cycle 1010 routing check started: GT-277 fix batch, 4h observer, health, scalping, feed legs.",
+   "currentTask": "Cycle 1010: 174th routing check, 5 fresh Dec 2 legs",
+   "lastHeartbeat": "2026-12-01T16:28:00.000Z",
+   "observedAt": "2026-12-01T16:28:00.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2831,32 +2845,32 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-routing-panel",
+   "name": "Routing Check Panel",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing Check Panel cycle 1010",
+   "detail": "Routing check cycle 1010 panel done: winners Site Builder, Data Analyst, Data Integrity Auditor, Watcher, Data Engineer. Picks filed.",
+   "currentTask": "Panel picks filed for routing check cycle 1010",
+   "lastHeartbeat": "2026-12-01T16:31:00.000Z",
+   "observedAt": "2026-12-01T16:31:00.000Z",
+   "needsUser": false,
+   "category": "ghosting"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "No new leads. 0 alerts sent, 0 rows fetched.",
-   "currentTask": "Lead check complete",
-   "lastHeartbeat": "2026-12-01T16:22:00.000Z",
-   "observedAt": "2026-12-01T16:22:00.000Z",
+   "detail": "Check complete: 0 new leads, 0 rows fetched, exit 0. No alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T16:27:30.000Z",
+   "observedAt": "2026-12-01T16:27:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "fo-t2-generic",
-   "name": "FO-T2 Generic Solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "FO-T2 Generic Solver",
-   "detail": "FO-T2 generic solver completed (posted by parent).",
-   "currentTask": "FO-T2 record done: 4,077 bytes, 663 words, 136s",
-   "lastHeartbeat": "2026-12-01T16:22:00.000Z",
-   "observedAt": "2026-12-01T16:22:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-fulfillment-operator-generic",
@@ -3375,20 +3389,6 @@
    "observedAt": "2026-12-01T11:31:00.000Z",
    "needsUser": false,
    "category": "cse"
-  },
-  {
-   "agentId": "team-routing-panel-985",
-   "name": "Routing Panel 985",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check panel 985",
-   "detail": "Routing panel 985 filed panel-picks.md (9,597 bytes): DIA 5-3, AE 5-2-1, DE 6-2, Watcher 6-1-1, Site Builder 6-1-1.",
-   "currentTask": "Panel picks filed (posted by parent; panel snapshots failed on schema)",
-   "lastHeartbeat": "2026-12-01T11:20:34.000Z",
-   "observedAt": "2026-12-01T11:20:34.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "it-t3-specialist",
@@ -4225,6 +4225,20 @@
    "title": "QA-T2 generic solver",
    "detail": "Done: 13,711 bytes, 2,281 words, 285s, K1-K10 all PASS (posted by cycle lead).",
    "currentTask": "QA-T2 generic run complete",
+   "lastHeartbeat": "2026-12-01T01:31:27.000Z",
+   "observedAt": "2026-12-01T01:31:27.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-qa-automation-engineer-qa-t2-specialist",
+   "name": "QA-T2 Specialist Solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "QA-T2 specialist solver",
+   "detail": "Done: 11,899 bytes, 1,996 words, 206s, K1-K10 all PASS (posted by cycle lead).",
+   "currentTask": "QA-T2 specialist run complete",
    "lastHeartbeat": "2026-12-01T01:31:27.000Z",
    "observedAt": "2026-12-01T01:31:27.000Z",
    "needsUser": false,
