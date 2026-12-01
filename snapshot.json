@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T07:55:30.000Z",
- "summary": "Cycle 967: sealing DRT pairs.",
+ "generatedAt": "2026-12-01T08:00:00.000Z",
+ "summary": "Chatsuki lead alert check complete: 0 new leads, 0 alerts sent.",
  "agents": [
   {
    "agentId": null,
@@ -2859,6 +2859,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done: 0 new leads, 0 alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T08:00:00.000Z",
+   "observedAt": "2026-12-01T08:00:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-drt-t3-generic",
    "name": "DRT-T3 generic",
    "role": "auditor",
@@ -2885,20 +2899,6 @@
    "observedAt": "2026-12-01T07:53:07.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check ran clean: 0 new leads, 0 rows fetched, exit 0. No alerts needed.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-01T07:52:30.000Z",
-   "observedAt": "2026-12-01T07:52:30.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-routing-check-965-panel",
