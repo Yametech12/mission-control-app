@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T18:45:19.000Z",
- "summary": "Cycle 1021 done: Incident Commander IC-T1 pair collected and parent-verified; IC-T2 runs cycle 1022, IC-T3 cycle 1023, sealing 1024, judging 1026. Scoreboard still 51 validated, 13 flagged, 15 unvalidated.",
+ "generatedAt": "2026-12-01T18:47:00.000Z",
+ "summary": "CSE comment watch Dec 2, 02:32 PHT complete: 1 heart, 1 reply, nothing flagged.",
  "agents": [
   {
    "agentId": null,
@@ -911,20 +911,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "cse-page-comment-watch",
-   "name": "CSE Page Comment Watcher",
-   "role": "monitor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "CSE Page Comment Watch",
-   "detail": "Comment watch started: checking CSE Page posts from the last 7 days for new comments.",
-   "currentTask": "Checking CSE Page posts Nov 25-Dec 2 for new comments",
-   "lastHeartbeat": "2026-12-01T18:32:05.000Z",
-   "observedAt": "2026-12-01T18:32:05.000Z",
-   "needsUser": false,
-   "category": "cse-reviewer"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2859,6 +2845,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check complete: 0 new leads, 0 alerts sent. Watermark unchanged.",
+   "currentTask": "Lead check complete; no new leads.",
+   "lastHeartbeat": "2026-12-01T18:48:00.000Z",
+   "observedAt": "2026-12-01T18:48:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "cse-page-comment-watch",
+   "name": "CSE Page Comment Watcher",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CSE Page Comment Watch",
+   "detail": "Comment watch done: 1 new comment (Eleveth Cañeda) hearted and replied; no payment claims or order intent; no new post after Dec 1 19:30.",
+   "currentTask": "Run complete: 1 comment hearted and replied",
+   "lastHeartbeat": "2026-12-01T18:47:00.000Z",
+   "observedAt": "2026-12-01T18:47:00.000Z",
+   "needsUser": false,
+   "category": "cse-reviewer"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Improvement Cycle",
    "role": "coordinator",
@@ -2899,20 +2913,6 @@
    "observedAt": "2026-12-01T18:45:19.000Z",
    "needsUser": false,
    "category": "ghostnam team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Checked Supabase leads feed: 0 new leads, 0 alerts sent. Watermark unchanged.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T18:42:00.000Z",
-   "observedAt": "2026-12-01T18:42:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-routing-panel-1020",
@@ -4239,20 +4239,6 @@
    "title": "Cycle 956 judge AC-T2",
    "detail": "Posted by parent: AC-T2 judged blind, Candidate A 8.25, Candidate B 8.00, blind held.",
    "currentTask": "AC-T2 judgement filed",
-   "lastHeartbeat": "2026-12-01T05:23:30.000Z",
-   "observedAt": "2026-12-01T05:23:30.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
-   "agentId": "team-improvement-cycle-judge-ac-t3",
-   "name": "AC-T3 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Cycle 956 judge AC-T3",
-   "detail": "Posted by parent: AC-T3 judged blind, Candidate A 8.50, Candidate B 7.75, blind held.",
-   "currentTask": "AC-T3 judgement filed",
    "lastHeartbeat": "2026-12-01T05:23:30.000Z",
    "observedAt": "2026-12-01T05:23:30.000Z",
    "needsUser": false,
