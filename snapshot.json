@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T17:46:49.000Z",
- "summary": "Chatsuki lead alert check complete: 0 new leads.",
+ "generatedAt": "2026-12-01T17:56:16.000Z",
+ "summary": "Cycle 1017: Knowledge Manager KM-T3 solver pair running",
  "agents": [
   {
    "agentId": null,
@@ -897,6 +897,48 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team validation loop cycle 1017",
+   "detail": "Cycle 1017 running: Knowledge Manager KM-T3 solver pair dispatched (specialist vs generic).",
+   "currentTask": "Cycle 1017: KM-T3 solver pair for Knowledge Manager",
+   "lastHeartbeat": "2026-12-01T17:56:16.000Z",
+   "observedAt": "2026-12-01T17:56:16.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "km-t3-generic",
+   "name": "KM-T3 generic solver",
+   "role": "researcher",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "KM-T3 generic solver",
+   "detail": "KM-T3 generic solver dispatched; deliverable in progress. Posted by cycle parent.",
+   "currentTask": "KM-T3 deliverable from task file only",
+   "lastHeartbeat": "2026-12-01T17:56:16.000Z",
+   "observedAt": "2026-12-01T17:56:16.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "km-t3-specialist",
+   "name": "KM-T3 specialist solver",
+   "role": "researcher",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "KM-T3 specialist solver",
+   "detail": "KM-T3 specialist solver dispatched; deliverable in progress. Posted by cycle parent.",
+   "currentTask": "KM-T3 deliverable from Knowledge Manager card",
+   "lastHeartbeat": "2026-12-01T17:56:16.000Z",
+   "observedAt": "2026-12-01T17:56:16.000Z",
+   "needsUser": false,
+   "category": "validation"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2837,26 +2879,12 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T17:46:49.000Z",
-   "observedAt": "2026-12-01T17:46:49.000Z",
+   "detail": "Check complete: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
+   "currentTask": "Check complete, 0 new leads",
+   "lastHeartbeat": "2026-12-01T17:52:00.000Z",
+   "observedAt": "2026-12-01T17:52:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "team-improvement-cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team validation loop cycle 1016",
-   "detail": "Cycle 1016 done: KM-T2 pair collected, specialist 12,120 bytes 126s, generic 12,595 bytes 140s, splits filed",
-   "currentTask": "Cycle 1016 done: KM-T2 pair collected and verified",
-   "lastHeartbeat": "2026-12-01T17:44:30.000Z",
-   "observedAt": "2026-12-01T17:44:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-knowledge-manager-km-t2-generic",
@@ -4229,6 +4257,20 @@
    "observedAt": "2026-12-01T04:16:40.000Z",
    "needsUser": false,
    "category": "cse"
+  },
+  {
+   "agentId": "qa-t1-judge-949",
+   "name": "QA-T1 re-judgement judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "QA-T1 re-judgement judge",
+   "detail": "QA-T1 re-judgement filed by the cycle 949 judge (posted by the cycle parent): clean blind tie 8.50 vs 8.50, blindness held, overlap clean.",
+   "currentTask": "QA-T1 clean re-judgement filed (tie 8.50 vs 8.50)",
+   "lastHeartbeat": "2026-12-01T03:20:02.000Z",
+   "observedAt": "2026-12-01T03:25:36.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   }
  ]
 }
