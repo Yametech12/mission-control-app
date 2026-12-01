@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T20:06:00.000Z",
- "summary": "Cycle 1027 done: CFM-T1 pair collected and verified; no verdict yet.",
+ "generatedAt": "2026-12-01T20:16:11.000Z",
+ "summary": "CFM-T2 generic solver done: stop job body filed, 6228 bytes, 0 em dashes.",
  "agents": [
   {
    "agentId": null,
@@ -2845,16 +2845,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-cfm-t2-generic",
+   "name": "CFM-T2 Generic Solver",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CFM-T2 generic solver",
+   "detail": "Stop job body for sase-posting-stop-nov27 filed: 6228 bytes, md5 797393b81e1e96d0bbfd9f572f1cdd71.",
+   "currentTask": "CFM-T2 generic deliverable filed and verified",
+   "lastHeartbeat": "2026-12-01T20:16:11.000Z",
+   "observedAt": "2026-12-01T20:16:11.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert check",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-01T20:09:00.000Z",
-   "observedAt": "2026-12-01T20:09:00.000Z",
+   "detail": "Lead check done: 0 new leads, 0 alerts sent, exit 0.",
+   "currentTask": "Lead check complete, 0 new leads",
+   "lastHeartbeat": "2026-12-01T20:12:00.000Z",
+   "observedAt": "2026-12-01T20:12:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -2885,20 +2899,6 @@
    "observedAt": "2026-12-01T20:06:00.000Z",
    "needsUser": false,
    "category": "validation"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1027: Cron Fleet Manager first validation",
-   "detail": "Cycle 1027 done: CFM-T1 pair collected and parent-verified (specialist 2,239 words, 182s; generic 2,203 words, 200s; both 19 jobs, no duplicates). Key K1 repaired 17 to 19.",
-   "currentTask": "Cycle 1027 done: CFM-T1 pair collected and verified",
-   "lastHeartbeat": "2026-12-01T20:06:00.000Z",
-   "observedAt": "2026-12-01T20:06:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   },
   {
    "agentId": "ic-t3-generic",
