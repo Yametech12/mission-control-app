@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T10:05:00.000Z",
- "summary": "GT-267 drone thesis v12 final fix: analysis complete, all 13 figures inspected, errors catalogued; applying text edits, plot count, and Figure 11 alignment.",
+ "generatedAt": "2026-12-01T09:58:00.000Z",
+ "summary": "Cycle 977 DIA-T2 generic solver",
  "agents": [
   {
    "agentId": null,
@@ -927,18 +927,18 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "gt-267-v12-final-fix",
-   "name": "gt-267-v12-final-fix",
-   "role": "builder",
+   "agentId": "team-improvement-cycle-dia-t2-generic",
+   "name": "DIA-T2 Generic Solver",
+   "role": "auditor",
    "agentStatus": "active",
    "status": "working",
-   "title": "Drone Thesis v12 Final Fix (GT-267)",
-   "detail": "Analysis done: 13/13 figures inspected, duplicates and stale refs found. Applying edits: 10-plot scheme, manual grid protocol, SDG block restore, Figure 11 redraw.",
-   "currentTask": "Applying manuscript edits and regenerating Figure 11",
-   "lastHeartbeat": "2026-12-01T10:05:00.000Z",
-   "observedAt": "2026-12-01T10:05:00.000Z",
+   "title": "DIA-T2 generic solver",
+   "detail": "Cycle 977 DIA-T2 generic solver auditing both ORDER_LOG copies for drift.",
+   "currentTask": "DIA-T2 ORDER_LOG drift audit, generic side",
+   "lastHeartbeat": "2026-12-01T09:58:00.000Z",
+   "observedAt": "2026-12-01T09:58:00.000Z",
    "needsUser": false,
-   "category": "thesis"
+   "category": "ghostnames-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2873,16 +2873,44 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt-267-v12-final-fix",
+   "name": "gt-267-v12-final-fix",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Drone Thesis v12 Final Fix (GT-267)",
+   "detail": "Complete: v12 Final replaced (docx f746ce6a, PDF 1a631569, 87 pp). 10-plot scheme applied, manual grid protocol, duplicates and SDG block fixed, Fig 11 redrawn, TOC verified 0 mismatches.",
+   "currentTask": "GT-267 complete; report written to GT-267-final-fix-report.md",
+   "lastHeartbeat": "2026-12-01T10:32:00.000Z",
+   "observedAt": "2026-12-01T10:32:00.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
+   "agentId": "cse-group-outreach",
+   "name": "CSE Group Outreach",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CSE Group Outreach",
+   "detail": "Done: 1 reply to LivelySloth1073 (group 1874873903166428), verified live as CSE Page. No order intent or payment claims.",
+   "currentTask": "Run complete: 1 reply posted",
+   "lastHeartbeat": "2026-12-01T09:56:00.000Z",
+   "observedAt": "2026-12-01T09:56:00.000Z",
+   "needsUser": false,
+   "category": "cse-outreach"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-01T09:46:49.000Z",
-   "observedAt": "2026-12-01T09:46:49.000Z",
+   "detail": "Check done: 0 new lead alert(s), 0 row(s) fetched. No new leads; watermark unchanged.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T09:53:00.000Z",
+   "observedAt": "2026-12-01T09:53:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -2910,20 +2938,6 @@
    "detail": "DIA-T1 specialist done: drill live, 30 TEST threads, 0 mismatches, 11,510 bytes, 6s. Posted by cycle parent.",
    "currentTask": "DIA-T1 drill complete",
    "lastHeartbeat": "2026-12-01T09:39:50.000Z",
-   "observedAt": "2026-12-01T09:40:00.000Z",
-   "needsUser": false,
-   "category": "ghost name-team"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team validation cycle 976",
-   "detail": "Cycle 976 done: DIA-T1 pair collected and parent-verified (specialist 6s, generic 8s, both 30 TEST threads, 0 mismatches). No verdict; scoreboard still 48/13/18 of 79.",
-   "currentTask": "Cycle 976 complete: DIA-T1 pair collected and verified",
-   "lastHeartbeat": "2026-12-01T09:40:00.000Z",
    "observedAt": "2026-12-01T09:40:00.000Z",
    "needsUser": false,
    "category": "ghost name-team"
@@ -4257,20 +4271,6 @@
    "observedAt": "2026-11-30T10:15:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-prospect-scout",
-   "name": "chatsuki-prospect-scout",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Iligan prospect activity scout",
-   "detail": "Scout complete: 46 of 74 ACTIVE, 22 DORMANT, 6 UNVERIFIED, 0 closed. Fish Head confirmed reopened and ACTIVE. Report: chatsuki-iligan-prospect-scout-2026-11-30.md. No outreach made.",
-   "currentTask": "Complete: scout report written",
-   "lastHeartbeat": "2026-11-30T10:03:35.000Z",
-   "observedAt": "2026-11-30T10:03:35.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   }
  ]
 }
