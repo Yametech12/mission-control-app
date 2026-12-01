@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T15:12:30.000Z",
- "summary": "Chatsuki lead alert check: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-12-01T15:19:34.000Z",
+ "summary": "Routing check panel cycle 1005 complete: all five picks filed in panel-picks.md.",
  "agents": [
   {
    "agentId": null,
@@ -9,26 +9,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: owner Chrome device browser offline, 166th consecutive blocked run. No message pasted to Manus; queue unchanged, next item vertical copy drafts.",
+   "detail": "Failed 23:05 PHT: owner Chrome device browser unavailable, 169th consecutive blocked run. Open owner Chrome to unblock.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-01T14:04:23.000Z",
+   "observedAt": "2026-12-01T15:06:28.000Z",
    "needsUser": true,
    "category": "Chatsuki"
-  },
-  {
-   "agentId": null,
-   "name": "TG session watchdog",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "TG session watchdog",
-   "detail": "Paused: WhatsApp chat it posts to can no longer receive results; 115 consecutive failures. Last success Oct 6; latest run failed on spawn error.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-01T13:46:36.000Z",
-   "needsUser": true,
-   "category": "Telegram"
   },
   {
    "agentId": null,
@@ -37,12 +23,26 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Whop Townhall product posts",
-   "detail": "Paused: WhatsApp delivery chat can no longer receive results; 112 consecutive failures. Last success Nov 3; no posts delivered.",
+   "detail": "Blocked: WhatsApp delivery chat cannot receive results, 113 consecutive failures since Nov 3. Needs account action or a delivery move.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-01T08:35:21.000Z",
+   "observedAt": "2026-12-01T14:35:21.000Z",
    "needsUser": true,
    "category": "Whop"
+  },
+  {
+   "agentId": null,
+   "name": "TG session watchdog",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "TG session watchdog",
+   "detail": "Blocked: WhatsApp delivery chat cannot receive results, 115 consecutive failures, last success Oct 6. Needs account action or a delivery move.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-01T13:46:36.000Z",
+   "needsUser": true,
+   "category": "Messaging"
   },
   {
    "agentId": null,
@@ -51,12 +51,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Google Drive",
-   "detail": "Failed again Nov 30, 27 consecutive failures, last success Nov 4. No reason recorded in status; next attempt tonight 23:30 PHT.",
+   "detail": "Nov 30 run failed with no recorded reason; 27 consecutive failures, last success Nov 4.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-11-30T15:26:47.000Z",
    "needsUser": false,
-   "category": "Backup"
+   "category": "Backups"
   },
   {
    "agentId": null,
@@ -65,7 +65,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Zulti Monday promo code check",
-   "detail": "Failed Nov 30, 4 consecutive failures, last success Nov 4. No reason recorded; next check Mon Dec 7, 09:00 PHT.",
+   "detail": "Nov 30 run failed with no recorded reason; 4 consecutive failures, last success Nov 4.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-11-30T00:56:30.000Z",
@@ -899,18 +899,18 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "gt-275-fix-pass",
-   "name": "gt-275-fix-pass",
-   "role": "builder",
+   "agentId": "team-improvement-cycle",
+   "name": "Team improvement cycle",
+   "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "GT-275 Chatsuki fix pass and logo sweep",
-   "detail": "Started: reading GT-273/GT-274 reports, then measuring baseline before fixes.",
-   "currentTask": "Baseline measurements and logo sweep inventory",
-   "lastHeartbeat": "2026-12-01T15:00:00.000Z",
-   "observedAt": "2026-12-01T15:00:00.000Z",
+   "title": "Ghostname Team validation loop, cycle 1005",
+   "detail": "Routing check (173rd) started: 5 fresh Dec 1 legs, GT-274 live pass, cat animation, health 23:13, scalping 23:11, feed publish 23:11.",
+   "currentTask": "Routing check cycle 1005: gathering and sealing 5 fresh legs",
+   "lastHeartbeat": "2026-12-01T15:17:06.000Z",
+   "observedAt": "2026-12-01T15:17:06.000Z",
    "needsUser": false,
-   "category": "chatsuki"
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2845,16 +2845,44 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt-275-fix-pass",
+   "name": "GT-275 Fix Pass Engineer",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-275 Chatsuki fix pass",
+   "detail": "Complete. Commit 477ab05 on main. F1/F3/F4/F5/F6/F8 fixed and measured, logo sweep done, globe icon removed, 13 decorative lines removed, palette unified to Still Space. Tests 158/158, build green. Not deployed.",
+   "currentTask": "Done: fix report written, commit 477ab05 on main",
+   "lastHeartbeat": "2026-12-01T15:32:00.000Z",
+   "observedAt": "2026-12-01T15:32:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "routing-panel-cycle-1005",
+   "name": "Routing check panel",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check panel, cycle 1005",
+   "detail": "Panel picks filed: Brand Identity 6-2, Motion and 3D 6-2, Data Integrity Auditor 7-1, Automation Engineer 5-3, Data Engineer 6-2.",
+   "currentTask": "Panel verdict filed for RC-T1 to RC-T5, cycle 1005",
+   "lastHeartbeat": "2026-12-01T15:19:34.000Z",
+   "observedAt": "2026-12-01T15:19:34.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert check",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-01T15:12:30.000Z",
-   "observedAt": "2026-12-01T15:12:30.000Z",
+   "detail": "Check done: 0 new lead alert(s), 0 row(s) fetched. No new leads.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T15:19:00.000Z",
+   "observedAt": "2026-12-01T15:19:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -2885,20 +2913,6 @@
    "observedAt": "2026-12-01T15:12:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1004: DevOps DO-T3 solvers",
-   "detail": "Cycle 1004 done: DO-T3 pair collected and parent-verified (spec 1,255 words, 71s; gen 1,273 words, 75s). No verdict.",
-   "currentTask": "Cycle 1004 complete: DO-T3 pair collected and verified",
-   "lastHeartbeat": "2026-12-01T15:10:00.000Z",
-   "observedAt": "2026-12-01T15:10:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "do-t3-generic-solver",
@@ -2997,20 +3011,6 @@
    "observedAt": "2026-12-01T14:36:00.000Z",
    "needsUser": false,
    "category": "ghost name-team"
-  },
-  {
-   "agentId": "cc76c614-9498-4c8c-99b2-5bc1088bbfab",
-   "name": "BK-T1 QA judge",
-   "role": "auditor",
-   "agentStatus": "idle",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1001",
-   "detail": "Bookkeeper blind judging done: BK-T1/T2/T3 scored, run 8.67/8.25, 2 wins 1 loss, net +0.42, not a clear win, no VALIDATED mark. Scoreboard 49/13/17.",
-   "currentTask": "Bookkeeper BK-T1 blind judgement, cycle 1001",
-   "lastHeartbeat": "2026-12-01T14:08:35.000Z",
-   "observedAt": "2026-12-01T14:15:56.000Z",
-   "needsUser": false,
-   "category": "Ghostname Team"
   },
   {
    "agentId": "team-bk-judge-t1",
