@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T04:25:41.000Z",
- "summary": "AC-T3 specialist solver started: focus, keyboard, reduced-motion state test on Pod landing liquid v3.",
+ "generatedAt": "2026-12-01T04:27:21.000Z",
+ "summary": "Chatsuki lead alert check ran clean: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2901,6 +2901,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done, exit 0: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-01T04:27:21.000Z",
+   "observedAt": "2026-12-01T04:27:21.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle-ac-t2-generic",
    "name": "AC-T2 Generic Solver",
    "role": "auditor",
@@ -2927,20 +2941,6 @@
    "observedAt": "2026-12-01T04:22:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK at 12:21 PHT: 0 new leads, 0 alerts sent, watermark unchanged.",
-   "currentTask": "Lead alert check complete: 0 new leads",
-   "lastHeartbeat": "2026-12-01T04:22:00.000Z",
-   "observedAt": "2026-12-01T04:22:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "cse-qc-reel-1215",
