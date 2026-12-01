@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T07:15:00.000Z",
- "summary": "DRT-T2 specialist run started",
+ "generatedAt": "2026-12-01T07:20:16.000Z",
+ "summary": "Cycle 964 done: DRT-T2 pair collected and parent-verified; specialist 1 Major 4 Minor, generic 0 Major 5 Minor.",
  "agents": [
   {
    "agentId": null,
@@ -9,12 +9,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "TG session watchdog",
-   "detail": "Blocked: WhatsApp chat can no longer receive results (account action required). 113 failures; last success Oct 6.",
+   "detail": "Blocked: WhatsApp chat can no longer receive results; account action required. 113 consecutive failures; last success Oct 6.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-01T06:16:28.000Z",
+   "observedAt": "2026-12-01T07:16:34.000Z",
    "needsUser": true,
-   "category": "Messaging"
+   "category": "Automation"
   },
   {
    "agentId": null,
@@ -23,26 +23,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Whop Townhall product posts",
-   "detail": "Blocked: WhatsApp chat can no longer receive results (account action required). 111 failures; last success Nov 3.",
+   "detail": "Blocked: WhatsApp chat it posts to can no longer receive results; account action required. 111 consecutive failures; last success Nov 3.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-01T06:16:28.000Z",
+   "observedAt": "2026-12-01T07:16:24.000Z",
    "needsUser": true,
    "category": "Whop"
-  },
-  {
-   "agentId": null,
-   "name": "Zulti Monday promo code check",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Zulti Monday promo code check",
-   "detail": "4 consecutive failures; last success Nov 4, last failure Nov 30, 00:56:30Z. Next run Dec 7, 01:00:00Z.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-01T06:16:28.000Z",
-   "needsUser": false,
-   "category": "Zulti"
   },
   {
    "agentId": null,
@@ -51,12 +37,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Google Drive",
-   "detail": "27 consecutive failures; last success Nov 4, last failure Nov 30, 15:26:47Z. Next run 15:30:00Z today.",
+   "detail": "Failed: 27 consecutive failures with no recorded reason; last success Nov 4. Next attempt 23:30 PHT today.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-01T06:16:17.000Z",
+   "observedAt": "2026-12-01T07:16:24.000Z",
    "needsUser": false,
-   "category": "Backup"
+   "category": "Automation"
   },
   {
    "agentId": null,
@@ -65,12 +51,26 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Epimetheus Supabase keep-alive",
-   "detail": "9 consecutive failures; last success Nov 2, last failure Nov 29, 11:05:58Z. Next run Dec 2, 11:05:58Z.",
+   "detail": "Failed: 9 consecutive failures with no recorded reason; last success Nov 2. Next attempt Dec 2, 19:05 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-01T06:16:17.000Z",
+   "observedAt": "2026-12-01T07:16:24.000Z",
    "needsUser": false,
    "category": "Epimetheus"
+  },
+  {
+   "agentId": null,
+   "name": "Zulti Monday promo code check",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Zulti Monday promo code check",
+   "detail": "Failed: 4 consecutive failures with no recorded reason; last success Nov 4. Next attempt Mon Dec 7, 09:00 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-01T07:16:24.000Z",
+   "needsUser": false,
+   "category": "Zulti"
   },
   {
    "agentId": null,
@@ -79,10 +79,10 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: device_browser offline. 4 consecutive failures; last success 05:12:21Z, last failure 05:46:02Z. Next probe 06:46:02Z.",
+   "detail": "Blocked: owner device Chrome unavailable, no Manus session profile. 5 consecutive failures; last success 13:12 PHT. Queue item 2 unchanged.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-01T06:16:10.000Z",
+   "observedAt": "2026-12-01T07:16:12.000Z",
    "needsUser": true,
    "category": "Chatsuki"
   },
@@ -911,20 +911,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "drt-t2-specialist",
-   "name": "DRT-T2 specialist",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "DRT-T2 specialist run",
-   "detail": "DRT-T2 specialist measuring 30-cell rendering matrix at commit 7f26b7e",
-   "currentTask": "Running 30-cell Playwright matrix",
-   "lastHeartbeat": "2026-12-01T07:15:00.000Z",
-   "observedAt": "2026-12-01T07:15:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2859,16 +2845,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "drt-t2-generic",
+   "name": "DRT-T2 Generic Solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DRT-T2 generic solver",
+   "detail": "DRT-T2 generic done (parent-carried): 18,787 bytes, 0 Major 5 Minor, 392s, 30 of 30 cells measured.",
+   "currentTask": "DRT-T2 generic run complete",
+   "lastHeartbeat": "2026-12-01T07:18:47.000Z",
+   "observedAt": "2026-12-01T07:20:16.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new lead alerts, 0 rows fetched. Exit 0.",
+   "detail": "Check done, exit 0: 0 new leads, 0 rows fetched, no alerts sent.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T07:14:00.000Z",
-   "observedAt": "2026-12-01T07:14:00.000Z",
+   "lastHeartbeat": "2026-12-01T07:17:30.000Z",
+   "observedAt": "2026-12-01T07:17:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4241,20 +4241,6 @@
    "currentTask": "Complete: branch rebuild/phase-2 @ 6395c2c ready for parent QA/merge",
    "lastHeartbeat": "2026-11-30T08:52:00.000Z",
    "observedAt": "2026-11-30T08:52:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-chatsuki-workbench-build",
-   "name": "Dashboard Workbench Build",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki dashboard workbench build (GT-254)",
-   "detail": "Branch workbench-dashboard @ 70741ee. Tests 67/67, tsc clean, build exit 0. Preview READY (URL in build report). 13 screenshots filed. Not merged; production untouched.",
-   "currentTask": "Complete: branch workbench-dashboard @ 70741ee, preview READY, report filed",
-   "lastHeartbeat": "2026-11-30T08:20:00.000Z",
-   "observedAt": "2026-11-30T08:20:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   }
