@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T22:17:00.000Z",
- "summary": "Chatsuki lead alert check completed: 0 new leads.",
+ "generatedAt": "2026-12-01T22:26:00.000Z",
+ "summary": "Improvement cycle 1038 running: blind judging of the Subscriptions Auditor validation.",
  "agents": [
   {
    "agentId": null,
@@ -911,6 +911,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 1038: judging Subscriptions Auditor",
+   "detail": "Cycle 1038 started: judging the three sealed SA pairs blind, three fresh QA judges, one per task.",
+   "currentTask": "Judging SA-T1, SA-T2, SA-T3 blind",
+   "lastHeartbeat": "2026-12-01T22:26:00.000Z",
+   "observedAt": "2026-12-01T22:26:00.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2846,31 +2860,17 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki Lead Alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Chatsuki Lead Alert Check",
-   "detail": "Lead alert check done: 0 new leads, 0 rows fetched, exit 0.",
-   "currentTask": "Chatsuki lead alert check done, 0 new leads",
-   "lastHeartbeat": "2026-12-01T22:17:00.000Z",
-   "observedAt": "2026-12-01T22:17:00.000Z",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done: 0 new lead alerts, 0 rows fetched. No new leads.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-01T22:22:00.000Z",
+   "observedAt": "2026-12-01T22:22:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1037",
-   "detail": "Cycle 1037 done: SEAL_OK first run, 12 neutral files, mapping filed, judging cycle 1038. No verdict; scoreboard 52 validated, 13 flagged, 14 unvalidated.",
-   "currentTask": "Cycle 1037 done: three Subscriptions Auditor pairs sealed",
-   "lastHeartbeat": "2026-12-01T22:12:39.000Z",
-   "observedAt": "2026-12-01T22:12:39.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
   },
   {
    "agentId": "team-sa-t3-generic",
@@ -4239,6 +4239,20 @@
    "title": "DRT-T3 generic solver",
    "detail": "Generic DRT-T3 complete: 26,045 bytes, 1 Major 5 Minor, 643s; carried by parent, no solver snapshot reported.",
    "currentTask": "DRT-T3 generic report delivered and verified",
+   "lastHeartbeat": "2026-12-01T07:53:07.000Z",
+   "observedAt": "2026-12-01T07:53:07.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
+   "agentId": "team-drt-t3-specialist",
+   "name": "DRT-T3 specialist",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DRT-T3 specialist solver",
+   "detail": "Specialist DRT-T3 complete: 24,064 bytes, 2 Major 4 Minor, 839s; posted its own completion snapshot.",
+   "currentTask": "DRT-T3 specialist report delivered and verified",
    "lastHeartbeat": "2026-12-01T07:53:07.000Z",
    "observedAt": "2026-12-01T07:53:07.000Z",
    "needsUser": false,
