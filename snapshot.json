@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T06:53:00.000Z",
- "summary": "CSE comment watch 14:32 run done: 8 hearted and replied, no flags",
+ "generatedAt": "2026-12-01T06:57:05.000Z",
+ "summary": "Chatsuki lead alert check done, no new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2887,6 +2887,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done: 0 new lead alerts, 0 rows fetched. Exit 0.",
+   "currentTask": "Check complete, no new leads",
+   "lastHeartbeat": "2026-12-01T06:57:05.000Z",
+   "observedAt": "2026-12-01T06:57:05.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "cse-page-comment-watch",
    "name": "CSE comment watcher",
    "role": "monitor",
@@ -2899,20 +2913,6 @@
    "observedAt": "2026-12-01T06:53:00.000Z",
    "needsUser": false,
    "category": "cse-reviewer"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. No new leads.",
-   "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-12-01T06:52:00.000Z",
-   "observedAt": "2026-12-01T06:52:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-improvement-cycle-judge-ea-t1",
