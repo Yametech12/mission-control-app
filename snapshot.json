@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T07:11:28.000Z",
- "summary": "Cycle 964 running: Device and Rendering Tester DRT-T2 solver pair dispatched.",
+ "generatedAt": "2026-12-01T07:15:00.000Z",
+ "summary": "DRT-T2 specialist run started",
  "agents": [
   {
    "agentId": null,
@@ -913,16 +913,16 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
+   "agentId": "drt-t2-specialist",
+   "name": "DRT-T2 specialist",
+   "role": "auditor",
    "agentStatus": "active",
    "status": "working",
-   "title": "Improvement cycle 964: DRT-T2 solver pair",
-   "detail": "Cycle 964 running: Device and Rendering Tester DRT-T2 solver pair dispatched (30-cell matrix at commit 7f26b7e).",
-   "currentTask": "Cycle 964: dispatching DRT-T2 specialist and generic solvers",
-   "lastHeartbeat": "2026-12-01T07:11:28.000Z",
-   "observedAt": "2026-12-01T07:11:28.000Z",
+   "title": "DRT-T2 specialist run",
+   "detail": "DRT-T2 specialist measuring 30-cell rendering matrix at commit 7f26b7e",
+   "currentTask": "Running 30-cell Playwright matrix",
+   "lastHeartbeat": "2026-12-01T07:15:00.000Z",
+   "observedAt": "2026-12-01T07:15:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   },
@@ -2859,6 +2859,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done: 0 new lead alerts, 0 rows fetched. Exit 0.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T07:14:00.000Z",
+   "observedAt": "2026-12-01T07:14:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "drt-t1-generic",
    "name": "DRT-T1 generic",
    "role": "auditor",
@@ -2885,20 +2899,6 @@
    "observedAt": "2026-12-01T07:09:30.000Z",
    "needsUser": false,
    "category": "ghostnam team validation"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new leads, 0 alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T07:09:00.000Z",
-   "observedAt": "2026-12-01T07:09:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "cse-page-comment-watch",
