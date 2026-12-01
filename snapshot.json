@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T03:35:57.000Z",
- "summary": "Routing check cycle 950 panel complete",
+ "generatedAt": "2026-12-01T03:41:37.000Z",
+ "summary": "Cycle 950 routing check (162nd) complete: 5 of 5, clean sweep.",
  "agents": [
   {
    "agentId": null,
@@ -2873,16 +2873,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle-panel",
+   "name": "Division-leads panel",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team routing panel 950",
+   "detail": "Panel item carried by parent: cycle 950 panel filed picks (Watcher x3 8-0, ML Engineer 5-2-1, Data Integrity Auditor 7-1). Panel posted its own snapshots too.",
+   "currentTask": "Cycle 950 panel picks filed: 5 of 5",
+   "lastHeartbeat": "2026-12-01T03:36:08.000Z",
+   "observedAt": "2026-12-01T03:41:37.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. No new leads.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-01T03:31:49.000Z",
-   "observedAt": "2026-12-01T03:31:49.000Z",
+   "detail": "Chatsuki lead alert check done: 0 new leads, 0 rows fetched, exit 0",
+   "currentTask": "Lead check complete: no new leads",
+   "lastHeartbeat": "2026-12-01T03:37:00.000Z",
+   "observedAt": "2026-12-01T03:37:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4255,20 +4269,6 @@
    "currentTask": "W3 v2 improvement pass complete and documented",
    "lastHeartbeat": "2026-11-30T05:48:00.000Z",
    "observedAt": "2026-11-30T05:48:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-251-chat-icon-anim",
-   "name": "gt-251-chat-icon-anim",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-251 Chat Icon Animation",
-   "detail": "Done and live on production (dpl_CCLMG3rH8kLYet2KvYZbDBWxR4gw): SVG overlay wink plus idle bob in the chat widget only, 64/64 tests, tsc clean, production HTTP-verified, GIF in the GT-251 report folder.",
-   "currentTask": "Complete: animation live on production",
-   "lastHeartbeat": "2026-11-30T05:42:00.000Z",
-   "observedAt": "2026-11-30T05:42:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   }
