@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T09:34:00.000Z",
- "summary": "Cycle 975 routing check complete: 4 of 5, no clean sweep. VERITY poller-down note now due; Data Integrity Auditor opens cycle 976.",
+ "generatedAt": "2026-12-01T09:40:00.000Z",
+ "summary": "Cycle 976 done: Data Integrity Auditor DIA-T1 pair collected and parent-verified. No verdict.",
  "agents": [
   {
    "agentId": null,
@@ -2859,18 +2859,32 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
+   "agentId": "team-dia-t1-generic",
+   "name": "DIA-T1 generic solver",
+   "role": "auditor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new lead alerts, 0 rows fetched.",
-   "currentTask": "Lead alert check done",
-   "lastHeartbeat": "2026-12-01T09:35:00.000Z",
-   "observedAt": "2026-12-01T09:35:00.000Z",
+   "title": "DIA-T1 generic solver",
+   "detail": "DIA-T1 generic done: drill live, 30 TEST threads, 0 mismatches, 10,983 bytes, 8s. Posted by cycle parent.",
+   "currentTask": "DIA-T1 drill complete",
+   "lastHeartbeat": "2026-12-01T09:39:28.000Z",
+   "observedAt": "2026-12-01T09:40:00.000Z",
    "needsUser": false,
-   "category": "chatsuki"
+   "category": "ghost name-team"
+  },
+  {
+   "agentId": "team-dia-t1-specialist",
+   "name": "DIA-T1 specialist solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DIA-T1 specialist solver",
+   "detail": "DIA-T1 specialist done: drill live, 30 TEST threads, 0 mismatches, 11,510 bytes, 6s. Posted by cycle parent.",
+   "currentTask": "DIA-T1 drill complete",
+   "lastHeartbeat": "2026-12-01T09:39:50.000Z",
+   "observedAt": "2026-12-01T09:40:00.000Z",
+   "needsUser": false,
+   "category": "ghost name-team"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2878,13 +2892,27 @@
    "role": "coordinator",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Ghostname Team cycle 975: routing check",
-   "detail": "Cycle 975 routing check (167th) done: score 4 of 5, no clean sweep (38 in 167); miss RC-T4 covered by rule 71; VERITY poller-down note now due.",
-   "currentTask": "Cycle 975 routing check complete",
-   "lastHeartbeat": "2026-12-01T09:34:00.000Z",
-   "observedAt": "2026-12-01T09:34:00.000Z",
+   "title": "Ghostname Team validation cycle 976",
+   "detail": "Cycle 976 done: DIA-T1 pair collected and parent-verified (specialist 6s, generic 8s, both 30 TEST threads, 0 mismatches). No verdict; scoreboard still 48/13/18 of 79.",
+   "currentTask": "Cycle 976 complete: DIA-T1 pair collected and verified",
+   "lastHeartbeat": "2026-12-01T09:40:00.000Z",
+   "observedAt": "2026-12-01T09:40:00.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
+   "category": "ghost name-team"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done, exit 0: 0 new leads, 0 rows fetched. No Telegram alert needed.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T09:37:00.000Z",
+   "observedAt": "2026-12-01T09:37:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "team-routing-panel",
@@ -4229,34 +4257,6 @@
    "observedAt": "2026-11-30T10:03:35.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "psim-r1-generic",
-   "name": "PSIM-R1 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "PSIM-R1 generic solver",
-   "detail": "PSIM-R1 generic complete, gate 222 exit 0 (posted by cycle lead).",
-   "currentTask": "Panel sim for v11 submission copy, complete",
-   "lastHeartbeat": "2026-11-30T09:58:35.000Z",
-   "observedAt": "2026-11-30T09:58:35.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "psim-r1-specialist",
-   "name": "PSIM-R1 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "PSIM-R1 specialist solver",
-   "detail": "PSIM-R1 specialist complete, gate 296 exit 0 (posted by cycle lead).",
-   "currentTask": "Panel sim for v11 submission copy, complete",
-   "lastHeartbeat": "2026-11-30T09:58:35.000Z",
-   "observedAt": "2026-11-30T09:58:35.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
