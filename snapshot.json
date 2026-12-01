@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-01T09:09:49.000Z",
- "summary": "Cycle 973 sealing the Chaos and Recovery Tester CRT-T1, CRT-T2, CRT-T3 pairs; judging the cycle after sealing.",
+ "generatedAt": "2026-12-01T09:17:30.000Z",
+ "summary": "Cycle 974 judging Chaos and Recovery Tester: 3 blind QA judges scoring CRT-T1, CRT-T2, CRT-T3.",
  "agents": [
+  {
+   "agentId": null,
+   "name": "Chatsuki new-lead alert checker",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Chatsuki new-lead alert checker",
+   "detail": "Latest run marked failed over a missing dashboard start snapshot, but the check itself ran: 0 new leads, 0 rows, no alert needed.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-01T09:12:06.000Z",
+   "needsUser": false,
+   "category": "Chatsuki"
+  },
   {
    "agentId": null,
    "name": "Chatsuki x Manus keep-alive exchange",
@@ -9,26 +23,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: device browser unavailable, no owner Chrome Manus session; 147th consecutive blocked run. Owner must open Chrome with an active Manus session.",
+   "detail": "Blocked: owner Chrome / Manus session unavailable; 149th consecutive blocked run. Next item is vertical copy drafts. Open Chrome with the Manus session to unblock.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-01T08:16:05.000Z",
+   "observedAt": "2026-12-01T08:50:13.000Z",
    "needsUser": true,
    "category": "Chatsuki"
-  },
-  {
-   "agentId": null,
-   "name": "TG session watchdog",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "TG session watchdog",
-   "detail": "Blocked: WhatsApp chat can no longer receive results; account action required. 113 consecutive failures; last success Oct 6.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-01T07:16:34.000Z",
-   "needsUser": true,
-   "category": "Automation"
   },
   {
    "agentId": null,
@@ -37,12 +37,26 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Whop Townhall product posts",
-   "detail": "Blocked: WhatsApp chat it posts to can no longer receive results; account action required. 111 consecutive failures; last success Nov 3.",
+   "detail": "112 consecutive failures; paused because the WhatsApp chat it posts to needs account action and can no longer receive results.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-01T07:16:24.000Z",
+   "observedAt": "2026-12-01T08:35:21.000Z",
    "needsUser": true,
    "category": "Whop"
+  },
+  {
+   "agentId": null,
+   "name": "TG session watchdog",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "TG session watchdog",
+   "detail": "114 consecutive failures; paused because the WhatsApp chat it posts to needs account action and can no longer receive results.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-01T07:46:35.000Z",
+   "needsUser": true,
+   "category": "Telegram"
   },
   {
    "agentId": null,
@@ -51,26 +65,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Google Drive",
-   "detail": "Failed: 27 consecutive failures with no recorded reason; last success Nov 4. Next attempt 23:30 PHT today.",
+   "detail": "27 consecutive failures; last run failed before finishing with a spawn error (message admission authority unavailable). Last success Nov 4.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-01T07:16:24.000Z",
+   "observedAt": "2026-11-30T15:26:47.000Z",
    "needsUser": false,
-   "category": "Automation"
-  },
-  {
-   "agentId": null,
-   "name": "Epimetheus Supabase keep-alive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Epimetheus Supabase keep-alive",
-   "detail": "Failed: 9 consecutive failures with no recorded reason; last success Nov 2. Next attempt Dec 2, 19:05 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-01T07:16:24.000Z",
-   "needsUser": false,
-   "category": "Epimetheus"
+   "category": "Backup"
   },
   {
    "agentId": null,
@@ -79,7 +79,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Zulti Monday promo code check",
-   "detail": "Failed Nov 30 with a spawn/database admission error; 4 consecutive failures, last success Nov 4. Next run Dec 7, 09:00 PHT.",
+   "detail": "4 consecutive failures; Nov 30 run failed before finishing with a spawn error (message admission authority unavailable). Next run Dec 7.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-11-30T00:56:30.000Z",
@@ -99,6 +99,20 @@
    "observedAt": "2026-11-29T13:00:30.000Z",
    "needsUser": false,
    "category": "automation-sprints"
+  },
+  {
+   "agentId": null,
+   "name": "Epimetheus Supabase keep-alive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Epimetheus Supabase keep-alive",
+   "detail": "9 consecutive failures; last run Nov 29 failed, last success Nov 2. Keep-alive has not completed in about a month.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-29T11:05:58.000Z",
+   "needsUser": false,
+   "category": "Epimetheus"
   },
   {
    "agentId": "sprint-daily-checkpoint",
@@ -913,18 +927,60 @@
    "category": "Trading sprint"
   },
   {
+   "agentId": "69f03045-0d74-47f6-a973-fb5ef242f2a3",
+   "name": "CRT-T1 judge",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CRT-T1 blind judge",
+   "detail": "Blind QA judge scoring CRT-T1 pair (posted by cycle parent).",
+   "currentTask": "Blind-score CRT-T1 A/B pair",
+   "lastHeartbeat": "2026-12-01T09:17:30.000Z",
+   "observedAt": "2026-12-01T09:17:30.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "65a06561-75dd-4955-aa29-8de46232b364",
+   "name": "CRT-T2 judge",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CRT-T2 blind judge",
+   "detail": "Blind QA judge scoring CRT-T2 pair (posted by cycle parent).",
+   "currentTask": "Blind-score CRT-T2 A/B pair",
+   "lastHeartbeat": "2026-12-01T09:17:30.000Z",
+   "observedAt": "2026-12-01T09:17:30.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "7a69db53-a42d-4442-b35f-bcf7d467697b",
+   "name": "CRT-T3 judge",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CRT-T3 blind judge",
+   "detail": "Blind QA judge scoring CRT-T3 pair (posted by cycle parent).",
+   "currentTask": "Blind-score CRT-T3 A/B pair",
+   "lastHeartbeat": "2026-12-01T09:17:30.000Z",
+   "observedAt": "2026-12-01T09:17:30.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "team-improvement-cycle",
-   "name": "Team improvement cycle",
+   "name": "Improvement cycle",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Improvement cycle 973: seal CRT pairs",
-   "detail": "Sealing all three Chaos and Recovery Tester pairs under the cycle 199 differential rule; no judging in the mapping cycle.",
-   "currentTask": "Sealing CRT-T1, CRT-T2, CRT-T3 pairs",
-   "lastHeartbeat": "2026-12-01T09:09:49.000Z",
-   "observedAt": "2026-12-01T09:09:49.000Z",
+   "title": "Ghostname Team improvement cycle 974",
+   "detail": "Judging Chaos and Recovery Tester: 3 blind QA judges scoring CRT-T1, CRT-T2, CRT-T3.",
+   "currentTask": "Cycle 974 judging CRT pairs blind",
+   "lastHeartbeat": "2026-12-01T09:17:30.000Z",
+   "observedAt": "2026-12-01T09:17:30.000Z",
    "needsUser": false,
-   "category": "ghostnam team validation"
+   "category": "ghostnameteam"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2859,6 +2915,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done 17:11 PHT: 0 new leads, 0 rows fetched, exit 0. No alerts needed.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T09:13:00.000Z",
+   "observedAt": "2026-12-01T09:13:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "crt-t3-generic",
    "name": "CRT-T3 Generic Solver",
    "role": "auditor",
@@ -4241,20 +4311,6 @@
    "currentTask": "Panel sim for v9 working copy, complete",
    "lastHeartbeat": "2026-11-30T09:58:35.000Z",
    "observedAt": "2026-11-30T09:58:35.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "lp-s2-judge",
-   "name": "LP-S2 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "LP-S2 blind judging",
-   "detail": "LP-S2 judge: Candidate A wins 8.00 vs 7.00. Item posted by parent; judge start snapshot failed on schema.",
-   "currentTask": "LP-S2 judged: Candidate A wins 8.00 vs 7.00 (posted by parent; judge snapshot failed on schema)",
-   "lastHeartbeat": "2026-11-30T09:22:00.000Z",
-   "observedAt": "2026-11-30T09:22:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   }
