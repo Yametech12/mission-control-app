@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T14:02:30.000Z",
- "summary": "Cycle 1000 routing check complete: 3 of 5, rule 75 added.",
+ "generatedAt": "2026-12-01T14:09:00.000Z",
+ "summary": "BK-T2 judgement complete: B wins by 0.50.",
  "agents": [
   {
    "agentId": null,
@@ -897,6 +897,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1001",
+   "detail": "Cycle 1001 judging Bookkeeper BK-T1, BK-T2, BK-T3 blind from the cycle 999 seal.",
+   "currentTask": "Judging Bookkeeper pairs blind",
+   "lastHeartbeat": "2026-12-01T14:07:00.000Z",
+   "observedAt": "2026-12-01T14:07:00.000Z",
+   "needsUser": false,
+   "category": "ghostnam team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2831,32 +2845,32 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-bk-judge-t1",
+   "name": "BK-T1 blind judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "BK-T1 blind judge, cycle 1001",
+   "detail": "BK-T1 judged blind: A 8.25, B 8.75. Winner B by 0.50. No contamination flag. Judgement filed.",
+   "currentTask": "BK-T1 blind judgement filed",
+   "lastHeartbeat": "2026-12-01T14:08:23.000Z",
+   "observedAt": "2026-12-01T14:08:23.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new lead alerts, 0 rows fetched. Exit 0.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T14:04:00.000Z",
-   "observedAt": "2026-12-01T14:04:00.000Z",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. No new leads.",
+   "currentTask": "Lead alert check complete, no new leads",
+   "lastHeartbeat": "2026-12-01T14:08:00.000Z",
+   "observedAt": "2026-12-01T14:08:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1000",
-   "detail": "Cycle 1000 routing check done: 3 of 5 (DIA 6-2, Data Engineer 5-3, Coursework Planner 6-2). Rule 75 added: live breakage restoration to Incident Commander. Bookkeeper judging moves to cycle 1001.",
-   "currentTask": "Cycle 1000 routing check complete: 3 of 5, rule 75 added",
-   "lastHeartbeat": "2026-12-01T14:02:30.000Z",
-   "observedAt": "2026-12-01T14:02:30.000Z",
-   "needsUser": false,
-   "category": "ghostnam team"
   },
   {
    "agentId": "routing-panel-cycle-1000",
