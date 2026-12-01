@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T22:00:00.000Z",
- "summary": "Cycle 1036 done: SA-T3 pair collected and parent-verified for Subscriptions Auditor first validation; no verdict, sealing cycle 1037, judging 1038.",
+ "generatedAt": "2026-12-01T22:03:00.000Z",
+ "summary": "Chatsuki lead alert check done: 0 new leads, no alerts sent.",
  "agents": [
   {
    "agentId": null,
@@ -2845,6 +2845,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Done: 0 new lead alert(s), 0 row(s) fetched. No alerts needed.",
+   "currentTask": "Check complete, no new leads",
+   "lastHeartbeat": "2026-12-01T22:03:00.000Z",
+   "observedAt": "2026-12-01T22:03:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Team Improvement Cycle",
    "role": "coordinator",
@@ -2885,20 +2899,6 @@
    "observedAt": "2026-12-01T21:58:49.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. No new leads.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-01T21:58:00.000Z",
-   "observedAt": "2026-12-01T21:58:00.000Z",
-   "needsUser": false,
-   "category": "telegram"
   },
   {
    "agentId": "team-validation-sa-t2-generic",
