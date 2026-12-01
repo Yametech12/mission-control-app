@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T17:32:00.000Z",
- "summary": "Cycle 1015 routing check (175th) in progress.",
+ "generatedAt": "2026-12-01T17:33:57.000Z",
+ "summary": "Routing check 1015 panel complete",
  "agents": [
   {
    "agentId": null,
@@ -2845,16 +2845,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-routing-check-1015-panel",
+   "name": "Routing Check Panel",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check 1015 panel",
+   "detail": "Routing check 1015 panel complete: Watcher 5-2-1, Data Integrity Auditor 4-2-1-1, QA Tester 4-2-2, Automation Engineer 4-2-2, Data Engineer 5-2-1. File 5343 bytes.",
+   "currentTask": "Panel picks for routing check 1015 complete",
+   "lastHeartbeat": "2026-12-01T17:33:57.000Z",
+   "observedAt": "2026-12-01T17:33:57.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alert(s), 0 row(s) fetched. No new leads.",
-   "currentTask": "Lead check complete, no new leads",
-   "lastHeartbeat": "2026-12-01T17:27:30.000Z",
-   "observedAt": "2026-12-01T17:27:30.000Z",
+   "detail": "Done: 0 new lead alert(s), 0 row(s) fetched. No Telegram alert needed.",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-12-01T17:32:00.000Z",
+   "observedAt": "2026-12-01T17:32:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4229,20 +4243,6 @@
    "observedAt": "2026-12-01T02:38:46.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "team-improvement-cycle-qa-t1-judge",
-   "name": "QA-T1 judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "QA-T1 blind judge (posted by parent)",
-   "detail": "Judgement filed: A 7.50 vs B 8.25, blind VOIDED (working-basis lines identify both sides). Scores void audit evidence only.",
-   "currentTask": "QA-T1 judgement filed",
-   "lastHeartbeat": "2026-12-01T02:21:00.000Z",
-   "observedAt": "2026-12-01T02:21:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
