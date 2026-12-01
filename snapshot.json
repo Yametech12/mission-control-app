@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T23:19:56.000Z",
- "summary": "DRT-R1 specialist report filed.",
+ "generatedAt": "2026-12-01T23:24:43.000Z",
+ "summary": "Cycle 1040 routing check in progress",
  "agents": [
   {
    "agentId": null,
@@ -914,17 +914,17 @@
   },
   {
    "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
+   "name": "Team Improvement Cycle",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Improvement cycle 1039: DRT retest resume",
-   "detail": "Cycle 1039 resumes: DRT-R1 measurements complete both sides, reports unwritten after solver timeout; finishers dispatched to write them.",
-   "currentTask": "Resuming cycle 1039: DRT-R1 report finishers",
-   "lastHeartbeat": "2026-12-01T23:04:09.000Z",
-   "observedAt": "2026-12-01T23:04:09.000Z",
+   "title": "Ghostname Team validation loop cycle 1040",
+   "detail": "Cycle 1040 routing check (180th) started; harvesting 5 fresh Dec 2 legs",
+   "currentTask": "Routing check 180th, cycle 1040",
+   "lastHeartbeat": "2026-12-01T23:24:43.000Z",
+   "observedAt": "2026-12-01T23:24:43.000Z",
    "needsUser": false,
-   "category": "ghostnam team"
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2865,12 +2865,12 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "DRT-R1 specialist finisher",
-   "detail": "Report filed: 25 cells, 23 defects (0 Critical, 5 Major, 18 Minor), F1-F8 all re-measured, F7 cleared. 8,510 words.",
-   "currentTask": "Report filed",
-   "lastHeartbeat": "2026-12-01T23:19:56.000Z",
-   "observedAt": "2026-12-01T23:19:56.000Z",
+   "detail": "Done: drt-r1-specialist.md 45,295 bytes, 8,510 words, 23 defect rows, F1-F8 re-measured. Posted by finisher; carried by parent.",
+   "currentTask": "DRT-R1 specialist report filed",
+   "lastHeartbeat": "2026-12-01T23:23:22.000Z",
+   "observedAt": "2026-12-01T23:23:22.000Z",
    "needsUser": false,
-   "category": "validation"
+   "category": "ghostnam team"
   },
   {
    "agentId": "team-validation-generic",
@@ -2878,27 +2878,13 @@
    "role": "auditor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "DRT-R1 generic report delivered",
-   "detail": "DRT-R1 generic done: report 6364 words, 20 defects (0 Critical, 10 Major, 10 Minor), 5 of 25 cells clean.",
-   "currentTask": "DRT-R1 generic report and note delivered",
-   "lastHeartbeat": "2026-12-01T23:18:30.000Z",
-   "observedAt": "2026-12-01T23:18:30.000Z",
+   "title": "DRT-R1 generic finisher",
+   "detail": "Done: drt-r1-generic.md 33,933 bytes, 6,364 words, 20 defect rows, F1-F8 re-measured. Posted by finisher; carried by parent.",
+   "currentTask": "DRT-R1 generic report filed",
+   "lastHeartbeat": "2026-12-01T23:23:22.000Z",
+   "observedAt": "2026-12-01T23:23:22.000Z",
    "needsUser": false,
-   "category": "validation"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check ran OK: 0 new leads, 0 rows fetched, no alerts sent. Exit 0.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T23:17:07.000Z",
-   "observedAt": "2026-12-01T23:17:07.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
+   "category": "ghostnam team"
   },
   {
    "agentId": "cse-quick-check-6h",
@@ -4257,6 +4243,20 @@
    "observedAt": "2026-12-01T08:50:00.000Z",
    "needsUser": false,
    "category": "validation"
+  },
+  {
+   "agentId": "team-improvement-cycle-panel",
+   "name": "Routing Check Panel",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check panel cycle 970",
+   "detail": "Panel picks filed: Watcher x3 (8-0), Data Integrity Auditor 6-2 and 7-1. Dashboard post failed on schema; carried by parent.",
+   "currentTask": "Panel picks filed for cycle 970",
+   "lastHeartbeat": "2026-12-01T08:38:00.000Z",
+   "observedAt": "2026-12-01T08:38:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   }
  ]
 }
