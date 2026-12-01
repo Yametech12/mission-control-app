@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T18:32:30.000Z",
- "summary": "Cycle 1020 done: routing check (176th) scored 2 of 5, no new rule.",
+ "generatedAt": "2026-12-01T18:40:50.000Z",
+ "summary": "Cycle 1021: Incident Commander first validation opened (row 77, P3, rewrite 0, never tested); IC-T1 solver pair dispatched.",
  "agents": [
   {
    "agentId": null,
@@ -911,6 +911,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team validation loop cycle 1021",
+   "detail": "Cycle 1021 started: Incident Commander first validation, IC-T1 severity and escalation table solver pair dispatched.",
+   "currentTask": "Cycle 1021: Incident Commander IC-T1 solver pair",
+   "lastHeartbeat": "2026-12-01T18:40:50.000Z",
+   "observedAt": "2026-12-01T18:40:50.000Z",
+   "needsUser": false,
+   "category": "ghostnam team"
   },
   {
    "agentId": "cse-page-comment-watch",
@@ -2859,30 +2873,16 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1020",
-   "detail": "Cycle 1020 done: routing check (176th) 2 of 5. Matches Watcher, Data Engineer. No new rule; rule 71 stands. Scoreboard 51/13/15.",
-   "currentTask": "Cycle 1020 done: routing check scored 2 of 5, no new rule",
-   "lastHeartbeat": "2026-12-01T18:32:30.000Z",
-   "observedAt": "2026-12-01T18:32:30.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK at 02:31 PHT: 0 new leads, 0 alerts sent.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-01T18:32:00.000Z",
-   "observedAt": "2026-12-01T18:32:00.000Z",
+   "detail": "Check done: 0 new lead alerts, 0 rows fetched. Exit 0.",
+   "currentTask": "Check complete, no new leads",
+   "lastHeartbeat": "2026-12-01T18:37:00.000Z",
+   "observedAt": "2026-12-01T18:37:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4253,6 +4253,20 @@
    "title": "AC-T3 generic solver",
    "detail": "Generic report delivered and parent-verified: 36,896 bytes, 5,665 words, 899s. Posted by the cycle parent.",
    "currentTask": "AC-T3 generic report delivered",
+   "lastHeartbeat": "2026-12-01T04:43:30.000Z",
+   "observedAt": "2026-12-01T04:43:30.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "team-improvement-cycle-ac-t3-specialist",
+   "name": "AC-T3 Specialist Solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "AC-T3 specialist solver",
+   "detail": "Specialist report delivered and parent-verified: 37,402 bytes, 5,665 words, 458s. Posted by the cycle parent.",
+   "currentTask": "AC-T3 specialist report delivered",
    "lastHeartbeat": "2026-12-01T04:43:30.000Z",
    "observedAt": "2026-12-01T04:43:30.000Z",
    "needsUser": false,
