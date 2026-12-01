@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T15:52:00.000Z",
- "summary": "GT-277 started: removing the white circle from the Chatsuki chat widget launcher so the bare cat is the button.",
+ "generatedAt": "2026-12-01T15:56:00.000Z",
+ "summary": "Improvement cycle 1007 judging DevOps pairs blind.",
  "agents": [
   {
    "agentId": null,
@@ -904,13 +904,27 @@
    "role": "builder",
    "agentStatus": "active",
    "status": "working",
-   "title": "GT-277 widget launcher cat-only fix",
-   "detail": "Started: stripping the white circular button body from the chat launcher and panel avatar; cat only, bob and red dot kept.",
-   "currentTask": "Inspecting ChatWidget launcher and avatar styling",
-   "lastHeartbeat": "2026-12-01T15:52:00.000Z",
-   "observedAt": "2026-12-01T15:52:00.000Z",
+   "title": "GT-277 widget launcher cat-only fix + phone Log in restore",
+   "detail": "Before-state measured. Editing ChatWidget (bare cat launcher, bare panel avatar) and the <=640px header (Log in pill back, wordmark text drops on phones).",
+   "currentTask": "Editing ChatWidget.tsx and still-space.css",
+   "lastHeartbeat": "2026-12-01T15:58:00.000Z",
+   "observedAt": "2026-12-01T15:58:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team validation cycle 1007",
+   "detail": "Cycle 1007 started: judging sealed DevOps pairs DO-T1, DO-T2, DO-T3 blind (3 fresh QA judges).",
+   "currentTask": "Cycle 1007: judging DevOps DO-T1, DO-T2, DO-T3 blind",
+   "lastHeartbeat": "2026-12-01T15:56:00.000Z",
+   "observedAt": "2026-12-01T15:56:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2845,20 +2859,6 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done 23:46 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T07:47:00.000Z",
-   "observedAt": "2026-12-02T07:47:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
    "agentId": "gt-276-cat-only-logo",
    "name": "gt-276-cat-only-logo",
    "role": "builder",
@@ -2873,18 +2873,18 @@
    "category": "chatsuki"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Ghostname Team validation cycle 1006",
-   "detail": "Cycle 1006 done: DevOps DO-T1 to DO-T3 sealed SEAL_OK (70 changed lines, 0 identity hits, mapping md5 e07096fd); judging cycle 1007; no verdict.",
-   "currentTask": "Cycle 1006 complete: DevOps pairs sealed",
-   "lastHeartbeat": "2026-12-01T15:42:30.000Z",
-   "observedAt": "2026-12-01T15:42:30.000Z",
+   "title": "Chatsuki lead alert check",
+   "detail": "Done: 0 new lead alert(s), 0 row(s) fetched. No new leads.",
+   "currentTask": "Check complete, no new leads",
+   "lastHeartbeat": "2026-12-01T15:53:00.000Z",
+   "observedAt": "2026-12-01T15:53:00.000Z",
    "needsUser": false,
-   "category": "ghostnameteam"
+   "category": "chatsuki"
   },
   {
    "agentId": "gt-275-fix-pass",
@@ -4239,6 +4239,20 @@
    "title": "Cycle 938 judge RT-T2",
    "detail": "RT-T2 judge (posted by cycle parent): Candidate B win 8.50 vs 7.75, contamination clean.",
    "currentTask": "RT-T2 judged blind",
+   "lastHeartbeat": "2026-12-01T00:39:00.000Z",
+   "observedAt": "2026-12-01T00:39:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "cycle-938-judge-rt-t3",
+   "name": "RT-T3 Judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Cycle 938 judge RT-T3",
+   "detail": "RT-T3 judge (posted by cycle parent): Candidate A win 8.50 vs 7.50, contamination clean.",
+   "currentTask": "RT-T3 judged blind",
    "lastHeartbeat": "2026-12-01T00:39:00.000Z",
    "observedAt": "2026-12-01T00:39:00.000Z",
    "needsUser": false,
