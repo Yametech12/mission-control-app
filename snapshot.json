@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T07:02:30.000Z",
- "summary": "DRT-T1 generic: sweep complete, 1 Major and 2 Minor defects",
+ "generatedAt": "2026-12-01T07:11:28.000Z",
+ "summary": "Cycle 964 running: Device and Rendering Tester DRT-T2 solver pair dispatched.",
  "agents": [
   {
    "agentId": null,
@@ -913,32 +913,18 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "drt-t1-specialist",
-   "name": "DRT-T1 specialist",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "DRT-T1 specialist solver",
-   "detail": "Starting the rendering sweep at commit 37b2da5 across 7 viewports, light and dark.",
-   "currentTask": "Setting up scratch checkout and Playwright sweep",
-   "lastHeartbeat": "2026-12-01T06:50:00.000Z",
-   "observedAt": "2026-12-01T06:50:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam team validation"
-  },
-  {
    "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
+   "name": "Team Improvement Cycle",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Improvement cycle 963: Device and Rendering Tester validation",
-   "detail": "Cycle 963 open: Device and Rendering Tester (row 67, P3, rewrite 0) first validation; filing 3 real tasks, dispatching DRT-T1 solver pair.",
-   "currentTask": "Filing DRT tasks and dispatching DRT-T1 solvers",
-   "lastHeartbeat": "2026-12-01T06:46:33.000Z",
-   "observedAt": "2026-12-01T06:46:33.000Z",
+   "title": "Improvement cycle 964: DRT-T2 solver pair",
+   "detail": "Cycle 964 running: Device and Rendering Tester DRT-T2 solver pair dispatched (30-cell matrix at commit 7f26b7e).",
+   "currentTask": "Cycle 964: dispatching DRT-T2 specialist and generic solvers",
+   "lastHeartbeat": "2026-12-01T07:11:28.000Z",
+   "observedAt": "2026-12-01T07:11:28.000Z",
    "needsUser": false,
-   "category": "ghostnam team validation"
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2873,32 +2859,46 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Chatsuki lead alert check",
-   "lastHeartbeat": "2026-12-01T07:02:30.000Z",
-   "observedAt": "2026-12-01T07:02:30.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
    "agentId": "drt-t1-generic",
    "name": "DRT-T1 generic",
    "role": "auditor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "DRT-T1 generic solver",
-   "detail": "Done: 42 cells measured, 1 Major defect (progress count overlaps TELEGRAM label at 360px), 2 Minor, report and note written.",
-   "currentTask": "DRT-T1 generic sweep complete",
-   "lastHeartbeat": "2026-12-01T07:02:30.000Z",
-   "observedAt": "2026-12-01T07:02:30.000Z",
+   "detail": "Posted by cycle parent: DRT-T1 generic done (22,074 bytes, 1 Major 2 Minor, 786s).",
+   "currentTask": "DRT-T1 generic complete",
+   "lastHeartbeat": "2026-12-01T07:09:30.000Z",
+   "observedAt": "2026-12-01T07:09:30.000Z",
    "needsUser": false,
    "category": "ghostnam team validation"
+  },
+  {
+   "agentId": "drt-t1-specialist",
+   "name": "DRT-T1 specialist",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DRT-T1 specialist solver",
+   "detail": "Posted by cycle parent: DRT-T1 specialist done (18,719 bytes, 1 Major 2 Minor, 1,108s).",
+   "currentTask": "DRT-T1 specialist complete",
+   "lastHeartbeat": "2026-12-01T07:09:30.000Z",
+   "observedAt": "2026-12-01T07:09:30.000Z",
+   "needsUser": false,
+   "category": "ghostnam team validation"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done, exit 0: 0 new leads, 0 alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T07:09:00.000Z",
+   "observedAt": "2026-12-01T07:09:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "cse-page-comment-watch",
@@ -4257,20 +4257,6 @@
    "observedAt": "2026-11-30T08:20:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "kogama-remotion-engine",
-   "name": "kogama-remotion-engine",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "BlockTales Remotion sample v3",
-   "detail": "out/sample-v3.mp4 done: 63.872 s, 720x1280, minus 16.45 LUFS. Cold open fixed, map repeat differentiated, captions script-verified, 10x pass applied. 15 QA stills clean.",
-   "currentTask": "v3 complete, awaiting parent delivery",
-   "lastHeartbeat": "2026-11-30T08:14:00.000Z",
-   "observedAt": "2026-11-30T08:14:00.000Z",
-   "needsUser": false,
-   "category": "blocktales"
   }
  ]
 }
