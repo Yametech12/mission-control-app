@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T02:30:32.000Z",
- "summary": "Improvement cycle 945 running: routing check (161st) on 5 fresh Dec 1 legs.",
+ "generatedAt": "2026-12-01T02:34:30.000Z",
+ "summary": "Routing panel cycle 945 complete: majority picks filed.",
  "agents": [
   {
    "agentId": null,
@@ -2873,16 +2873,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-routing-panel-945",
+   "name": "Routing Panel 945",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing Panel Cycle 945",
+   "detail": "Cycle 945 panel done: Watcher 6/8, 6/8, 7/8 on RC-T1 to RC-T3; Data Integrity Auditor 5/8 on RC-T4 and RC-T5.",
+   "currentTask": "Panel votes filed for cycle 945",
+   "lastHeartbeat": "2026-12-01T02:34:30.000Z",
+   "observedAt": "2026-12-01T02:34:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran 10:26 PHT: 0 new leads, 0 rows fetched, no alerts needed.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-01T02:28:00.000Z",
-   "observedAt": "2026-12-01T02:28:00.000Z",
+   "detail": "Check complete: 0 new leads, 0 rows fetched. Exit 0.",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-12-01T02:32:00.000Z",
+   "observedAt": "2026-12-01T02:32:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4257,20 +4271,6 @@
    "observedAt": "2026-11-30T05:19:53.000Z",
    "needsUser": false,
    "category": "thesis-scout"
-  },
-  {
-   "agentId": "shadow-scout-thesis-r3",
-   "name": "shadow-scout-thesis-r3",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Thesis scout round 3: 20 more CpE candidates",
-   "detail": "Done. 20 new candidates, all datasets verified, no repeats of rounds 1 and 2. File: thesis-scout-r3-20-2026-11-30.md. Top pick: PCB defect inspection station.",
-   "currentTask": "Round 3 report delivered to parent",
-   "lastHeartbeat": "2026-11-30T05:05:00.000Z",
-   "observedAt": "2026-11-30T05:05:00.000Z",
-   "needsUser": false,
-   "category": "thesis"
   }
  ]
 }
