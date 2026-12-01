@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T20:44:00.000Z",
- "summary": "Cycle 1030 routing check (178th) done: score 3 of 5, no new rule; rule 71 stands pending confirmation at cycle 1035.",
+ "generatedAt": "2026-12-01T20:47:00.000Z",
+ "summary": "Chatsuki lead alert check done: no new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2845,6 +2845,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done: 0 new lead alert(s), 0 row(s) fetched. No new leads.",
+   "currentTask": "Lead check complete, no new leads",
+   "lastHeartbeat": "2026-12-01T20:47:00.000Z",
+   "observedAt": "2026-12-01T20:47:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Improvement cycle",
    "role": "coordinator",
@@ -2857,20 +2871,6 @@
    "observedAt": "2026-12-01T20:44:00.000Z",
    "needsUser": false,
    "category": "ghostnam team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-01T20:42:00.000Z",
-   "observedAt": "2026-12-01T20:42:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "cfm-t3-specialist",
