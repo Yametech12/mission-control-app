@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T10:16:06.000Z",
- "summary": "1 Ghostname cycle running, 1 browser application in progress. Manus keepalive blocked (no free browser) and Zulti promo failing. Recent thesis, CSE outreach, lead, shadow and feed runs all succeeded.",
+ "generatedAt": "2026-12-01T10:20:00.000Z",
+ "summary": "Cycle 979 in flight: sealing Data Integrity Auditor first-validation pairs.",
  "agents": [
   {
    "agentId": null,
@@ -911,6 +911,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 979: sealing DIA pairs",
+   "detail": "Cycle 979 started: sealing Data Integrity Auditor T1/T2/T3 pairs under the cycle 199 differential rule; judging lands cycle 981.",
+   "currentTask": "Cycle 979: sealing DIA-T1/T2/T3 pairs for blind judging",
+   "lastHeartbeat": "2026-12-01T10:20:00.000Z",
+   "observedAt": "2026-12-01T10:20:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2874,15 +2888,15 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched.",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T10:12:00.000Z",
-   "observedAt": "2026-12-01T10:12:00.000Z",
+   "lastHeartbeat": "2026-12-01T10:18:00.000Z",
+   "observedAt": "2026-12-01T10:18:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -2909,20 +2923,6 @@
    "title": "DIA-T3 specialist solver",
    "detail": "Posted by job lead: DIA-T3 specialist audit 18,051 bytes, 3,133 words, 148s; counts reconcile, best-score drift on 9 of 13 flagged rows.",
    "currentTask": "DIA-T3 specialist audit complete",
-   "lastHeartbeat": "2026-12-01T10:10:30.000Z",
-   "observedAt": "2026-12-01T10:10:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 978: DIA-T3 collected",
-   "detail": "DIA-T3 pair verified: counts reconcile 48/13/18; queue best score vs tracker Score drift on 9 of 13 flagged rows. No verdict; sealing cycle 979.",
-   "currentTask": "Cycle 978 complete",
    "lastHeartbeat": "2026-12-01T10:10:30.000Z",
    "observedAt": "2026-12-01T10:10:30.000Z",
    "needsUser": false,
@@ -4239,6 +4239,20 @@
    "title": "Judge PSIM-R1",
    "detail": "PSIM-R1 judged (posted by parent): candidate B wins 8.75 vs 8.00. Both gates re-ran exit 0; no identity leak.",
    "currentTask": "PSIM-R1 judged: specialist win 8.75 vs 8.00",
+   "lastHeartbeat": "2026-11-30T10:36:00.000Z",
+   "observedAt": "2026-11-30T10:36:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-improvement-cycle-judge-psim-r2",
+   "name": "PSIM-R2 Judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Judge PSIM-R2",
+   "detail": "PSIM-R2 judged (posted by parent): candidate B wins 8.75 vs 7.50. Both gates re-ran exit 0; no identity leak.",
+   "currentTask": "PSIM-R2 judged: specialist win 8.75 vs 7.50",
    "lastHeartbeat": "2026-11-30T10:36:00.000Z",
    "observedAt": "2026-11-30T10:36:00.000Z",
    "needsUser": false,
