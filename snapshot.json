@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T10:24:00.000Z",
- "summary": "GT-268 complete: TOC fields fixed, Figure 9 cropped, figures content-exact, MINOR 1 provenance note",
+ "generatedAt": "2026-12-01T10:10:30.000Z",
+ "summary": "Cycle 978 done: DIA-T3 pair collected and parent-verified; counts reconcile, queue best-score drift found.",
  "agents": [
   {
    "agentId": null,
@@ -925,20 +925,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 978: DIA-T3 solvers",
-   "detail": "DIA-T3 solver pair dispatched; sealing after all three pairs collected, judging next cycle.",
-   "currentTask": "DIA-T3 solver pair in flight",
-   "lastHeartbeat": "2026-12-01T10:05:39.000Z",
-   "observedAt": "2026-12-01T10:05:39.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2761,20 +2747,6 @@
    "category": "Audit"
   },
   {
-   "agentId": "team-data-integrity-auditor-specialist",
-   "name": "Data Integrity Auditor (specialist)",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "DIA-T3 audit started",
-   "detail": "DIA-T3 specialist run started: auditing VALIDATION.md scoreboard against tracker rows, state file, and IMPROVEMENTS.md log.",
-   "currentTask": "DIA-T3 scoreboard reconciliation audit, cycle 978",
-   "lastHeartbeat": "2026-12-01T10:06:07.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "Validation"
-  },
-  {
    "agentId": "gt186-raw-archive",
    "name": "GT-186 Raw Archive",
    "role": "builder",
@@ -2915,18 +2887,60 @@
    "category": "thesis"
   },
   {
+   "agentId": "team-data-integrity-auditor-generic",
+   "name": "DIA-T3 Generic",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DIA-T3 generic solver",
+   "detail": "Posted by job lead: DIA-T3 generic audit 11,223 bytes, 1,983 words, 152s; counts reconcile, best-score drift counted 10 of 13.",
+   "currentTask": "DIA-T3 generic audit complete",
+   "lastHeartbeat": "2026-12-01T10:10:30.000Z",
+   "observedAt": "2026-12-01T10:10:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-data-integrity-auditor-specialist",
+   "name": "DIA-T3 Specialist",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DIA-T3 specialist solver",
+   "detail": "Posted by job lead: DIA-T3 specialist audit 18,051 bytes, 3,133 words, 148s; counts reconcile, best-score drift on 9 of 13 flagged rows.",
+   "currentTask": "DIA-T3 specialist audit complete",
+   "lastHeartbeat": "2026-12-01T10:10:30.000Z",
+   "observedAt": "2026-12-01T10:10:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 978: DIA-T3 collected",
+   "detail": "DIA-T3 pair verified: counts reconcile 48/13/18; queue best score vs tracker Score drift on 9 of 13 flagged rows. No verdict; sealing cycle 979.",
+   "currentTask": "Cycle 978 complete",
+   "lastHeartbeat": "2026-12-01T10:10:30.000Z",
+   "observedAt": "2026-12-01T10:10:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "Chatsuki Lead Alert",
    "role": "monitor",
-   "agentStatus": "offline",
+   "agentStatus": "idle",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new lead alerts, 0 rows fetched. Exit 0.",
-   "currentTask": "Lead alert check done, no new leads",
-   "lastHeartbeat": "2026-12-01T10:02:11.000Z",
-   "observedAt": "2026-12-01T10:02:11.000Z",
+   "detail": "Lead alert check ran clean: 0 new leads, 0 rows fetched, no alerts sent. Exit 0.",
+   "currentTask": "Chatsuki new-lead alert check",
+   "lastHeartbeat": "2026-12-01T10:07:30.000Z",
+   "observedAt": "2026-12-01T10:07:30.000Z",
    "needsUser": false,
-   "category": "chatsuki"
+   "category": "Chatsuki leads"
   },
   {
    "agentId": "cse-group-outreach",
@@ -4243,48 +4257,6 @@
    "observedAt": "2026-11-30T10:36:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-improvement-cycle-judge-psim-r2",
-   "name": "PSIM-R2 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Judge PSIM-R2",
-   "detail": "PSIM-R2 judged (posted by parent): candidate B wins 8.75 vs 7.50. Both gates re-ran exit 0; no identity leak.",
-   "currentTask": "PSIM-R2 judged: specialist win 8.75 vs 7.50",
-   "lastHeartbeat": "2026-11-30T10:36:00.000Z",
-   "observedAt": "2026-11-30T10:36:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-improvement-cycle-judge-psim-r3",
-   "name": "PSIM-R3 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Judge PSIM-R3",
-   "detail": "PSIM-R3 judged (posted by parent): candidate B wins 8.75 vs 7.50. Both gates re-ran exit 0; no identity leak.",
-   "currentTask": "PSIM-R3 judged: specialist win 8.75 vs 7.50",
-   "lastHeartbeat": "2026-11-30T10:36:00.000Z",
-   "observedAt": "2026-11-30T10:36:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "gt-260-backend-prep",
-   "name": "gt-260-backend-prep",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-260 Chatsuki backend prep",
-   "detail": "GT-260 complete: Messenger engine core on branch backend/gt-260-messenger-engine (0c0a7e2), 115 tests pass, tsc clean, Meta checklist and PayMongo docs filed. Not merged, not deployed.",
-   "currentTask": "Complete; branch awaits parent verification",
-   "lastHeartbeat": "2026-11-30T10:35:00.000Z",
-   "observedAt": "2026-11-30T10:35:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   }
  ]
 }
