@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T13:21:31.000Z",
- "summary": "Cycle 996 done: Bookkeeper BK-T1 pair collected and parent-verified, no verdict; scoreboard still 49 validated, 13 flagged, 17 unvalidated.",
+ "generatedAt": "2026-12-01T13:27:00.000Z",
+ "summary": "Improvement cycle 997 running: Bookkeeper BK-T2 solver pair dispatching.",
  "agents": [
   {
    "agentId": null,
@@ -897,6 +897,48 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-bookkeeper-generic",
+   "name": "BK-T2 generic solver",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "BK-T2 generic solver",
+   "detail": "BK-T2 generic solver starting (posted by cycle parent).",
+   "currentTask": "BK-T2 reconciliation from task file only",
+   "lastHeartbeat": "2026-12-01T13:27:00.000Z",
+   "observedAt": "2026-12-01T13:27:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-bookkeeper",
+   "name": "Bookkeeper BK-T2 specialist",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "BK-T2 specialist solver",
+   "detail": "BK-T2 specialist solver starting (posted by cycle parent).",
+   "currentTask": "BK-T2 reconciliation from card plus task file",
+   "lastHeartbeat": "2026-12-01T13:27:00.000Z",
+   "observedAt": "2026-12-01T13:27:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 997: Bookkeeper BK-T2",
+   "detail": "Cycle 997 started: Bookkeeper BK-T2 solver pair dispatching (mock SASE log reconciliation).",
+   "currentTask": "Cycle 997: dispatch BK-T2 solver pair for Bookkeeper",
+   "lastHeartbeat": "2026-12-01T13:27:00.000Z",
+   "observedAt": "2026-12-01T13:27:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2831,6 +2873,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done 21:21 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T13:22:00.000Z",
+   "observedAt": "2026-12-01T13:22:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-bk-t1-generic",
    "name": "BK-T1 generic",
    "role": "researcher",
@@ -2857,34 +2913,6 @@
    "observedAt": "2026-12-01T13:21:31.000Z",
    "needsUser": false,
    "category": "team"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 996: Bookkeeper first validation",
-   "detail": "Cycle 996 done: BK-T1 pair collected and parent-verified, both sides agree on all core figures, no verdict; next cycle 997 runs BK-T2 solvers.",
-   "currentTask": "Cycle 996 complete",
-   "lastHeartbeat": "2026-12-01T13:21:31.000Z",
-   "observedAt": "2026-12-01T13:21:31.000Z",
-   "needsUser": false,
-   "category": "team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki Lead Alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Lead check ran clean: 0 new leads, 0 rows fetched, exit 0.",
-   "currentTask": "Chatsuki new-lead alert check",
-   "lastHeartbeat": "2026-12-01T13:18:00.000Z",
-   "observedAt": "2026-12-01T13:18:00.000Z",
-   "needsUser": false,
-   "category": "Chatsuki"
   },
   {
    "agentId": "cse-page-comment-watch",
@@ -4229,6 +4257,20 @@
    "observedAt": "2026-11-30T16:16:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
+  },
+  {
+   "agentId": "gt-265-merge-deploy",
+   "name": "gt-265-merge-deploy",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-265 Chatsuki backend merge and deploy",
+   "detail": "Done: GT-260, GT-261, GT-264 merged to main (b125fff live), deployment dpl_3KLXWQ5y1fXMSyzkKHCQZWskJRwZ READY on chatsuki.vercel.app, all 5 smoke tests pass, tests 158/158.",
+   "currentTask": "Complete: stack merged, deployed, smoke tested",
+   "lastHeartbeat": "2026-11-30T15:25:00.000Z",
+   "observedAt": "2026-11-30T15:25:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   }
  ]
 }
