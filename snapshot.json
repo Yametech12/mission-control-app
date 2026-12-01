@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T22:36:56.000Z",
- "summary": "Cycle 1039: Device and Rendering Tester retest opens.",
+ "generatedAt": "2026-12-01T22:44:00.000Z",
+ "summary": "DRT-R1 specialist retest running: Chatsuki measured layout re-scout at commit 328bd68",
  "agents": [
   {
    "agentId": null,
@@ -911,6 +911,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-validation-generic",
+   "name": "Validation Generic Solver",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "DRT-R1 generic solver",
+   "detail": "DRT-R1 generic solver started: scratch checkout of commit 328bd68, building for measured layout re-scout.",
+   "currentTask": "DRT-R1 generic run: building chatsuki 328bd68 scratch checkout",
+   "lastHeartbeat": "2026-12-02T06:44:00.000Z",
+   "observedAt": "2026-12-02T06:44:00.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "team-device-rendering-tester",
+   "name": "Device and Rendering Tester",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "DRT-R1 specialist retest",
+   "detail": "Measuring Chatsuki layout re-scout at commit 328bd68 across 5 surfaces and 5 widths",
+   "currentTask": "Setting up scratch checkout of commit 328bd68 and building",
+   "lastHeartbeat": "2026-12-01T22:44:00.000Z",
+   "observedAt": "2026-12-01T22:44:00.000Z",
+   "needsUser": false,
+   "category": "validation"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2865,10 +2893,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
+   "detail": "Check done: 0 new leads, 0 rows fetched, no alerts sent.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T22:37:30.000Z",
-   "observedAt": "2026-12-01T22:37:30.000Z",
+   "lastHeartbeat": "2026-12-01T22:42:00.000Z",
+   "observedAt": "2026-12-01T22:42:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
