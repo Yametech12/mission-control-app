@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T11:15:59.000Z",
- "summary": "1 run working, 3 items need attention, 9 recent completions, 7 scheduled. Ghostname improvement cycle is running; Manus keep-alive is blocked by an offline browser.",
+ "generatedAt": "2026-12-01T11:20:34.000Z",
+ "summary": "Cycle 985 routing check complete: 4 of 5.",
  "agents": [
   {
    "agentId": null,
@@ -897,20 +897,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "gt-269-egris-landing",
-   "name": "gt-269-egris-landing",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-269 Chatsuki Still Space landing integration",
-   "detail": "Integration done locally: StillSpaceLanding component wired, tests 158/158, tsc clean, build passes",
-   "currentTask": "Committing and pushing to main",
-   "lastHeartbeat": "2026-12-01T11:24:00.000Z",
-   "observedAt": "2026-12-01T11:24:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2845,32 +2831,60 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
+   "agentId": "gt-269-egris-landing",
+   "name": "gt-269-egris-landing",
+   "role": "builder",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alert(s), 0 row(s) fetched. No new leads.",
-   "currentTask": "Lead check complete, no new leads",
-   "lastHeartbeat": "2026-12-01T11:12:00.000Z",
-   "observedAt": "2026-12-01T11:12:00.000Z",
+   "title": "GT-269 Chatsuki Still Space landing integration",
+   "detail": "Still Space landing live: commit 32fc652, deployment dpl_ADYaPHxFnZGfLqfLM6zf6H6efjUC READY, tests 158/158, all 4 smoke tests PASS",
+   "currentTask": "Complete: Still Space landing live on production",
+   "lastHeartbeat": "2026-12-01T11:38:00.000Z",
+   "observedAt": "2026-12-01T11:38:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
   {
    "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
+   "name": "Team Improvement Cycle",
    "role": "coordinator",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Improvement cycle 984: Inbox Triage IT-T3",
-   "detail": "Cycle 984 done: IT-T3 pair collected and parent-verified (specialist 8,418 bytes, 61s; generic 6,982 bytes, 35s). No verdict; sealing 986, judging 987.",
-   "currentTask": "Cycle 984 complete",
-   "lastHeartbeat": "2026-12-01T11:08:01.000Z",
-   "observedAt": "2026-12-01T11:08:01.000Z",
+   "title": "Ghostname Team improvement cycle 985",
+   "detail": "Cycle 985 routing check done: 4 of 5, no clean sweep (38 in 169). No new rule. Sealing 986, judging 987.",
+   "currentTask": "Cycle 985 complete: routing check scored 4 of 5",
+   "lastHeartbeat": "2026-12-01T11:20:34.000Z",
+   "observedAt": "2026-12-01T11:20:34.000Z",
    "needsUser": false,
-   "category": "ghostnam-team"
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "team-routing-panel-985",
+   "name": "Routing Panel 985",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check panel 985",
+   "detail": "Routing panel 985 filed panel-picks.md (9,597 bytes): DIA 5-3, AE 5-2-1, DE 6-2, Watcher 6-1-1, Site Builder 6-1-1.",
+   "currentTask": "Panel picks filed (posted by parent; panel snapshots failed on schema)",
+   "lastHeartbeat": "2026-12-01T11:20:34.000Z",
+   "observedAt": "2026-12-01T11:20:34.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert check",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done 19:17 PHT: 0 new leads, 0 alerts sent, exit 0.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T11:17:00.000Z",
+   "observedAt": "2026-12-01T11:17:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "it-t3-specialist",
@@ -3095,20 +3109,6 @@
    "observedAt": "2026-12-01T09:40:00.000Z",
    "needsUser": false,
    "category": "ghost name-team"
-  },
-  {
-   "agentId": "team-routing-panel",
-   "name": "Division-leads panel",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check panel cycle 975",
-   "detail": "Routing check panel filed picks (Watcher 7-1, 8-0, 8-0; DIA 6-2, 7-1); item carried by the parent, panel snapshot status not reported.",
-   "currentTask": "Panel picks filed for cycle 975",
-   "lastHeartbeat": "2026-12-01T09:34:00.000Z",
-   "observedAt": "2026-12-01T09:34:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "69f03045-0d74-47f6-a973-fb5ef242f2a3",
@@ -4227,20 +4227,6 @@
    "currentTask": "Done: CPW-T2 specialist deliverables filed",
    "lastHeartbeat": "2026-11-30T11:49:01.000Z",
    "observedAt": "2026-11-30T11:49:01.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
-  },
-  {
-   "agentId": "cpw-t1-generic",
-   "name": "CPW-T1 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CPW-T1 generic: coursework board",
-   "detail": "Complete: board 11814 bytes, gate 70 assertions exit 0, wall 150s.",
-   "currentTask": "CPW-T1 generic board complete",
-   "lastHeartbeat": "2026-11-30T11:48:12.000Z",
-   "observedAt": "2026-11-30T11:48:12.000Z",
    "needsUser": false,
    "category": "ghostnam-team"
   }
