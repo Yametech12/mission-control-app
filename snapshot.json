@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T11:08:01.000Z",
- "summary": "Cycle 984 done: Inbox Triage IT-T3 pair collected and parent-verified",
+ "generatedAt": "2026-12-01T11:15:59.000Z",
+ "summary": "1 run working, 3 items need attention, 9 recent completions, 7 scheduled. Ghostname improvement cycle is running; Manus keep-alive is blocked by an offline browser.",
  "agents": [
   {
    "agentId": null,
@@ -9,12 +9,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: no browser free to run it. 2 consecutive failures; last run failed 18:09 PHT. Retries automatically once a browser is available.",
+   "detail": "Failed 4 times in a row; owner browser unavailable, Manus thread not opened and queue unchanged. Retries when the browser is back.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-01T10:09:31.000Z",
+   "observedAt": "2026-12-01T10:55:16.000Z",
    "needsUser": true,
-   "category": "automation"
+   "category": "Chatsuki"
   },
   {
    "agentId": null,
@@ -51,7 +51,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Google Drive",
-   "detail": "27 consecutive failures; last run failed before finishing with a spawn error (message admission authority unavailable). Last success Nov 4.",
+   "detail": "Attention: 27 consecutive failures, last failed Nov 30 at 23:26 PHT with no recorded reason; last success was Nov 4.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-11-30T15:26:47.000Z",
@@ -65,12 +65,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Zulti Monday promo code check",
-   "detail": "Failed again Nov 30 with no recorded reason; 4 consecutive failures and last success Nov 4. Next run Dec 7, 09:00 PHT.",
+   "detail": "Attention: 4 consecutive failures, last failed Nov 30 at 08:56 PHT with no recorded reason; last success was Nov 4.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-11-30T00:56:30.000Z",
    "needsUser": false,
-   "category": "monitoring"
+   "category": "Zulti"
   },
   {
    "agentId": "team-typography-specialist",
@@ -897,6 +897,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "gt-269-egris-landing",
+   "name": "gt-269-egris-landing",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-269 Chatsuki Still Space landing integration",
+   "detail": "Integration done locally: StillSpaceLanding component wired, tests 158/158, tsc clean, build passes",
+   "currentTask": "Committing and pushing to main",
+   "lastHeartbeat": "2026-12-01T11:24:00.000Z",
+   "observedAt": "2026-12-01T11:24:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2831,6 +2845,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Done: 0 new lead alert(s), 0 row(s) fetched. No new leads.",
+   "currentTask": "Lead check complete, no new leads",
+   "lastHeartbeat": "2026-12-01T11:12:00.000Z",
+   "observedAt": "2026-12-01T11:12:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Improvement cycle",
    "role": "coordinator",
@@ -2871,20 +2899,6 @@
    "observedAt": "2026-12-01T11:08:01.000Z",
    "needsUser": false,
    "category": "ghostnam-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T11:07:00.000Z",
-   "observedAt": "2026-12-01T11:07:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-inbox-triage-it-t2-generic",
