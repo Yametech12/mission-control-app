@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T06:46:33.000Z",
- "summary": "Cycle 963: Device and Rendering Tester first validation, DRT-T1 pair dispatch",
+ "generatedAt": "2026-12-01T06:52:00.000Z",
+ "summary": "DRT-T1 generic: starting rendering sweep",
  "agents": [
   {
    "agentId": null,
@@ -911,6 +911,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "drt-t1-generic",
+   "name": "DRT-T1 generic",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "DRT-T1 generic solver",
+   "detail": "Starting Playwright sweep of ClinicFlow landing and dashboard at commit 37b2da5.",
+   "currentTask": "Running rendering sweep across 7 viewports, light and dark",
+   "lastHeartbeat": "2026-12-01T06:52:00.000Z",
+   "observedAt": "2026-12-01T06:52:00.000Z",
+   "needsUser": false,
+   "category": "ghostnam team validation"
+  },
+  {
+   "agentId": "drt-t1-specialist",
+   "name": "DRT-T1 specialist",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "DRT-T1 specialist solver",
+   "detail": "Starting the rendering sweep at commit 37b2da5 across 7 viewports, light and dark.",
+   "currentTask": "Setting up scratch checkout and Playwright sweep",
+   "lastHeartbeat": "2026-12-01T06:50:00.000Z",
+   "observedAt": "2026-12-01T06:50:00.000Z",
+   "needsUser": false,
+   "category": "ghostnam team validation"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2874,15 +2902,15 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new lead alerts, 0 rows fetched. No alerts sent.",
+   "detail": "Check complete: 0 new lead alerts, 0 rows fetched. Exit 0.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T06:43:00.000Z",
-   "observedAt": "2026-12-01T06:43:00.000Z",
+   "lastHeartbeat": "2026-12-01T06:47:00.000Z",
+   "observedAt": "2026-12-01T06:47:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
