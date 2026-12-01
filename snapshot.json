@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T02:57:00.000Z",
- "summary": "Chatsuki lead alert check done: no new leads.",
+ "generatedAt": "2026-12-01T03:02:00.000Z",
+ "summary": "Chatsuki lead alert check: 0 new leads, 0 alerts sent, exit 0.",
  "agents": [
   {
    "agentId": null,
@@ -925,20 +925,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 947",
-   "detail": "QA-T1 clean re-judgement: one fresh QA judge scores the re-sealed QA-T1 pair blind.",
-   "currentTask": "Cycle 947 QA-T1 re-judgement",
-   "lastHeartbeat": "2026-12-01T02:54:30.000Z",
-   "observedAt": "2026-12-01T02:54:30.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2873,16 +2859,44 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 947",
+   "detail": "QA-T1 re-judgement BLIND VOIDED AGAIN: judge IDs B as generic from shortened working-basis lines; scores void; no verdict.",
+   "currentTask": "Cycle 947 done",
+   "lastHeartbeat": "2026-12-01T03:02:04.000Z",
+   "observedAt": "2026-12-01T03:02:04.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
+   "agentId": "qa-t1-rejudge-947",
+   "name": "QA-T1 re-judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "QA-T1 re-judgement judge",
+   "detail": "Judge filed judgement-qa-t1-rejudgement.md: A 8.25 vs B 8.50, blind voided for B (posted by parent).",
+   "currentTask": "QA-T1 re-judgement done",
+   "lastHeartbeat": "2026-12-01T03:02:04.000Z",
+   "observedAt": "2026-12-01T03:02:04.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-01T02:57:00.000Z",
-   "observedAt": "2026-12-01T02:57:00.000Z",
+   "detail": "Check done 11:01 PHT: 0 new leads, 0 alerts sent, exit 0.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-01T03:02:00.000Z",
+   "observedAt": "2026-12-01T03:02:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4243,34 +4257,6 @@
    "observedAt": "2026-11-30T05:42:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "6820039f-833c-4c4c-ae25-3569c7a17e77",
-   "name": "Routing Panel 880",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing panel 880: picks filed",
-   "detail": "Posted by cycle lead: routing panel 880 voted Watcher 8-0 x3, Watcher 6-2 on RC-T4, Data Integrity Auditor 6-2 on RC-T5.",
-   "currentTask": "Panel voting complete: Watcher x3, Watcher 6-2, DIA 6-2",
-   "lastHeartbeat": "2026-11-30T05:23:49.000Z",
-   "observedAt": "2026-11-30T05:27:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "shadow-scout-thesis-r5",
-   "name": "shadow-scout-thesis-r5",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Thesis scout round 5 (20 new candidates)",
-   "detail": "Completed: 20 verified candidates in thesis-scout-r5-20-2026-11-30.md. Top pick: cattle skin disease screening kiosk (L8 D5 T9). Fire node keeps the overall crown.",
-   "currentTask": "Round 5 report delivered",
-   "lastHeartbeat": "2026-11-30T05:19:53.000Z",
-   "observedAt": "2026-11-30T05:19:53.000Z",
-   "needsUser": false,
-   "category": "thesis-scout"
   }
  ]
 }
