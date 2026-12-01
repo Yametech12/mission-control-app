@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T02:26:00.000Z",
- "summary": "Chatsuki lead alert check ran clean: 0 new leads.",
+ "generatedAt": "2026-12-01T02:30:32.000Z",
+ "summary": "Improvement cycle 945 running: routing check (161st) on 5 fresh Dec 1 legs.",
  "agents": [
   {
    "agentId": null,
@@ -925,6 +925,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 945",
+   "detail": "Cycle 945 started: routing check (161st). VERITY snapshot 96, MONTRA, BULLA, F6 cycle, health cycle.",
+   "currentTask": "Routing check cycle 945 (161st): 5 fresh Dec 1 legs, sealing Coordinator picks",
+   "lastHeartbeat": "2026-12-01T02:30:32.000Z",
+   "observedAt": "2026-12-01T02:30:32.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2860,31 +2874,17 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts needed.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T02:26:00.000Z",
-   "observedAt": "2026-12-01T02:26:00.000Z",
+   "detail": "Check ran 10:26 PHT: 0 new leads, 0 rows fetched, no alerts needed.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-01T02:28:00.000Z",
+   "observedAt": "2026-12-01T02:28:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 944: QA Automation Engineer judging",
-   "detail": "QA-T1 INVALID_RUN (blind voided); QA-T2 generic win 9.25 vs 8.75; QA-T3 specialist win 8.25 vs 7.25. No verdict; re-seal 946, re-judge 947.",
-   "currentTask": "Cycle 944 complete: QA-T1 void, T2/T3 clean, no verdict",
-   "lastHeartbeat": "2026-12-01T02:21:00.000Z",
-   "observedAt": "2026-12-01T02:21:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-improvement-cycle-qa-t1-judge",
@@ -4257,6 +4257,20 @@
    "observedAt": "2026-11-30T05:19:53.000Z",
    "needsUser": false,
    "category": "thesis-scout"
+  },
+  {
+   "agentId": "shadow-scout-thesis-r3",
+   "name": "shadow-scout-thesis-r3",
+   "role": "researcher",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Thesis scout round 3: 20 more CpE candidates",
+   "detail": "Done. 20 new candidates, all datasets verified, no repeats of rounds 1 and 2. File: thesis-scout-r3-20-2026-11-30.md. Top pick: PCB defect inspection station.",
+   "currentTask": "Round 3 report delivered to parent",
+   "lastHeartbeat": "2026-11-30T05:05:00.000Z",
+   "observedAt": "2026-11-30T05:05:00.000Z",
+   "needsUser": false,
+   "category": "thesis"
   }
  ]
 }
