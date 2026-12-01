@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T15:42:00.000Z",
- "summary": "GT-276 started: swapping the Chatsuki brand assets from the badge disc to the official cat-only cutout across the site.",
+ "generatedAt": "2026-12-01T16:04:00.000Z",
+ "summary": "GT-276 complete: the official cat-only logo (no disc, no white background) now ships in every brand asset and surface. Commit d041f59 awaits the parent deploy.",
  "agents": [
   {
    "agentId": null,
@@ -897,34 +897,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "gt-276-cat-only-logo",
-   "name": "gt-276-cat-only-logo",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-276 cat-only logo swap",
-   "detail": "Started: regenerating brand derivatives from the cat-only cutout and fixing disc-styled surfaces.",
-   "currentTask": "Inspecting brand assets and disc-styled surfaces",
-   "lastHeartbeat": "2026-12-01T15:42:00.000Z",
-   "observedAt": "2026-12-01T15:42:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team validation cycle 1006",
-   "detail": "Cycle 1006 started: sealing all three DevOps pairs (DO-T1 to DO-T3) for blind judging in cycle 1007.",
-   "currentTask": "Cycle 1006: seal DevOps pairs for blind judging",
-   "lastHeartbeat": "2026-12-01T15:37:00.000Z",
-   "observedAt": "2026-12-01T15:37:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2859,6 +2831,48 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt-276-cat-only-logo",
+   "name": "gt-276-cat-only-logo",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-276 cat-only logo swap",
+   "detail": "Done: derivatives regenerated from the cutout, disc styling removed, 158 tests pass, tsc and build clean. Commit d041f59, not deployed.",
+   "currentTask": "Complete: report filed at GT-20261201-276-reports/fix-report.md",
+   "lastHeartbeat": "2026-12-01T16:04:00.000Z",
+   "observedAt": "2026-12-01T16:04:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team validation cycle 1006",
+   "detail": "Cycle 1006 done: DevOps DO-T1 to DO-T3 sealed SEAL_OK (70 changed lines, 0 identity hits, mapping md5 e07096fd); judging cycle 1007; no verdict.",
+   "currentTask": "Cycle 1006 complete: DevOps pairs sealed",
+   "lastHeartbeat": "2026-12-01T15:42:30.000Z",
+   "observedAt": "2026-12-01T15:42:30.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done: 0 new lead alert(s), 0 row(s) fetched. Exit 0.",
+   "currentTask": "Lead alert check complete, no new leads",
+   "lastHeartbeat": "2026-12-01T15:42:00.000Z",
+   "observedAt": "2026-12-01T15:42:00.000Z",
+   "needsUser": false,
+   "category": "telegram"
+  },
+  {
    "agentId": "gt-275-fix-pass",
    "name": "GT-275 Fix Pass Engineer",
    "role": "builder",
@@ -4215,48 +4229,6 @@
    "observedAt": "2026-12-01T00:39:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "cycle-938-judge-rt-t3",
-   "name": "RT-T3 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Cycle 938 judge RT-T3",
-   "detail": "RT-T3 judge (posted by cycle parent): Candidate A win 8.50 vs 7.50, contamination clean.",
-   "currentTask": "RT-T3 judged blind",
-   "lastHeartbeat": "2026-12-01T00:39:00.000Z",
-   "observedAt": "2026-12-01T00:39:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": null,
-   "name": "Training sprint Day 4 checkpoint",
-   "role": null,
-   "agentStatus": null,
-   "status": "completed",
-   "title": "Training sprint Day 4 checkpoint",
-   "detail": "Day 4 complete and Day 5 protocol frozen; both own-model candidates fail Phase 0 gates. Kronos verdict still blocked, awaiting owner Colab launch.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-01T00:09:56.000Z",
-   "needsUser": true,
-   "category": "Trading"
-  },
-  {
-   "agentId": "rt-t3-specialist",
-   "name": "RT-T3 Specialist",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "RT-T3 specialist solver",
-   "detail": "RT-T3 specialist done: exploitability verification 25,896 bytes, 3,959 words, 456s; F3 exploitable, F1/F2 not exploitable, F4 bounded.",
-   "currentTask": "RT-T3 specialist run complete",
-   "lastHeartbeat": "2026-12-01T00:02:25.000Z",
-   "observedAt": "2026-12-01T00:05:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   }
  ]
 }
