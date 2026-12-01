@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T20:32:00.000Z",
- "summary": "Chatsuki lead alert check done: 0 new leads.",
+ "generatedAt": "2026-12-01T20:40:55.000Z",
+ "summary": "Routing panel 1030 complete: panel-picks.md written with all 8 leads voting on RC-T1 to RC-T5.",
  "agents": [
   {
    "agentId": null,
@@ -911,6 +911,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 1030: routing check",
+   "detail": "Routing check 178th running: 5 fresh Dec 2 legs (keepalive 197th, F6 04:10, Army 04:33, scalping 04:32, feed 04:31); picks sealed, 8-lead panel dispatched.",
+   "currentTask": "Routing check 178th: panel judging 5 fresh legs",
+   "lastHeartbeat": "2026-12-01T20:37:00.000Z",
+   "observedAt": "2026-12-01T20:37:00.000Z",
+   "needsUser": false,
+   "category": "ghostnam team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2851,26 +2865,12 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alert(s), 0 row(s) fetched. Exit 0.",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-01T20:32:00.000Z",
-   "observedAt": "2026-12-01T20:32:00.000Z",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched.",
+   "currentTask": "Lead alert check complete, no new leads",
+   "lastHeartbeat": "2026-12-01T20:37:00.000Z",
+   "observedAt": "2026-12-01T20:37:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team validation loop cycle 1029",
-   "detail": "Cycle 1029 complete: CFM-T3 pair collected and parent-verified (specialist 10,736 bytes, 1,839 words, 118s; generic 11,106 bytes, 1,902 words, 115s). No verdict; Cron Fleet Manager stays unvalidated.",
-   "currentTask": "Cycle 1029 complete: CFM-T3 pair collected and verified",
-   "lastHeartbeat": "2026-12-01T20:30:00.000Z",
-   "observedAt": "2026-12-01T20:30:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames team"
   },
   {
    "agentId": "cfm-t3-specialist",
@@ -4239,6 +4239,20 @@
    "title": "Cycle 962 judge EA-T2",
    "detail": "Judge item carried by parent: EA-T2 judged blind, specialist win 8.50 vs 7.25.",
    "currentTask": "EA-T2 judged: specialist win 8.50 vs 7.25",
+   "lastHeartbeat": "2026-12-01T06:35:30.000Z",
+   "observedAt": "2026-12-01T06:35:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-improvement-cycle-judge-ea-t3",
+   "name": "EA-T3 Judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Cycle 962 judge EA-T3",
+   "detail": "Judge item carried by parent: EA-T3 judged blind, specialist win 8.00 vs 7.50.",
+   "currentTask": "EA-T3 judged: specialist win 8.00 vs 7.50",
    "lastHeartbeat": "2026-12-01T06:35:30.000Z",
    "observedAt": "2026-12-01T06:35:30.000Z",
    "needsUser": false,
