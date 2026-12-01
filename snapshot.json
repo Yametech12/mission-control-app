@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T16:10:02.000Z",
- "summary": "FO-T1 generic delivery record done: Shandy SASE-S5S008 record, 760 words, 0 em dashes.",
+ "generatedAt": "2026-12-01T16:16:50.000Z",
+ "summary": "FO-T2 generic solver started on order SASE-FQKYIY delivery record.",
  "agents": [
   {
    "agentId": null,
@@ -899,18 +899,18 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "team-improvement-cycle",
-   "role": "coordinator",
+   "agentId": "fo-t2-generic",
+   "name": "FO-T2 Generic Solver",
+   "role": "builder",
    "agentStatus": "active",
    "status": "working",
-   "title": "Ghostname Team validation loop cycle 1008",
-   "detail": "Cycle 1008 started: Fulfillment Operator FO-T1 solvers dispatched (specialist + generic).",
-   "currentTask": "FO-T1 solver pair running",
-   "lastHeartbeat": "2026-12-01T16:07:30.000Z",
-   "observedAt": "2026-12-01T16:07:30.000Z",
+   "title": "FO-T2 Generic Solver",
+   "detail": "FO-T2 generic solver started: delivery record for SASE-FQKYIY.",
+   "currentTask": "Writing FO-T2 delivery record for order SASE-FQKYIY",
+   "lastHeartbeat": "2026-12-01T16:16:50.000Z",
+   "observedAt": "2026-12-01T16:16:50.000Z",
    "needsUser": false,
-   "category": "ghostnames"
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2845,6 +2845,48 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check complete: 0 new leads, 0 rows fetched. No alerts sent.",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-12-01T16:12:00.000Z",
+   "observedAt": "2026-12-01T16:12:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-fulfillment-operator-generic",
+   "name": "fo-t1-generic",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "FO-T1 generic solver",
+   "detail": "Posted by parent: FO-T1 generic complete, 4,472 bytes, 760 words, 95.48s, parent-verified.",
+   "currentTask": "FO-T1 complete",
+   "lastHeartbeat": "2026-12-01T16:12:00.000Z",
+   "observedAt": "2026-12-01T16:12:00.000Z",
+   "needsUser": false,
+   "category": "ghostnames"
+  },
+  {
+   "agentId": "team-fulfillment-operator",
+   "name": "fo-t1-specialist",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "FO-T1 specialist solver",
+   "detail": "Posted by parent: FO-T1 specialist complete, 4,848 bytes, 813 words, 15.10s, parent-verified.",
+   "currentTask": "FO-T1 complete",
+   "lastHeartbeat": "2026-12-01T16:12:00.000Z",
+   "observedAt": "2026-12-01T16:12:00.000Z",
+   "needsUser": false,
+   "category": "ghostnames"
+  },
+  {
    "agentId": "gt-277-widget-cat",
    "name": "gt-277-widget-cat",
    "role": "builder",
@@ -2855,20 +2897,6 @@
    "currentTask": "GT-277 complete, commit 3edcbf3 awaiting parent deploy",
    "lastHeartbeat": "2026-12-01T16:08:00.000Z",
    "observedAt": "2026-12-01T16:08:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Lead check complete",
-   "lastHeartbeat": "2026-12-01T16:07:00.000Z",
-   "observedAt": "2026-12-01T16:07:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4215,34 +4243,6 @@
    "observedAt": "2026-12-01T01:31:27.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-routing-check-panel",
-   "name": "Routing Check Panel",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check panel cycle 940",
-   "detail": "Cycle 940 panel votes filed by parent: Watcher 6-2, 6-2, 7-1; Data Integrity Auditor 5-3, 5-3",
-   "currentTask": "Cycle 940 panel votes filed",
-   "lastHeartbeat": "2026-12-01T01:14:30.000Z",
-   "observedAt": "2026-12-01T01:18:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-validation-qa-t1-generic",
-   "name": "QA-T1 Generic",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "QA-T1 generic: harness promotion",
-   "detail": "Posted by the parent: QA-T1 generic 8,377 bytes, 1,156 words, 276s, K1-K10 all PASS, run PARTIAL with Chromium 1255 dump-dom.",
-   "currentTask": "QA-T1 generic run complete and parent-verified",
-   "lastHeartbeat": "2026-12-01T01:02:00.000Z",
-   "observedAt": "2026-12-01T01:02:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam team validation"
   }
  ]
 }
