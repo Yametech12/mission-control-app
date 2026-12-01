@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T11:40:00.000Z",
- "summary": "Cycle 986 done: Inbox Triage sealing, SEAL_OK on the third run; judging cycle 987.",
+ "generatedAt": "2026-12-01T11:46:50.000Z",
+ "summary": "Cycle 987 started: Inbox Triage blind judging.",
  "agents": [
   {
    "agentId": null,
@@ -2831,18 +2831,18 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Ghostname Team Improvement Cycle 986",
-   "detail": "Cycle 986 done: Inbox Triage IT-T1/T2/T3 sealed, SEAL_OK third run, 12 neutral files, mapping md5 92c42f67; judging cycle 987.",
-   "currentTask": "Cycle 986 done: Inbox Triage sealing complete",
-   "lastHeartbeat": "2026-12-01T11:40:00.000Z",
-   "observedAt": "2026-12-01T11:40:00.000Z",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran OK: 0 new leads, 0 alerts sent. Watermark unchanged.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T11:43:00.000Z",
+   "observedAt": "2026-12-01T11:43:00.000Z",
    "needsUser": false,
-   "category": "ghostnames"
+   "category": "chatsuki"
   },
   {
    "agentId": "gt-269-egris-landing",
@@ -2855,20 +2855,6 @@
    "currentTask": "Complete: Still Space landing live on production",
    "lastHeartbeat": "2026-12-01T11:38:00.000Z",
    "observedAt": "2026-12-01T11:38:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran 19:36 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T11:37:00.000Z",
-   "observedAt": "2026-12-01T11:37:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4229,6 +4215,20 @@
    "observedAt": "2026-11-30T12:08:30.000Z",
    "needsUser": false,
    "category": "ghostname-team"
+  },
+  {
+   "agentId": "cpw-t2-specialist",
+   "name": "CPW-T2 specialist solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CPW-T2 specialist: PCpE 24 finals triage",
+   "detail": "Complete: triage note 9140 bytes, gate 66 assertions exit 0, wall time 205s.",
+   "currentTask": "Done: CPW-T2 specialist deliverables filed",
+   "lastHeartbeat": "2026-11-30T11:49:01.000Z",
+   "observedAt": "2026-11-30T11:49:01.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
   }
  ]
 }
