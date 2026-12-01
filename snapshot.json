@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T00:56:30.000Z",
- "summary": "QA-T1 specialist run complete: harness asset promoted, partial run filed.",
+ "generatedAt": "2026-12-01T00:57:00.000Z",
+ "summary": "Chatsuki lead alert check completed: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2887,6 +2887,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-validation-qa-t1-generic",
+   "name": "QA-T1 generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "QA-T1 generic: harness promotion",
+   "detail": "QA-T1 generic done: 3 harnesses promoted with repoint proof; run partial only, Playwright missing, no screenshots or frame times.",
+   "currentTask": "QA-T1 generic side done: asset promoted, partial run filed",
+   "lastHeartbeat": "2026-12-01T00:57:06.000Z",
+   "observedAt": "2026-12-01T00:57:06.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-01T00:57:00.000Z",
+   "observedAt": "2026-12-01T00:57:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-validation-qa-t1-specialist",
    "name": "QA-T1 Specialist Solver",
    "role": "builder",
@@ -2899,20 +2927,6 @@
    "observedAt": "2026-12-01T00:56:30.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-01T00:52:30.000Z",
-   "observedAt": "2026-12-01T00:52:30.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "cycle-938-judge-rt-t1",
@@ -4269,20 +4283,6 @@
    "currentTask": "CA-T2 judging complete",
    "lastHeartbeat": "2026-11-30T02:36:00.000Z",
    "observedAt": "2026-11-30T02:36:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-citation-auditor-judge-t3",
-   "name": "CA-T3 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CA-T3 judging",
-   "detail": "Judgement filed: A 8.5 vs B 7.25, winner A by 1.25. Both OPEN on DRCW Memo 005; A scope verified.",
-   "currentTask": "CA-T3 judging complete",
-   "lastHeartbeat": "2026-11-30T02:35:54.000Z",
-   "observedAt": "2026-11-30T02:35:54.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   }
