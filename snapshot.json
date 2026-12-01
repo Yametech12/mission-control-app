@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T05:50:03.000Z",
- "summary": "EA-T2 specialist solver complete: 11 of 11 entries CONFIRMED, one brief-vs-disk mismatch recorded.",
+ "generatedAt": "2026-12-01T05:55:43.000Z",
+ "summary": "EA-T3 specialist run started: re-grading 18 GT-232 Phase 1-4 claims against HEAD a45592d.",
  "agents": [
   {
    "agentId": null,
@@ -911,6 +911,48 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-evidence-auditor-ea-t3-generic",
+   "name": "EA-T3 Generic Solver",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "EA-T3 generic audit started",
+   "detail": "EA-T3 generic run started: re-grading 18 GT-232 claims fresh from primary sources at a45592d.",
+   "currentTask": "Re-grade 18 GT-232 Phase 1-4 claims at HEAD a45592d",
+   "lastHeartbeat": "2026-12-01T05:56:00.000Z",
+   "observedAt": "2026-12-01T05:56:00.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "team-evidence-auditor-ea-t3-specialist",
+   "name": "Evidence Auditor EA-T3 specialist",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "EA-T3 specialist run started",
+   "detail": "EA-T3 specialist run started: re-grading 18 GT-232 Phase 1-4 claims against HEAD a45592d.",
+   "currentTask": "EA-T3: re-grade 18 GT-232 Phase 1-4 claims fresh from primary sources",
+   "lastHeartbeat": "2026-12-01T05:55:43.000Z",
+   "observedAt": "2026-12-01T05:55:43.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 959: EA-T3 dispatch",
+   "detail": "Cycle 959 started: Evidence Auditor EA-T3 solver pair dispatch (18-claim GT-232 re-grade at a45592d).",
+   "currentTask": "Cycle 959: dispatch EA-T3 solver pair (Evidence Auditor)",
+   "lastHeartbeat": "2026-12-01T05:55:10.000Z",
+   "observedAt": "2026-12-01T05:55:10.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2845,20 +2887,6 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "ea-t2-specialist-solver",
-   "name": "EA-T2 Specialist Solver",
-   "role": "auditor",
-   "agentStatus": "idle",
-   "status": "completed",
-   "title": "EA-T2 specialist run complete",
-   "detail": "EA-T2 complete: all 11 fresh verdict bank entries CONFIRMED against primary sources; bank now 30 entries, 27436 bytes.",
-   "currentTask": "EA-T2 complete: 11 CONFIRMED, 0 PARTIAL, 0 REFUTED, 0 UNVERIFIED",
-   "lastHeartbeat": "2026-12-01T05:50:03.000Z",
-   "observedAt": "2026-12-01T05:50:03.000Z",
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
@@ -2866,9 +2894,9 @@
    "status": "completed",
    "title": "Chatsuki lead alert check",
    "detail": "Check ran OK: 0 new leads, 0 alerts sent.",
-   "currentTask": "Lead alert check done",
-   "lastHeartbeat": "2026-12-01T05:47:00.000Z",
-   "observedAt": "2026-12-01T05:47:00.000Z",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T05:52:10.000Z",
+   "observedAt": "2026-12-01T05:52:10.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4243,6 +4271,20 @@
    "observedAt": "2026-11-30T07:55:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "ps2-judge-r1",
+   "name": "PS2-R1 Judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "PS2-R1 judge: specialist win 8.75 vs 8.25",
+   "detail": "Posted by parent: PS2-R1 judge complete, B wins 8.75 vs 8.25, judgement filed.",
+   "currentTask": "PS2-R1 judging complete",
+   "lastHeartbeat": "2026-11-30T07:09:00.000Z",
+   "observedAt": "2026-11-30T07:09:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   }
  ]
 }
