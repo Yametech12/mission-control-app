@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T18:21:30.000Z",
- "summary": "Cycle 1019 done: Knowledge Manager judged 7.67 vs 7.50, 1 win 2 losses, NOT a clear win; card rewritten (rewrite 1)",
+ "generatedAt": "2026-12-01T18:22:30.000Z",
+ "summary": "Chatsuki lead alert check ran clean: 0 new leads, no alerts sent.",
  "agents": [
   {
    "agentId": null,
@@ -2901,20 +2901,6 @@
    "category": "ghostnames-team"
   },
   {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new lead alert(s), 0 row(s) fetched. No alerts sent.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-01T18:18:00.000Z",
-   "observedAt": "2026-12-01T18:18:00.000Z",
-   "needsUser": false,
-   "category": "telegram"
-  },
-  {
    "agentId": "km-t3-generic",
    "name": "KM-T3 generic solver",
    "role": "researcher",
@@ -4243,6 +4229,20 @@
    "observedAt": "2026-12-01T05:10:05.000Z",
    "needsUser": false,
    "category": "ghostnamem-team"
+  },
+  {
+   "agentId": "team-improvement-cycle-ac-t3-generic",
+   "name": "AC-T3 Generic Solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "AC-T3 generic solver",
+   "detail": "Generic report delivered and parent-verified: 36,896 bytes, 5,665 words, 899s. Posted by the cycle parent.",
+   "currentTask": "AC-T3 generic report delivered",
+   "lastHeartbeat": "2026-12-01T04:43:30.000Z",
+   "observedAt": "2026-12-01T04:43:30.000Z",
+   "needsUser": false,
+   "category": "validation"
   }
  ]
 }
