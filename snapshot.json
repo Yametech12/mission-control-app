@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-01T08:07:00.000Z",
- "summary": "Chatsuki lead alert check complete: 0 new leads.",
+ "generatedAt": "2026-12-01T08:16:13.000Z",
+ "summary": "2 runs working, Chatsuki Manus keepalive blocked needing the owner to open Chrome, Zulti promo failed 4 times; CSE 16:00 slot and hourly shadow checks completed. No artifact builds or workflow runs.",
  "agents": [
+  {
+   "agentId": null,
+   "name": "Chatsuki x Manus keep-alive exchange",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Chatsuki x Manus keep-alive exchange",
+   "detail": "Blocked: device browser unavailable, no owner Chrome Manus session; 147th consecutive blocked run. Owner must open Chrome with an active Manus session.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-01T08:16:05.000Z",
+   "needsUser": true,
+   "category": "Chatsuki"
+  },
   {
    "agentId": null,
    "name": "TG session watchdog",
@@ -65,26 +79,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Zulti Monday promo code check",
-   "detail": "Failed: 4 consecutive failures with no recorded reason; last success Nov 4. Next attempt Mon Dec 7, 09:00 PHT.",
+   "detail": "Failed Nov 30 with a spawn/database admission error; 4 consecutive failures, last success Nov 4. Next run Dec 7, 09:00 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-01T07:16:24.000Z",
+   "observedAt": "2026-11-30T00:56:30.000Z",
    "needsUser": false,
    "category": "Zulti"
-  },
-  {
-   "agentId": null,
-   "name": "Chatsuki x Manus keep-alive exchange",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: owner device Chrome unavailable, no Manus session profile. 5 consecutive failures; last success 13:12 PHT. Queue item 2 unchanged.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-01T07:16:12.000Z",
-   "needsUser": true,
-   "category": "Chatsuki"
   },
   {
    "agentId": "team-typography-specialist",
@@ -911,20 +911,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 968: DRT blind judging",
-   "detail": "Judging sealed DRT-T1, DRT-T2, DRT-T3 pairs blind with 3 fresh QA judges.",
-   "currentTask": "Blind judging DRT-T1, DRT-T2, DRT-T3",
-   "lastHeartbeat": "2026-12-01T08:07:00.000Z",
-   "observedAt": "2026-12-01T08:07:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2859,16 +2845,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 968: DRT judged 0/3, card rewritten",
+   "detail": "DRT first validation lost 0/3 (8.17 vs 8.67); card rewritten (rewrite 1), prior card archived. Scoreboard 48 validated, 13 flagged, 18 unvalidated.",
+   "currentTask": "Cycle 968 complete",
+   "lastHeartbeat": "2026-12-01T08:12:39.000Z",
+   "observedAt": "2026-12-01T08:12:39.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-12-01T08:07:00.000Z",
-   "observedAt": "2026-12-01T08:07:00.000Z",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T08:12:00.000Z",
+   "observedAt": "2026-12-01T08:12:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4240,20 +4240,6 @@
    "detail": "LP-S2 generic done: clip 4 inventory 17,964 bytes, gate 139/139 exit 0, 251s. Posted by the cycle lead.",
    "currentTask": "LP-S2 clip 4 inventory done",
    "lastHeartbeat": "2026-11-30T08:37:23.000Z",
-   "observedAt": "2026-11-30T08:56:03.000Z",
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
-   "agentId": "team-livestream-producer",
-   "name": "LP-S2 Specialist",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "LP-S2 specialist solver",
-   "detail": "LP-S2 specialist done: clip 4 inventory 21,671 bytes, gate 123/123 exit 0, 255s. Posted by the cycle lead.",
-   "currentTask": "LP-S2 clip 4 inventory done",
-   "lastHeartbeat": "2026-11-30T08:38:00.000Z",
    "observedAt": "2026-11-30T08:56:03.000Z",
    "needsUser": false,
    "category": "validation"
