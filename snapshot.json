@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T23:04:09.000Z",
- "summary": "Improvement cycle 1039 resuming: DRT-R1 finishers writing reports from completed measurements (both solvers timed out before writing).",
+ "generatedAt": "2026-12-01T23:11:30.000Z",
+ "summary": "DRT-R1 generic finisher writing report.",
  "agents": [
   {
    "agentId": null,
@@ -913,6 +913,20 @@
    "category": "Trading sprint"
   },
   {
+   "agentId": "team-validation-generic",
+   "name": "DRT generic finisher",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "DRT-R1 generic report writing",
+   "detail": "DRT-R1 generic finisher writing the rendering matrix report from recorded measurements.",
+   "currentTask": "Writing drt-r1-generic.md from recorded measurements",
+   "lastHeartbeat": "2026-12-01T23:11:30.000Z",
+   "observedAt": "2026-12-01T23:11:30.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Improvement cycle",
    "role": "coordinator",
@@ -935,20 +949,6 @@
    "title": "DRT-R1 specialist finisher",
    "detail": "Writing drt-r1-specialist.md and note from completed sandbox measurements (30 shots on disk).",
    "currentTask": "Write DRT-R1 specialist report from measurements",
-   "lastHeartbeat": "2026-12-01T23:04:09.000Z",
-   "observedAt": "2026-12-01T23:04:09.000Z",
-   "needsUser": false,
-   "category": "ghostnam team"
-  },
-  {
-   "agentId": "team-validation-generic",
-   "name": "DRT generic finisher",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "DRT-R1 generic finisher",
-   "detail": "Writing drt-r1-generic.md and note from completed sandbox measurements (27 shots on disk).",
-   "currentTask": "Write DRT-R1 generic report from measurements",
    "lastHeartbeat": "2026-12-01T23:04:09.000Z",
    "observedAt": "2026-12-01T23:04:09.000Z",
    "needsUser": false,
@@ -2888,15 +2888,15 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new leads, 0 rows fetched. No alerts sent.",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-01T23:03:00.000Z",
-   "observedAt": "2026-12-01T23:03:00.000Z",
+   "detail": "Check ran clean: 0 new lead alert(s), 0 row(s) fetched. No Telegram alert needed.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T23:07:30.000Z",
+   "observedAt": "2026-12-01T23:07:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
