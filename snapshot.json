@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T17:33:57.000Z",
- "summary": "Routing check 1015 panel complete",
+ "generatedAt": "2026-12-01T17:40:30.000Z",
+ "summary": "KM-T2 generic solver started vault hygiene report.",
  "agents": [
   {
    "agentId": null,
@@ -899,18 +899,46 @@
    "category": "Trading sprint"
   },
   {
+   "agentId": "team-knowledge-manager-km-t2-generic",
+   "name": "KM-T2 generic solver",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "KM-T2 generic solver",
+   "detail": "Generic solver started KM-T2 vault hygiene report from task file only.",
+   "currentTask": "Writing KM-T2 vault hygiene report from task file only",
+   "lastHeartbeat": "2026-12-01T17:40:30.000Z",
+   "observedAt": "2026-12-01T17:40:30.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "team-knowledge-manager-km-t2-specialist",
+   "name": "KM-T2 specialist solver",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "KM-T2 vault hygiene report",
+   "detail": "KM-T2 specialist started: Obsidian vault structure audit and hygiene pass proposal.",
+   "currentTask": "Writing KM-T2 vault hygiene report from task file, card, skill",
+   "lastHeartbeat": "2026-12-01T17:40:30.000Z",
+   "observedAt": "2026-12-01T17:40:30.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
+   "name": "team-improvement-cycle",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Ghostname Team validation loop cycle 1015",
-   "detail": "Cycle 1015 routing check started: 5 fresh Dec 2 legs (keepalive 180th block, F6 01:10, health 4439, scalping 1302, feed 3,483).",
-   "currentTask": "Cycle 1015 routing check (175th): 5 fresh legs, sealing Coordinator picks",
-   "lastHeartbeat": "2026-12-01T17:32:00.000Z",
-   "observedAt": "2026-12-01T17:32:00.000Z",
+   "title": "Ghostname Team validation loop cycle 1016",
+   "detail": "Cycle 1016: Knowledge Manager KM-T2 solver pair dispatched (specialist + generic), vault audit task",
+   "currentTask": "Cycle 1016: KM-T2 solver pair running",
+   "lastHeartbeat": "2026-12-01T17:39:30.000Z",
+   "observedAt": "2026-12-01T17:39:30.000Z",
    "needsUser": false,
-   "category": "ghostnames-team"
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2845,6 +2873,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. No new leads.",
+   "currentTask": "Check complete, no new leads",
+   "lastHeartbeat": "2026-12-01T17:37:30.000Z",
+   "observedAt": "2026-12-01T17:37:30.000Z",
+   "needsUser": false,
+   "category": "telegram"
+  },
+  {
    "agentId": "team-routing-check-1015-panel",
    "name": "Routing Check Panel",
    "role": "auditor",
@@ -2857,20 +2899,6 @@
    "observedAt": "2026-12-01T17:33:57.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alert(s), 0 row(s) fetched. No Telegram alert needed.",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-01T17:32:00.000Z",
-   "observedAt": "2026-12-01T17:32:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "km-t1-generic",
