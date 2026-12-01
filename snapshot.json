@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T10:33:00.000Z",
- "summary": "Cycle 980 routing check complete: score 1 of 5, rule 72 added",
+ "generatedAt": "2026-12-01T10:36:00.000Z",
+ "summary": "Cycle 981: Data Integrity Auditor judging in progress, three blind QA judges.",
  "agents": [
   {
    "agentId": null,
@@ -911,6 +911,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 981: DIA judging",
+   "detail": "Cycle 981 started: judging Data Integrity Auditor first validation, three fresh-context QA judges, one per task.",
+   "currentTask": "Judging DIA-T1/T2/T3 blind, three fresh QA judges",
+   "lastHeartbeat": "2026-12-01T10:36:00.000Z",
+   "observedAt": "2026-12-01T10:36:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2845,18 +2859,18 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team improvement cycle",
-   "role": "coordinator",
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert check",
+   "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Ghostname Team improvement cycle 980",
-   "detail": "Cycle 980 done: routing check 168th, score 1 of 5, rule 72 added, rule 71 stands",
-   "currentTask": "Cycle 980 routing check complete: score 1 of 5, rule 72 added",
-   "lastHeartbeat": "2026-12-01T10:33:00.000Z",
-   "observedAt": "2026-12-01T10:33:00.000Z",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T10:32:00.000Z",
+   "observedAt": "2026-12-01T10:32:00.000Z",
    "needsUser": false,
-   "category": "ghostnam team"
+   "category": "chatsuki"
   },
   {
    "agentId": "gt-267-v12-final-fix",
@@ -2871,20 +2885,6 @@
    "observedAt": "2026-12-01T10:32:00.000Z",
    "needsUser": false,
    "category": "thesis"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki Lead Alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check done: 0 new leads, 0 rows fetched. No alerts sent.",
-   "currentTask": "Chatsuki lead alert check done",
-   "lastHeartbeat": "2026-12-01T10:27:00.000Z",
-   "observedAt": "2026-12-01T10:27:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "gt-268-v12-minor-fix",
@@ -4239,6 +4239,20 @@
    "title": "Judge PSIM-R1",
    "detail": "PSIM-R1 judged (posted by parent): candidate B wins 8.75 vs 8.00. Both gates re-ran exit 0; no identity leak.",
    "currentTask": "PSIM-R1 judged: specialist win 8.75 vs 8.00",
+   "lastHeartbeat": "2026-11-30T10:36:00.000Z",
+   "observedAt": "2026-11-30T10:36:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-improvement-cycle-judge-psim-r2",
+   "name": "PSIM-R2 Judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Judge PSIM-R2",
+   "detail": "PSIM-R2 judged (posted by parent): candidate B wins 8.75 vs 7.50. Both gates re-ran exit 0; no identity leak.",
+   "currentTask": "PSIM-R2 judged: specialist win 8.75 vs 7.50",
    "lastHeartbeat": "2026-11-30T10:36:00.000Z",
    "observedAt": "2026-11-30T10:36:00.000Z",
    "needsUser": false,
