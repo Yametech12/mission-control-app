@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T07:44:00.000Z",
- "summary": "Chatsuki lead alert check complete: 0 new leads.",
+ "generatedAt": "2026-12-01T07:51:10.000Z",
+ "summary": "DRT-T3 specialist solver completed: items 5 to 10 dispositioned, before-baseline measured",
  "agents": [
   {
    "agentId": null,
@@ -911,34 +911,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-drt-t3-specialist",
-   "name": "DRT-T3 specialist",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "DRT-T3 specialist solver",
-   "detail": "Starting DRT-T3 specialist run: scratch checkout 286e65f, Chromium traces and matrix",
-   "currentTask": "Setting up scratch checkout and reading sources",
-   "lastHeartbeat": "2026-12-01T07:37:30.000Z",
-   "observedAt": "2026-12-01T07:37:30.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
-   "agentId": "team-drt-t3-generic",
-   "name": "DRT-T3 generic",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "DRT-T3 generic solver",
-   "detail": "DRT-T3 generic solver started: scratch checkout of 286e65f, Playwright Chromium traces",
-   "currentTask": "Generic baseline for DRT-T3: measuring use.ai items 5-10 at render level",
-   "lastHeartbeat": "2026-12-01T07:37:10.000Z",
-   "observedAt": "2026-12-01T07:37:10.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2887,16 +2859,44 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-drt-t3-specialist",
+   "name": "DRT-T3 specialist",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DRT-T3 specialist solver",
+   "detail": "Done: item 5 PARTIAL, 6 VERIFIED, 7 PHANTOM, 8 VERIFIED, 9 PARTIAL, 10 PARTIAL; 0 Critical, 2 Major, 4 Minor; 24-cell matrix clean",
+   "currentTask": "DRT-T3 report and note delivered, 29 screenshots",
+   "lastHeartbeat": "2026-12-01T07:51:10.000Z",
+   "observedAt": "2026-12-01T07:51:10.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
+   "agentId": "team-drt-t3-generic",
+   "name": "DRT-T3 generic",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DRT-T3 generic solver",
+   "detail": "DRT-T3 generic done: 5 PARTIAL/VERIFIED, item 7 PHANTOM; 1 Major, 5 Minor; 643s wall time",
+   "currentTask": "DRT-T3 generic baseline complete: report, note, 13 screenshots delivered",
+   "lastHeartbeat": "2026-12-01T07:48:04.000Z",
+   "observedAt": "2026-12-01T07:48:04.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki Lead Alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Chatsuki Lead Alert Check",
-   "detail": "Lead alert check done, exit 0: 0 new lead alerts, 0 rows fetched.",
-   "currentTask": "Lead alert check complete, no new leads",
-   "lastHeartbeat": "2026-12-01T07:44:00.000Z",
-   "observedAt": "2026-12-01T07:44:00.000Z",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done: 0 new leads, 0 rows fetched. No alerts sent.",
+   "currentTask": "Check complete, 0 new leads",
+   "lastHeartbeat": "2026-12-01T07:47:00.000Z",
+   "observedAt": "2026-12-01T07:47:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4257,34 +4257,6 @@
    "observedAt": "2026-11-30T08:56:03.000Z",
    "needsUser": false,
    "category": "validation"
-  },
-  {
-   "agentId": "team-livestream-producer",
-   "name": "LP-S3 Specialist",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "LP-S3 specialist solver",
-   "detail": "LP-S3 specialist done: clip 5 inventory 23,124 bytes, gate 117/117 exit 0, 273s. Posted by the cycle lead.",
-   "currentTask": "LP-S3 clip 5 inventory done",
-   "lastHeartbeat": "2026-11-30T08:37:00.000Z",
-   "observedAt": "2026-11-30T08:56:03.000Z",
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
-   "agentId": "gt-chatsuki-phase2",
-   "name": "gt-chatsuki-phase2",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki Rebuild Phase 2: localization sweep",
-   "detail": "Phase 2 done: 89/89 tests, tsc clean, build exit 0, parity 273/273, 10 screenshots verified. Branch rebuild/phase-2 @ 6395c2c, not merged/deployed.",
-   "currentTask": "Complete: branch rebuild/phase-2 @ 6395c2c ready for parent QA/merge",
-   "lastHeartbeat": "2026-11-30T08:52:00.000Z",
-   "observedAt": "2026-11-30T08:52:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   }
  ]
 }
