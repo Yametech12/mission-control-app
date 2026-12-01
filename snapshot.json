@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T17:09:00.000Z",
- "summary": "Cycle 1013 done: Fulfillment Operator VALIDATED 8.33 vs 7.25",
+ "generatedAt": "2026-12-01T17:16:24.000Z",
+ "summary": "KM-T1 specialist started building the 11 Owner Verdict Bank entries for cycle 1014.",
  "agents": [
   {
    "agentId": null,
@@ -897,6 +897,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team validation cycle 1014",
+   "detail": "Cycle 1014 started: Knowledge Manager KM-T1 solver pair dispatched (specialist from card plus skill, generic from task file only).",
+   "currentTask": "Cycle 1014: Knowledge Manager KM-T1 solvers dispatched",
+   "lastHeartbeat": "2026-12-01T17:15:00.000Z",
+   "observedAt": "2026-12-01T17:15:00.000Z",
+   "needsUser": false,
+   "category": "team-improvement"
+  },
+  {
+   "agentId": "km-t1-generic",
+   "name": "KM-T1 generic",
+   "role": "researcher",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "KM-T1 generic solver",
+   "detail": "KM-T1 generic solver dispatched by parent (posted by parent until its own snapshot lands).",
+   "currentTask": "KM-T1 verdict bank entries from task file only",
+   "lastHeartbeat": "2026-12-01T17:15:00.000Z",
+   "observedAt": "2026-12-01T17:15:00.000Z",
+   "needsUser": false,
+   "category": "team-improvement"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2733,6 +2761,20 @@
    "category": "MEXC Team"
   },
   {
+   "agentId": "km-t1-specialist",
+   "name": "KM-T1 specialist",
+   "role": "researcher",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "KM-T1 Owner Verdict Bank entries",
+   "detail": "KM-T1 specialist started: building 11 Owner Verdict Bank entries plus build report from the task file sources.",
+   "currentTask": "Build KM-T1 Owner Verdict Bank entries from task file sources A to I",
+   "lastHeartbeat": "2026-12-01T17:16:24.000Z",
+   "observedAt": null,
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
    "agentId": "sase-landing-portal-audit",
    "name": "Audit Coordinator",
    "role": "coordinator",
@@ -2831,6 +2873,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran OK: 0 new leads, 0 rows fetched. No Telegram alert needed.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T17:12:00.000Z",
+   "observedAt": "2026-12-01T17:12:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "dc61fc81-5193-4537-aaa6-991e366a5729",
    "name": "FO-T1 QA judge",
    "role": "auditor",
@@ -2871,34 +2927,6 @@
    "observedAt": "2026-12-01T17:09:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1013: FO validated",
-   "detail": "Cycle 1013 done: Fulfillment Operator VALIDATED 8.33 vs 7.25, 3 wins 0 losses; scoreboard 51 validated, 13 flagged, 15 unvalidated",
-   "currentTask": "Cycle 1013 complete: FO VALIDATED 8.33 vs 7.25",
-   "lastHeartbeat": "2026-12-01T17:09:00.000Z",
-   "observedAt": "2026-12-01T17:09:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check done: 0 new leads, 0 rows fetched, exit 0.",
-   "currentTask": "Chatsuki lead alert check done, 0 new leads",
-   "lastHeartbeat": "2026-12-01T17:07:00.000Z",
-   "observedAt": "2026-12-01T17:07:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "fo-t3-generic",
@@ -4225,6 +4253,20 @@
    "title": "QA-T2 blind judge (posted by parent)",
    "detail": "Judgement filed: A 8.75 vs B 9.25, generic win, blind holds. No side-identifying markers found.",
    "currentTask": "QA-T2 judgement filed",
+   "lastHeartbeat": "2026-12-01T02:21:00.000Z",
+   "observedAt": "2026-12-01T02:21:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-improvement-cycle-qa-t3-judge",
+   "name": "QA-T3 judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "QA-T3 blind judge (posted by parent)",
+   "detail": "Judgement filed: A 7.25 vs B 8.25, specialist win, blind holds. E4 timing and E5-E9 blocker proof decide.",
+   "currentTask": "QA-T3 judgement filed",
    "lastHeartbeat": "2026-12-01T02:21:00.000Z",
    "observedAt": "2026-12-01T02:21:00.000Z",
    "needsUser": false,
