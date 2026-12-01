@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T11:56:03.000Z",
- "summary": "Cycle 988 open: Scheduler first validation (row 72). SCH-T1 solver pair dispatch next; scoreboard 49 validated, 13 flagged, 17 unvalidated.",
+ "generatedAt": "2026-12-01T12:01:00.000Z",
+ "summary": "Cycle 988 done: Scheduler SCH-T1 pair collected and parent-verified (specialist 5,769 bytes, 102s; generic 4,782 bytes, 42s). Open split: 30-minute watch rule scope. No verdict; scoreboard 49 validated, 13 flagged, 17 unvalidated.",
  "agents": [
   {
    "agentId": null,
@@ -897,20 +897,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "gt-270-frontend-10x",
-   "name": "gt-270-frontend-10x",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Chatsuki frontend 10x improvement (GT-270)",
-   "detail": "Audit complete: dead hero right half, proof card below fold, no rhythm break, sub-44px tap targets, fallback serif. Implementing the improvement pass now",
-   "currentTask": "Implementing hero, type, motion, mobile, a11y improvements",
-   "lastHeartbeat": "2026-12-01T11:56:00.000Z",
-   "observedAt": "2026-12-01T11:56:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2733,20 +2719,6 @@
    "category": "Audit"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Cycle 988: Scheduler validation opens",
-   "detail": "Cycle 988 open: Scheduler (row 72, P3, rewrite 0, never tested). Tasks SCH-T1 to SCH-T3 being filed; SCH-T1 solver pair next.",
-   "currentTask": "Cycle 988: Scheduler first validation, SCH-T1",
-   "lastHeartbeat": "2026-12-01T11:56:03.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "Ghostname Team"
-  },
-  {
    "agentId": "gt186-raw-archive",
    "name": "GT-186 Raw Archive",
    "role": "builder",
@@ -2859,16 +2831,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt-270-frontend-10x",
+   "name": "gt-270-frontend-10x",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki frontend 10x improvement (GT-270)",
+   "detail": "Deployed dpl_9SneW57LTbYd81REDTg18MMY5bVM (commit a5e560a), READY. Tests 158/158, tsc clean, live smoke all pass. Full report in the GT-270 job folder.",
+   "currentTask": "Complete",
+   "lastHeartbeat": "2026-12-01T12:12:00.000Z",
+   "observedAt": "2026-12-01T12:12:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. No new leads.",
-   "currentTask": "Check complete: no new leads.",
-   "lastHeartbeat": "2026-12-01T11:52:00.000Z",
-   "observedAt": "2026-12-01T11:52:00.000Z",
+   "detail": "Lead alert check done: 0 new leads, 0 rows fetched, exit 0.",
+   "currentTask": "Chatsuki lead alert check done, 0 new leads",
+   "lastHeartbeat": "2026-12-01T11:58:00.000Z",
+   "observedAt": "2026-12-01T11:58:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4243,20 +4229,6 @@
    "observedAt": "2026-11-30T12:08:30.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "cpw-t2-specialist",
-   "name": "CPW-T2 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CPW-T2 specialist: PCpE 24 finals triage",
-   "detail": "Complete: triage note 9140 bytes, gate 66 assertions exit 0, wall time 205s.",
-   "currentTask": "Done: CPW-T2 specialist deliverables filed",
-   "lastHeartbeat": "2026-11-30T11:49:01.000Z",
-   "observedAt": "2026-11-30T11:49:01.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
   }
  ]
 }
