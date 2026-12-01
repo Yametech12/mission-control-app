@@ -1,34 +1,48 @@
 {
- "generatedAt": "2026-12-01T04:16:40.000Z",
- "summary": "CSE 12:15 run complete: C1-V018 Reel live at facebook.com/reel/1396679155690454, morning C1-G005 answer dropped on Page and live group copy 959140462089787.",
+ "generatedAt": "2026-12-01T04:20:49.000Z",
+ "summary": "AC-T2 generic solver complete: contrast audit delivered, warning re-verified passing, 3 real failures found by script.",
  "agents": [
   {
    "agentId": null,
-   "name": "Memory daily backup to Google Drive failing",
+   "name": "Chatsuki x Manus keep-alive exchange",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Memory daily backup to Google Drive failing",
-   "detail": "27 consecutive failures; last success Nov 4. Every recent run failed at spawn with a platform error (binding_retired), so no backup ran.",
+   "title": "Chatsuki x Manus keep-alive exchange",
+   "detail": "Blocked: the device it needs is offline. 5 consecutive failures; last success 09:33 PHT, last failure 11:24 PHT. Retries automatically when the device is back.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-01T03:17:01.000Z",
-   "needsUser": false,
-   "category": "operations"
+   "observedAt": "2026-12-01T04:16:36.000Z",
+   "needsUser": true,
+   "category": "Chatsuki"
   },
   {
    "agentId": null,
-   "name": "Zulti Monday promo code check failing",
+   "name": "Memory daily backup to Google Drive",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Zulti Monday promo code check failing",
-   "detail": "4 consecutive failures; last success Nov 4. The Nov 30 run failed at spawn with a platform error (binding_retired), so no promo check ran.",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "27 consecutive failures; last success Nov 4, last failure Nov 30 at 23:26 PHT, with no recorded reason. Next attempt 23:30 PHT today.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-01T03:17:01.000Z",
+   "observedAt": "2026-12-01T04:16:36.000Z",
    "needsUser": false,
-   "category": "zulti"
+   "category": "Backup"
+  },
+  {
+   "agentId": null,
+   "name": "Zulti Monday promo code check",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Zulti Monday promo code check",
+   "detail": "4 consecutive failures; last success Nov 4, last failure Nov 30 at 08:56 PHT, with no recorded reason. Next attempt Mon Dec 7 at 09:00 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-01T04:16:09.000Z",
+   "needsUser": false,
+   "category": "Zulti"
   },
   {
    "agentId": null,
@@ -43,20 +57,6 @@
    "observedAt": "2026-12-01T03:17:01.000Z",
    "needsUser": false,
    "category": "operations"
-  },
-  {
-   "agentId": null,
-   "name": "Chatsuki x Manus keep-alive blocked, device offline",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki x Manus keep-alive blocked, device offline",
-   "detail": "Blocked: the device it needs is offline. 4 consecutive failures; last success today 09:33. It retries automatically once the device is back.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-01T03:17:01.000Z",
-   "needsUser": true,
-   "category": "chatsuki"
   },
   {
    "agentId": null,
@@ -927,18 +927,18 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "team-improvement-cycle-ac-t2-generic",
-   "name": "AC-T2 Generic Solver",
+   "agentId": "cb99bcf3-9a51-4df5-b4ac-d50cdade38b2",
+   "name": "Ghostname AC-T2 specialist solver",
    "role": "auditor",
    "agentStatus": "active",
    "status": "working",
-   "title": "AC-T2 generic contrast audit started",
-   "detail": "Started AC-T2 generic contrast audit. Reading current index.css token set and computing all pairs by script.",
-   "currentTask": "AC-T2 contrast audit of Chatsuki clone index.css, generic side",
-   "lastHeartbeat": "2026-12-01T04:11:30.000Z",
-   "observedAt": "2026-12-01T04:11:30.000Z",
+   "title": "Ghostname Team improvement cycle",
+   "detail": "Cycle 952 run in progress; a newer occurrence is queued. The previous run timed out, with the last success at 11:43 PHT.",
+   "currentTask": "AC-T2 Accessibility Specialist validation, cycle 952",
+   "lastHeartbeat": "2026-12-01T04:15:42.000Z",
+   "observedAt": "2026-12-01T04:16:09.000Z",
    "needsUser": false,
-   "category": "ghostnameteam"
+   "category": "Ghostname Team"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -951,20 +951,6 @@
    "currentTask": "Cycle 952: dispatch AC-T2 solver pair",
    "lastHeartbeat": "2026-12-01T04:09:22.000Z",
    "observedAt": "2026-12-01T04:09:22.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "7a012657-8a46-4e00-966f-7f4f9f7d43c8",
-   "name": "QA judge (cycle 947)",
-   "role": "auditor",
-   "agentStatus": "idle",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle",
-   "detail": "Cycle 949 is queued behind a run still executing; last finished cycle 948 sealed QA-T1 with SEAL_OK and no validation verdict yet.",
-   "currentTask": "QA-T1 blind re-judgement, cycle 947",
-   "lastHeartbeat": "2026-12-01T03:10:43.000Z",
-   "observedAt": "2026-12-01T03:17:01.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   },
@@ -2915,6 +2901,34 @@
    "category": "ghostnameteam"
   },
   {
+   "agentId": "team-improvement-cycle-ac-t2-generic",
+   "name": "AC-T2 Generic Solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "AC-T2 generic contrast audit complete",
+   "detail": "AC-T2 generic audit done. 15/15 text pairs pass; warning 5.35/4.88/5.35, no fix. 3 real failures: field border 1.38, sync-row 2.38, card hover 2.00.",
+   "currentTask": "AC-T2 generic contrast audit delivered",
+   "lastHeartbeat": "2026-12-01T04:20:49.000Z",
+   "observedAt": "2026-12-01T04:20:49.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran OK: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-01T04:19:00.000Z",
+   "observedAt": "2026-12-01T04:19:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "cse-qc-reel-1215",
    "name": "CSE QC Reel 12:15",
    "role": "poster",
@@ -2927,20 +2941,6 @@
    "observedAt": "2026-12-01T04:16:40.000Z",
    "needsUser": false,
    "category": "cse"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new lead alerts, 0 rows fetched. Exit 0.",
-   "currentTask": "Lead check complete",
-   "lastHeartbeat": "2026-12-01T04:12:00.000Z",
-   "observedAt": "2026-12-01T04:12:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "qa-t1-judge-949",
@@ -3109,20 +3109,6 @@
    "observedAt": "2026-12-01T01:18:30.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "b902aa3c-bd2f-4fef-9595-b659cc2c3150",
-   "name": "CSE comment watcher",
-   "role": "poster",
-   "agentStatus": "idle",
-   "status": "completed",
-   "title": "CSE Page comment watch",
-   "detail": "Completed 01:04:34Z: 3 new genuine comments found, each loved and replied to, no payment or order issues. Next watch 06:32:05Z.",
-   "currentTask": "CSE Page comment watch: heart and reply to comments",
-   "lastHeartbeat": "2026-12-01T01:04:34.000Z",
-   "observedAt": "2026-12-01T01:16:58.000Z",
-   "needsUser": false,
-   "category": "CSE"
   },
   {
    "agentId": "cse-page-comment-watch",
