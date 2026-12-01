@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T03:41:37.000Z",
- "summary": "Cycle 950 routing check (162nd) complete: 5 of 5, clean sweep.",
+ "generatedAt": "2026-12-01T03:44:00.000Z",
+ "summary": "Chatsuki lead alert check completed: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2873,6 +2873,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Chatsuki lead alert check done: 0 new leads, 0 alerts sent, exit 0.",
+   "currentTask": "Chatsuki lead alert check done, 0 new leads",
+   "lastHeartbeat": "2026-12-01T03:44:00.000Z",
+   "observedAt": "2026-12-01T03:44:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle-panel",
    "name": "Division-leads panel",
    "role": "coordinator",
@@ -2885,20 +2899,6 @@
    "observedAt": "2026-12-01T03:41:37.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Chatsuki lead alert check done: 0 new leads, 0 rows fetched, exit 0",
-   "currentTask": "Lead check complete: no new leads",
-   "lastHeartbeat": "2026-12-01T03:37:00.000Z",
-   "observedAt": "2026-12-01T03:37:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "qa-t1-judge-949",
