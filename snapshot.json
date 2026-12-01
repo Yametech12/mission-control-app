@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T03:17:01.000Z",
- "summary": "20 items verified at 11:17 PHT Dec 1: 1 run active, 9 completed, 4 scheduled, 6 need attention. Blocked: memory backup, Zulti promo, Epimetheus keep-alive, Manus keep-alive, TG session watch, Whop townhall.",
+ "generatedAt": "2026-12-01T03:25:36.000Z",
+ "summary": "Cycle 949 done: QA-T1 clean re-judgement tie 8.50 vs 8.50; run 8.50 vs 8.33, 1W 1T 1L, not a clear win, card rewritten (rewrite 1); scoreboard still 47 validated, 13 flagged, 19 unvalidated.",
  "agents": [
   {
    "agentId": null,
@@ -937,20 +937,6 @@
    "currentTask": "QA-T1 blind re-judgement, cycle 947",
    "lastHeartbeat": "2026-12-01T03:10:43.000Z",
    "observedAt": "2026-12-01T03:17:01.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 949",
-   "detail": "Cycle 949 started: clean QA-T1 re-judgement (QA Automation Engineer first validation, QA-T2/QA-T3 scores stand).",
-   "currentTask": "Cycle 949: clean QA-T1 re-judgement for QA Automation Engineer",
-   "lastHeartbeat": "2026-12-01T03:15:38.000Z",
-   "observedAt": "2026-12-01T03:15:38.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   },
@@ -2887,16 +2873,44 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 949",
+   "detail": "Cycle 949 done: QA-T1 tie 8.50 vs 8.50, blindness held; run 8.50 vs 8.33, 1W 1T 1L, not a clear win, QA Automation Engineer card rewritten (rewrite 1). Scoreboard 47/13/19.",
+   "currentTask": "Cycle 949 complete: QA-T1 tie, run verdict filed, card rewritten",
+   "lastHeartbeat": "2026-12-01T03:25:36.000Z",
+   "observedAt": "2026-12-01T03:25:36.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "qa-t1-judge-949",
+   "name": "QA-T1 re-judgement judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "QA-T1 re-judgement judge",
+   "detail": "QA-T1 re-judgement filed by the cycle 949 judge (posted by the cycle parent): clean blind tie 8.50 vs 8.50, blindness held, overlap clean.",
+   "currentTask": "QA-T1 clean re-judgement filed (tie 8.50 vs 8.50)",
+   "lastHeartbeat": "2026-12-01T03:20:02.000Z",
+   "observedAt": "2026-12-01T03:25:36.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts needed.",
+   "detail": "Check ran OK: 0 new leads, 0 alerts sent.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T03:17:00.000Z",
-   "observedAt": "2026-12-01T03:17:00.000Z",
+   "lastHeartbeat": "2026-12-01T03:22:00.000Z",
+   "observedAt": "2026-12-01T03:22:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4257,34 +4271,6 @@
    "observedAt": "2026-11-30T05:48:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-251-chat-icon-anim",
-   "name": "gt-251-chat-icon-anim",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-251 Chat Icon Animation",
-   "detail": "Done and live on production (dpl_CCLMG3rH8kLYet2KvYZbDBWxR4gw): SVG overlay wink plus idle bob in the chat widget only, 64/64 tests, tsc clean, production HTTP-verified, GIF in the GT-251 report folder.",
-   "currentTask": "Complete: animation live on production",
-   "lastHeartbeat": "2026-11-30T05:42:00.000Z",
-   "observedAt": "2026-11-30T05:42:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "6820039f-833c-4c4c-ae25-3569c7a17e77",
-   "name": "Routing Panel 880",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing panel 880: picks filed",
-   "detail": "Posted by cycle lead: routing panel 880 voted Watcher 8-0 x3, Watcher 6-2 on RC-T4, Data Integrity Auditor 6-2 on RC-T5.",
-   "currentTask": "Panel voting complete: Watcher x3, Watcher 6-2, DIA 6-2",
-   "lastHeartbeat": "2026-11-30T05:23:49.000Z",
-   "observedAt": "2026-11-30T05:27:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
