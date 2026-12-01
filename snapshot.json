@@ -1,21 +1,7 @@
 {
- "generatedAt": "2026-12-01T10:10:30.000Z",
- "summary": "Cycle 978 done: DIA-T3 pair collected and parent-verified; counts reconcile, queue best-score drift found.",
+ "generatedAt": "2026-12-01T10:16:06.000Z",
+ "summary": "1 Ghostname cycle running, 1 browser application in progress. Manus keepalive blocked (no free browser) and Zulti promo failing. Recent thesis, CSE outreach, lead, shadow and feed runs all succeeded.",
  "agents": [
-  {
-   "agentId": null,
-   "name": "Chatsuki new-lead alert checker",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki new-lead alert checker",
-   "detail": "Latest run marked failed over a missing dashboard start snapshot, but the check itself ran: 0 new leads, 0 rows, no alert needed.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-01T09:12:06.000Z",
-   "needsUser": false,
-   "category": "Chatsuki"
-  },
   {
    "agentId": null,
    "name": "Chatsuki x Manus keep-alive exchange",
@@ -23,12 +9,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: owner Chrome / Manus session unavailable; 149th consecutive blocked run. Next item is vertical copy drafts. Open Chrome with the Manus session to unblock.",
+   "detail": "Blocked: no browser free to run it. 2 consecutive failures; last run failed 18:09 PHT. Retries automatically once a browser is available.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-01T08:50:13.000Z",
+   "observedAt": "2026-12-01T10:09:31.000Z",
    "needsUser": true,
-   "category": "Chatsuki"
+   "category": "automation"
   },
   {
    "agentId": null,
@@ -79,12 +65,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Zulti Monday promo code check",
-   "detail": "4 consecutive failures; Nov 30 run failed before finishing with a spawn error (message admission authority unavailable). Next run Dec 7.",
+   "detail": "Failed again Nov 30 with no recorded reason; 4 consecutive failures and last success Nov 4. Next run Dec 7, 09:00 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-11-30T00:56:30.000Z",
    "needsUser": false,
-   "category": "Zulti"
+   "category": "monitoring"
   },
   {
    "agentId": "team-typography-specialist",
@@ -2887,6 +2873,20 @@
    "category": "thesis"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T10:12:00.000Z",
+   "observedAt": "2026-12-01T10:12:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-data-integrity-auditor-generic",
    "name": "DIA-T3 Generic",
    "role": "auditor",
@@ -2927,20 +2927,6 @@
    "observedAt": "2026-12-01T10:10:30.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki Lead Alert",
-   "role": "monitor",
-   "agentStatus": "idle",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check ran clean: 0 new leads, 0 rows fetched, no alerts sent. Exit 0.",
-   "currentTask": "Chatsuki new-lead alert check",
-   "lastHeartbeat": "2026-12-01T10:07:30.000Z",
-   "observedAt": "2026-12-01T10:07:30.000Z",
-   "needsUser": false,
-   "category": "Chatsuki leads"
   },
   {
    "agentId": "cse-group-outreach",
