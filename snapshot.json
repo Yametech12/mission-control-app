@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-02T07:12:00.000Z",
- "summary": "DRT-R1 specialist finisher writing the report.",
+ "generatedAt": "2026-12-01T23:19:56.000Z",
+ "summary": "DRT-R1 specialist report filed.",
  "agents": [
   {
    "agentId": null,
-   "name": "Chatsuki x Manus keep-alive blocked",
+   "name": "Chatsuki x Manus keep-alive exchange",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Chatsuki x Manus keep-alive blocked",
-   "detail": "Keep-alive blocked: owner Chrome device offline, 203rd consecutive blocked run; queue unchanged, next unfinished item 2. Owner must open Chrome with the Manus session.",
+   "title": "Chatsuki x Manus keep-alive exchange",
+   "detail": "Failed 07:14 PHT: owner browser unavailable, no Manus session found. 206th consecutive blocked run; owner must open Chrome with the Manus session.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-01T22:11:42.000Z",
+   "observedAt": "2026-12-01T23:14:50.000Z",
    "needsUser": true,
-   "category": "Chatsuki"
+   "category": "chatsuki"
   },
   {
    "agentId": null,
@@ -60,17 +60,31 @@
   },
   {
    "agentId": null,
-   "name": "Memory Drive backup failing",
+   "name": "Memory daily backup to Google Drive",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Memory Drive backup failing",
-   "detail": "28 consecutive failures with no recorded reason; last success Nov 4. Next attempt tonight 23:30 PHT.",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "Failed Dec 1, 23:26 PHT, 28 consecutive failures with no recorded reason; last success Nov 4. Next run tonight 23:30 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-01T15:26:47.000Z",
    "needsUser": false,
-   "category": "Backup"
+   "category": "backup"
+  },
+  {
+   "agentId": null,
+   "name": "Zulti Monday promo check failing",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Zulti Monday promo check failing",
+   "detail": "4 consecutive failures with no recorded reason; last success Nov 4. Next check Mon Dec 7, 09:00 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-11-30T00:56:30.000Z",
+   "needsUser": false,
+   "category": "Zulti"
   },
   {
    "agentId": "team-typography-specialist",
@@ -897,34 +911,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-device-rendering-tester",
-   "name": "DRT specialist finisher",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "DRT-R1 specialist finisher",
-   "detail": "Writing the rendering matrix report from recorded specialist measurements (25 cells, F1-F8 re-measured).",
-   "currentTask": "Writing drt-r1-specialist.md from recorded measurements",
-   "lastHeartbeat": "2026-12-02T07:12:00.000Z",
-   "observedAt": "2026-12-02T07:12:00.000Z",
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
-   "agentId": "team-validation-generic",
-   "name": "DRT generic finisher",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "DRT-R1 generic report writing",
-   "detail": "DRT-R1 generic finisher writing the rendering matrix report from recorded measurements.",
-   "currentTask": "Writing drt-r1-generic.md from recorded measurements",
-   "lastHeartbeat": "2026-12-01T23:11:30.000Z",
-   "observedAt": "2026-12-01T23:11:30.000Z",
-   "needsUser": false,
-   "category": "validation"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2873,16 +2859,44 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-device-rendering-tester",
+   "name": "DRT specialist finisher",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DRT-R1 specialist finisher",
+   "detail": "Report filed: 25 cells, 23 defects (0 Critical, 5 Major, 18 Minor), F1-F8 all re-measured, F7 cleared. 8,510 words.",
+   "currentTask": "Report filed",
+   "lastHeartbeat": "2026-12-01T23:19:56.000Z",
+   "observedAt": "2026-12-01T23:19:56.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "team-validation-generic",
+   "name": "DRT generic finisher",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DRT-R1 generic report delivered",
+   "detail": "DRT-R1 generic done: report 6364 words, 20 defects (0 Critical, 10 Major, 10 Minor), 5 of 25 cells clean.",
+   "currentTask": "DRT-R1 generic report and note delivered",
+   "lastHeartbeat": "2026-12-01T23:18:30.000Z",
+   "observedAt": "2026-12-01T23:18:30.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check done: 0 new leads, 0 rows fetched, exit 0.",
-   "currentTask": "Chatsuki lead alert check done, 0 new leads",
-   "lastHeartbeat": "2026-12-01T23:13:00.000Z",
-   "observedAt": "2026-12-01T23:13:00.000Z",
+   "detail": "Lead alert check ran OK: 0 new leads, 0 rows fetched, no alerts sent. Exit 0.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T23:17:07.000Z",
+   "observedAt": "2026-12-01T23:17:07.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4241,34 +4255,6 @@
    "currentTask": "CRT-T2 specialist drill complete",
    "lastHeartbeat": "2026-12-01T08:50:00.000Z",
    "observedAt": "2026-12-01T08:50:00.000Z",
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
-   "agentId": "team-improvement-cycle-panel",
-   "name": "Routing Check Panel",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check panel cycle 970",
-   "detail": "Panel picks filed: Watcher x3 (8-0), Data Integrity Auditor 6-2 and 7-1. Dashboard post failed on schema; carried by parent.",
-   "currentTask": "Panel picks filed for cycle 970",
-   "lastHeartbeat": "2026-12-01T08:38:00.000Z",
-   "observedAt": "2026-12-01T08:38:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "crt-t1-generic",
-   "name": "CRT-T1 generic solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CRT-T1 token-death drill (generic)",
-   "detail": "Done: drill ran live, baseline 4/4 LIVE, injection 4/4 DEAD error 190, recovery 4/4 LIVE. Posted by the cycle parent.",
-   "currentTask": "CRT-T1 generic drill done",
-   "lastHeartbeat": "2026-12-01T08:23:00.000Z",
-   "observedAt": "2026-12-01T08:23:00.000Z",
    "needsUser": false,
    "category": "validation"
   }
