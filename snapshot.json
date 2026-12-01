@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T14:47:30.000Z",
- "summary": "Validation cycle 1003 running: DevOps DO-T2 solvers dispatched.",
+ "generatedAt": "2026-12-01T14:52:30.000Z",
+ "summary": "GT-274 in progress: integrating the decided cat badge across the site and raising header tap targets to 44px.",
  "agents": [
   {
    "agentId": null,
@@ -897,6 +897,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "gt-274-logo-header",
+   "name": "gt-274-logo-header",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-274 Chatsuki logo integration and header pass",
+   "detail": "GT-274 started: decided cat badge integration plus header tap-target pass",
+   "currentTask": "Generating badge derivatives and auditing header CSS",
+   "lastHeartbeat": "2026-12-01T14:52:30.000Z",
+   "observedAt": "2026-12-01T14:52:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "gt-273-rescout",
@@ -2873,16 +2887,44 @@
    "category": "chatsuki"
   },
   {
+   "agentId": "do-t2-specialist-solver",
+   "name": "DO-T2 specialist solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DO-T2 specialist solver",
+   "detail": "Done: plan 10398 bytes, 1790 words; note 3585 bytes; zero em/en dashes; all 10 rubric checks met.",
+   "currentTask": "DO-T2 specialist run complete",
+   "lastHeartbeat": "2026-12-01T14:49:34.000Z",
+   "observedAt": "2026-12-01T14:49:34.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
+   "agentId": "do-t2-generic-solver",
+   "name": "DO-T2 generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DO-T2 generic solver",
+   "detail": "DO-T2 generic plan and note written: 6599 bytes plan, 1117 words, 86s wall time",
+   "currentTask": "DO-T2 generic deliverables complete",
+   "lastHeartbeat": "2026-12-01T14:48:47.000Z",
+   "observedAt": "2026-12-01T14:48:47.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done 22:41 PHT: 0 new leads, 0 alerts sent, watermark unchanged.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T14:42:00.000Z",
-   "observedAt": "2026-12-01T14:42:00.000Z",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
+   "currentTask": "Lead check complete",
+   "lastHeartbeat": "2026-12-01T14:47:00.000Z",
+   "observedAt": "2026-12-01T14:47:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4229,34 +4271,6 @@
    "observedAt": "2026-11-30T22:55:34.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "team-rt-t1-specialist",
-   "name": "RT-T1 Specialist",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "RT-T1 specialist solver",
-   "detail": "RT-T1 specialist done (posted by cycle parent): 26,800 bytes, 577s, zero exploitable paths, F1 High conditional.",
-   "currentTask": "RT-T1 specialist solver done",
-   "lastHeartbeat": "2026-11-30T22:50:48.000Z",
-   "observedAt": "2026-11-30T22:55:34.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "team-improvement-cycle-judge-th-t1",
-   "name": "QA Judge TH-T1",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Judge TH-T1 complete (posted by parent)",
-   "detail": "Judge TH-T1 complete (posted by parent): A 8.50 vs B 8.00, A wins; contamination clean.",
-   "currentTask": "TH-T1 judged: A 8.50, B 8.00, A wins",
-   "lastHeartbeat": "2026-11-30T22:35:25.000Z",
-   "observedAt": "2026-11-30T22:35:25.000Z",
-   "needsUser": false,
-   "category": "ghost-knowledge-team validation"
   }
  ]
 }
