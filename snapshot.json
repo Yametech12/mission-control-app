@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T17:44:30.000Z",
- "summary": "Cycle 1016 done: KM-T2 pair collected and parent-verified, splits filed for judging",
+ "generatedAt": "2026-12-01T17:46:49.000Z",
+ "summary": "Chatsuki lead alert check complete: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2831,6 +2831,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T17:46:49.000Z",
+   "observedAt": "2026-12-01T17:46:49.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "team-improvement-cycle",
    "role": "coordinator",
@@ -2871,20 +2885,6 @@
    "observedAt": "2026-12-01T17:44:30.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done 01:41 PHT: 0 new leads, 0 alerts sent, exit 0.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T17:42:24.000Z",
-   "observedAt": "2026-12-01T17:42:24.000Z",
-   "needsUser": false,
-   "category": "telegram"
   },
   {
    "agentId": "team-routing-check-1015-panel",
