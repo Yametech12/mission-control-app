@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T02:38:46.000Z",
- "summary": "Improvement cycle 945 complete: routing check (161st) scored 4 of 5; QA-T1 re-seal next in cycle 946.",
+ "generatedAt": "2026-12-01T02:42:30.000Z",
+ "summary": "Cycle 946 started: QA-T1-only re-seal (QA Automation Engineer first validation).",
  "agents": [
   {
    "agentId": null,
@@ -925,6 +925,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Cycle 946 started: QA-T1 re-seal",
+   "detail": "Cycle 946 started: QA-T1-only re-seal, fresh randomization, working-basis sentences neutralized.",
+   "currentTask": "Cycle 946: QA-T1-only re-seal with working-basis fix",
+   "lastHeartbeat": "2026-12-01T02:42:30.000Z",
+   "observedAt": "2026-12-01T02:42:30.000Z",
+   "needsUser": false,
+   "category": "team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2859,18 +2873,18 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Ghostname Team improvement cycle 945",
-   "detail": "Cycle 945 done: routing check (161st) 4 of 5. Watcher x3, Data Integrity Auditor match; RC-T4 miss, ML Engineer zero votes x16.",
-   "currentTask": "Cycle 945 complete: routing check 4 of 5, QA-T1 re-seal next in 946",
-   "lastHeartbeat": "2026-12-01T02:38:46.000Z",
-   "observedAt": "2026-12-01T02:38:46.000Z",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-01T02:42:00.000Z",
+   "observedAt": "2026-12-01T02:42:00.000Z",
    "needsUser": false,
-   "category": "ghostnameteam"
+   "category": "chatsuki"
   },
   {
    "agentId": "team-routing-panel-945",
