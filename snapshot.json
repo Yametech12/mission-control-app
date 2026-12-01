@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T19:31:49.000Z",
- "summary": "Chatsuki lead alert check completed: 0 new leads.",
+ "generatedAt": "2026-12-01T19:38:00.000Z",
+ "summary": "Cycle 1025 routing check in progress: panel voting on 5 fresh Dec 2 legs.",
  "agents": [
   {
    "agentId": null,
@@ -911,6 +911,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1025",
+   "detail": "Cycle 1025 routing check started: 5 fresh Dec 2 legs (keepalive 188th blocked, F6 03:10, health 03:32, scalping 03:31, feed 03:31); panel voting now.",
+   "currentTask": "Routing check cycle 1025 (177th): panel voting on 5 fresh Dec 2 legs",
+   "lastHeartbeat": "2026-12-01T19:38:00.000Z",
+   "observedAt": "2026-12-01T19:38:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2851,26 +2865,12 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, 0 new lead alert(s), 0 row(s) fetched. Exit 0.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T19:31:49.000Z",
-   "observedAt": "2026-12-01T19:31:49.000Z",
+   "detail": "Lead alert check complete: 0 new leads, 0 rows fetched, exit 0.",
+   "currentTask": "Lead alert check complete, 0 new leads",
+   "lastHeartbeat": "2026-12-01T19:37:00.000Z",
+   "observedAt": "2026-12-01T19:37:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1024",
-   "detail": "Cycle 1024 done: IC-T1, IC-T2, IC-T3 sealed, SEAL_OK first run, 0 identity hits; judging cycle 1026. Scoreboard still 51 validated, 13 flagged, 15 unvalidated.",
-   "currentTask": "Cycle 1024 sealed; next cycle 1025 is a routing check",
-   "lastHeartbeat": "2026-12-01T19:31:00.000Z",
-   "observedAt": "2026-12-01T19:31:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   },
   {
    "agentId": "ic-t3-generic",
@@ -4243,6 +4243,20 @@
    "observedAt": "2026-12-01T06:07:10.000Z",
    "needsUser": false,
    "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-evidence-auditor",
+   "name": "Evidence Auditor specialist solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "EA-T1 specialist solver",
+   "detail": "Specialist done and verified: 2 CONFIRMED 1 PARTIAL, 473s, own snapshots posted.",
+   "currentTask": "EA-T1 claim audit sheet done",
+   "lastHeartbeat": "2026-12-01T05:40:24.000Z",
+   "observedAt": "2026-12-01T05:40:24.000Z",
+   "needsUser": false,
+   "category": "validation"
   }
  ]
 }
