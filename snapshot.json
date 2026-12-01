@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T08:30:00.000Z",
- "summary": "GT-266 drone thesis v12 build started: source verified, panel comments extracted, edit plan mapped.",
+ "generatedAt": "2026-12-01T08:52:00.000Z",
+ "summary": "GT-266 v12 build: stages A to C done (title, removals, background rebuild, realignment, sweep). Stage D next: TOC, figures, declaration splice, PDF, audit.",
  "agents": [
   {
    "agentId": null,
@@ -919,10 +919,10 @@
    "agentStatus": "active",
    "status": "working",
    "title": "Drone Thesis v12 Build (GT-266)",
-   "detail": "Started: v11 MD5 verified, 7 panel comments extracted, revision map read, edit sites censused.",
-   "currentTask": "Checkpoint 2: working copy, title change, removals",
-   "lastHeartbeat": "2026-12-01T08:30:00.000Z",
-   "observedAt": "2026-12-01T08:30:00.000Z",
+   "detail": "Checkpoints A to C done: SOP and 3.7 deleted, SUS removed, background rebuilt (14 paras), objectives realigned, wording sweep applied in 13 places.",
+   "currentTask": "Stage D: TOC update, figure swap, declaration splice, PDF render, audit",
+   "lastHeartbeat": "2026-12-01T08:52:00.000Z",
+   "observedAt": "2026-12-01T08:52:00.000Z",
    "needsUser": false,
    "category": "thesis"
   },
@@ -2859,6 +2859,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki Lead Alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. No new leads.",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-12-01T08:27:00.000Z",
+   "observedAt": "2026-12-01T08:27:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "crt-t1-generic",
    "name": "CRT-T1 generic solver",
    "role": "auditor",
@@ -2899,20 +2913,6 @@
    "observedAt": "2026-12-01T08:23:00.000Z",
    "needsUser": false,
    "category": "validation"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check done: 0 new leads, 0 rows fetched, exit 0.",
-   "currentTask": "Lead alert check complete, no new leads",
-   "lastHeartbeat": "2026-12-01T08:21:56.000Z",
-   "observedAt": "2026-12-01T08:21:56.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "cse-quick-check-1600",
