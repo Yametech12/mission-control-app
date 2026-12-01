@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T05:10:05.000Z",
- "summary": "Cycle 955 routing check (163rd) done: 4 of 5, Watcher x3 unanimous, Data Integrity Auditor 5-3, miss RC-T4 (rule 71 stands); AC judging moves to cycle 956.",
+ "generatedAt": "2026-12-01T05:16:23.000Z",
+ "summary": "Cycle 956 judge AC-T2 started",
  "agents": [
   {
    "agentId": null,
@@ -925,6 +925,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle-judge-ac-t1",
+   "name": "AC-T1 Judge",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Cycle 956 judge AC-T1",
+   "detail": "Blind judging AC-T1: scoring two accessibility audit candidates on accuracy, depth, usefulness, originality.",
+   "currentTask": "Blind score AC-T1 candidates A and B",
+   "lastHeartbeat": "2026-12-01T05:16:03.000Z",
+   "observedAt": "2026-12-01T05:16:03.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Cycle 956: Accessibility Specialist blind judging",
+   "detail": "Judging AC-T1, AC-T2, AC-T3 blind with three fresh-context QA judges; verdict decides the run.",
+   "currentTask": "Judging Accessibility Specialist AC-T1, AC-T2, AC-T3 blind",
+   "lastHeartbeat": "2026-12-01T05:13:30.000Z",
+   "observedAt": "2026-12-01T05:13:30.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
   },
   {
    "agentId": "cb99bcf3-9a51-4df5-b4ac-d50cdade38b2",
@@ -2663,6 +2691,20 @@
    "category": "pandorabook"
   },
   {
+   "agentId": "team-improvement-cycle-judge-ac-t2",
+   "name": "AC-T2 Judge",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Cycle 956 judge AC-T2",
+   "detail": "Blind judging of AC-T2 candidates A and B in progress.",
+   "currentTask": "Blind score of AC-T2 candidates A and B",
+   "lastHeartbeat": "2026-12-01T05:16:23.000Z",
+   "observedAt": null,
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
    "agentId": "sase-landing-portal-audit",
    "name": "Audit Coordinator",
    "role": "coordinator",
@@ -2873,18 +2915,18 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Improvement cycle 955: routing check done",
-   "detail": "Cycle 955 done: routing check 4 of 5 (Watcher x3, Data Integrity Auditor 5-3, RC-T4 miss, rule 71 stands); AC judging cycle 956.",
-   "currentTask": "Cycle 955 complete",
-   "lastHeartbeat": "2026-12-01T05:10:05.000Z",
-   "observedAt": "2026-12-01T05:10:05.000Z",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran clean: 0 new leads, 0 rows fetched. No Telegram alerts needed.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T05:12:30.000Z",
+   "observedAt": "2026-12-01T05:12:30.000Z",
    "needsUser": false,
-   "category": "ghostnamem-team"
+   "category": "chatsuki"
   },
   {
    "agentId": "team-routing-panel-955",
@@ -2899,20 +2941,6 @@
    "observedAt": "2026-12-01T05:10:05.000Z",
    "needsUser": false,
    "category": "ghostnamem-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki Lead Alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Lead check exit 0: 0 new leads, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-01T05:08:00.000Z",
-   "observedAt": "2026-12-01T05:08:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-improvement-cycle-ac-t3-generic",
@@ -4269,6 +4297,20 @@
    "currentTask": "Done: v11 submission copy and full audit report delivered",
    "lastHeartbeat": "2026-11-30T06:22:00.000Z",
    "observedAt": "2026-11-30T06:22:00.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
+   "agentId": "gt-252-drone-final",
+   "name": "gt-252-drone-final",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-252 Drone Thesis Finalization",
+   "detail": "GT-252 done: v10 FinalPrint, 90-page PDF, scans clean (no comments, no tracked changes, no residue), declaration byte-identical to v9.",
+   "currentTask": "Complete: v10 FinalPrint DOCX and PDF delivered with changelog",
+   "lastHeartbeat": "2026-11-30T06:10:00.000Z",
+   "observedAt": "2026-11-30T06:10:00.000Z",
    "needsUser": false,
    "category": "thesis"
   }
