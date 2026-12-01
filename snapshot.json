@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T12:41:01.000Z",
- "summary": "Cycle 992 done: Scheduler pairs sealed, judging lands cycle 993",
+ "generatedAt": "2026-12-01T12:42:00.000Z",
+ "summary": "Chatsuki lead alert check completed: 0 new leads, no alerts sent.",
  "agents": [
   {
    "agentId": null,
@@ -2845,6 +2845,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Lead alert check exit 0: 0 new lead alerts, 0 rows fetched.",
+   "currentTask": "Chatsuki lead alert check done, no new leads",
+   "lastHeartbeat": "2026-12-01T12:42:00.000Z",
+   "observedAt": "2026-12-01T12:42:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "team-improvement-cycle",
    "role": "coordinator",
@@ -2857,20 +2871,6 @@
    "observedAt": "2026-12-01T12:41:01.000Z",
    "needsUser": false,
    "category": "ghostnam-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done 20:36 PHT: 0 new leads, 0 rows fetched, exit 0. No alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T12:37:00.000Z",
-   "observedAt": "2026-12-01T12:37:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-improvement-cycle-sch-t3-generic",
