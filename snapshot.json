@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T19:16:37.000Z",
- "summary": "1 run active, 5 attention items (Manus keepalive blocked, 2 delivery-blocked watches, backup and Zulti failures), 7 recent completions, 7 scheduled. No artifact builds or workflow runs active.",
+ "generatedAt": "2026-12-01T19:16:00.000Z",
+ "summary": "Improvement cycle 1024: sealing the Incident Commander validation pairs.",
  "agents": [
   {
    "agentId": null,
@@ -911,6 +911,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1024",
+   "detail": "Cycle 1024 started: sealing all three Incident Commander pairs (IC-T1, IC-T2, IC-T3) under the cycle 199 rule.",
+   "currentTask": "Sealing IC-T1, IC-T2, IC-T3 pairs blind",
+   "lastHeartbeat": "2026-12-01T19:16:00.000Z",
+   "observedAt": "2026-12-01T19:16:00.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2846,15 +2860,15 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alert(s), 0 row(s) fetched. No new leads.",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-01T19:17:00.000Z",
-   "observedAt": "2026-12-01T19:17:00.000Z",
+   "detail": "Check done, exit 0: 0 new lead alert(s), 0 row(s) fetched. No Telegram alert needed.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T19:21:49.000Z",
+   "observedAt": "2026-12-01T19:21:49.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -2881,20 +2895,6 @@
    "title": "IC-T3 specialist solver",
    "detail": "IC-T3 specialist done: 14,286 bytes, 2,372 words, 102s, md5 1765d1a6aee51a483410c75c7047e5a1 (posted by cycle lead).",
    "currentTask": "IC-T3 specialist run complete",
-   "lastHeartbeat": "2026-12-01T19:11:39.000Z",
-   "observedAt": "2026-12-01T19:11:39.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1023: IC-T3 pair collected and verified",
-   "detail": "Cycle 1023 done: IC-T3 pair parent-verified (specialist 14,286 bytes, 2,372 words, 102s; generic 10,776 bytes, 1,771 words, 101s); sealing cycle 1024, judging 1026.",
-   "currentTask": "Cycle 1023 complete: IC-T3 pair filed",
    "lastHeartbeat": "2026-12-01T19:11:39.000Z",
    "observedAt": "2026-12-01T19:11:39.000Z",
    "needsUser": false,
@@ -4243,6 +4243,20 @@
    "observedAt": "2026-12-01T06:07:10.000Z",
    "needsUser": false,
    "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-evidence-auditor",
+   "name": "Evidence Auditor specialist solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "EA-T1 specialist solver",
+   "detail": "Specialist done and verified: 2 CONFIRMED 1 PARTIAL, 473s, own snapshots posted.",
+   "currentTask": "EA-T1 claim audit sheet done",
+   "lastHeartbeat": "2026-12-01T05:40:24.000Z",
+   "observedAt": "2026-12-01T05:40:24.000Z",
+   "needsUser": false,
+   "category": "validation"
   }
  ]
 }
