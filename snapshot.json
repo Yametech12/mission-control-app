@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T00:50:53.000Z",
- "summary": "Cycle 939: QA Automation Engineer first validation opening; QA-T1 pair dispatching.",
+ "generatedAt": "2026-12-01T00:56:30.000Z",
+ "summary": "QA-T1 specialist run complete: harness asset promoted, partial run filed.",
  "agents": [
   {
    "agentId": null,
@@ -2887,16 +2887,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-validation-qa-t1-specialist",
+   "name": "QA-T1 Specialist Solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "QA-T1 harness promotion (specialist)",
+   "detail": "QA-T1 done: 3 harnesses promoted to kept asset with README and run record. Partial run only, no browser (Playwright missing). Report 1278 words.",
+   "currentTask": "QA-T1 promotion done; partial run filed",
+   "lastHeartbeat": "2026-12-01T00:56:30.000Z",
+   "observedAt": "2026-12-01T00:56:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 alerts sent, exit 0.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T00:47:00.000Z",
-   "observedAt": "2026-12-01T00:47:00.000Z",
+   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-01T00:52:30.000Z",
+   "observedAt": "2026-12-01T00:52:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4269,20 +4283,6 @@
    "currentTask": "CA-T3 judging complete",
    "lastHeartbeat": "2026-11-30T02:35:54.000Z",
    "observedAt": "2026-11-30T02:35:54.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "routing-panel-870",
-   "name": "Routing Panel 870",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing panel 870",
-   "detail": "Routing panel 870 filed panel-picks.md and panel-votes.md (posted by cycle parent)",
-   "currentTask": "Panel picks filed: Watcher x3, Watcher, Data Integrity Auditor",
-   "lastHeartbeat": "2026-11-30T01:58:51.000Z",
-   "observedAt": "2026-11-30T02:05:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   }
