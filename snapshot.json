@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T09:19:06.000Z",
- "summary": "Cycle 974 done: Chaos and Recovery Tester judged 7.75 / 8.08, a loss; card rewritten (rewrite 1). Scoreboard 48 validated, 13 flagged, 18 unvalidated.",
+ "generatedAt": "2026-12-01T09:22:30.000Z",
+ "summary": "Chatsuki lead alert check complete: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2859,6 +2859,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T09:22:30.000Z",
+   "observedAt": "2026-12-01T09:22:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "69f03045-0d74-47f6-a973-fb5ef242f2a3",
    "name": "CRT-T1 judge",
    "role": "auditor",
@@ -2913,20 +2927,6 @@
    "observedAt": "2026-12-01T09:19:06.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done 17:16 PHT: 0 new leads, 0 alerts sent, exit 0.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-01T09:17:00.000Z",
-   "observedAt": "2026-12-01T09:17:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "crt-t3-generic",
