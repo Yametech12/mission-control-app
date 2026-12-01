@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T09:40:00.000Z",
- "summary": "Cycle 976 done: Data Integrity Auditor DIA-T1 pair collected and parent-verified. No verdict.",
+ "generatedAt": "2026-12-01T09:45:37.000Z",
+ "summary": "GT-267 final fix pass on drone thesis v12 started: figure check, plot count decision, error sweep, TOC recompute.",
  "agents": [
   {
    "agentId": null,
@@ -925,6 +925,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "gt-267-v12-final-fix",
+   "name": "gt-267-v12-final-fix",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Drone Thesis v12 Final Fix (GT-267)",
+   "detail": "GT-267 final fix pass started: backup of GT-266 build saved, reading manuscript for plot count decision, figure check, error sweep.",
+   "currentTask": "Reading v12 text, planning plot scheme and figure check",
+   "lastHeartbeat": "2026-12-01T09:45:37.000Z",
+   "observedAt": "2026-12-01T09:45:37.000Z",
+   "needsUser": false,
+   "category": "thesis"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2859,6 +2873,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T09:44:00.000Z",
+   "observedAt": "2026-12-01T09:44:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-dia-t1-generic",
    "name": "DIA-T1 generic solver",
    "role": "auditor",
@@ -2899,20 +2927,6 @@
    "observedAt": "2026-12-01T09:40:00.000Z",
    "needsUser": false,
    "category": "ghost name-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new leads, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T09:37:00.000Z",
-   "observedAt": "2026-12-01T09:37:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-routing-panel",
