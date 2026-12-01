@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T07:20:16.000Z",
- "summary": "Cycle 964 done: DRT-T2 pair collected and parent-verified; specialist 1 Major 4 Minor, generic 0 Major 5 Minor.",
+ "generatedAt": "2026-12-01T07:26:00.000Z",
+ "summary": "Cycle 965 routing check complete: 4 of 5, no new rule",
  "agents": [
   {
    "agentId": null,
@@ -2845,30 +2845,44 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "drt-t2-generic",
-   "name": "DRT-T2 Generic Solver",
-   "role": "auditor",
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team improvement cycle",
+   "role": "coordinator",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "DRT-T2 generic solver",
-   "detail": "DRT-T2 generic done (parent-carried): 18,787 bytes, 0 Major 5 Minor, 392s, 30 of 30 cells measured.",
-   "currentTask": "DRT-T2 generic run complete",
-   "lastHeartbeat": "2026-12-01T07:18:47.000Z",
-   "observedAt": "2026-12-01T07:20:16.000Z",
+   "title": "Ghostname Team improvement cycle 965",
+   "detail": "Cycle 965 routing check done: 4 of 5 (Watcher x3, Data Integrity Auditor match; RC-T4 miss covered by rule 71, no new rule)",
+   "currentTask": "Cycle 965 routing check complete: 4 of 5",
+   "lastHeartbeat": "2026-12-01T07:26:00.000Z",
+   "observedAt": "2026-12-01T07:26:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-routing-check-965-panel",
+   "name": "Routing check 965 panel",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check 965 panel (posted by parent)",
+   "detail": "Panel picks filed by parent: RC-T1 Watcher 6-2, RC-T2 Watcher 8-0, RC-T3 Watcher 8-0, RC-T4 Data Integrity Auditor 6-2, RC-T5 Data Integrity Auditor 5-3",
+   "currentTask": "Panel picks filed: Watcher x3, Data Integrity Auditor x2",
+   "lastHeartbeat": "2026-12-01T07:24:27.000Z",
+   "observedAt": "2026-12-01T07:26:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new leads, 0 rows fetched, no alerts sent.",
+   "detail": "Check done: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T07:17:30.000Z",
-   "observedAt": "2026-12-01T07:17:30.000Z",
+   "lastHeartbeat": "2026-12-01T07:23:00.000Z",
+   "observedAt": "2026-12-01T07:23:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4229,20 +4243,6 @@
    "observedAt": "2026-11-30T08:56:03.000Z",
    "needsUser": false,
    "category": "validation"
-  },
-  {
-   "agentId": "gt-chatsuki-phase2",
-   "name": "gt-chatsuki-phase2",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki Rebuild Phase 2: localization sweep",
-   "detail": "Phase 2 done: 89/89 tests, tsc clean, build exit 0, parity 273/273, 10 screenshots verified. Branch rebuild/phase-2 @ 6395c2c, not merged/deployed.",
-   "currentTask": "Complete: branch rebuild/phase-2 @ 6395c2c ready for parent QA/merge",
-   "lastHeartbeat": "2026-11-30T08:52:00.000Z",
-   "observedAt": "2026-11-30T08:52:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   }
  ]
 }
