@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T21:41:55.000Z",
- "summary": "Chatsuki lead alert check: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-12-01T21:51:29.000Z",
+ "summary": "Ghostname Team improvement cycle 1035 complete: routing check scored 3 of 5; rule 71 stands.",
  "agents": [
   {
    "agentId": null,
@@ -2845,32 +2845,32 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 1035: routing check (179th)",
+   "detail": "Routing check 1035 done: 3 of 5. Watcher, DIA, Data Engineer match; both experiment legs missed to DIA. Rule 71 stands.",
+   "currentTask": "Routing check 1035 complete: 3 of 5, rule 71 stands",
+   "lastHeartbeat": "2026-12-01T21:51:29.000Z",
+   "observedAt": "2026-12-01T21:51:29.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
+   "detail": "Check done: 0 new leads, 0 rows fetched, no alerts sent.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T21:41:55.000Z",
-   "observedAt": "2026-12-01T21:41:55.000Z",
+   "lastHeartbeat": "2026-12-01T21:47:30.000Z",
+   "observedAt": "2026-12-01T21:47:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team validation loop",
-   "detail": "Cycle 1034 done: SA-T2 pair collected and verified (specialist 5,980 bytes, 1,059 words, 74s; generic 6,119 bytes, 1,111 words, 73s). No verdict; next cycle 1035 is a routing check.",
-   "currentTask": "Cycle 1034 complete",
-   "lastHeartbeat": "2026-12-01T21:32:45.000Z",
-   "observedAt": "2026-12-01T21:32:45.000Z",
-   "needsUser": false,
-   "category": "validation"
   },
   {
    "agentId": "team-validation-sa-t2-generic",
