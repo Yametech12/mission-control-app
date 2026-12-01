@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T15:05:00.000Z",
- "summary": "GT-272 Chatsuki fix pass completed: 12 of 12 fixes, commit 328bd68",
+ "generatedAt": "2026-12-01T14:47:30.000Z",
+ "summary": "Validation cycle 1003 running: DevOps DO-T2 solvers dispatched.",
  "agents": [
   {
    "agentId": null,
@@ -897,6 +897,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "gt-273-rescout",
+   "name": "gt-273-rescout",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-273 Chatsuki layout re-scout vs design prompt",
+   "detail": "Measuring landing, login, 404, desk, chat widget, dashboard at 1440/1024/768/390/375 against the 7-area checklist. No code changes.",
+   "currentTask": "Setting up measurement harness (Playwright, production build 328bd68)",
+   "lastHeartbeat": "2026-12-01T14:47:30.000Z",
+   "observedAt": "2026-12-01T14:47:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team validation cycle 1003",
+   "detail": "Cycle 1003 running: DevOps DO-T2 solver pair dispatched (Gradle failure diagnosis).",
+   "currentTask": "Cycle 1003: DevOps DO-T2 solver pair",
+   "lastHeartbeat": "2026-12-01T14:47:30.000Z",
+   "observedAt": "2026-12-01T14:47:30.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2846,15 +2874,15 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, 0 new leads, 0 alerts sent.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-01T14:36:49.000Z",
-   "observedAt": "2026-12-01T14:36:49.000Z",
+   "detail": "Check done 22:41 PHT: 0 new leads, 0 alerts sent, watermark unchanged.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T14:42:00.000Z",
+   "observedAt": "2026-12-01T14:42:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -2882,20 +2910,6 @@
    "detail": "Posted by cycle lead: DO-T1 specialist record done (7,828 bytes, 1,295 words, 101s).",
    "currentTask": "DO-T1 record done",
    "lastHeartbeat": "2026-12-01T14:32:30.000Z",
-   "observedAt": "2026-12-01T14:36:00.000Z",
-   "needsUser": false,
-   "category": "ghost name-team"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Validation loop cycle 1002: DevOps DO-T1",
-   "detail": "Cycle 1002 done: DevOps DO-T1 pair collected and parent-verified (spec 7,828 bytes, 1,295 words; gen 6,804 bytes, 1,141 words). No verdict.",
-   "currentTask": "Cycle 1002 done: DO-T1 pair collected",
-   "lastHeartbeat": "2026-12-01T14:36:00.000Z",
    "observedAt": "2026-12-01T14:36:00.000Z",
    "needsUser": false,
    "category": "ghost name-team"
@@ -4229,6 +4243,20 @@
    "observedAt": "2026-11-30T22:55:34.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
+  },
+  {
+   "agentId": "team-improvement-cycle-judge-th-t1",
+   "name": "QA Judge TH-T1",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Judge TH-T1 complete (posted by parent)",
+   "detail": "Judge TH-T1 complete (posted by parent): A 8.50 vs B 8.00, A wins; contamination clean.",
+   "currentTask": "TH-T1 judged: A 8.50, B 8.00, A wins",
+   "lastHeartbeat": "2026-11-30T22:35:25.000Z",
+   "observedAt": "2026-11-30T22:35:25.000Z",
+   "needsUser": false,
+   "category": "ghost-knowledge-team validation"
   }
  ]
 }
