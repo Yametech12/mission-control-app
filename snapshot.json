@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T01:11:00.000Z",
- "summary": "Improvement cycle 940 running: routing check 160, panel voting on 5 fresh Dec 1 legs.",
+ "generatedAt": "2026-12-01T01:13:00.000Z",
+ "summary": "Routing check cycle 940 panel votes filed",
  "agents": [
   {
    "agentId": null,
@@ -2873,16 +2873,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-routing-check-panel",
+   "name": "Routing Check Panel",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check cycle 940 panel",
+   "detail": "Cycle 940 panel votes filed: Watcher 6/8 (T1), Watcher 6/8 (T2), Watcher 7/8 (T3), Data Integrity Auditor 5/8 (T4), Data Integrity Auditor 5/8 (T5).",
+   "currentTask": "Panel votes filed for cycle 940",
+   "lastHeartbeat": "2026-12-01T01:13:00.000Z",
+   "observedAt": "2026-12-01T01:13:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T01:07:00.000Z",
-   "observedAt": "2026-12-01T01:07:00.000Z",
+   "detail": "Check done, exit 0: 0 new leads, 0 rows fetched, no alerts needed.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-01T01:12:00.000Z",
+   "observedAt": "2026-12-01T01:12:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4257,20 +4271,6 @@
    "observedAt": "2026-11-30T02:47:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-citation-auditor-judge-t1",
-   "name": "CA-T1 Judge",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "completed",
-   "title": "CA-T1 judging",
-   "detail": "Judgement filed: B wins 8.3 to 5.1. B caught all four mismatch rows; A marked them verified.",
-   "currentTask": "CA-T1 judging",
-   "lastHeartbeat": "2026-11-30T02:36:30.000Z",
-   "observedAt": "2026-11-30T02:36:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
