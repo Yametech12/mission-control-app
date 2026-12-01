@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T20:05:26.000Z",
- "summary": "CFM-T1 generic solver.",
+ "generatedAt": "2026-12-01T20:06:00.000Z",
+ "summary": "Cycle 1027 done: CFM-T1 pair collected and verified; no verdict yet.",
  "agents": [
   {
    "agentId": null,
@@ -911,20 +911,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 1027: Cron Fleet Manager first validation",
-   "detail": "Cycle 1027 started: Cron Fleet Manager (row 78, never tested); filing CFM-T1 to CFM-T3 tasks, dispatching CFM-T1 solver pair.",
-   "currentTask": "Cycle 1027: Cron Fleet Manager first validation, CFM-T1 solvers",
-   "lastHeartbeat": "2026-12-01T19:58:27.000Z",
-   "observedAt": "2026-12-01T19:58:27.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2859,16 +2845,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-01T20:09:00.000Z",
+   "observedAt": "2026-12-01T20:09:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "cfm-t1-generic",
    "name": "CFM-T1 generic solver",
    "role": "coordinator",
    "agentStatus": "offline",
    "status": "completed",
    "title": "CFM-T1 generic solver",
-   "detail": "Done: 19-job fleet inventory, 10 duplicate findings (no duplicate), caps mostly not stated, 13256 bytes.",
-   "currentTask": "CFM-T1 generic deliverable",
-   "lastHeartbeat": "2026-12-01T20:05:26.000Z",
-   "observedAt": "2026-12-01T20:05:26.000Z",
+   "detail": "Posted by cycle parent: CFM-T1 generic deliverable 13,256 bytes, 2,203 words, 200s, verified on disk.",
+   "currentTask": "CFM-T1 generic deliverable done",
+   "lastHeartbeat": "2026-12-01T20:06:00.000Z",
+   "observedAt": "2026-12-01T20:06:00.000Z",
    "needsUser": false,
    "category": "validation"
   },
@@ -2879,26 +2879,26 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "CFM-T1 specialist solver",
-   "detail": "CFM-T1 specialist deliverable done: 19-job inventory, 8 duplicate findings, 9 cap findings, 13470 bytes.",
-   "currentTask": "CFM-T1 specialist deliverable",
-   "lastHeartbeat": "2026-12-01T20:05:00.000Z",
-   "observedAt": "2026-12-01T20:05:00.000Z",
+   "detail": "Posted by cycle parent: CFM-T1 specialist deliverable 13,470 bytes, 2,239 words, 182s, verified on disk.",
+   "currentTask": "CFM-T1 specialist deliverable done",
+   "lastHeartbeat": "2026-12-01T20:06:00.000Z",
+   "observedAt": "2026-12-01T20:06:00.000Z",
    "needsUser": false,
    "category": "validation"
   },
   {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done 04:01 PHT Dec 2: 0 new leads, 0 rows fetched, exit 0.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T20:05:00.000Z",
-   "observedAt": "2026-12-01T20:05:00.000Z",
+   "title": "Improvement cycle 1027: Cron Fleet Manager first validation",
+   "detail": "Cycle 1027 done: CFM-T1 pair collected and parent-verified (specialist 2,239 words, 182s; generic 2,203 words, 200s; both 19 jobs, no duplicates). Key K1 repaired 17 to 19.",
+   "currentTask": "Cycle 1027 done: CFM-T1 pair collected and verified",
+   "lastHeartbeat": "2026-12-01T20:06:00.000Z",
+   "observedAt": "2026-12-01T20:06:00.000Z",
    "needsUser": false,
-   "category": "chatsuki"
+   "category": "ghostnames-team"
   },
   {
    "agentId": "ic-t3-generic",
@@ -4241,20 +4241,6 @@
    "currentTask": "Cycle 960 panel votes filed: Watcher x3, ML Engineer, Data Integrity Auditor",
    "lastHeartbeat": "2026-12-01T06:13:24.000Z",
    "observedAt": "2026-12-01T06:13:24.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-evidence-auditor-ea-t3-generic",
-   "name": "Evidence Auditor EA-T3 generic",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "EA-T3 generic done",
-   "detail": "EA-T3 generic: 17,208 bytes, 2,511 words, 564s; grades 13 CONFIRMED, 3 PARTIAL, 1 REFUTED, 1 UNVERIFIED.",
-   "currentTask": "EA-T3 generic sheet delivered and verified",
-   "lastHeartbeat": "2026-12-01T06:07:10.000Z",
-   "observedAt": "2026-12-01T06:07:10.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   }
