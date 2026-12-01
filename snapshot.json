@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T21:56:38.000Z",
- "summary": "SA-T3 specialist run started",
+ "generatedAt": "2026-12-01T22:00:00.000Z",
+ "summary": "Cycle 1036 done: SA-T3 pair collected and parent-verified for Subscriptions Auditor first validation; no verdict, sealing cycle 1037, judging 1038.",
  "agents": [
   {
    "agentId": null,
@@ -911,20 +911,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1036",
-   "detail": "Cycle 1036 started: SA-T3 solver pair for Subscriptions Auditor first validation.",
-   "currentTask": "Cycle 1036: running SA-T3 solvers for Subscriptions Auditor",
-   "lastHeartbeat": "2026-12-01T21:56:00.000Z",
-   "observedAt": "2026-12-01T21:56:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2789,20 +2775,6 @@
    "category": "SASE portal"
   },
   {
-   "agentId": "team-subscriptions-auditor",
-   "name": "Subscriptions Auditor",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "SA-T3 specialist started",
-   "detail": "SA-T3 specialist run started: Nov 20 cancellation verification and savings report.",
-   "currentTask": "SA-T3 specialist run",
-   "lastHeartbeat": "2026-12-01T21:56:38.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "Validation"
-  },
-  {
    "agentId": "team-site-builder-retest-specialist",
    "name": "Site Builder retest specialist",
    "role": "builder",
@@ -2873,18 +2845,60 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1036",
+   "detail": "Cycle 1036 done: SA-T3 pair verified (specialist 5,527 bytes, 911 words, 74s; generic 4,476 bytes, 764 words, 92s). No verdict; sealing cycle 1037, judging 1038.",
+   "currentTask": "Cycle 1036 complete: SA-T3 pair collected and verified",
+   "lastHeartbeat": "2026-12-01T22:00:00.000Z",
+   "observedAt": "2026-12-01T22:00:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-sa-t3-generic",
+   "name": "SA-T3 Generic Solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SA-T3 generic solver",
+   "detail": "SA-T3 generic done: 4,476 bytes, 764 words, 92s, MD5 578e82a1505c37aff5fc9d56b50ad48e.",
+   "currentTask": "SA-T3 generic deliverable complete",
+   "lastHeartbeat": "2026-12-01T21:59:02.000Z",
+   "observedAt": "2026-12-01T21:59:02.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-subscriptions-auditor",
+   "name": "SA-T3 Specialist Solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SA-T3 specialist solver",
+   "detail": "SA-T3 specialist done: 5,527 bytes, 911 words, 74s, MD5 fd4a8e81c61adbd63af4843ce11ec87e.",
+   "currentTask": "SA-T3 specialist deliverable complete",
+   "lastHeartbeat": "2026-12-01T21:58:49.000Z",
+   "observedAt": "2026-12-01T21:58:49.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T21:54:00.000Z",
-   "observedAt": "2026-12-01T21:54:00.000Z",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. No new leads.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-01T21:58:00.000Z",
+   "observedAt": "2026-12-01T21:58:00.000Z",
    "needsUser": false,
-   "category": "chatsuki"
+   "category": "telegram"
   },
   {
    "agentId": "team-validation-sa-t2-generic",
@@ -4229,48 +4243,6 @@
    "observedAt": "2026-12-01T07:53:07.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
-  },
-  {
-   "agentId": "team-drt-t3-specialist",
-   "name": "DRT-T3 specialist",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DRT-T3 specialist solver",
-   "detail": "Specialist DRT-T3 complete: 24,064 bytes, 2 Major 4 Minor, 839s; posted its own completion snapshot.",
-   "currentTask": "DRT-T3 specialist report delivered and verified",
-   "lastHeartbeat": "2026-12-01T07:53:07.000Z",
-   "observedAt": "2026-12-01T07:53:07.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
-   "agentId": "team-routing-check-965-panel",
-   "name": "Routing check 965 panel",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check 965 panel (posted by parent)",
-   "detail": "Panel picks filed by parent: RC-T1 Watcher 6-2, RC-T2 Watcher 8-0, RC-T3 Watcher 8-0, RC-T4 Data Integrity Auditor 6-2, RC-T5 Data Integrity Auditor 5-3",
-   "currentTask": "Panel picks filed: Watcher x3, Data Integrity Auditor x2",
-   "lastHeartbeat": "2026-12-01T07:24:27.000Z",
-   "observedAt": "2026-12-01T07:26:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "drt-t1-generic",
-   "name": "DRT-T1 generic",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DRT-T1 generic solver",
-   "detail": "Posted by cycle parent: DRT-T1 generic done (22,074 bytes, 1 Major 2 Minor, 786s).",
-   "currentTask": "DRT-T1 generic complete",
-   "lastHeartbeat": "2026-12-01T07:09:30.000Z",
-   "observedAt": "2026-12-01T07:09:30.000Z",
-   "needsUser": false,
-   "category": "ghostnam team validation"
   }
  ]
 }
