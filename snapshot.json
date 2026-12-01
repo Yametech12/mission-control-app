@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T14:36:00.000Z",
- "summary": "Cycle 1002 done: DevOps DO-T1 pair collected and parent-verified. No verdict; DevOps stays unvalidated.",
+ "generatedAt": "2026-12-01T15:05:00.000Z",
+ "summary": "GT-272 Chatsuki fix pass completed: 12 of 12 fixes, commit 328bd68",
  "agents": [
   {
    "agentId": null,
@@ -2831,6 +2831,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt-272-fix",
+   "name": "gt-272-fix",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-272 Chatsuki fix pass",
+   "detail": "GT-272 done: all 12 scout fixes implemented, tests 158/158, tsc clean, build OK, commit 328bd68 on main (not deployed)",
+   "currentTask": "Fix pass complete; report written, commit 328bd68 ready for parent deploy",
+   "lastHeartbeat": "2026-12-01T15:05:00.000Z",
+   "observedAt": "2026-12-01T15:05:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done, 0 new leads, 0 alerts sent.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-01T14:36:49.000Z",
+   "observedAt": "2026-12-01T14:36:49.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-devops-do-t1-generic",
    "name": "DevOps DO-T1 generic",
    "role": "builder",
@@ -2871,20 +2899,6 @@
    "observedAt": "2026-12-01T14:36:00.000Z",
    "needsUser": false,
    "category": "ghost name-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done, 0 new leads, 0 rows fetched. No alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T14:32:00.000Z",
-   "observedAt": "2026-12-01T14:32:00.000Z",
-   "needsUser": false,
-   "category": "telegram"
   },
   {
    "agentId": "cc76c614-9498-4c8c-99b2-5bc1088bbfab",
@@ -4215,20 +4229,6 @@
    "observedAt": "2026-11-30T22:55:34.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "team-improvement-cycle-judge-th-t1",
-   "name": "QA Judge TH-T1",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Judge TH-T1 complete (posted by parent)",
-   "detail": "Judge TH-T1 complete (posted by parent): A 8.50 vs B 8.00, A wins; contamination clean.",
-   "currentTask": "TH-T1 judged: A 8.50, B 8.00, A wins",
-   "lastHeartbeat": "2026-11-30T22:35:25.000Z",
-   "observedAt": "2026-11-30T22:35:25.000Z",
-   "needsUser": false,
-   "category": "ghost-knowledge-team validation"
   }
  ]
 }
