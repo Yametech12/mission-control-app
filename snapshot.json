@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T20:30:00.000Z",
- "summary": "Cycle 1029 complete: CFM-T3 pair collected and parent-verified; no verdict yet.",
+ "generatedAt": "2026-12-01T20:32:00.000Z",
+ "summary": "Chatsuki lead alert check done: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2845,6 +2845,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Done: 0 new lead alert(s), 0 row(s) fetched. Exit 0.",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-12-01T20:32:00.000Z",
+   "observedAt": "2026-12-01T20:32:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Team improvement cycle",
    "role": "coordinator",
@@ -2885,20 +2899,6 @@
    "observedAt": "2026-12-01T20:30:00.000Z",
    "needsUser": false,
    "category": "ghostnames team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki Lead Alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check ran clean at 04:26 PHT: 0 new leads, 0 rows fetched, exit 0. No Telegram alert needed.",
-   "currentTask": "Chatsuki new-lead alert check",
-   "lastHeartbeat": "2026-12-01T20:27:16.000Z",
-   "observedAt": "2026-12-01T20:27:16.000Z",
-   "needsUser": false,
-   "category": "Chatsuki"
   },
   {
    "agentId": "cfm-t1-generic",
