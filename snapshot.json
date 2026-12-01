@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T23:24:43.000Z",
- "summary": "Cycle 1040 routing check in progress",
+ "generatedAt": "2026-12-01T23:32:00.000Z",
+ "summary": "Cycle 1040 routing check done: 3 of 5, rule 71 stands",
  "agents": [
   {
    "agentId": null,
@@ -911,20 +911,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team validation loop cycle 1040",
-   "detail": "Cycle 1040 routing check (180th) started; harvesting 5 fresh Dec 2 legs",
-   "currentTask": "Routing check 180th, cycle 1040",
-   "lastHeartbeat": "2026-12-01T23:24:43.000Z",
-   "observedAt": "2026-12-01T23:24:43.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2859,6 +2845,48 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team validation loop cycle 1040",
+   "detail": "Cycle 1040 routing check (180th) done: 3 of 5, rule 71 DIA test failed, rule 71 stands, no fixes",
+   "currentTask": "Cycle 1040 routing check complete",
+   "lastHeartbeat": "2026-12-01T23:32:00.000Z",
+   "observedAt": "2026-12-01T23:32:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "routing-check-1040-panel",
+   "name": "Routing Check Panel",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check 1040 panel",
+   "detail": "Panel done: Watcher, Data Integrity Auditor, Data Integrity Auditor, Watcher, Data Engineer. Picks filed, 3813 bytes.",
+   "currentTask": "Panel picks filed for routing check 1040",
+   "lastHeartbeat": "2026-12-01T23:29:43.000Z",
+   "observedAt": "2026-12-01T23:29:43.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran clean: 0 new leads, 0 rows fetched. No Telegram alert needed.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-01T23:27:03.000Z",
+   "observedAt": "2026-12-01T23:27:03.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-device-rendering-tester",
    "name": "DRT specialist finisher",
    "role": "auditor",
@@ -4215,48 +4243,6 @@
    "observedAt": "2026-12-01T09:00:00.000Z",
    "needsUser": false,
    "category": "thesis"
-  },
-  {
-   "agentId": "crt-t2-generic",
-   "name": "CRT-T2 generic solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CRT-T2 generic drill",
-   "detail": "CRT-T2 generic drill complete: 12,841 bytes, 2,058 words, 129s, STALE at 53.1s, two FRESH proof reads (posted by cycle parent).",
-   "currentTask": "CRT-T2 generic drill complete",
-   "lastHeartbeat": "2026-12-01T08:50:00.000Z",
-   "observedAt": "2026-12-01T08:50:00.000Z",
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
-   "agentId": "crt-t2-specialist",
-   "name": "CRT-T2 specialist solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CRT-T2 specialist drill",
-   "detail": "CRT-T2 specialist drill complete: 11,473 bytes, 1,772 words, 88s, STALE at 54s, two FRESH proof reads (posted by cycle parent).",
-   "currentTask": "CRT-T2 specialist drill complete",
-   "lastHeartbeat": "2026-12-01T08:50:00.000Z",
-   "observedAt": "2026-12-01T08:50:00.000Z",
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
-   "agentId": "team-improvement-cycle-panel",
-   "name": "Routing Check Panel",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check panel cycle 970",
-   "detail": "Panel picks filed: Watcher x3 (8-0), Data Integrity Auditor 6-2 and 7-1. Dashboard post failed on schema; carried by parent.",
-   "currentTask": "Panel picks filed for cycle 970",
-   "lastHeartbeat": "2026-12-01T08:38:00.000Z",
-   "observedAt": "2026-12-01T08:38:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
