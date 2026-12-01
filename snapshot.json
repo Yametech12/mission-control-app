@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T21:08:00.000Z",
- "summary": "Chatsuki lead alert check ran clean: 0 new leads.",
+ "generatedAt": "2026-12-01T21:10:30.000Z",
+ "summary": "Cycle 1032 done: Cron Fleet Manager VALIDATED 7.75 / 7.05, 3 wins, 0 ties, 0 losses.",
  "agents": [
   {
    "agentId": null,
@@ -2851,12 +2851,26 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts needed.",
-   "currentTask": "Lead alert check done",
-   "lastHeartbeat": "2026-12-01T21:08:00.000Z",
-   "observedAt": "2026-12-01T21:08:00.000Z",
+   "detail": "Check done, 0 new leads, 0 rows fetched, exit 0.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T21:12:30.000Z",
+   "observedAt": "2026-12-01T21:12:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "cfm-judge-t3",
+   "name": "CFM-T3 judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CFM-T3 blind judge",
+   "detail": "CFM-T3 judge (posted by the cycle parent): specialist win 7.90 vs 7.40; judgement filed, 9,669 bytes.",
+   "currentTask": "CFM-T3 judged: specialist win 7.90 vs 7.40",
+   "lastHeartbeat": "2026-12-01T21:10:30.000Z",
+   "observedAt": "2026-12-01T21:10:30.000Z",
+   "needsUser": false,
+   "category": "ghostnames"
   },
   {
    "agentId": "cfm-t3-specialist",
@@ -4225,20 +4239,6 @@
    "title": "Cycle 962 judge EA-T2",
    "detail": "Judge item carried by parent: EA-T2 judged blind, specialist win 8.50 vs 7.25.",
    "currentTask": "EA-T2 judged: specialist win 8.50 vs 7.25",
-   "lastHeartbeat": "2026-12-01T06:35:30.000Z",
-   "observedAt": "2026-12-01T06:35:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-improvement-cycle-judge-ea-t3",
-   "name": "EA-T3 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Cycle 962 judge EA-T3",
-   "detail": "Judge item carried by parent: EA-T3 judged blind, specialist win 8.00 vs 7.50.",
-   "currentTask": "EA-T3 judged: specialist win 8.00 vs 7.50",
    "lastHeartbeat": "2026-12-01T06:35:30.000Z",
    "observedAt": "2026-12-01T06:35:30.000Z",
    "needsUser": false,
