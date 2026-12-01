@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T06:52:00.000Z",
- "summary": "DRT-T1 generic: starting rendering sweep",
+ "generatedAt": "2026-12-01T06:53:00.000Z",
+ "summary": "CSE comment watch 14:32 run done: 8 hearted and replied, no flags",
  "agents": [
   {
    "agentId": null,
@@ -953,20 +953,6 @@
    "observedAt": "2026-12-01T06:46:33.000Z",
    "needsUser": false,
    "category": "ghostnam team validation"
-  },
-  {
-   "agentId": "cse-page-comment-watch",
-   "name": "CSE comment watcher",
-   "role": "monitor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "CSE comment watch",
-   "detail": "CSE comment watch 14:32 run started, checking Page posts Nov 24-Dec 1",
-   "currentTask": "Checking CSE Page posts Nov 24-Dec 1 for new comments",
-   "lastHeartbeat": "2026-12-01T06:32:15.000Z",
-   "observedAt": "2026-12-01T06:32:15.000Z",
-   "needsUser": false,
-   "category": "cse-reviewer"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2901,16 +2887,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "cse-page-comment-watch",
+   "name": "CSE comment watcher",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CSE comment watch",
+   "detail": "CSE comment watch 14:32 run done: 8 new Quick Check answers hearted and replied, no payment claims or order intent",
+   "currentTask": "Run complete: 8 comments hearted and replied",
+   "lastHeartbeat": "2026-12-01T06:53:00.000Z",
+   "observedAt": "2026-12-01T06:53:00.000Z",
+   "needsUser": false,
+   "category": "cse-reviewer"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new lead alerts, 0 rows fetched. Exit 0.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T06:47:00.000Z",
-   "observedAt": "2026-12-01T06:47:00.000Z",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. No new leads.",
+   "currentTask": "Check complete, no new leads",
+   "lastHeartbeat": "2026-12-01T06:52:00.000Z",
+   "observedAt": "2026-12-01T06:52:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4285,20 +4285,6 @@
    "observedAt": "2026-11-30T08:08:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "cse-quick-check-1600",
-   "name": "cse-quick-check-1600",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Quick Check 16:00",
-   "detail": "09:30 answer (B, 21) dropped on Page + 2 live group copies. New C1-A003 (B, Swim) live on Page and 2 groups. Answer drop due 19:30.",
-   "currentTask": "16:00 CSE Quick Check complete",
-   "lastHeartbeat": "2026-11-30T08:06:00.000Z",
-   "observedAt": "2026-11-30T08:06:00.000Z",
-   "needsUser": false,
-   "category": "cse"
   }
  ]
 }
