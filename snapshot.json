@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T08:52:00.000Z",
- "summary": "GT-266 v12 build: stages A to C done (title, removals, background rebuild, realignment, sweep). Stage D next: TOC, figures, declaration splice, PDF, audit.",
+ "generatedAt": "2026-12-01T08:36:00.000Z",
+ "summary": "Routing check cycle 970 running on 5 fresh Dec 1 legs.",
  "agents": [
   {
    "agentId": null,
@@ -925,6 +925,20 @@
    "observedAt": "2026-12-01T08:52:00.000Z",
    "needsUser": false,
    "category": "thesis"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team validation loop cycle 970",
+   "detail": "Cycle 970 routing check started: 5 fresh Dec 1 legs (VERITY 102, MONTRA, BULLA, F6 16:10, health 16:31)",
+   "currentTask": "Routing check cycle 970: 5 fresh Dec 1 legs",
+   "lastHeartbeat": "2026-12-01T08:36:00.000Z",
+   "observedAt": "2026-12-01T08:36:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2860,15 +2874,15 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki Lead Alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. No new leads.",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-01T08:27:00.000Z",
-   "observedAt": "2026-12-01T08:27:00.000Z",
+   "detail": "Check done, 0 new leads, 0 alerts sent. Exit 0.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-01T08:32:00.000Z",
+   "observedAt": "2026-12-01T08:32:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -2895,20 +2909,6 @@
    "title": "CRT-T1 token-death drill (specialist)",
    "detail": "Done: drill ran live, baseline 4 LIVE, injection 4 DEAD error 190, recovery 4 LIVE. Posted by the cycle parent.",
    "currentTask": "CRT-T1 specialist drill done",
-   "lastHeartbeat": "2026-12-01T08:23:00.000Z",
-   "observedAt": "2026-12-01T08:23:00.000Z",
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Cycle 969: Chaos and Recovery Tester validation",
-   "detail": "CRT-T1 pair collected and parent-verified: specialist 16,065 bytes 148s, generic 10,662 bytes 90s; both drills 4/4 LIVE, 4/4 DEAD error 190, 4/4 LIVE.",
-   "currentTask": "Cycle 969 done; next cycle 970 is a routing check",
    "lastHeartbeat": "2026-12-01T08:23:00.000Z",
    "observedAt": "2026-12-01T08:23:00.000Z",
    "needsUser": false,
@@ -4254,6 +4254,20 @@
    "detail": "LP-S1 generic done: Tomo checklist 12,099 bytes, gate 103/103 exit 0, 203s. Posted by the cycle lead.",
    "currentTask": "LP-S1 Tomo checklist done",
    "lastHeartbeat": "2026-11-30T08:34:32.000Z",
+   "observedAt": "2026-11-30T08:56:03.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "team-livestream-producer",
+   "name": "LP-S1 Specialist",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "LP-S1 specialist solver",
+   "detail": "LP-S1 specialist done: Tomo checklist 20,820 bytes, gate 146/146 exit 0, 300s. Posted by the cycle lead.",
+   "currentTask": "LP-S1 Tomo checklist done",
+   "lastHeartbeat": "2026-11-30T08:36:13.000Z",
    "observedAt": "2026-11-30T08:56:03.000Z",
    "needsUser": false,
    "category": "validation"
