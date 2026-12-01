@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T12:16:08.000Z",
- "summary": "3 runs active, 2 attention items: Manus keep-alive blocked on the owner browser (162nd block) and memory backup failing 27 times. Recent CSE, trading and feed runs completed cleanly.",
+ "generatedAt": "2026-12-01T12:20:49.000Z",
+ "summary": "GT-271 Chatsuki alignment pass started: measured audit of the Still Space landing, then fixes, deploy, verify.",
  "agents": [
   {
    "agentId": null,
@@ -899,18 +899,18 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
+   "agentId": "gt-271-alignment",
+   "name": "gt-271-alignment",
+   "role": "auditor",
    "agentStatus": "active",
    "status": "working",
-   "title": "Improvement cycle 990: routing check",
-   "detail": "Cycle 990 routing check (170th) started: 5 fresh Dec 1 legs, Coordinator picks sealing next.",
-   "currentTask": "Cycle 990 routing check: gathering 5 fresh Dec 1 legs",
-   "lastHeartbeat": "2026-12-01T12:15:43.000Z",
-   "observedAt": "2026-12-01T12:15:43.000Z",
+   "title": "GT-271 Chatsuki alignment pass",
+   "detail": "Started: reading GT-270 report and landing sources, then Phase 1 measurement.",
+   "currentTask": "Phase 1: measuring alignment of the Still Space landing",
+   "lastHeartbeat": "2026-12-01T12:20:49.000Z",
+   "observedAt": "2026-12-01T12:20:49.000Z",
    "needsUser": false,
-   "category": "team-improvement"
+   "category": "chatsuki"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2845,18 +2845,32 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "gt-270-frontend-10x",
-   "name": "gt-270-frontend-10x",
-   "role": "builder",
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Chatsuki frontend 10x improvement (GT-270)",
-   "detail": "Deployed dpl_9SneW57LTbYd81REDTg18MMY5bVM (commit a5e560a), READY. Tests 158/158, tsc clean, live smoke all pass. Full report in the GT-270 job folder.",
-   "currentTask": "Complete",
-   "lastHeartbeat": "2026-12-01T12:12:00.000Z",
-   "observedAt": "2026-12-01T12:12:00.000Z",
+   "title": "Improvement cycle 990: routing check",
+   "detail": "Cycle 990 routing check done: 5 of 5, clean sweep; rule 71 confirmed, rule 49 confirmed; SCH-T3 runs cycle 991.",
+   "currentTask": "Cycle 990 done; SCH-T3 runs cycle 991",
+   "lastHeartbeat": "2026-12-01T12:20:01.000Z",
+   "observedAt": "2026-12-01T12:20:01.000Z",
    "needsUser": false,
-   "category": "chatsuki"
+   "category": "team-improvement"
+  },
+  {
+   "agentId": "team-routing-panel-990",
+   "name": "Routing panel",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing panel cycle 990",
+   "detail": "Panel picks filed, carried by parent (panel snapshots failed on schema): 5 of 5 matches, ML Engineer 5-3, Data Integrity Auditor 6-1-1, Data Engineer 6-2, Watcher 7-1, Page Operator 6-1-1.",
+   "currentTask": "Panel picks filed for cycle 990",
+   "lastHeartbeat": "2026-12-01T12:20:01.000Z",
+   "observedAt": "2026-12-01T12:20:01.000Z",
+   "needsUser": false,
+   "category": "team-improvement"
   },
   {
    "agentId": "chatsuki-lead-alert",
@@ -2865,8 +2879,22 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new leads, 0 rows fetched, exit 0. No alerts needed.",
-   "currentTask": "Check complete",
+   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T12:18:30.000Z",
+   "observedAt": "2026-12-01T12:18:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "gt-270-frontend-10x",
+   "name": "gt-270-frontend-10x",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki frontend 10x improvement (GT-270)",
+   "detail": "Deployed dpl_9SneW57LTbYd81REDTg18MMY5bVM (commit a5e560a), READY. Tests 158/158, tsc clean, live smoke all pass. Full report in the GT-270 job folder.",
+   "currentTask": "Complete",
    "lastHeartbeat": "2026-12-01T12:12:00.000Z",
    "observedAt": "2026-12-01T12:12:00.000Z",
    "needsUser": false,
@@ -4215,34 +4243,6 @@
    "observedAt": "2026-11-30T13:10:00.000Z",
    "needsUser": false,
    "category": "chatsuki-backend"
-  },
-  {
-   "agentId": "gt-262-research",
-   "name": "gt-262-research",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-262 Meta workaround routes research",
-   "detail": "Report delivered: dev mode pilot limits, six providers checked, four WhatsApp BSPs, Business Suite fallbacks, ranked recommendation with costs.",
-   "currentTask": "Complete: meta-workaround-routes.md delivered",
-   "lastHeartbeat": "2026-11-30T13:00:00.000Z",
-   "observedAt": "2026-11-30T13:00:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-cpw-judge-t1",
-   "name": "CPW-T1 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CPW-T1 judging",
-   "detail": "CPW-T1 judge (posted by parent): B wins 8.50 vs 7.75, gates 93/70 exit 0.",
-   "currentTask": "CPW-T1 judging complete",
-   "lastHeartbeat": "2026-11-30T12:08:30.000Z",
-   "observedAt": "2026-11-30T12:08:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
