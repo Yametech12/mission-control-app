@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T16:40:30.000Z",
- "summary": "FO-T3 generic solver completed",
+ "generatedAt": "2026-12-01T16:43:00.000Z",
+ "summary": "Improvement cycle 1011 done: FO-T3 pair collected and parent-verified; no verdict; sealing cycle 1012, judging cycle 1013.",
  "agents": [
   {
    "agentId": null,
@@ -897,20 +897,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 1011: FO-T3 solvers",
-   "detail": "FO-T3 solver pair dispatched for Fulfillment Operator validation.",
-   "currentTask": "FO-T3 solver pair running",
-   "lastHeartbeat": "2026-12-01T16:38:00.000Z",
-   "observedAt": "2026-12-01T16:38:00.000Z",
-   "needsUser": false,
-   "category": "validation"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2845,16 +2831,58 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "fo-t3-generic",
+   "name": "FO-T3 generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "FO-T3 generic solver",
+   "detail": "FO-T3 report delivered and verified: 9,059 bytes, 1,628 words, 183s. Posted by parent.",
+   "currentTask": "FO-T3 report delivered",
+   "lastHeartbeat": "2026-12-01T16:43:00.000Z",
+   "observedAt": "2026-12-01T16:43:00.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "fo-t3-specialist",
+   "name": "FO-T3 specialist solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "FO-T3 specialist solver",
+   "detail": "FO-T3 report delivered and verified: 12,208 bytes, 2,189 words, 129s. Posted by parent.",
+   "currentTask": "FO-T3 report delivered",
+   "lastHeartbeat": "2026-12-01T16:43:00.000Z",
+   "observedAt": "2026-12-01T16:43:00.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 1011: FO-T3 pair collected",
+   "detail": "FO-T3 pair collected and verified (specialist 2,189 words, generic 1,628 words); no verdict; sealing cycle 1012.",
+   "currentTask": "Cycle 1011 complete",
+   "lastHeartbeat": "2026-12-01T16:43:00.000Z",
+   "observedAt": "2026-12-01T16:43:00.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new lead alerts, 0 rows fetched. Exit 0.",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. No new leads.",
    "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-12-01T16:37:00.000Z",
-   "observedAt": "2026-12-01T16:37:00.000Z",
+   "lastHeartbeat": "2026-12-01T16:42:00.000Z",
+   "observedAt": "2026-12-01T16:42:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4199,48 +4227,6 @@
    "currentTask": "QA-T3 specialist side complete",
    "lastHeartbeat": "2026-12-01T01:47:20.000Z",
    "observedAt": "2026-12-01T01:47:20.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "cse-quick-check-0930",
-   "name": "CSE Quick Check 09:30",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Quick Check 09:30",
-   "detail": "Verbal C1-V019 live; answer C agreed by all; groups: 1181804859726035 live, CSExamReview pending.",
-   "currentTask": "Done: Page post live, hook comment verified, group copies complete",
-   "lastHeartbeat": "2026-12-01T01:35:00.000Z",
-   "observedAt": "2026-12-01T01:35:00.000Z",
-   "needsUser": false,
-   "category": "cse-posting"
-  },
-  {
-   "agentId": "team-qa-automation-engineer-qa-t2-generic",
-   "name": "QA-T2 Generic Solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "QA-T2 generic solver",
-   "detail": "Done: 13,711 bytes, 2,281 words, 285s, K1-K10 all PASS (posted by cycle lead).",
-   "currentTask": "QA-T2 generic run complete",
-   "lastHeartbeat": "2026-12-01T01:31:27.000Z",
-   "observedAt": "2026-12-01T01:31:27.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-qa-automation-engineer-qa-t2-specialist",
-   "name": "QA-T2 Specialist Solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "QA-T2 specialist solver",
-   "detail": "Done: 11,899 bytes, 1,996 words, 206s, K1-K10 all PASS (posted by cycle lead).",
-   "currentTask": "QA-T2 specialist run complete",
-   "lastHeartbeat": "2026-12-01T01:31:27.000Z",
-   "observedAt": "2026-12-01T01:31:27.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   }
