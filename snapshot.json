@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T19:44:00.000Z",
- "summary": "Cycle 1025 routing check done: 3 of 5, no new rule. Judging cycle 1026 next.",
+ "generatedAt": "2026-12-01T19:49:30.000Z",
+ "summary": "IC-T1 judged: A wins 8.50 to 7.75.",
  "agents": [
   {
    "agentId": null,
@@ -2845,18 +2845,18 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
+   "agentId": "ic-judge-t1",
+   "name": "IC-T1 Judge",
+   "role": "auditor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Ghostname Team improvement cycle 1025",
-   "detail": "Cycle 1025 routing check (177th) done: score 3 of 5; no new rule, rule 71 stands, rule 78 confirmed 3rd time, rule 72 10th time; judging cycle 1026 next.",
-   "currentTask": "Cycle 1025 routing check done: 3 of 5; judging cycle 1026 next",
-   "lastHeartbeat": "2026-12-01T19:44:00.000Z",
-   "observedAt": "2026-12-01T19:44:00.000Z",
+   "title": "IC-T1 blind judgement",
+   "detail": "IC-T1 judged: A 8.50 beats B 7.75 by 0.75. No contamination flags. Judgement filed.",
+   "currentTask": "IC-T1 judgement filed",
+   "lastHeartbeat": "2026-12-01T19:49:30.000Z",
+   "observedAt": "2026-12-01T19:49:30.000Z",
    "needsUser": false,
-   "category": "ghostnameteam"
+   "category": "validation-loop"
   },
   {
    "agentId": "chatsuki-lead-alert",
@@ -2865,10 +2865,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-01T19:41:49.000Z",
-   "observedAt": "2026-12-01T19:41:49.000Z",
+   "detail": "Check done 03:46 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T19:47:30.000Z",
+   "observedAt": "2026-12-01T19:47:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
