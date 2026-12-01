@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T09:02:00.000Z",
- "summary": "Chatsuki lead alert check: 0 new leads, no alerts needed.",
+ "generatedAt": "2026-12-01T09:09:49.000Z",
+ "summary": "Cycle 973 sealing the Chaos and Recovery Tester CRT-T1, CRT-T2, CRT-T3 pairs; judging the cycle after sealing.",
  "agents": [
   {
    "agentId": null,
@@ -911,6 +911,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 973: seal CRT pairs",
+   "detail": "Sealing all three Chaos and Recovery Tester pairs under the cycle 199 differential rule; no judging in the mapping cycle.",
+   "currentTask": "Sealing CRT-T1, CRT-T2, CRT-T3 pairs",
+   "lastHeartbeat": "2026-12-01T09:09:49.000Z",
+   "observedAt": "2026-12-01T09:09:49.000Z",
+   "needsUser": false,
+   "category": "ghostnam team validation"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2845,20 +2859,6 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 rows fetched. No alerts needed.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T09:02:00.000Z",
-   "observedAt": "2026-12-01T09:02:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
    "agentId": "crt-t3-generic",
    "name": "CRT-T3 Generic Solver",
    "role": "auditor",
@@ -2881,20 +2881,6 @@
    "title": "CRT-T3 specialist solver",
    "detail": "CRT-T3 specialist done: 20,914 bytes, 2,849 words, 137s; detector FIRES on injected signals, recovery sha256 match (posted by cycle parent).",
    "currentTask": "CRT-T3 drill complete and verified",
-   "lastHeartbeat": "2026-12-01T09:01:00.000Z",
-   "observedAt": "2026-12-01T09:01:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 972: CRT-T3 collected",
-   "detail": "Cycle 972 done: CRT-T3 pair collected and parent-verified (specialist 20,914 bytes, 137s; generic 17,123 bytes, 197s). Sealing cycle 973.",
-   "currentTask": "Cycle 972 complete: CRT-T3 pair collected and parent-verified",
    "lastHeartbeat": "2026-12-01T09:01:00.000Z",
    "observedAt": "2026-12-01T09:01:00.000Z",
    "needsUser": false,
@@ -4241,6 +4227,34 @@
    "currentTask": "Panel sim for v9 working copy, complete",
    "lastHeartbeat": "2026-11-30T09:58:35.000Z",
    "observedAt": "2026-11-30T09:58:35.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "psim-r3-specialist",
+   "name": "PSIM-R3 specialist solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "PSIM-R3 specialist solver",
+   "detail": "PSIM-R3 specialist complete, gate 478 exit 0 (posted by cycle lead).",
+   "currentTask": "Panel sim for v9 working copy, complete",
+   "lastHeartbeat": "2026-11-30T09:58:35.000Z",
+   "observedAt": "2026-11-30T09:58:35.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "lp-s2-judge",
+   "name": "LP-S2 Judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "LP-S2 blind judging",
+   "detail": "LP-S2 judge: Candidate A wins 8.00 vs 7.00. Item posted by parent; judge start snapshot failed on schema.",
+   "currentTask": "LP-S2 judged: Candidate A wins 8.00 vs 7.00 (posted by parent; judge snapshot failed on schema)",
+   "lastHeartbeat": "2026-11-30T09:22:00.000Z",
+   "observedAt": "2026-11-30T09:22:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   }
