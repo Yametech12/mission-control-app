@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T00:30:00.000Z",
- "summary": "RT-T1 judgement complete: Candidate A wins 8.50 to 8.25. No contamination.",
+ "generatedAt": "2026-12-01T00:32:05.000Z",
+ "summary": "CSE comment watch run started Dec 1 08:32 PHT.",
  "agents": [
   {
    "agentId": null,
@@ -925,6 +925,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "cse-page-comment-watch",
+   "name": "CSE comment watcher",
+   "role": "monitor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CSE Page comment watch",
+   "detail": "Checking CSE Page posts Nov 24-Dec 1 for new comments to heart and answer.",
+   "currentTask": "Checking CSE Page posts for new comments",
+   "lastHeartbeat": "2026-12-01T00:32:05.000Z",
+   "observedAt": "2026-12-01T00:32:05.000Z",
+   "needsUser": false,
+   "category": "cse"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2880,9 +2894,9 @@
    "status": "completed",
    "title": "Chatsuki lead alert check",
    "detail": "Check done: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-01T00:27:30.000Z",
-   "observedAt": "2026-12-01T00:27:30.000Z",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T00:33:00.000Z",
+   "observedAt": "2026-12-01T00:33:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3123,20 +3137,6 @@
    "observedAt": "2026-11-30T19:24:03.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "cse-page-comment-watch",
-   "name": "CSE comment watcher",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Page comment watch",
-   "detail": "Dec 1 02:32 run done: no new comments, 0 hearts, 0 replies, no flags",
-   "currentTask": "Run complete: no new comments found",
-   "lastHeartbeat": "2026-11-30T18:50:00.000Z",
-   "observedAt": "2026-11-30T18:50:00.000Z",
-   "needsUser": false,
-   "category": "cse-reviewer"
   },
   {
    "agentId": "team-routing-panel",
@@ -4271,6 +4271,20 @@
    "observedAt": "2026-11-30T01:36:00.000Z",
    "needsUser": false,
    "category": "cse"
+  },
+  {
+   "agentId": "routing-check-865-panel",
+   "name": "Routing Panel",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check 865 panel",
+   "detail": "Panel item posted by the cycle parent: 8 leads voted blind, picks Watcher x3, ML Engineer 6-2, Data Integrity Auditor 6-1-1",
+   "currentTask": "Panel voting complete: 5 of 5 match, 4 dissents of 40 votes",
+   "lastHeartbeat": "2026-11-30T00:17:00.000Z",
+   "observedAt": "2026-11-30T00:17:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   }
  ]
 }
