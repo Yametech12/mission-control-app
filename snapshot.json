@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T07:26:00.000Z",
- "summary": "Cycle 965 routing check complete: 4 of 5, no new rule",
+ "generatedAt": "2026-12-01T07:27:00.000Z",
+ "summary": "Chatsuki lead alert check complete: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2845,6 +2845,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Lead check done: 0 new leads, 0 rows fetched; no alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T07:27:00.000Z",
+   "observedAt": "2026-12-01T07:27:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Ghostname Team improvement cycle",
    "role": "coordinator",
@@ -2871,20 +2885,6 @@
    "observedAt": "2026-12-01T07:26:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T07:23:00.000Z",
-   "observedAt": "2026-12-01T07:23:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "drt-t1-generic",
