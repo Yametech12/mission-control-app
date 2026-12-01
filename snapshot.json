@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T16:31:00.000Z",
- "summary": "Routing check cycle 1010 panel complete; picks filed.",
+ "generatedAt": "2026-12-01T16:33:30.000Z",
+ "summary": "Cycle 1010: 174th routing check complete, 2 of 5, no new rules.",
  "agents": [
   {
    "agentId": null,
@@ -897,20 +897,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1010",
-   "detail": "Cycle 1010 routing check started: GT-277 fix batch, 4h observer, health, scalping, feed legs.",
-   "currentTask": "Cycle 1010: 174th routing check, 5 fresh Dec 2 legs",
-   "lastHeartbeat": "2026-12-01T16:28:00.000Z",
-   "observedAt": "2026-12-01T16:28:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2845,6 +2831,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1010",
+   "detail": "Cycle 1010 routing check done: 2 of 5, no new rules, scoreboard 50 validated / 13 flagged / 16 unvalidated.",
+   "currentTask": "Cycle 1010 complete: routing check 2 of 5",
+   "lastHeartbeat": "2026-12-01T16:33:30.000Z",
+   "observedAt": "2026-12-01T16:33:30.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done 00:31 PHT: 0 new leads, 0 alerts sent, exit 0.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T16:33:00.000Z",
+   "observedAt": "2026-12-01T16:33:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-routing-panel",
    "name": "Routing Check Panel",
    "role": "coordinator",
@@ -2857,20 +2871,6 @@
    "observedAt": "2026-12-01T16:31:00.000Z",
    "needsUser": false,
    "category": "ghosting"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new leads, 0 rows fetched, exit 0. No alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T16:27:30.000Z",
-   "observedAt": "2026-12-01T16:27:30.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-fulfillment-operator-generic",
@@ -4225,20 +4225,6 @@
    "title": "QA-T2 generic solver",
    "detail": "Done: 13,711 bytes, 2,281 words, 285s, K1-K10 all PASS (posted by cycle lead).",
    "currentTask": "QA-T2 generic run complete",
-   "lastHeartbeat": "2026-12-01T01:31:27.000Z",
-   "observedAt": "2026-12-01T01:31:27.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-qa-automation-engineer-qa-t2-specialist",
-   "name": "QA-T2 Specialist Solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "QA-T2 specialist solver",
-   "detail": "Done: 11,899 bytes, 1,996 words, 206s, K1-K10 all PASS (posted by cycle lead).",
-   "currentTask": "QA-T2 specialist run complete",
    "lastHeartbeat": "2026-12-01T01:31:27.000Z",
    "observedAt": "2026-12-01T01:31:27.000Z",
    "needsUser": false,
