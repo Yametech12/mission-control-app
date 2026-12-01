@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T19:06:11.000Z",
- "summary": "Improvement cycle 1023 running: Incident Commander IC-T3 solver pair.",
+ "generatedAt": "2026-12-01T19:11:39.000Z",
+ "summary": "Improvement cycle 1023 done: IC-T3 pair collected and parent-verified; sealing cycle 1024, judging cycle 1026.",
  "agents": [
   {
    "agentId": null,
@@ -911,48 +911,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "ic-t3-generic",
-   "name": "IC-T3 Generic Solver",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "IC-T3 generic solver",
-   "detail": "Incident Commander IC-T3 generic run starting (posted by cycle lead).",
-   "currentTask": "Writing IC-T3 resume verification from the task file only",
-   "lastHeartbeat": "2026-12-01T19:06:11.000Z",
-   "observedAt": "2026-12-01T19:06:11.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "ic-t3-specialist",
-   "name": "IC-T3 Specialist Solver",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "IC-T3 specialist solver",
-   "detail": "Incident Commander IC-T3 specialist run starting (posted by cycle lead).",
-   "currentTask": "Writing IC-T3 resume verification from the Incident Commander card",
-   "lastHeartbeat": "2026-12-01T19:06:11.000Z",
-   "observedAt": "2026-12-01T19:06:11.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 1023: Incident Commander IC-T3 solvers",
-   "detail": "Cycle 1023 running IC-T3 solver pair (specialist vs generic) for Incident Commander first validation.",
-   "currentTask": "Cycle 1023: dispatching IC-T3 solver pair",
-   "lastHeartbeat": "2026-12-01T19:06:11.000Z",
-   "observedAt": "2026-12-01T19:06:11.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2887,16 +2845,58 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "ic-t3-generic",
+   "name": "IC-T3 Generic Solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "IC-T3 generic solver",
+   "detail": "IC-T3 generic done: 10,776 bytes, 1,771 words, 101s, md5 691baa894c677896f0a9572452e3c83b (posted by cycle lead).",
+   "currentTask": "IC-T3 generic run complete",
+   "lastHeartbeat": "2026-12-01T19:11:39.000Z",
+   "observedAt": "2026-12-01T19:11:39.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "ic-t3-specialist",
+   "name": "IC-T3 Specialist Solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "IC-T3 specialist solver",
+   "detail": "IC-T3 specialist done: 14,286 bytes, 2,372 words, 102s, md5 1765d1a6aee51a483410c75c7047e5a1 (posted by cycle lead).",
+   "currentTask": "IC-T3 specialist run complete",
+   "lastHeartbeat": "2026-12-01T19:11:39.000Z",
+   "observedAt": "2026-12-01T19:11:39.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 1023: IC-T3 pair collected and verified",
+   "detail": "Cycle 1023 done: IC-T3 pair parent-verified (specialist 14,286 bytes, 2,372 words, 102s; generic 10,776 bytes, 1,771 words, 101s); sealing cycle 1024, judging 1026.",
+   "currentTask": "Cycle 1023 complete: IC-T3 pair filed",
+   "lastHeartbeat": "2026-12-01T19:11:39.000Z",
+   "observedAt": "2026-12-01T19:11:39.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead check done: 0 new leads, 0 alerts sent, exit 0.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-01T19:02:00.000Z",
-   "observedAt": "2026-12-01T19:02:00.000Z",
+   "detail": "Check done: 0 new lead alerts, 0 rows fetched. No new Chatsuki leads.",
+   "currentTask": "Check complete, no new leads",
+   "lastHeartbeat": "2026-12-01T19:08:00.000Z",
+   "observedAt": "2026-12-01T19:08:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4243,48 +4243,6 @@
    "observedAt": "2026-12-01T06:07:10.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-evidence-auditor",
-   "name": "Evidence Auditor specialist solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "EA-T1 specialist solver",
-   "detail": "Specialist done and verified: 2 CONFIRMED 1 PARTIAL, 473s, own snapshots posted.",
-   "currentTask": "EA-T1 claim audit sheet done",
-   "lastHeartbeat": "2026-12-01T05:40:24.000Z",
-   "observedAt": "2026-12-01T05:40:24.000Z",
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
-   "agentId": "team-validation-generic",
-   "name": "EA-T1 generic solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "EA-T1 generic solver",
-   "detail": "Generic done and verified: 3 CONFIRMED, 230s, own snapshots posted.",
-   "currentTask": "EA-T1 claim audit sheet done",
-   "lastHeartbeat": "2026-12-01T05:40:24.000Z",
-   "observedAt": "2026-12-01T05:40:24.000Z",
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
-   "agentId": "team-improvement-cycle-judge-ac-t1",
-   "name": "AC-T1 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Cycle 956 judge AC-T1",
-   "detail": "Posted by parent: AC-T1 judged blind, Candidate A 6.75, Candidate B 8.50, blind held.",
-   "currentTask": "AC-T1 judgement filed",
-   "lastHeartbeat": "2026-12-01T05:23:30.000Z",
-   "observedAt": "2026-12-01T05:23:30.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   }
  ]
 }
