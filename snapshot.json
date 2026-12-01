@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T12:20:49.000Z",
- "summary": "GT-271 Chatsuki alignment pass started: measured audit of the Still Space landing, then fixes, deploy, verify.",
+ "generatedAt": "2026-12-01T12:26:34.000Z",
+ "summary": "SCH-T3 specialist solver working on the Dec 1 to 7 week cadence design.",
  "agents": [
   {
    "agentId": null,
@@ -899,18 +899,60 @@
    "category": "Trading sprint"
   },
   {
+   "agentId": "team-improvement-cycle-sch-t3-specialist",
+   "name": "SCH-T3 specialist solver",
+   "role": "researcher",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "SCH-T3 specialist: week cadence design",
+   "detail": "SCH-T3 specialist run started: week cadence design for Dec 1 to 7, 2026 with dated stop.",
+   "currentTask": "Writing Dec 1 to 7 week cadence design (SCH-T3)",
+   "lastHeartbeat": "2026-12-01T12:26:34.000Z",
+   "observedAt": "2026-12-01T12:26:34.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
    "agentId": "gt-271-alignment",
    "name": "gt-271-alignment",
    "role": "auditor",
    "agentStatus": "active",
    "status": "working",
    "title": "GT-271 Chatsuki alignment pass",
-   "detail": "Started: reading GT-270 report and landing sources, then Phase 1 measurement.",
-   "currentTask": "Phase 1: measuring alignment of the Still Space landing",
-   "lastHeartbeat": "2026-12-01T12:20:49.000Z",
-   "observedAt": "2026-12-01T12:20:49.000Z",
+   "detail": "Phase 1 measured at 1440 and 390: 2 defects found, inventory saved to report. Phase 2 fixes starting.",
+   "currentTask": "Phase 2: fixing the 2 alignment defects in still-space.css",
+   "lastHeartbeat": "2026-12-01T12:26:00.000Z",
+   "observedAt": "2026-12-01T12:26:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle-sch-t3-generic",
+   "name": "SCH-T3 generic",
+   "role": "researcher",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "SCH-T3 generic solver",
+   "detail": "SCH-T3 generic solver running from the task file only (posted by the cycle lead).",
+   "currentTask": "SCH-T3 week cadence design from task only",
+   "lastHeartbeat": "2026-12-01T12:26:00.000Z",
+   "observedAt": "2026-12-01T12:26:00.000Z",
+   "needsUser": false,
+   "category": "team"
+  },
+  {
+   "agentId": "team-improvement-cycle-sch-t3-specialist",
+   "name": "SCH-T3 specialist",
+   "role": "researcher",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "SCH-T3 specialist solver",
+   "detail": "SCH-T3 specialist solver running from the Scheduler card (posted by the cycle lead).",
+   "currentTask": "SCH-T3 week cadence design from card",
+   "lastHeartbeat": "2026-12-01T12:26:00.000Z",
+   "observedAt": "2026-12-01T12:26:00.000Z",
+   "needsUser": false,
+   "category": "team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2845,18 +2887,18 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Improvement cycle 990: routing check",
-   "detail": "Cycle 990 routing check done: 5 of 5, clean sweep; rule 71 confirmed, rule 49 confirmed; SCH-T3 runs cycle 991.",
-   "currentTask": "Cycle 990 done; SCH-T3 runs cycle 991",
-   "lastHeartbeat": "2026-12-01T12:20:01.000Z",
-   "observedAt": "2026-12-01T12:20:01.000Z",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done 20:21 PHT: 0 new leads, 0 rows fetched, exit 0. No alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T12:22:00.000Z",
+   "observedAt": "2026-12-01T12:22:00.000Z",
    "needsUser": false,
-   "category": "team-improvement"
+   "category": "chatsuki"
   },
   {
    "agentId": "team-routing-panel-990",
@@ -2871,20 +2913,6 @@
    "observedAt": "2026-12-01T12:20:01.000Z",
    "needsUser": false,
    "category": "team-improvement"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T12:18:30.000Z",
-   "observedAt": "2026-12-01T12:18:30.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "gt-270-frontend-10x",
@@ -4243,6 +4271,20 @@
    "observedAt": "2026-11-30T13:10:00.000Z",
    "needsUser": false,
    "category": "chatsuki-backend"
+  },
+  {
+   "agentId": "gt-262-research",
+   "name": "gt-262-research",
+   "role": "researcher",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-262 Meta workaround routes research",
+   "detail": "Report delivered: dev mode pilot limits, six providers checked, four WhatsApp BSPs, Business Suite fallbacks, ranked recommendation with costs.",
+   "currentTask": "Complete: meta-workaround-routes.md delivered",
+   "lastHeartbeat": "2026-11-30T13:00:00.000Z",
+   "observedAt": "2026-11-30T13:00:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   }
  ]
 }
