@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T00:10:00.000Z",
- "summary": "Training sprint Day 4 (Dec 1) checkpoint started: verifying validation items from GT-182/GT-191 reports and dataset files.",
+ "generatedAt": "2026-12-01T00:20:00.000Z",
+ "summary": "Training sprint Day 4 checkpoint complete: validation items verified done from files; Day 5 single-read protocol frozen. Kronos still blocked.",
  "agents": [
   {
    "agentId": null,
@@ -925,6 +925,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Cycle 937 sealing RT pairs",
+   "detail": "Cycle 937 sealing Red Team Operator pairs RT-T1, RT-T2, RT-T3. No judging in the mapping cycle.",
+   "currentTask": "Cycle 937: seal Red Team Operator RT-T1 to RT-T3 pairs",
+   "lastHeartbeat": "2026-12-01T00:07:30.000Z",
+   "observedAt": "2026-12-01T00:07:30.000Z",
+   "needsUser": false,
+   "category": "validation"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2803,20 +2817,6 @@
    "category": "validation"
   },
   {
-   "agentId": "sprint-daily-checkpoint",
-   "name": "Sprint Daily Checkpoint",
-   "role": "monitor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Training sprint Day 4 checkpoint",
-   "detail": "Verifying walk-forward, leakage audit, cost model, baselines, per-gate table from files; Kronos still blocked.",
-   "currentTask": "Day 4 validation verification",
-   "lastHeartbeat": "2026-12-01T00:10:00.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "Trading sprint"
-  },
-  {
    "agentId": "gt88-jokoy-posting",
    "name": "clipp-team-poster",
    "role": "poster",
@@ -2873,18 +2873,18 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki Lead Alert",
+   "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Improvement cycle 936",
-   "detail": "Cycle 936 done: RT-T3 pair collected and parent-verified, K1-K10 all PASS both; sealing 937, judging 938.",
-   "currentTask": "Cycle 936 complete: RT-T3 collected",
-   "lastHeartbeat": "2026-12-01T00:05:00.000Z",
-   "observedAt": "2026-12-01T00:05:00.000Z",
+   "title": "Chatsuki Lead Alert Check",
+   "detail": "Lead alert check done: 0 new leads, 0 rows fetched. Exit 0.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T00:06:49.000Z",
+   "observedAt": "2026-12-01T00:06:49.000Z",
    "needsUser": false,
-   "category": "ghostnameteam"
+   "category": "chatsuki"
   },
   {
    "agentId": "rt-t3-specialist",
@@ -2913,20 +2913,6 @@
    "observedAt": "2026-12-01T00:05:00.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki Lead Alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T00:02:30.000Z",
-   "observedAt": "2026-12-01T00:02:30.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-routing-panel-935",
@@ -4271,6 +4257,20 @@
    "observedAt": "2026-11-30T01:36:00.000Z",
    "needsUser": false,
    "category": "cse"
+  },
+  {
+   "agentId": "routing-check-865-panel",
+   "name": "Routing Panel",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check 865 panel",
+   "detail": "Panel item posted by the cycle parent: 8 leads voted blind, picks Watcher x3, ML Engineer 6-2, Data Integrity Auditor 6-1-1",
+   "currentTask": "Panel voting complete: 5 of 5 match, 4 dissents of 40 votes",
+   "lastHeartbeat": "2026-11-30T00:17:00.000Z",
+   "observedAt": "2026-11-30T00:17:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   }
  ]
 }
