@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T21:25:29.000Z",
- "summary": "Cycle 1033 done: Subscriptions Auditor first validation opened, SA-T1 pair collected and verified. No verdict yet.",
+ "generatedAt": "2026-12-01T21:30:47.000Z",
+ "summary": "SA-T2 generic solver completed the Shopify retry loop open-item record.",
  "agents": [
   {
    "agentId": null,
@@ -911,6 +911,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team validation loop",
+   "detail": "Cycle 1034 running SA-T2 solvers (Shopify retry loop record) for Subscriptions Auditor first validation.",
+   "currentTask": "Running SA-T2 solver pair for Subscriptions Auditor",
+   "lastHeartbeat": "2026-12-01T21:28:00.000Z",
+   "observedAt": "2026-12-01T21:28:00.000Z",
+   "needsUser": false,
+   "category": "validation"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2845,18 +2859,46 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
+   "agentId": "team-validation-sa-t2-generic",
+   "name": "SA-T2 generic solver",
+   "role": "auditor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Ghostname Team improvement cycle 1033",
-   "detail": "Cycle 1033 done: Subscriptions Auditor first validation opened; SA-T1 pair collected and parent-verified (specialist 1,201 words, 225s; generic 948 words, 103s). No verdict; scoreboard still 52 validated, 13 flagged, 14 unvalidated.",
-   "currentTask": "Cycle 1033 done: SA-T1 pair collected and verified",
-   "lastHeartbeat": "2026-12-01T21:25:29.000Z",
-   "observedAt": "2026-12-01T21:25:29.000Z",
+   "title": "SA-T2 generic solver",
+   "detail": "SA-T2 generic solver completed: retry loop record 6119 bytes, 1111 words, 0 em/en dashes, in runs folder.",
+   "currentTask": "SA-T2 generic record done: 6119 bytes, MD5 a227730e, 73s wall time",
+   "lastHeartbeat": "2026-12-01T21:30:47.000Z",
+   "observedAt": "2026-12-01T21:30:47.000Z",
    "needsUser": false,
-   "category": "ghostnam-team"
+   "category": "validation"
+  },
+  {
+   "agentId": "team-validation-sa-t2-specialist",
+   "name": "SA-T2 specialist solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SA-T2 specialist solver",
+   "detail": "SA-T2 specialist solver done: retry loop record filed, 5980 bytes, 1059 words, 0 dash matches, wall time 74s.",
+   "currentTask": "SA-T2 record complete: 5980 bytes, 1059 words, MD5 dc0fb14ce835efc6115af9cc00f331c1",
+   "lastHeartbeat": "2026-12-01T21:30:30.000Z",
+   "observedAt": "2026-12-01T21:30:30.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done 05:27 PHT Dec 2: 0 new leads, 0 rows fetched, exit 0. No alerts needed.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T21:27:06.000Z",
+   "observedAt": "2026-12-01T21:27:06.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "team-sa-t1-specialist",
@@ -2885,20 +2927,6 @@
    "observedAt": "2026-12-01T21:25:29.000Z",
    "needsUser": false,
    "category": "ghostnam-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check done: 0 new leads, 0 rows fetched, exit 0.",
-   "currentTask": "Lead alert check done, 0 new leads",
-   "lastHeartbeat": "2026-12-01T21:21:49.000Z",
-   "observedAt": "2026-12-01T21:21:49.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "cfm-t3-specialist",
@@ -4225,20 +4253,6 @@
    "title": "DRT-T1 generic solver",
    "detail": "Posted by cycle parent: DRT-T1 generic done (22,074 bytes, 1 Major 2 Minor, 786s).",
    "currentTask": "DRT-T1 generic complete",
-   "lastHeartbeat": "2026-12-01T07:09:30.000Z",
-   "observedAt": "2026-12-01T07:09:30.000Z",
-   "needsUser": false,
-   "category": "ghostnam team validation"
-  },
-  {
-   "agentId": "drt-t1-specialist",
-   "name": "DRT-T1 specialist",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DRT-T1 specialist solver",
-   "detail": "Posted by cycle parent: DRT-T1 specialist done (18,719 bytes, 1 Major 2 Minor, 1,108s).",
-   "currentTask": "DRT-T1 specialist complete",
    "lastHeartbeat": "2026-12-01T07:09:30.000Z",
    "observedAt": "2026-12-01T07:09:30.000Z",
    "needsUser": false,
