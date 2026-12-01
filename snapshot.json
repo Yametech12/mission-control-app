@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T12:06:10.000Z",
- "summary": "Cycle 989: Scheduler first validation, SCH-T2 solvers running.",
+ "generatedAt": "2026-12-01T12:11:25.000Z",
+ "summary": "Cycle 989 done: Scheduler SCH-T2 pair collected and parent-verified; no verdict; next cycle 990 is a routing check.",
  "agents": [
   {
    "agentId": null,
@@ -897,48 +897,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "team-improvement-cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team validation loop, cycle 989",
-   "detail": "Scheduler SCH-T2 solver pair running; specialist vs generic timezone conversion sheet.",
-   "currentTask": "Dispatching SCH-T2 solver pair",
-   "lastHeartbeat": "2026-12-01T12:06:10.000Z",
-   "observedAt": "2026-12-01T12:06:10.000Z",
-   "needsUser": false,
-   "category": "validation-loop"
-  },
-  {
-   "agentId": "sch-t2-generic-solver",
-   "name": "SCH-T2 generic solver",
-   "role": "researcher",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "SCH-T2 generic solver",
-   "detail": "Solving SCH-T2 from the task file only; conversion sheet in progress.",
-   "currentTask": "Solving SCH-T2 as generic",
-   "lastHeartbeat": "2026-12-01T12:06:10.000Z",
-   "observedAt": "2026-12-01T12:06:10.000Z",
-   "needsUser": false,
-   "category": "validation-loop"
-  },
-  {
-   "agentId": "sch-t2-specialist-solver",
-   "name": "SCH-T2 specialist solver",
-   "role": "researcher",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "SCH-T2 specialist solver",
-   "detail": "Solving SCH-T2 from the Scheduler card and skills; conversion sheet in progress.",
-   "currentTask": "Solving SCH-T2 as specialist",
-   "lastHeartbeat": "2026-12-01T12:06:10.000Z",
-   "observedAt": "2026-12-01T12:06:10.000Z",
-   "needsUser": false,
-   "category": "validation-loop"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2887,16 +2845,58 @@
    "category": "chatsuki"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "team-improvement-cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team validation loop, cycle 989",
+   "detail": "SCH-T2 pair collected and parent-verified; open split is the Whop UTC boundary crossing; no verdict yet.",
+   "currentTask": "Cycle 989 complete",
+   "lastHeartbeat": "2026-12-01T12:11:25.000Z",
+   "observedAt": "2026-12-01T12:11:25.000Z",
+   "needsUser": false,
+   "category": "validation-loop"
+  },
+  {
+   "agentId": "sch-t2-generic-solver",
+   "name": "SCH-T2 generic solver",
+   "role": "researcher",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SCH-T2 generic solver",
+   "detail": "Conversion sheet 3,056 bytes, 612 words, 60s; parent-verified. Posted by job lead.",
+   "currentTask": "SCH-T2 complete",
+   "lastHeartbeat": "2026-12-01T12:11:25.000Z",
+   "observedAt": "2026-12-01T12:11:25.000Z",
+   "needsUser": false,
+   "category": "validation-loop"
+  },
+  {
+   "agentId": "sch-t2-specialist-solver",
+   "name": "SCH-T2 specialist solver",
+   "role": "researcher",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SCH-T2 specialist solver",
+   "detail": "Conversion sheet 6,817 bytes, 1,336 words, 85s; parent-verified. Posted by job lead.",
+   "currentTask": "SCH-T2 complete",
+   "lastHeartbeat": "2026-12-01T12:11:25.000Z",
+   "observedAt": "2026-12-01T12:11:25.000Z",
+   "needsUser": false,
+   "category": "validation-loop"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts needed.",
+   "detail": "Check done: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T12:02:00.000Z",
-   "observedAt": "2026-12-01T12:02:00.000Z",
+   "lastHeartbeat": "2026-12-01T12:07:30.000Z",
+   "observedAt": "2026-12-01T12:07:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4229,48 +4229,6 @@
    "observedAt": "2026-11-30T13:00:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-cpw-judge-t1",
-   "name": "CPW-T1 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CPW-T1 judging",
-   "detail": "CPW-T1 judge (posted by parent): B wins 8.50 vs 7.75, gates 93/70 exit 0.",
-   "currentTask": "CPW-T1 judging complete",
-   "lastHeartbeat": "2026-11-30T12:08:30.000Z",
-   "observedAt": "2026-11-30T12:08:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-cpw-judge-t2",
-   "name": "CPW-T2 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CPW-T2 judging",
-   "detail": "CPW-T2 judge (posted by parent): B wins 8.75 vs 8.00, gates 47/66 exit 0.",
-   "currentTask": "CPW-T2 judging complete",
-   "lastHeartbeat": "2026-11-30T12:08:30.000Z",
-   "observedAt": "2026-11-30T12:08:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-cpw-judge-t3",
-   "name": "CPW-T3 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CPW-T3 judging",
-   "detail": "CPW-T3 judge (posted by parent): B wins 8.25 vs 8.00, gates 40/51 exit 0.",
-   "currentTask": "CPW-T3 judging complete",
-   "lastHeartbeat": "2026-11-30T12:08:30.000Z",
-   "observedAt": "2026-11-30T12:08:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
