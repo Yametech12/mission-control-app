@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T19:11:39.000Z",
- "summary": "Improvement cycle 1023 done: IC-T3 pair collected and parent-verified; sealing cycle 1024, judging cycle 1026.",
+ "generatedAt": "2026-12-01T19:12:00.000Z",
+ "summary": "Chatsuki lead alert check completed: 0 new leads, exit 0.",
  "agents": [
   {
    "agentId": null,
@@ -2845,6 +2845,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Lead alert check done: 0 new lead alert(s), 0 row(s) fetched. Exit 0.",
+   "currentTask": "Chatsuki lead alert check done, 0 new leads",
+   "lastHeartbeat": "2026-12-01T19:12:00.000Z",
+   "observedAt": "2026-12-01T19:12:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "ic-t3-generic",
    "name": "IC-T3 Generic Solver",
    "role": "builder",
@@ -2885,20 +2899,6 @@
    "observedAt": "2026-12-01T19:11:39.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new lead alerts, 0 rows fetched. No new Chatsuki leads.",
-   "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-12-01T19:08:00.000Z",
-   "observedAt": "2026-12-01T19:08:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "ic-t2-generic",
