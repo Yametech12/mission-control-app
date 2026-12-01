@@ -1,6 +1,6 @@
 {
  "generatedAt": "2026-12-01T16:22:00.000Z",
- "summary": "Cycle 1009 done: FO-T2 pair collected and parent-verified; no verdict; scoreboard still 50 validated, 13 flagged, 16 unvalidated.",
+ "summary": "Chatsuki lead alert check done: no new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2831,6 +2831,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "No new leads. 0 alerts sent, 0 rows fetched.",
+   "currentTask": "Lead check complete",
+   "lastHeartbeat": "2026-12-01T16:22:00.000Z",
+   "observedAt": "2026-12-01T16:22:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "fo-t2-generic",
    "name": "FO-T2 Generic Solver",
    "role": "builder",
@@ -2843,20 +2857,6 @@
    "observedAt": "2026-12-01T16:22:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alert(s), 0 row(s) fetched. No new leads.",
-   "currentTask": "Lead check complete",
-   "lastHeartbeat": "2026-12-01T16:17:00.000Z",
-   "observedAt": "2026-12-01T16:17:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-fulfillment-operator-generic",
