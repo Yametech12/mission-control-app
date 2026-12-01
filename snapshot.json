@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T13:10:00.000Z",
- "summary": "Routing check 995 panel picks filed: 5 winners named from ROSTER_INDEX triggers only.",
+ "generatedAt": "2026-12-01T13:17:00.000Z",
+ "summary": "Improvement cycle 996 open: Bookkeeper first validation, BK-T1 solver pair dispatching.",
  "agents": [
   {
    "agentId": null,
@@ -904,13 +904,13 @@
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Improvement cycle 995: routing check (171st)",
-   "detail": "Cycle 995 started: routing check on 5 fresh Dec 1 legs (GT-271, health 21:02, feed 21:01, scalping 21:01, CSE comment watch).",
-   "currentTask": "Routing check cycle 995: harvesting 5 fresh legs",
-   "lastHeartbeat": "2026-12-01T13:07:00.000Z",
-   "observedAt": "2026-12-01T13:07:00.000Z",
+   "title": "Improvement cycle 996: Bookkeeper first validation",
+   "detail": "Cycle 996 open: Bookkeeper (row 73, P3, rewrite 0) first validation, BK-T1 solver pair dispatching.",
+   "currentTask": "Bookkeeper BK-T1 solver pair dispatch",
+   "lastHeartbeat": "2026-12-01T13:17:00.000Z",
+   "observedAt": "2026-12-01T13:17:00.000Z",
    "needsUser": false,
-   "category": "ghostnames-team"
+   "category": "team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2846,15 +2846,15 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran 21:06 PHT: 0 new leads, 0 alerts sent, feed healthy.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T13:07:02.000Z",
-   "observedAt": "2026-12-01T13:07:02.000Z",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Exit 0.",
+   "currentTask": "Lead alert check complete, no new leads",
+   "lastHeartbeat": "2026-12-01T13:12:30.000Z",
+   "observedAt": "2026-12-01T13:12:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
