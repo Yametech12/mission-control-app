@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T12:50:00.000Z",
- "summary": "CSE comment watch 20:32 run complete: 3 hearts, 3 replies, no flags.",
+ "generatedAt": "2026-12-01T12:56:00.000Z",
+ "summary": "Cycle 994 judging Scheduler blind from the fresh cycle 993 seal.",
  "agents": [
   {
    "agentId": null,
@@ -897,6 +897,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team validation loop cycle 994",
+   "detail": "Cycle 994 started: judging Scheduler (3 blind QA judges, fresh seal md5 ddc32f33)",
+   "currentTask": "Cycle 994: judging Scheduler SCH-T1 to SCH-T3 blind",
+   "lastHeartbeat": "2026-12-01T12:56:00.000Z",
+   "observedAt": "2026-12-01T12:56:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2831,6 +2845,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Lead alert check complete, no new leads",
+   "lastHeartbeat": "2026-12-01T12:52:30.000Z",
+   "observedAt": "2026-12-01T12:52:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "cse-page-comment-watch",
    "name": "CSE comment watcher",
    "role": "monitor",
@@ -2843,34 +2871,6 @@
    "observedAt": "2026-12-01T12:50:00.000Z",
    "needsUser": false,
    "category": "cse-reviewer"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 993",
-   "detail": "Cycle 993 done: Scheduler judging deferred, no judges ran after a parent mapping read. Seal re-ran, SEAL_OK, fresh mapping md5 ddc32f33dbd4a5b0b21cbc5b699bf117. No verdict; 49/13/17; judging cycle 994.",
-   "currentTask": "Cycle 993 done: SCH re-sealed, judging deferred to 994",
-   "lastHeartbeat": "2026-12-01T12:49:48.000Z",
-   "observedAt": "2026-12-01T12:49:48.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new lead alerts, 0 rows fetched. Exit 0.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T12:47:00.000Z",
-   "observedAt": "2026-12-01T12:47:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-improvement-cycle-sch-t3-generic",
@@ -4225,6 +4225,20 @@
    "title": "FE-T3 specialist solver",
    "detail": "FE-T3 specialist complete: Dir1 SURVIVES ship, Dir2 KILLED, Dir3 SURVIVES; gate 58 exit 0, 193s (start item carried by lead).",
    "currentTask": "FE-T3 specialist verdict done (posted by cycle lead)",
+   "lastHeartbeat": "2026-11-30T13:33:11.000Z",
+   "observedAt": "2026-11-30T13:33:11.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-generic-solver",
+   "name": "Generic solver (FE-T3)",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "FE-T3 generic solver",
+   "detail": "FE-T3 generic complete: Dir1 SURVIVES ship, Dir2 KILLED, Dir3 KILLED; gate 78 exit 0, 373s. Both snapshots posted by solver.",
+   "currentTask": "FE-T3 generic verdict done",
    "lastHeartbeat": "2026-11-30T13:33:11.000Z",
    "observedAt": "2026-11-30T13:33:11.000Z",
    "needsUser": false,
