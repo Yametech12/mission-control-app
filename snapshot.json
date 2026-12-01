@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T12:11:25.000Z",
- "summary": "Cycle 989 done: Scheduler SCH-T2 pair collected and parent-verified; no verdict; next cycle 990 is a routing check.",
+ "generatedAt": "2026-12-01T12:16:08.000Z",
+ "summary": "3 runs active, 2 attention items: Manus keep-alive blocked on the owner browser (162nd block) and memory backup failing 27 times. Recent CSE, trading and feed runs completed cleanly.",
  "agents": [
   {
    "agentId": null,
@@ -9,10 +9,10 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Failed 4 times in a row; owner browser unavailable, Manus thread not opened and queue unchanged. Retries when the browser is back.",
+   "detail": "Blocked: owner browser unavailable, 162nd consecutive blocked run at 12:00:41Z. Open Chrome with the Manus session signed in to unblock.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-01T10:55:16.000Z",
+   "observedAt": "2026-12-01T12:16:08.000Z",
    "needsUser": true,
    "category": "Chatsuki"
   },
@@ -51,7 +51,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Google Drive",
-   "detail": "Attention: 27 consecutive failures, last failed Nov 30 at 23:26 PHT with no recorded reason; last success was Nov 4.",
+   "detail": "27 consecutive failures; last success Nov 4. Latest failure Nov 30 was a spawn error before execution started.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-11-30T15:26:47.000Z",
@@ -65,7 +65,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Zulti Monday promo code check",
-   "detail": "Attention: 4 consecutive failures, last failed Nov 30 at 08:56 PHT with no recorded reason; last success was Nov 4.",
+   "detail": "4 consecutive failures; last run failed Nov 30 and last success was Nov 4. Next weekly run is Dec 7.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-11-30T00:56:30.000Z",
@@ -897,6 +897,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 990: routing check",
+   "detail": "Cycle 990 routing check (170th) started: 5 fresh Dec 1 legs, Coordinator picks sealing next.",
+   "currentTask": "Cycle 990 routing check: gathering 5 fresh Dec 1 legs",
+   "lastHeartbeat": "2026-12-01T12:15:43.000Z",
+   "observedAt": "2026-12-01T12:15:43.000Z",
+   "needsUser": false,
+   "category": "team-improvement"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2845,18 +2859,18 @@
    "category": "chatsuki"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "team-improvement-cycle",
-   "role": "coordinator",
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Ghostname Team validation loop, cycle 989",
-   "detail": "SCH-T2 pair collected and parent-verified; open split is the Whop UTC boundary crossing; no verdict yet.",
-   "currentTask": "Cycle 989 complete",
-   "lastHeartbeat": "2026-12-01T12:11:25.000Z",
-   "observedAt": "2026-12-01T12:11:25.000Z",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check complete: 0 new leads, 0 rows fetched, exit 0. No alerts needed.",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-12-01T12:12:00.000Z",
+   "observedAt": "2026-12-01T12:12:00.000Z",
    "needsUser": false,
-   "category": "validation-loop"
+   "category": "chatsuki"
   },
   {
    "agentId": "sch-t2-generic-solver",
@@ -2885,20 +2899,6 @@
    "observedAt": "2026-12-01T12:11:25.000Z",
    "needsUser": false,
    "category": "validation-loop"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T12:07:30.000Z",
-   "observedAt": "2026-12-01T12:07:30.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "gt-269-egris-landing",
@@ -4229,6 +4229,20 @@
    "observedAt": "2026-11-30T13:00:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-cpw-judge-t1",
+   "name": "CPW-T1 Judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CPW-T1 judging",
+   "detail": "CPW-T1 judge (posted by parent): B wins 8.50 vs 7.75, gates 93/70 exit 0.",
+   "currentTask": "CPW-T1 judging complete",
+   "lastHeartbeat": "2026-11-30T12:08:30.000Z",
+   "observedAt": "2026-11-30T12:08:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   }
  ]
 }
