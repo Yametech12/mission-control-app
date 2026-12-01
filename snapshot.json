@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T02:21:00.000Z",
- "summary": "Cycle 944 done: QA Automation Engineer judging, QA-T1 voided, QA-T2 and QA-T3 clean, no verdict.",
+ "generatedAt": "2026-12-01T02:26:00.000Z",
+ "summary": "Chatsuki lead alert check ran clean: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2859,6 +2859,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts needed.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T02:26:00.000Z",
+   "observedAt": "2026-12-01T02:26:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Improvement cycle",
    "role": "coordinator",
@@ -2913,20 +2927,6 @@
    "observedAt": "2026-12-01T02:21:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new lead alert(s), 0 row(s) fetched. No alerts needed.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-01T02:18:00.000Z",
-   "observedAt": "2026-12-01T02:18:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-qa-t3-generic",
