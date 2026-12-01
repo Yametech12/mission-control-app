@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T23:36:30.000Z",
- "summary": "DRT-R2 generic solver started: GT-277 after state verification from scratch checkout.",
+ "generatedAt": "2026-12-01T23:40:00.000Z",
+ "summary": "Chatsuki lead alert check 07:36 PHT: 0 new leads, 0 alerts sent.",
  "agents": [
   {
    "agentId": null,
@@ -911,6 +911,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-device-rendering-tester",
+   "name": "Device and Rendering Tester",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "DRT-R2 measurement started",
+   "detail": "DRT-R2 started: scratch checkout of commit 3edcbf3, build and Playwright measurement sweep in progress.",
+   "currentTask": "DRT-R2: verify Chatsuki GT-277 after state at browser level",
+   "lastHeartbeat": "2026-12-01T23:37:00.000Z",
+   "observedAt": "2026-12-01T23:37:00.000Z",
+   "needsUser": false,
+   "category": "validation"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2874,15 +2888,15 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-12-01T23:32:00.000Z",
-   "observedAt": "2026-12-01T23:32:00.000Z",
+   "detail": "Check done 07:36 PHT: 0 new leads, 0 alerts sent, exit 0.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T23:40:00.000Z",
+   "observedAt": "2026-12-01T23:40:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -2899,20 +2913,6 @@
    "observedAt": "2026-12-01T23:29:43.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-device-rendering-tester",
-   "name": "DRT specialist finisher",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DRT-R1 specialist finisher",
-   "detail": "Done: drt-r1-specialist.md 45,295 bytes, 8,510 words, 23 defect rows, F1-F8 re-measured. Posted by finisher; carried by parent.",
-   "currentTask": "DRT-R1 specialist report filed",
-   "lastHeartbeat": "2026-12-01T23:23:22.000Z",
-   "observedAt": "2026-12-01T23:23:22.000Z",
-   "needsUser": false,
-   "category": "ghostnam team"
   },
   {
    "agentId": "cse-quick-check-6h",
@@ -4271,6 +4271,20 @@
    "observedAt": "2026-12-01T08:50:00.000Z",
    "needsUser": false,
    "category": "validation"
+  },
+  {
+   "agentId": "team-improvement-cycle-panel",
+   "name": "Routing Check Panel",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check panel cycle 970",
+   "detail": "Panel picks filed: Watcher x3 (8-0), Data Integrity Auditor 6-2 and 7-1. Dashboard post failed on schema; carried by parent.",
+   "currentTask": "Panel picks filed for cycle 970",
+   "lastHeartbeat": "2026-12-01T08:38:00.000Z",
+   "observedAt": "2026-12-01T08:38:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   }
  ]
 }
