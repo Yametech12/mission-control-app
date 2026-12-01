@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T16:00:00.000Z",
- "summary": "Cycle 1007 complete: DevOps and Release Engineer VALIDATED 8.58 / 7.67.",
+ "generatedAt": "2026-12-01T16:08:00.000Z",
+ "summary": "GT-277 complete: bare-cat launcher, phone Log in restored, EN/TL and Motion toggles removed with Calm pinned, owner credit removed and footer rebalanced, login routes straight to dashboard. Commit 3edcbf3 on main, not deployed.",
  "agents": [
   {
    "agentId": null,
@@ -897,20 +897,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "gt-277-widget-cat",
-   "name": "gt-277-widget-cat",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-277 widget cat + nav/auth additions",
-   "detail": "Editing: bare-cat launcher, toggle removals (EN/TL, Motion), Log in restored on phones, calm pinned, credit removed, footer rebalance, login routes to dashboard.",
-   "currentTask": "Applying code edits across ChatWidget, landing, login, dashboard, App, desk",
-   "lastHeartbeat": "2026-12-01T16:00:00.000Z",
-   "observedAt": "2026-12-01T16:00:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2845,6 +2831,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt-277-widget-cat",
+   "name": "gt-277-widget-cat",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-277 widget cat + nav/auth additions",
+   "detail": "Done. Commit 3edcbf3 on main (8 files). Gates green: 158 tests, tsc clean, build passes. Report: GT-20261201-277-reports/fix-report.md. Parent to deploy and live-verify.",
+   "currentTask": "GT-277 complete, commit 3edcbf3 awaiting parent deploy",
+   "lastHeartbeat": "2026-12-01T16:08:00.000Z",
+   "observedAt": "2026-12-01T16:08:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt-276-cat-only-logo",
    "name": "gt-276-cat-only-logo",
    "role": "builder",
@@ -2855,6 +2855,20 @@
    "currentTask": "Complete: report filed at GT-20261201-276-reports/fix-report.md",
    "lastHeartbeat": "2026-12-01T16:04:00.000Z",
    "observedAt": "2026-12-01T16:04:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T16:02:00.000Z",
+   "observedAt": "2026-12-01T16:02:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -2913,20 +2927,6 @@
    "observedAt": "2026-12-01T16:00:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done 23:56 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T15:57:30.000Z",
-   "observedAt": "2026-12-01T15:57:30.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "gt-275-fix-pass",
@@ -4229,20 +4229,6 @@
    "observedAt": "2026-12-01T01:18:30.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-validation-qa-t1-generic",
-   "name": "QA-T1 Generic",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "QA-T1 generic: harness promotion",
-   "detail": "Posted by the parent: QA-T1 generic 8,377 bytes, 1,156 words, 276s, K1-K10 all PASS, run PARTIAL with Chromium 1255 dump-dom.",
-   "currentTask": "QA-T1 generic run complete and parent-verified",
-   "lastHeartbeat": "2026-12-01T01:02:00.000Z",
-   "observedAt": "2026-12-01T01:02:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam team validation"
   }
  ]
 }
