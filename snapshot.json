@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T09:58:55.000Z",
- "summary": "Cycle 977 done: DIA-T2 pair collected, zero drift, one physical file found",
+ "generatedAt": "2026-12-01T10:24:00.000Z",
+ "summary": "GT-268 complete: TOC fields fixed, Figure 9 cropped, figures content-exact, MINOR 1 provenance note",
  "agents": [
   {
    "agentId": null,
@@ -925,6 +925,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 978: DIA-T3 solvers",
+   "detail": "DIA-T3 solver pair dispatched; sealing after all three pairs collected, judging next cycle.",
+   "currentTask": "DIA-T3 solver pair in flight",
+   "lastHeartbeat": "2026-12-01T10:05:39.000Z",
+   "observedAt": "2026-12-01T10:05:39.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2747,6 +2761,20 @@
    "category": "Audit"
   },
   {
+   "agentId": "team-data-integrity-auditor-specialist",
+   "name": "Data Integrity Auditor (specialist)",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "DIA-T3 audit started",
+   "detail": "DIA-T3 specialist run started: auditing VALIDATION.md scoreboard against tracker rows, state file, and IMPROVEMENTS.md log.",
+   "currentTask": "DIA-T3 scoreboard reconciliation audit, cycle 978",
+   "lastHeartbeat": "2026-12-01T10:06:07.000Z",
+   "observedAt": null,
+   "needsUser": false,
+   "category": "Validation"
+  },
+  {
    "agentId": "gt186-raw-archive",
    "name": "GT-186 Raw Archive",
    "role": "builder",
@@ -2873,30 +2901,30 @@
    "category": "thesis"
   },
   {
-   "agentId": "team-improvement-cycle-dia-t2-generic",
-   "name": "DIA-T2 Generic Solver",
-   "role": "auditor",
+   "agentId": "gt-268-v12-minor-fix",
+   "name": "gt-268-v12-minor-fix",
+   "role": "builder",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "DIA-T2 generic solver",
-   "detail": "Posted by parent: DIA-T2 generic audit done (9,866 bytes, 1,678 words, 87s). Zero drift, symlink finding, no backup.",
-   "currentTask": "DIA-T2 audit complete",
-   "lastHeartbeat": "2026-12-01T09:58:55.000Z",
-   "observedAt": "2026-12-01T09:58:55.000Z",
+   "title": "GT-268 v12 minor fix pass",
+   "detail": "Done: updateFields set, TOC field completed, Figure 9 fragment cropped, 87 pp, 0 list mismatches, verdict MINOR 1 (provenance note)",
+   "currentTask": "Complete, report filed",
+   "lastHeartbeat": "2026-12-01T10:24:00.000Z",
+   "observedAt": "2026-12-01T10:24:00.000Z",
    "needsUser": false,
-   "category": "ghostnames-team"
+   "category": "thesis"
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "Chatsuki Lead Alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done 17:56 PHT: 0 new leads, 0 alerts sent, exit 0.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T09:57:00.000Z",
-   "observedAt": "2026-12-01T09:57:00.000Z",
+   "detail": "Check done: 0 new lead alerts, 0 rows fetched. Exit 0.",
+   "currentTask": "Lead alert check done, no new leads",
+   "lastHeartbeat": "2026-12-01T10:02:11.000Z",
+   "observedAt": "2026-12-01T10:02:11.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
