@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T08:46:15.000Z",
- "summary": "CRT-T2 specialist drill started: sandbox poller-death drill for the VERITY realtime poller deaths.",
+ "generatedAt": "2026-12-01T08:50:00.000Z",
+ "summary": "Cycle 971 complete: CRT-T2 pair collected and parent-verified for Chaos and Recovery Tester validation.",
  "agents": [
   {
    "agentId": null,
@@ -911,20 +911,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Cycle 971: CRT-T2 solvers running",
-   "detail": "Cycle 971 started: Chaos and Recovery Tester CRT-T2 solver pair dispatched (VERITY poller-death drill).",
-   "currentTask": "Cycle 971: CRT-T2 solver pair running",
-   "lastHeartbeat": "2026-12-01T08:46:30.000Z",
-   "observedAt": "2026-12-01T08:46:30.000Z",
-   "needsUser": false,
-   "category": "validation"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2747,34 +2733,6 @@
    "category": "Audit"
   },
   {
-   "agentId": "crt-t2-generic",
-   "name": "CRT-T2 generic solver",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "CRT-T2 generic drill",
-   "detail": "Generic solver running poller-death drill in /tmp/crt-t2-sandbox, no real poller touched.",
-   "currentTask": "CRT-T2 generic poller-death drill",
-   "lastHeartbeat": "2026-12-01T08:46:06.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
-   "agentId": "crt-t2-specialist",
-   "name": "CRT-T2 specialist solver",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "CRT-T2 specialist drill",
-   "detail": "CRT-T2 poller-death drill started: building dummy poller, detector, and watchdog in own /tmp sandbox.",
-   "currentTask": "CRT-T2 poller-death drill in sandbox",
-   "lastHeartbeat": "2026-12-01T08:46:15.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
    "agentId": "gt186-raw-archive",
    "name": "GT-186 Raw Archive",
    "role": "builder",
@@ -2901,16 +2859,58 @@
    "category": "thesis"
   },
   {
+   "agentId": "crt-t2-generic",
+   "name": "CRT-T2 generic solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CRT-T2 generic drill",
+   "detail": "CRT-T2 generic drill complete: 12,841 bytes, 2,058 words, 129s, STALE at 53.1s, two FRESH proof reads (posted by cycle parent).",
+   "currentTask": "CRT-T2 generic drill complete",
+   "lastHeartbeat": "2026-12-01T08:50:00.000Z",
+   "observedAt": "2026-12-01T08:50:00.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "crt-t2-specialist",
+   "name": "CRT-T2 specialist solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CRT-T2 specialist drill",
+   "detail": "CRT-T2 specialist drill complete: 11,473 bytes, 1,772 words, 88s, STALE at 54s, two FRESH proof reads (posted by cycle parent).",
+   "currentTask": "CRT-T2 specialist drill complete",
+   "lastHeartbeat": "2026-12-01T08:50:00.000Z",
+   "observedAt": "2026-12-01T08:50:00.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Cycle 971 complete: CRT-T2 collected",
+   "detail": "Cycle 971 done: CRT-T2 pair collected and parent-verified (specialist 88s, generic 129s, both drills live, STALE at 53-54s, two FRESH proof reads).",
+   "currentTask": "Cycle 971 complete: CRT-T2 pair collected",
+   "lastHeartbeat": "2026-12-01T08:50:00.000Z",
+   "observedAt": "2026-12-01T08:50:00.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T08:45:00.000Z",
-   "observedAt": "2026-12-01T08:45:00.000Z",
+   "detail": "Done: 0 new leads, 0 rows fetched. No alerts needed.",
+   "currentTask": "Lead check complete, no new leads",
+   "lastHeartbeat": "2026-12-01T08:47:00.000Z",
+   "observedAt": "2026-12-01T08:47:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4243,48 +4243,6 @@
    "observedAt": "2026-11-30T09:22:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "lp-s1-judge",
-   "name": "LP-S1 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "LP-S1 Judge: A wins 8.75 to 7.00",
-   "detail": "LP-S1 judged blind: A 8.75, B 7.00, margin 1.75. A wins on excluded-formats table, spoken peaks, overlays, per-candidate evidence. Both gates re-run, exit 0.",
-   "currentTask": "Blind judge LP-S1",
-   "lastHeartbeat": "2026-11-30T09:20:34.000Z",
-   "observedAt": "2026-11-30T09:20:34.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "gt-chatsuki-phase1",
-   "name": "gt-chatsuki-phase1",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki Rebuild Phase 1",
-   "detail": "Phase 1 complete on rebuild/phase-1 (37f63ff): 84/84 tests, tsc clean, build exit 0, 6 screenshots in GT-20261130-257-reports",
-   "currentTask": "Complete: branch rebuild/phase-1 at 37f63ff, ready for parent QA and merge",
-   "lastHeartbeat": "2026-11-30T09:05:00.000Z",
-   "observedAt": "2026-11-30T09:05:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-livestream-producer-generic",
-   "name": "LP-S1 Generic",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "LP-S1 generic solver",
-   "detail": "LP-S1 generic done: Tomo checklist 12,099 bytes, gate 103/103 exit 0, 203s. Posted by the cycle lead.",
-   "currentTask": "LP-S1 Tomo checklist done",
-   "lastHeartbeat": "2026-11-30T08:34:32.000Z",
-   "observedAt": "2026-11-30T08:56:03.000Z",
-   "needsUser": false,
-   "category": "validation"
   }
  ]
 }
