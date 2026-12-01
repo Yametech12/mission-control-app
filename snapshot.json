@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T15:27:00.000Z",
- "summary": "Chatsuki lead alert check: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-12-01T15:32:14.000Z",
+ "summary": "Chatsuki lead alert check done, 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2831,6 +2831,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert check",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done, 0 new leads, 0 alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T15:32:14.000Z",
+   "observedAt": "2026-12-01T15:32:14.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt-275-fix-pass",
    "name": "GT-275 Fix Pass Engineer",
    "role": "builder",
@@ -2841,20 +2855,6 @@
    "currentTask": "Done: fix report written, commit 477ab05 on main",
    "lastHeartbeat": "2026-12-01T15:32:00.000Z",
    "observedAt": "2026-12-01T15:32:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T15:27:00.000Z",
-   "observedAt": "2026-12-01T15:27:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
