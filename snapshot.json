@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T19:49:30.000Z",
- "summary": "IC-T1 judged: A wins 8.50 to 7.75.",
+ "generatedAt": "2026-12-01T19:55:06.000Z",
+ "summary": "Cycle 1026 done: Incident Commander judged 8.25 vs 7.83, not a clear win, card rewritten.",
  "agents": [
   {
    "agentId": null,
@@ -2845,30 +2845,30 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "ic-judge-t1",
-   "name": "IC-T1 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "idle",
    "status": "completed",
-   "title": "IC-T1 blind judgement",
-   "detail": "IC-T1 judged: A 8.50 beats B 7.75 by 0.75. No contamination flags. Judgement filed.",
-   "currentTask": "IC-T1 judgement filed",
-   "lastHeartbeat": "2026-12-01T19:49:30.000Z",
-   "observedAt": "2026-12-01T19:49:30.000Z",
+   "title": "Improvement cycle 1026: Incident Commander judged",
+   "detail": "Cycle 1026 done: IC 8.25 vs 7.83, 2 wins 1 loss, not a clear win, card rewritten (rewrite 1).",
+   "currentTask": "Cycle 1026 done: IC judged, card rewritten",
+   "lastHeartbeat": "2026-12-01T19:55:06.000Z",
+   "observedAt": "2026-12-01T19:55:06.000Z",
    "needsUser": false,
-   "category": "validation-loop"
+   "category": "ghostname-team"
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done 03:46 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T19:47:30.000Z",
-   "observedAt": "2026-12-01T19:47:30.000Z",
+   "detail": "Check done, exit 0: 0 new lead alert(s), 0 row(s) fetched. No Telegram alert needed.",
+   "currentTask": "Lead alert check complete, no new leads",
+   "lastHeartbeat": "2026-12-01T19:52:00.000Z",
+   "observedAt": "2026-12-01T19:52:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
