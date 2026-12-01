@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T08:16:13.000Z",
- "summary": "2 runs working, Chatsuki Manus keepalive blocked needing the owner to open Chrome, Zulti promo failed 4 times; CSE 16:00 slot and hourly shadow checks completed. No artifact builds or workflow runs.",
+ "generatedAt": "2026-12-01T08:21:48.000Z",
+ "summary": "Cycle 969 CRT-T1 specialist complete",
  "agents": [
   {
    "agentId": null,
@@ -911,6 +911,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Cycle 969: Chaos and Recovery Tester validation",
+   "detail": "CRT-T1 token-death drill solvers dispatched; tasks CRT-T1 to CRT-T3 filed with sealed keys.",
+   "currentTask": "Cycle 969 CRT-T1 pair running; filing run record",
+   "lastHeartbeat": "2026-12-01T08:18:52.000Z",
+   "observedAt": "2026-12-01T08:18:52.000Z",
+   "needsUser": false,
+   "category": "validation"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2845,30 +2859,44 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team improvement cycle",
-   "role": "coordinator",
+   "agentId": "crt-t1-specialist",
+   "name": "CRT-T1 specialist solver",
+   "role": "auditor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Improvement cycle 968: DRT judged 0/3, card rewritten",
-   "detail": "DRT first validation lost 0/3 (8.17 vs 8.67); card rewritten (rewrite 1), prior card archived. Scoreboard 48 validated, 13 flagged, 18 unvalidated.",
-   "currentTask": "Cycle 968 complete",
-   "lastHeartbeat": "2026-12-01T08:12:39.000Z",
-   "observedAt": "2026-12-01T08:12:39.000Z",
+   "title": "CRT-T1 token-death drill (specialist)",
+   "detail": "Drill complete: 4 test tokens died with error 190, recovered, proof read 4 LIVE.",
+   "currentTask": "CRT-T1 token-death drill complete",
+   "lastHeartbeat": "2026-12-01T08:21:48.000Z",
+   "observedAt": "2026-12-01T08:21:48.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
+   "category": "validation"
+  },
+  {
+   "agentId": "crt-t1-generic",
+   "name": "CRT-T1 generic solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CRT-T1 token-death drill (generic)",
+   "detail": "Drill complete: 4/4 DEAD on error 190 after injection, 4/4 LIVE after mock recovery.",
+   "currentTask": "CRT-T1 token-death drill done",
+   "lastHeartbeat": "2026-12-01T08:20:28.000Z",
+   "observedAt": "2026-12-01T08:20:28.000Z",
+   "needsUser": false,
+   "category": "validation"
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki Lead Alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
+   "detail": "Check ran OK: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T08:12:00.000Z",
-   "observedAt": "2026-12-01T08:12:00.000Z",
+   "lastHeartbeat": "2026-12-01T08:17:00.000Z",
+   "observedAt": "2026-12-01T08:17:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4226,20 +4254,6 @@
    "detail": "LP-S1 specialist done: Tomo checklist 20,820 bytes, gate 146/146 exit 0, 300s. Posted by the cycle lead.",
    "currentTask": "LP-S1 Tomo checklist done",
    "lastHeartbeat": "2026-11-30T08:36:13.000Z",
-   "observedAt": "2026-11-30T08:56:03.000Z",
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
-   "agentId": "team-livestream-producer-generic",
-   "name": "LP-S2 Generic",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "LP-S2 generic solver",
-   "detail": "LP-S2 generic done: clip 4 inventory 17,964 bytes, gate 139/139 exit 0, 251s. Posted by the cycle lead.",
-   "currentTask": "LP-S2 clip 4 inventory done",
-   "lastHeartbeat": "2026-11-30T08:37:23.000Z",
    "observedAt": "2026-11-30T08:56:03.000Z",
    "needsUser": false,
    "category": "validation"
