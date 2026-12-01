@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T13:37:00.000Z",
- "summary": "BK-T3 generic started: November subscription inventory from brief facts only.",
+ "generatedAt": "2026-12-01T13:38:34.000Z",
+ "summary": "Improvement cycle 998 done: Bookkeeper BK-T3 pair collected and parent-verified, no verdict; sealing cycle 999, judging cycle 1000.",
  "agents": [
   {
    "agentId": null,
@@ -897,34 +897,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "bk-t3-specialist",
-   "name": "BK-T3 specialist",
-   "role": "researcher",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "BK-T3 Bookkeeper specialist run",
-   "detail": "Started BK-T3 specialist run: November subscription inventory and cash-flow snapshot from task file, card, and skill.",
-   "currentTask": "Building BK-T3 inventory and cash-flow snapshot",
-   "lastHeartbeat": "2026-12-01T13:36:12.000Z",
-   "observedAt": "2026-12-01T13:36:12.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 998: Bookkeeper BK-T3 solvers",
-   "detail": "Cycle 998 running BK-T3 solver pair (specialist vs generic) for Bookkeeper first validation.",
-   "currentTask": "BK-T3 solver pair running",
-   "lastHeartbeat": "2026-12-01T13:35:52.000Z",
-   "observedAt": "2026-12-01T13:35:52.000Z",
-   "needsUser": false,
-   "category": "validation"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2747,20 +2719,6 @@
    "category": "Audit"
   },
   {
-   "agentId": "bk-t3-generic",
-   "name": "BK-T3 generic",
-   "role": "researcher",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "BK-T3 generic started",
-   "detail": "BK-T3 generic started, building inventory table and cash-flow snapshot from the task brief only.",
-   "currentTask": "BK-T3 generic inventory",
-   "lastHeartbeat": "2026-12-01T13:37:00.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "Validation"
-  },
-  {
    "agentId": "gt186-raw-archive",
    "name": "GT-186 Raw Archive",
    "role": "builder",
@@ -2871,6 +2829,62 @@
    "observedAt": "2026-10-13T02:42:00.000Z",
    "needsUser": false,
    "category": "sase-exam"
+  },
+  {
+   "agentId": "bk-t3-generic",
+   "name": "BK-T3 generic",
+   "role": "researcher",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "BK-T3 generic solver (posted by cycle lead)",
+   "detail": "BK-T3 generic done: inventory 5,455 bytes, 978 words, 54s. Task file only; no verdict yet.",
+   "currentTask": "BK-T3 generic complete",
+   "lastHeartbeat": "2026-12-01T13:37:26.000Z",
+   "observedAt": "2026-12-01T13:38:34.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "bk-t3-specialist",
+   "name": "BK-T3 specialist",
+   "role": "researcher",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "BK-T3 specialist solver (posted by cycle lead)",
+   "detail": "BK-T3 specialist done: inventory 8,400 bytes, 1,497 words, 87s. Card and skill read; no verdict yet.",
+   "currentTask": "BK-T3 specialist complete",
+   "lastHeartbeat": "2026-12-01T13:37:55.000Z",
+   "observedAt": "2026-12-01T13:38:34.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 998: Bookkeeper BK-T3 collected",
+   "detail": "Cycle 998 done. BK-T3 pair parent-verified: specialist 1,497 words/87s, generic 978 words/54s. Both agree on all core figures. No verdict; sealing cycle 999, judging cycle 1000.",
+   "currentTask": "Cycle 998 complete",
+   "lastHeartbeat": "2026-12-01T13:38:34.000Z",
+   "observedAt": "2026-12-01T13:38:34.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T13:37:00.000Z",
+   "observedAt": "2026-12-01T13:37:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "team-bookkeeper-generic",
@@ -4213,62 +4227,6 @@
    "currentTask": "SEC-T1 judgement filed: tie 7.75 vs 7.75",
    "lastHeartbeat": "2026-11-30T20:47:28.000Z",
    "observedAt": "2026-11-30T20:55:18.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-judge-sec-t2",
-   "name": "SEC-T2 blind judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "SEC-T2 blind judgement",
-   "detail": "SEC-T2 blind judge (posted by parent): specialist win 7.50 vs 6.75, judgement filed at judging/judgement-sec-t2.md.",
-   "currentTask": "SEC-T2 judgement filed: specialist win 7.50 vs 6.75",
-   "lastHeartbeat": "2026-11-30T20:47:09.000Z",
-   "observedAt": "2026-11-30T20:55:18.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-judge-sec-t3",
-   "name": "SEC-T3 blind judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "SEC-T3 blind judgement",
-   "detail": "SEC-T3 blind judge (posted by parent): generic win 8.50 vs 7.50, judgement filed at judging/judgement-sec-t3.md.",
-   "currentTask": "SEC-T3 judgement filed: generic win 8.50 vs 7.50",
-   "lastHeartbeat": "2026-11-30T20:48:03.000Z",
-   "observedAt": "2026-11-30T20:55:18.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-sec-t1-generic",
-   "name": "SEC-T1 Generic Solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "SEC-T1 Generic Solver completed",
-   "detail": "SEC-T1 generic audit done: 11 endpoints, 9 findings (1 High, 1 Medium, 7 Low). Legacy SHA-256 path still live; repo verified private.",
-   "currentTask": "SEC-T1 generic audit complete",
-   "lastHeartbeat": "2026-11-30T19:24:03.000Z",
-   "observedAt": "2026-11-30T19:24:03.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "team-live-verifier-lv-t1-specialist",
-   "name": "live-verifier-lv-t1-specialist",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "LV-T1 Live Verifier specialist",
-   "detail": "LV-T1 done: identity VERIFIED (MD5 match), 38 hrefs, 66 prices, Messenger UNVERIFIED, gate 60/60 exit 0.",
-   "currentTask": "LV-T1 complete: identity VERIFIED, Messenger UNVERIFIED",
-   "lastHeartbeat": "2026-11-30T16:16:00.000Z",
-   "observedAt": "2026-11-30T16:16:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   }
