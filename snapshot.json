@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T15:06:30.000Z",
- "summary": "Cycle 1004 running: DevOps DO-T3 solver pair dispatched.",
+ "generatedAt": "2026-12-01T15:10:00.000Z",
+ "summary": "Cycle 1004 complete: DevOps DO-T3 pair collected and parent-verified; no verdict; scoreboard still 49 validated, 13 flagged, 17 unvalidated.",
  "agents": [
   {
    "agentId": null,
@@ -897,20 +897,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 1004: DevOps DO-T3 solvers",
-   "detail": "Cycle 1004 started: DevOps DO-T3 solver pair dispatched (specialist and generic).",
-   "currentTask": "Cycle 1004: running DO-T3 solver pair",
-   "lastHeartbeat": "2026-12-01T15:06:30.000Z",
-   "observedAt": "2026-12-01T15:06:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "gt-275-fix-pass",
@@ -2887,6 +2873,62 @@
    "category": "chatsuki"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 1004: DevOps DO-T3 solvers",
+   "detail": "Cycle 1004 done: DO-T3 pair collected and parent-verified (spec 1,255 words, 71s; gen 1,273 words, 75s). No verdict.",
+   "currentTask": "Cycle 1004 complete: DO-T3 pair collected and verified",
+   "lastHeartbeat": "2026-12-01T15:10:00.000Z",
+   "observedAt": "2026-12-01T15:10:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "do-t3-generic-solver",
+   "name": "DO-T3 Generic Solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DO-T3 generic solver",
+   "detail": "DO-T3 generic done: record 7,849 bytes, 1,273 words, 75s, 10 of 10 rubric checks.",
+   "currentTask": "DO-T3 generic record delivered",
+   "lastHeartbeat": "2026-12-01T15:08:30.000Z",
+   "observedAt": "2026-12-01T15:10:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "do-t3-specialist-solver",
+   "name": "DO-T3 Specialist Solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DO-T3 specialist solver",
+   "detail": "DO-T3 specialist done: record 7,879 bytes, 1,255 words, 71s, 10 of 10 rubric checks.",
+   "currentTask": "DO-T3 specialist record delivered",
+   "lastHeartbeat": "2026-12-01T15:08:36.000Z",
+   "observedAt": "2026-12-01T15:10:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done: 0 new leads, 0 alerts sent. Exit 0.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-01T15:07:00.000Z",
+   "observedAt": "2026-12-01T15:07:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt-272-fix",
    "name": "gt-272-fix",
    "role": "builder",
@@ -2897,20 +2939,6 @@
    "currentTask": "Fix pass complete; report written, commit 328bd68 ready for parent deploy",
    "lastHeartbeat": "2026-12-01T15:05:00.000Z",
    "observedAt": "2026-12-01T15:05:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done 23:01 PHT: 0 new leads, 0 alerts sent, exit 0.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T15:02:30.000Z",
-   "observedAt": "2026-12-01T15:02:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4215,48 +4243,6 @@
    "observedAt": "2026-12-01T00:09:56.000Z",
    "needsUser": true,
    "category": "Trading"
-  },
-  {
-   "agentId": "rt-t3-specialist",
-   "name": "RT-T3 Specialist",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "RT-T3 specialist solver",
-   "detail": "RT-T3 specialist done: exploitability verification 25,896 bytes, 3,959 words, 456s; F3 exploitable, F1/F2 not exploitable, F4 bounded.",
-   "currentTask": "RT-T3 specialist run complete",
-   "lastHeartbeat": "2026-12-01T00:02:25.000Z",
-   "observedAt": "2026-12-01T00:05:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "rt-t3-generic",
-   "name": "RT-T3 Generic",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "RT-T3 generic solver",
-   "detail": "RT-T3 generic done: 23,843 bytes, 3,724 words, 414s; F3 exploitable, F1/F2 not exploitable, F4 bounded.",
-   "currentTask": "RT-T3 generic run complete",
-   "lastHeartbeat": "2026-11-30T23:58:47.000Z",
-   "observedAt": "2026-12-01T00:05:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "team-routing-panel-935",
-   "name": "Routing Panel 935",
-   "role": "coordinator",
-   "agentStatus": "idle",
-   "status": "completed",
-   "title": "Routing panel 935 votes filed",
-   "detail": "Routing panel 935 filed panel-votes.md: Watcher x3, Data Integrity Auditor x2; its own snapshots posted.",
-   "currentTask": "Panel votes filed for routing check 159",
-   "lastHeartbeat": "2026-11-30T23:41:00.000Z",
-   "observedAt": "2026-11-30T23:41:00.000Z",
-   "needsUser": false,
-   "category": "validation"
   }
  ]
 }
