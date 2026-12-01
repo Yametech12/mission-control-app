@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T10:46:30.000Z",
- "summary": "Cycle 982: Inbox Triage first validation, IT-T1 solver pair in flight.",
+ "generatedAt": "2026-12-01T10:50:00.000Z",
+ "summary": "Cycle 982 done: Inbox Triage IT-T1 pair collected and parent-verified, bucket agreement 7 of 8, no verdict; IT-T2 opens cycle 983.",
  "agents": [
   {
    "agentId": null,
@@ -911,20 +911,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 982: Inbox Triage validation",
-   "detail": "Cycle 982 started. Inbox Triage (row 71, P3, rewrite 0, never tested). IT-T1 solver pair dispatched first.",
-   "currentTask": "Cycle 982: dispatch IT-T1 solver pair",
-   "lastHeartbeat": "2026-12-01T10:46:30.000Z",
-   "observedAt": "2026-12-01T10:46:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2859,16 +2845,58 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-inbox-triage-generic",
+   "name": "Inbox Triage generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "IT-T1 generic triage",
+   "detail": "Posted by cycle parent: generic triage list 5,751 bytes, 974 words, 19s, verified on disk.",
+   "currentTask": "IT-T1 generic triage complete",
+   "lastHeartbeat": "2026-12-01T10:48:06.000Z",
+   "observedAt": "2026-12-01T10:50:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-inbox-triage-specialist",
+   "name": "Inbox Triage specialist solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "IT-T1 specialist triage",
+   "detail": "Posted by cycle parent: specialist triage list 5,515 bytes, 953 words, 93s, verified on disk.",
+   "currentTask": "IT-T1 specialist triage complete",
+   "lastHeartbeat": "2026-12-01T10:48:42.000Z",
+   "observedAt": "2026-12-01T10:50:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 982: Inbox Triage validation",
+   "detail": "Cycle 982 done. IT-T1 pair verified (specialist 953 words, 93s; generic 974 words, 19s). Agreement 7 of 8; split TEST-M1 bucket. No verdict yet.",
+   "currentTask": "Cycle 982 complete",
+   "lastHeartbeat": "2026-12-01T10:50:00.000Z",
+   "observedAt": "2026-12-01T10:50:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new leads, 0 rows fetched, 0 alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T10:42:00.000Z",
-   "observedAt": "2026-12-01T10:42:00.000Z",
+   "detail": "Check done Dec 1, 18:46 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-01T10:46:58.000Z",
+   "observedAt": "2026-12-01T10:46:58.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4215,48 +4243,6 @@
    "observedAt": "2026-11-30T11:41:55.000Z",
    "needsUser": false,
    "category": "ghostnam-team"
-  },
-  {
-   "agentId": "dc-r3-judge-cycle-901",
-   "name": "DC-R3 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DC-R3 judging",
-   "detail": "DC-R3 judged: B wins 8.75 vs A 7.50. Gates re-run: A 138 pass, B 255 pass. Contamination clean.",
-   "currentTask": "DC-R3 judgement filed",
-   "lastHeartbeat": "2026-11-30T11:35:00.000Z",
-   "observedAt": "2026-11-30T11:35:00.000Z",
-   "needsUser": false,
-   "category": "validation-loop"
-  },
-  {
-   "agentId": "cse-qc-evening-1930",
-   "name": "CSE evening poster",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE evening 19:30 slot",
-   "detail": "Evening 19:30 done: free-sample Day 7 post live; Reel C1-G003 and image3 C1-A003 answers dropped on Page plus both live group copies",
-   "currentTask": "Done: evening free-sample post live; both answer drops complete",
-   "lastHeartbeat": "2026-11-30T11:33:00.000Z",
-   "observedAt": "2026-11-30T11:33:00.000Z",
-   "needsUser": false,
-   "category": "cse"
-  },
-  {
-   "agentId": "dc-r1-judge-cycle-901",
-   "name": "DC-R1 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DC-R1 judging",
-   "detail": "DC-R1 judge: B wins 8.50 vs 8.00. Completion snapshot posted by judge; start snapshot not posted, carried here by cycle lead.",
-   "currentTask": "DC-R1 judging complete: B wins 8.50 vs 8.00 (posted by cycle lead)",
-   "lastHeartbeat": "2026-11-30T11:28:00.000Z",
-   "observedAt": "2026-11-30T11:28:00.000Z",
-   "needsUser": false,
-   "category": "validation-loop"
   }
  ]
 }
