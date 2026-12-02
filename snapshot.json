@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T14:50:43.000Z",
- "summary": "Routing check cycle 1110 complete: sealed picks filed, all five tasks routed by standing rule.",
+ "generatedAt": "2026-12-02T14:56:25.000Z",
+ "summary": "Cycle 1111: Knowledge Manager retest 2, KM-S2 solver pair running.",
  "agents": [
   {
    "agentId": null,
@@ -941,16 +941,44 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
+   "agentId": "gt-293-coordinator",
+   "name": "gt-293-coordinator",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Ghostname Team improvement cycle 1110",
-   "detail": "Cycle 1110 started: 194th routing check, gathering 5 fresh Dec 2 legs.",
-   "currentTask": "Cycle 1110: 194th routing check, gathering fresh legs",
-   "lastHeartbeat": "2026-12-02T14:46:40.000Z",
-   "observedAt": "2026-12-02T14:46:40.000Z",
+   "title": "GT-293 Chatsuki Phase C visual",
+   "detail": "Palette verified: canvas #F8F6F1, raised #FAF8F5, ink #1C1B18, accent #B83A2D, deep #983021, muted #635B50, sand #EDEAE2. Wave 2 interactions running.",
+   "currentTask": "Wave 2: view transitions, header polish, sign-out confirmation",
+   "lastHeartbeat": "2026-12-02T15:02:00.000Z",
+   "observedAt": "2026-12-02T15:02:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "gt-293-interactions",
+   "name": "gt-293-interactions",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-293 transitions and header polish",
+   "detail": "Posted by job lead: interactions specialist adding view transitions, easing swap, header button polish, and the sign-out confirmation modal.",
+   "currentTask": "View transitions, ease token swap, sign-out confirmation",
+   "lastHeartbeat": "2026-12-02T15:02:00.000Z",
+   "observedAt": "2026-12-02T15:02:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 1111: KM-S2 solvers",
+   "detail": "Cycle 1111 started: KM-S2 solver pair dispatched (specialist from card plus skill, generic from task only).",
+   "currentTask": "Cycle 1111: Knowledge Manager retest 2 KM-S2 solvers",
+   "lastHeartbeat": "2026-12-02T14:56:25.000Z",
+   "observedAt": "2026-12-02T14:56:25.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   },
@@ -2901,6 +2929,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt-293-palette",
+   "name": "gt-293-palette",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-293 palette adoption",
+   "detail": "Posted by job lead: complete. Tokens applied in both systems plus desk.html; contrast table all AA; 5 test pins re-pinned with justification; suite 268/268, tsc clean.",
+   "currentTask": "Palette adoption complete",
+   "lastHeartbeat": "2026-12-02T15:02:00.000Z",
+   "observedAt": "2026-12-02T15:02:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt-292-coordinator",
    "name": "gt-292-coordinator",
    "role": "coordinator",
@@ -2939,6 +2981,34 @@
    "currentTask": "Complete: a1-api-validation.md filed",
    "lastHeartbeat": "2026-12-02T14:54:00.000Z",
    "observedAt": "2026-12-02T14:54:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "routing-panel-1110",
+   "name": "Routing Panel",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check 1110 panel picks",
+   "detail": "Panel item posted by parent: picks filed 1,658 bytes (CRT 6-2, DIA 7-1, EA 5-3, QA 6-2, DE 7-1).",
+   "currentTask": "Cycle 1110 panel picks filed",
+   "lastHeartbeat": "2026-12-02T14:53:00.000Z",
+   "observedAt": "2026-12-02T14:53:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done 22:51 PHT: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T14:52:00.000Z",
+   "observedAt": "2026-12-02T14:52:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -2995,20 +3065,6 @@
    "currentTask": "Complete: 012 migration and a2 report filed",
    "lastHeartbeat": "2026-12-02T14:48:00.000Z",
    "observedAt": "2026-12-02T14:48:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK, 0 new leads, 0 alerts sent. Booking/order feeds skipped (404, not live yet).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T14:47:00.000Z",
-   "observedAt": "2026-12-02T14:47:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4007,20 +4063,6 @@
    "category": "ghostname-team"
   },
   {
-   "agentId": "routing-check-panel-1080",
-   "name": "Routing check panel 1080",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check panel 1080",
-   "detail": "Panel 1080 done (parent-carried record; panel start snapshot failed on schema, completion posted by panel)",
-   "currentTask": "Panel 1080 complete",
-   "lastHeartbeat": "2026-12-02T08:33:24.000Z",
-   "observedAt": "2026-12-02T08:33:24.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
    "agentId": "ic-r3-generic",
    "name": "ic-r3-generic",
    "role": "builder",
@@ -4285,20 +4327,6 @@
    "observedAt": "2026-12-02T06:30:42.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-bk-r3-specialist",
-   "name": "bk-r3-specialist",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "BK-R3 specialist solver",
-   "detail": "BK-R3 specialist done: 7,201 bytes, 1,335 words, 91s (posted by cycle lead).",
-   "currentTask": "BK-R3 inventory delivered",
-   "lastHeartbeat": "2026-12-02T05:59:14.000Z",
-   "observedAt": "2026-12-02T05:59:14.000Z",
-   "needsUser": false,
-   "category": "improvement-cycle"
   }
  ]
 }
