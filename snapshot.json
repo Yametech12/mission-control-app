@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T11:20:00.000Z",
- "summary": "Cycle 1094: Chaos and Recovery Tester VALIDATED on retest 2, 8.58 vs 7.92, 3 wins. Scoreboard 57 validated, 13 flagged, 9 unvalidated of 79.",
+ "generatedAt": "2026-12-02T11:24:51.000Z",
+ "summary": "GT-287: push created no Vercel deployment; Coordinator deployed via connector (dpl_DnU3... READY on ecec821). Live re-verification running.",
  "agents": [
   {
    "agentId": null,
@@ -947,10 +947,10 @@
    "agentStatus": "active",
    "status": "working",
    "title": "GT-287 Chatsuki 10x improvement pass",
-   "detail": "Audits PASS, deployed to production (ecec821). Live Verifier running the 13-point checklist plus 5 Nit greps.",
-   "currentTask": "S6 live verification in flight; close-out next",
-   "lastHeartbeat": "2026-12-02T11:12:35.000Z",
-   "observedAt": "2026-12-02T11:12:35.000Z",
+   "detail": "Deploy gate failed on push trigger (no deployment created); recovered via connector deployment, READY on ecec821. Verifier re-running failed points.",
+   "currentTask": "S6 re-run in flight; close-out after it lands",
+   "lastHeartbeat": "2026-12-02T11:24:51.000Z",
+   "observedAt": "2026-12-02T11:24:51.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -961,10 +961,10 @@
    "agentStatus": "active",
    "status": "working",
    "title": "Live Verifier: 13-point live check",
-   "detail": "Posted by job lead. Running: post-deploy 13-point checklist plus 5 Nit greps on the live site.",
-   "currentTask": "Verifying the new production deployment live",
-   "lastHeartbeat": "2026-12-02T11:12:35.000Z",
-   "observedAt": "2026-12-02T11:12:35.000Z",
+   "detail": "Posted by job lead. First pass FAIL at deploy gate (old build live). Re-run running against the new READY deployment.",
+   "currentTask": "Re-running points 1, 8, Nit greps, API probes",
+   "lastHeartbeat": "2026-12-02T11:24:51.000Z",
+   "observedAt": "2026-12-02T11:24:51.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -2901,6 +2901,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done 19:21 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T11:22:30.000Z",
+   "observedAt": "2026-12-02T11:22:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Team improvement cycle",
    "role": "coordinator",
@@ -2955,20 +2969,6 @@
    "observedAt": "2026-12-02T11:20:00.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T11:17:00.000Z",
-   "observedAt": "2026-12-02T11:17:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-design-auditor",
