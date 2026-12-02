@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T10:49:00.000Z",
- "summary": "Cycle 1091 done: CRT-S2 pair collected and parent-verified; no verdict; scoreboard still 56 validated, 13 flagged, 10 unvalidated. CRT-S3 runs cycle 1092.",
+ "generatedAt": "2026-12-02T10:56:23.000Z",
+ "summary": "CRT-S3 specialist solver started: ledger-discrepancy drill in sandbox",
  "agents": [
   {
    "agentId": null,
@@ -939,6 +939,62 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-crt-s3-specialist",
+   "name": "CRT-S3 Specialist Solver",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CRT-S3 specialist solver",
+   "detail": "CRT-S3 specialist drill started in sandbox; mock ledger and log build next.",
+   "currentTask": "CRT-S3 ledger-discrepancy drill in sandbox",
+   "lastHeartbeat": "2026-12-02T10:56:23.000Z",
+   "observedAt": "2026-12-02T10:56:23.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
+   "agentId": "team-crt-s3-generic",
+   "name": "CRT-S3 Generic Solver",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CRT-S3 generic solver",
+   "detail": "CRT-S3 generic solver started: ledger-discrepancy drill in sandbox.",
+   "currentTask": "CRT-S3 ledger-discrepancy drill, generic side",
+   "lastHeartbeat": "2026-12-02T10:56:14.000Z",
+   "observedAt": "2026-12-02T10:56:14.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
+   "agentId": "chatsuki-scout-cycle",
+   "name": "Chatsuki Scout Cycle",
+   "role": "monitor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Chatsuki scout cycle 5",
+   "detail": "Cycle 5 running: homepage 200, desk API 404 correct, messenger 404, clone domain 404. Checking bundle, chat API, backend.",
+   "currentTask": "Probing bundle, chat API, icons, backend",
+   "lastHeartbeat": "2026-12-02T10:56:00.000Z",
+   "observedAt": "2026-12-02T10:56:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 1092: CRT-S3 solvers",
+   "detail": "Cycle 1092 running CRT-S3 solver pair for Chaos and Recovery Tester retest 2.",
+   "currentTask": "Running CRT-S3 solver pair",
+   "lastHeartbeat": "2026-12-02T10:55:34.000Z",
+   "observedAt": "2026-12-02T10:55:34.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2873,30 +2929,16 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "chatsuki-scout-cycle",
-   "name": "Chatsuki Scout Cycle",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki scout cycle 4",
-   "detail": "Cycle 4 clean: 0 Blockers, 0 Majors. Known Minor and 6 Nits unchanged. No owner message.",
-   "currentTask": "Cycle 4 complete",
-   "lastHeartbeat": "2026-12-02T10:48:00.000Z",
-   "observedAt": "2026-12-02T10:48:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check done: 0 new leads, 0 rows fetched, exit 0. No Telegram alert needed.",
-   "currentTask": "Chatsuki lead alert check done: 0 new leads",
-   "lastHeartbeat": "2026-12-02T10:47:00.000Z",
-   "observedAt": "2026-12-02T10:47:00.000Z",
+   "detail": "Check done 18:51 PHT: 0 new leads, 0 alerts sent, feed healthy.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T10:53:00.000Z",
+   "observedAt": "2026-12-02T10:53:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4271,6 +4313,20 @@
    "observedAt": "2026-12-01T21:32:45.000Z",
    "needsUser": false,
    "category": "validation"
+  },
+  {
+   "agentId": "team-sa-t1-specialist",
+   "name": "SA-T1 specialist solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SA-T1 specialist solver",
+   "detail": "SA-T1 specialist solver (posted by cycle lead): deliverable 7,168 bytes, 1,201 words, 225s, all 7 sections in order, contamination clean.",
+   "currentTask": "SA-T1 specialist deliverable filed",
+   "lastHeartbeat": "2026-12-01T21:23:20.000Z",
+   "observedAt": "2026-12-01T21:25:29.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
   }
  ]
 }
