@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T23:55:40.000Z",
- "summary": "Cycle 1041 done: DRT-R2 pair collected and parent-verified. No verdict; Device and Rendering Tester stays unvalidated. DRT-R3 runs cycle 1042, sealing 1043, judging 1044.",
+ "generatedAt": "2026-12-01T23:58:07.000Z",
+ "summary": "DRT-R3 verification started: ClinicFlow use.ai items 1 to 4 at browser level in the pre-fix state.",
  "agents": [
   {
    "agentId": null,
@@ -2635,6 +2635,48 @@
    "category": "pandorabook"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Cycle 1042: DRT-R3 solvers running",
+   "detail": "Cycle 1042 running DRT-R3 solvers: ClinicFlow use.ai items 1 to 4 at browser level, pre-fix commit 286e65f. Sealing cycle 1043, judging 1044.",
+   "currentTask": "Cycle 1042: DRT-R3 solver pair (Device and Rendering Tester retest)",
+   "lastHeartbeat": "2026-12-01T23:57:13.000Z",
+   "observedAt": null,
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "team-validation-generic",
+   "name": "Generic Solver",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "DRT-R3 verification started",
+   "detail": "DRT-R3 started: measuring ClinicFlow items 1 to 4 at commit 286e65f across 360 to 1440, light and dark.",
+   "currentTask": "DRT-R3 verification of ClinicFlow items 1 to 4 at commit 286e65f",
+   "lastHeartbeat": "2026-12-01T23:58:30.000Z",
+   "observedAt": null,
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "team-device-rendering-tester",
+   "name": "Device and Rendering Tester",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "DRT-R3 verification started",
+   "detail": "DRT-R3 started: scratch checkout of clinicflow-connect 286e65f served locally, measuring items 1 to 4 across 360 to 1440 light and dark.",
+   "currentTask": "DRT-R3 verification of ClinicFlow use.ai items 1 to 4 at browser level",
+   "lastHeartbeat": "2026-12-01T23:58:07.000Z",
+   "observedAt": null,
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
    "agentId": "sase-landing-portal-audit",
    "name": "Audit Coordinator",
    "role": "coordinator",
@@ -2845,58 +2887,16 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Cycle 1041 complete: DRT-R2 collected",
-   "detail": "Cycle 1041 done. DRT-R2 pair verified: specialist 23,227 bytes, 4,262 words; generic 24,470 bytes, 4,411 words. Central split: topbar 3.63 to 1.",
-   "currentTask": "Cycle 1041 complete: DRT-R2 pair collected and filed",
-   "lastHeartbeat": "2026-12-01T23:55:40.000Z",
-   "observedAt": "2026-12-01T23:55:40.000Z",
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
-   "agentId": "team-device-rendering-tester",
-   "name": "Device and Rendering Tester",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DRT-R2 specialist delivered",
-   "detail": "DRT-R2 specialist: 23,227 bytes, 4,262 words, 7 defects all Minor, 5 of 19 cells clean, 22 screenshots.",
-   "currentTask": "DRT-R2 specialist report delivered",
-   "lastHeartbeat": "2026-12-01T23:53:41.000Z",
-   "observedAt": "2026-12-01T23:55:40.000Z",
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
-   "agentId": "team-validation-generic",
-   "name": "Validation Generic",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DRT-R2 generic delivered",
-   "detail": "DRT-R2 generic: 24,470 bytes, 4,411 words, 1 Major + 6 Minor, 4 of 20 cells clean, 18 screenshots.",
-   "currentTask": "DRT-R2 generic report delivered",
-   "lastHeartbeat": "2026-12-01T23:53:01.000Z",
-   "observedAt": "2026-12-01T23:55:40.000Z",
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done 07:52 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
+   "detail": "Check done, 0 new leads, 0 alerts sent. Watermark unchanged.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T23:52:07.000Z",
-   "observedAt": "2026-12-01T23:52:07.000Z",
+   "lastHeartbeat": "2026-12-01T23:57:05.000Z",
+   "observedAt": "2026-12-01T23:57:05.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4243,6 +4243,48 @@
    "observedAt": "2026-12-01T09:00:00.000Z",
    "needsUser": false,
    "category": "thesis"
+  },
+  {
+   "agentId": "crt-t2-generic",
+   "name": "CRT-T2 generic solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CRT-T2 generic drill",
+   "detail": "CRT-T2 generic drill complete: 12,841 bytes, 2,058 words, 129s, STALE at 53.1s, two FRESH proof reads (posted by cycle parent).",
+   "currentTask": "CRT-T2 generic drill complete",
+   "lastHeartbeat": "2026-12-01T08:50:00.000Z",
+   "observedAt": "2026-12-01T08:50:00.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "crt-t2-specialist",
+   "name": "CRT-T2 specialist solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CRT-T2 specialist drill",
+   "detail": "CRT-T2 specialist drill complete: 11,473 bytes, 1,772 words, 88s, STALE at 54s, two FRESH proof reads (posted by cycle parent).",
+   "currentTask": "CRT-T2 specialist drill complete",
+   "lastHeartbeat": "2026-12-01T08:50:00.000Z",
+   "observedAt": "2026-12-01T08:50:00.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "team-improvement-cycle-panel",
+   "name": "Routing Check Panel",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check panel cycle 970",
+   "detail": "Panel picks filed: Watcher x3 (8-0), Data Integrity Auditor 6-2 and 7-1. Dashboard post failed on schema; carried by parent.",
+   "currentTask": "Panel picks filed for cycle 970",
+   "lastHeartbeat": "2026-12-01T08:38:00.000Z",
+   "observedAt": "2026-12-01T08:38:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   }
  ]
 }
