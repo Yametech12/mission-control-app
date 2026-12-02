@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T13:58:19.000Z",
- "summary": "SCH-S3 specialist working on the Dec 2 nearest-slot sheet.",
+ "generatedAt": "2026-12-02T14:04:45.000Z",
+ "summary": "SCH-S3 generic solver complete: sheet and delivery note filed for Scheduler retest 2.",
  "agents": [
   {
    "agentId": null,
@@ -939,34 +939,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-scheduler-sch-s3-specialist",
-   "name": "Scheduler SCH-S3 specialist",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "SCH-S3 specialist: nearest posting slot sheet",
-   "detail": "SCH-S3 specialist started: nearest-slot sheet for the four Dec 2 watch runs.",
-   "currentTask": "Building SCH-S3 nearest-slot sheet for Dec 2 watch runs",
-   "lastHeartbeat": "2026-12-02T13:58:19.000Z",
-   "observedAt": "2026-12-02T13:58:19.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-scheduler-sch-s3-generic",
-   "name": "SCH-S3 generic solver",
-   "role": "researcher",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "SCH-S3 generic solver, Scheduler retest 2",
-   "detail": "Building nearest-slot sheet for 4 Dec 2 watch runs against 9 posting slots.",
-   "currentTask": "Computing nearest-slot arithmetic for SCH-S3",
-   "lastHeartbeat": "2026-12-02T13:57:34.000Z",
-   "observedAt": "2026-12-02T13:57:34.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2929,6 +2901,48 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-scheduler-sch-s3-generic",
+   "name": "SCH-S3 generic solver",
+   "role": "researcher",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SCH-S3 generic solver, Scheduler retest 2",
+   "detail": "Done: nearest-slot sheet filed (8537 bytes, 1815 words); delivery note filed (2654 bytes); wall 422s.",
+   "currentTask": "SCH-S3 generic sheet and note filed",
+   "lastHeartbeat": "2026-12-02T14:04:45.000Z",
+   "observedAt": "2026-12-02T14:04:45.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "team-scheduler-sch-s3-specialist",
+   "name": "Scheduler SCH-S3 specialist",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SCH-S3 specialist: nearest posting slot sheet",
+   "detail": "SCH-S3 specialist done: sheet filed (8164 bytes, 1613 words); nearest 09:30/58, 15:00/28, 19:30/30, 19:30/62; gap-sum 842 equals span 842.",
+   "currentTask": "SCH-S3 sheet and delivery note filed",
+   "lastHeartbeat": "2026-12-02T14:04:10.000Z",
+   "observedAt": "2026-12-02T14:04:10.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent, exit 0.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T14:02:30.000Z",
+   "observedAt": "2026-12-02T14:02:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt-290-coordinator",
    "name": "gt-290-coordinator",
    "role": "coordinator",
@@ -2953,20 +2967,6 @@
    "currentTask": "Complete: dashboard audit filed, no confirmed issues",
    "lastHeartbeat": "2026-12-02T13:58:13.000Z",
    "observedAt": "2026-12-02T13:58:13.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done, 0 new leads, 0 rows fetched. No alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T13:57:00.000Z",
-   "observedAt": "2026-12-02T13:57:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4299,34 +4299,6 @@
    "observedAt": "2026-12-02T03:54:16.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-dia-r3-judge",
-   "name": "DIA-R3 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DIA-R3 blind judge",
-   "detail": "DIA-R3 blind judge done: generic win 8.50 vs 7.00 (posted by cycle lead).",
-   "currentTask": "DIA-R3 judged: generic win 8.50 vs 7.00",
-   "lastHeartbeat": "2026-12-02T03:54:16.000Z",
-   "observedAt": "2026-12-02T03:54:16.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "gt283-animator",
-   "name": "Chatsuki Animator GT-283",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-283 animated launcher cat",
-   "detail": "GT-283 done: launcher cat animated (112px WebP, 227,498 bytes, 44 frames), commit 40737e2, deployment dpl_4C4uxLo3M5uXm3VPVXArkiYz8vNZ READY, 158/158 tests, animation proven on the rendered page, dot static, reduced-motion fallback verified",
-   "currentTask": "GT-283 complete: animated launcher cat live and verified",
-   "lastHeartbeat": "2026-12-02T03:52:51.000Z",
-   "observedAt": "2026-12-02T03:52:51.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   }
  ]
 }
