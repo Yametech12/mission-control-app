@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T16:40:00.000Z",
- "summary": "Ghostname Team improvement cycle 1120 running the 196th routing check.",
+ "generatedAt": "2026-12-02T16:46:24.000Z",
+ "summary": "Cycle 1121: validation loop running, verifying tracker state.",
  "agents": [
   {
    "agentId": null,
@@ -974,13 +974,13 @@
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Improvement cycle 1120 (196th routing check)",
-   "detail": "Cycle 1120 routing check started: 5 fresh Dec 3 legs filed, Coordinator picks sealed, panel voting next.",
-   "currentTask": "Running the 196th routing check (cycle 1120)",
-   "lastHeartbeat": "2026-12-02T16:40:00.000Z",
-   "observedAt": "2026-12-02T16:40:00.000Z",
+   "title": "Improvement cycle 1121",
+   "detail": "Cycle 1121 started: verifying tracker 59/14/6, no non-deferred pick expected.",
+   "currentTask": "Cycle 1121: verify tracker, no validation pick expected",
+   "lastHeartbeat": "2026-12-02T16:46:24.000Z",
+   "observedAt": "2026-12-02T16:46:24.000Z",
    "needsUser": false,
-   "category": "ghostnames-team"
+   "category": "ghostname-team"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2963,12 +2963,26 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T16:37:30.000Z",
-   "observedAt": "2026-12-02T16:37:30.000Z",
+   "detail": "Check ran OK, 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete, no new leads",
+   "lastHeartbeat": "2026-12-02T16:42:09.000Z",
+   "observedAt": "2026-12-02T16:42:09.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-routing-panel-1120",
+   "name": "Routing Panel",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing panel cycle 1120",
+   "detail": "Panel picks filed by parent (panel posted no snapshot per its brief): Watcher 6-2, DIA 7-1, DIA 6-2, Watcher 6-2, Data Engineer 6-2.",
+   "currentTask": "Panel votes filed for cycle 1120",
+   "lastHeartbeat": "2026-12-02T16:42:00.000Z",
+   "observedAt": "2026-12-02T16:42:00.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
   },
   {
    "agentId": "gt-296-coordinator",
@@ -4341,20 +4355,6 @@
    "observedAt": "2026-12-02T08:04:28.000Z",
    "needsUser": false,
    "category": "validation"
-  },
-  {
-   "agentId": "cse-quick-check-1600",
-   "name": "CSE Quick Check 16:00",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Quick Check 16:00",
-   "detail": "09:30 answer (D, 24) dropped on Page, verified; both 09:30 group copies still pending so drops skipped. New Verbal C1-V020 posted to Page (D, calm), hook 9; group 832426539069120 live, 1462849333798229 pending.",
-   "currentTask": "Done: Page post live, group copies done, logs updated",
-   "lastHeartbeat": "2026-12-02T08:03:00.000Z",
-   "observedAt": "2026-12-02T08:03:00.000Z",
-   "needsUser": false,
-   "category": "cse-reviewer"
   }
  ]
 }
