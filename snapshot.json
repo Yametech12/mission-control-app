@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T01:40:30.000Z",
- "summary": "Improvement cycle 1048 done: CRT-R3 pair collected and parent-verified, no verdict; sealing 1049, judging 1051.",
+ "generatedAt": "2026-12-02T01:45:30.000Z",
+ "summary": "GT-279 Chatsuki full test started: automated suite, live site, API, accessibility, compliance sweep. Test only, no code changes.",
  "agents": [
   {
    "agentId": null,
@@ -953,6 +953,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "gt279-chatsuki-fulltest",
+   "name": "gt279-chatsuki-fulltest",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Chatsuki Full Test (GT-279)",
+   "detail": "Started: running automated suite, tsc, build, and production probes",
+   "currentTask": "Automated suite and production probes",
+   "lastHeartbeat": "2026-12-02T01:45:30.000Z",
+   "observedAt": "2026-12-02T01:45:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 1049",
+   "detail": "Cycle 1049 sealing Chaos and Recovery Tester retest pairs CRT-R1 to CRT-R3 under the cycle 199 differential rule.",
+   "currentTask": "Cycle 1049: sealing CRT retest pairs CRT-R1 to CRT-R3",
+   "lastHeartbeat": "2026-12-02T01:43:00.000Z",
+   "observedAt": "2026-12-02T01:43:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2887,6 +2915,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done, 0 new leads, 0 alerts sent, exit 0.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T01:42:00.000Z",
+   "observedAt": "2026-12-02T01:42:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "crt-r3-generic",
    "name": "CRT-R3 generic solver",
    "role": "builder",
@@ -2913,34 +2955,6 @@
    "observedAt": "2026-12-02T01:40:30.000Z",
    "needsUser": false,
    "category": "team"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1048: Chaos and Recovery Tester retest CRT-R3",
-   "detail": "Cycle 1048 done: CRT-R3 pair collected and parent-verified (specialist 2,981 words, generic 1,747 words; both detector PASS after restore; no verdict). Sealing 1049, judging 1051.",
-   "currentTask": "Cycle 1048 complete",
-   "lastHeartbeat": "2026-12-02T01:40:30.000Z",
-   "observedAt": "2026-12-02T01:40:30.000Z",
-   "needsUser": false,
-   "category": "team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done, 0 new leads, 0 alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T01:37:00.000Z",
-   "observedAt": "2026-12-02T01:37:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "cse-quick-check-0930",
@@ -4285,6 +4299,20 @@
    "observedAt": "2026-12-01T09:56:00.000Z",
    "needsUser": false,
    "category": "cse-outreach"
+  },
+  {
+   "agentId": "team-dia-t1-generic",
+   "name": "DIA-T1 generic solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DIA-T1 generic solver",
+   "detail": "DIA-T1 generic done: drill live, 30 TEST threads, 0 mismatches, 10,983 bytes, 8s. Posted by cycle parent.",
+   "currentTask": "DIA-T1 drill complete",
+   "lastHeartbeat": "2026-12-01T09:39:28.000Z",
+   "observedAt": "2026-12-01T09:40:00.000Z",
+   "needsUser": false,
+   "category": "ghost name-team"
   }
  ]
 }
