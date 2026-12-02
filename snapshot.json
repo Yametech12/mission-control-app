@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T05:26:30.000Z",
- "summary": "Cycle 1064: Bookkeeper retest, BK-R1 solvers running.",
+ "generatedAt": "2026-12-02T05:30:33.000Z",
+ "summary": "BK-R1 specialist run completed: Shopify failed-bill retry ledger delivered, 1,017 words, 197s.",
  "agents": [
   {
    "agentId": null,
@@ -2887,16 +2887,44 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "bk-r1-specialist",
+   "name": "BK-R1 Specialist",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "BK-R1 Specialist completed",
+   "detail": "BK-R1 specialist done: 16-attempt ledger, 5,075 bytes, 1,017 words, 197s wall time, 0 em dashes.",
+   "currentTask": "BK-R1 Shopify failed-bill retry ledger, Dec 2 status update",
+   "lastHeartbeat": "2026-12-02T05:30:33.000Z",
+   "observedAt": "2026-12-02T05:30:33.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
+   "agentId": "bk-r1-generic",
+   "name": "BK-R1 Generic",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "BK-R1 generic ledger delivered",
+   "detail": "Ledger bk-r1-generic.md: 3788 bytes, 773 words, 16 attempts, 7 on/before Nov 20, 9 after, next retry Dec 4, 2026.",
+   "currentTask": "BK-R1 generic ledger delivered",
+   "lastHeartbeat": "2026-12-02T05:29:50.000Z",
+   "observedAt": "2026-12-02T05:29:50.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new leads, 0 rows fetched. No alerts sent.",
+   "detail": "Check ran 13:26 PHT: 0 new leads, 0 alerts sent, exit 0.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T05:22:00.000Z",
-   "observedAt": "2026-12-02T05:22:00.000Z",
+   "lastHeartbeat": "2026-12-02T05:27:00.000Z",
+   "observedAt": "2026-12-02T05:27:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4257,34 +4285,6 @@
    "observedAt": "2026-12-01T14:08:23.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "routing-panel-cycle-1000",
-   "name": "Routing Panel Cycle 1000",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing Panel Cycle 1000",
-   "detail": "Routing check cycle 1000 panel complete: panel-picks.md written (3822 bytes). Winners: Data Integrity Auditor, Watcher, Data Engineer, Incident Commander, Coursework Planner.",
-   "currentTask": "Panel picks written for RC-T1 to RC-T5",
-   "lastHeartbeat": "2026-12-01T14:00:57.000Z",
-   "observedAt": "2026-12-01T14:00:57.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "bk-t3-generic",
-   "name": "BK-T3 generic",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "BK-T3 generic solver (posted by cycle lead)",
-   "detail": "BK-T3 generic done: inventory 5,455 bytes, 978 words, 54s. Task file only; no verdict yet.",
-   "currentTask": "BK-T3 generic complete",
-   "lastHeartbeat": "2026-12-01T13:37:26.000Z",
-   "observedAt": "2026-12-01T13:38:34.000Z",
-   "needsUser": false,
-   "category": "validation"
   }
  ]
 }
