@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T15:11:30.000Z",
- "summary": "KM-S3 generic solver started.",
+ "generatedAt": "2026-12-02T15:14:15.000Z",
+ "summary": "KM-S3 generic solver complete.",
  "agents": [
   {
    "agentId": null,
@@ -955,16 +955,16 @@
    "category": "chatsuki"
   },
   {
-   "agentId": "team-km-s3-generic",
-   "name": "KM-S3 generic solver",
+   "agentId": "team-km-s3-specialist",
+   "name": "KM-S3 specialist solver",
    "role": "researcher",
    "agentStatus": "active",
    "status": "working",
-   "title": "KM-S3 generic solver",
-   "detail": "KM-S3 generic solver started: reconciling F6 pooled trades discrepancy from the brief only.",
-   "currentTask": "Reconciling F6 pooled-closed-trades discrepancy from brief only",
-   "lastHeartbeat": "2026-12-02T15:11:30.000Z",
-   "observedAt": "2026-12-02T15:11:30.000Z",
+   "title": "KM-S3 specialist solver",
+   "detail": "KM-S3 specialist solver started; reading the task brief, role card, and knowledge-organization skill.",
+   "currentTask": "Reading KM-S3 brief, Knowledge Manager card, and skill",
+   "lastHeartbeat": "2026-12-02T15:12:00.000Z",
+   "observedAt": "2026-12-02T15:12:00.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
   },
@@ -2957,6 +2957,34 @@
    "category": "chatsuki"
   },
   {
+   "agentId": "team-km-s3-generic",
+   "name": "KM-S3 generic solver",
+   "role": "researcher",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "KM-S3 generic solver",
+   "detail": "KM-S3 generic solver done: record.md 18718 bytes, md5 b4d78619, 3217 words; discrepancy unresolved, file 20 vs log 11.",
+   "currentTask": "KM-S3 record and delivery note complete",
+   "lastHeartbeat": "2026-12-02T15:14:15.000Z",
+   "observedAt": "2026-12-02T15:14:15.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Exit 0: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T15:12:00.000Z",
+   "observedAt": "2026-12-02T15:12:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt-293-qa",
    "name": "gt-293-qa",
    "role": "auditor",
@@ -2997,20 +3025,6 @@
    "observedAt": "2026-12-02T15:09:36.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T15:07:05.000Z",
-   "observedAt": "2026-12-02T15:07:05.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "gt-293-interactions",
@@ -4308,20 +4322,6 @@
    "status": "completed",
    "title": "KM-R3 generic solver",
    "detail": "KM-R3 generic solver complete: record 11,303 bytes, 1,970 words, 50s (posted by parent).",
-   "currentTask": "KM-R3 record complete and verified",
-   "lastHeartbeat": "2026-12-02T06:58:00.000Z",
-   "observedAt": "2026-12-02T06:58:00.000Z",
-   "needsUser": false,
-   "category": "validation-loop"
-  },
-  {
-   "agentId": "team-knowledge-manager-km-r3-specialist",
-   "name": "Knowledge Manager KM-R3 specialist",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "KM-R3 specialist solver",
-   "detail": "KM-R3 specialist solver complete: record 16,773 bytes, 2,933 words, 63s (posted by parent).",
    "currentTask": "KM-R3 record complete and verified",
    "lastHeartbeat": "2026-12-02T06:58:00.000Z",
    "observedAt": "2026-12-02T06:58:00.000Z",
