@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T02:30:13.000Z",
- "summary": "DIA-R1 specialist audit completed",
+ "generatedAt": "2026-12-02T02:35:00.000Z",
+ "summary": "Cycle 1053: Data Integrity Auditor retest, DIA-R2 solver pair running.",
  "agents": [
   {
    "agentId": null,
@@ -941,18 +941,46 @@
    "category": "Trading sprint"
   },
   {
+   "agentId": "team-dia-r2-generic",
+   "name": "DIA R2 Generic",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "DIA-R2 generic solver",
+   "detail": "DIA-R2 generic solver running (VERITY snapshots 110 to 119 audit). Posted by cycle lead.",
+   "currentTask": "DIA-R2 audit from the task file only",
+   "lastHeartbeat": "2026-12-02T02:35:00.000Z",
+   "observedAt": "2026-12-02T02:35:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-dia-r2-specialist",
+   "name": "DIA R2 Specialist",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "DIA-R2 specialist solver",
+   "detail": "DIA-R2 specialist solver running (VERITY snapshots 110 to 119 audit). Posted by cycle lead.",
+   "currentTask": "DIA-R2 audit from the DIA card",
+   "lastHeartbeat": "2026-12-02T02:35:00.000Z",
+   "observedAt": "2026-12-02T02:35:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Improvement Cycle",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Improvement cycle 1052: DIA retest",
-   "detail": "Cycle 1052: Data Integrity Auditor retest opened (row 69, rewrite 1); DIA-R1 solver pair dispatched, tasks DIA-R1 to DIA-R3 filed.",
-   "currentTask": "Cycle 1052: DIA retest opened, DIA-R1 solvers running",
-   "lastHeartbeat": "2026-12-02T02:22:00.000Z",
-   "observedAt": "2026-12-02T02:22:00.000Z",
+   "title": "Improvement cycle 1053",
+   "detail": "Cycle 1053 running: Data Integrity Auditor retest DIA-R2 solver pair dispatched (VERITY snapshots 110 to 119 audit).",
+   "currentTask": "Cycle 1053: DIA-R2 solvers running",
+   "lastHeartbeat": "2026-12-02T02:35:00.000Z",
+   "observedAt": "2026-12-02T02:35:00.000Z",
    "needsUser": false,
-   "category": "ghostnam-team"
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2887,16 +2915,44 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-dia-r1-generic",
+   "name": "DIA-R1 generic solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DIA-R1 generic solver",
+   "detail": "DIA-R1 generic done: 14,325 bytes, 2,613 words, 244s, parent-verified. Posted by the cycle parent.",
+   "currentTask": "DIA-R1 audit complete and parent-verified",
+   "lastHeartbeat": "2026-12-02T02:33:30.000Z",
+   "observedAt": "2026-12-02T02:33:30.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
+   "agentId": "team-dia-r1-specialist",
+   "name": "DIA-R1 specialist solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DIA-R1 specialist solver",
+   "detail": "DIA-R1 specialist done: 16,897 bytes, 3,103 words, 396s, parent-verified. Posted by the cycle parent.",
+   "currentTask": "DIA-R1 audit complete and parent-verified",
+   "lastHeartbeat": "2026-12-02T02:33:30.000Z",
+   "observedAt": "2026-12-02T02:33:30.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new leads, 0 rows fetched, no alerts sent.",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Watermark unchanged.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T02:27:00.000Z",
-   "observedAt": "2026-12-02T02:27:00.000Z",
+   "lastHeartbeat": "2026-12-02T02:32:00.000Z",
+   "observedAt": "2026-12-02T02:32:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4257,34 +4313,6 @@
    "observedAt": "2026-12-01T10:24:00.000Z",
    "needsUser": false,
    "category": "thesis"
-  },
-  {
-   "agentId": "team-data-integrity-auditor-generic",
-   "name": "DIA-T3 Generic",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DIA-T3 generic solver",
-   "detail": "Posted by job lead: DIA-T3 generic audit 11,223 bytes, 1,983 words, 152s; counts reconcile, best-score drift counted 10 of 13.",
-   "currentTask": "DIA-T3 generic audit complete",
-   "lastHeartbeat": "2026-12-01T10:10:30.000Z",
-   "observedAt": "2026-12-01T10:10:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-data-integrity-auditor-specialist",
-   "name": "DIA-T3 Specialist",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DIA-T3 specialist solver",
-   "detail": "Posted by job lead: DIA-T3 specialist audit 18,051 bytes, 3,133 words, 148s; counts reconcile, best-score drift on 9 of 13 flagged rows.",
-   "currentTask": "DIA-T3 specialist audit complete",
-   "lastHeartbeat": "2026-12-01T10:10:30.000Z",
-   "observedAt": "2026-12-01T10:10:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
