@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T10:16:21.000Z",
- "summary": "2 runs working now, 4 items need attention (Manus keep-alive blocked by offline browser, Drive backup failing, Whop posts blocked on WhatsApp, Zulti promo failed), plus recent Chatsuki, thesis, and trading completions.",
+ "generatedAt": "2026-12-02T10:19:00.000Z",
+ "summary": "CRT-S1 specialist drill started",
  "agents": [
   {
    "agentId": null,
@@ -939,6 +939,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "crt-retest2-s1-generic",
+   "name": "CRT-S1 generic",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CRT-S1 generic drill",
+   "detail": "Generic solver started CRT-S1 watchdog-revival drill in sandbox",
+   "currentTask": "Building dummy poller, detector, watchdog in sandbox",
+   "lastHeartbeat": "2026-12-02T10:19:00.000Z",
+   "observedAt": "2026-12-02T10:19:00.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "crt-retest2-s1-specialist",
+   "name": "CRT-S1 specialist",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CRT-S1 specialist drill",
+   "detail": "CRT-S1 specialist drill started; building dummy poller and watchdog in sandbox",
+   "currentTask": "Running watchdog-revival drill CRT-S1 in sandbox",
+   "lastHeartbeat": "2026-12-02T10:19:00.000Z",
+   "observedAt": "2026-12-02T10:19:00.000Z",
+   "needsUser": false,
+   "category": "validation"
   },
   {
    "agentId": "chatsuki-scout-cycle",
@@ -2907,10 +2935,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. No new leads.",
-   "currentTask": "Lead check complete, no new leads",
-   "lastHeartbeat": "2026-12-02T10:12:00.000Z",
-   "observedAt": "2026-12-02T10:12:00.000Z",
+   "detail": "Check done, 0 new leads, 0 alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T10:17:30.000Z",
+   "observedAt": "2026-12-02T10:17:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
