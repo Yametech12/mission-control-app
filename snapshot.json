@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T00:57:00.000Z",
- "summary": "Chatsuki lead alert check: 0 new leads, exit 0.",
+ "generatedAt": "2026-12-02T01:03:28.000Z",
+ "summary": "CRT-R1 specialist solver running the poller-death drill in sandbox.",
  "agents": [
   {
    "agentId": null,
@@ -939,6 +939,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "crt-r1-specialist",
+   "name": "CRT-R1 specialist solver",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CRT-R1 specialist solver",
+   "detail": "Running the CRT-R1 poller-death drill live in /tmp sandbox.",
+   "currentTask": "Running the CRT-R1 poller-death drill in sandbox.",
+   "lastHeartbeat": "2026-12-02T01:03:28.000Z",
+   "observedAt": "2026-12-02T01:03:28.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 1046: Chaos and Recovery Tester retest",
+   "detail": "Cycle 1046 open: Chaos and Recovery Tester retest (row 68, rewrite 1). Tasks CRT-R1 to CRT-R3 filed from real Dec 2 work; CRT-R1 solver pair dispatched.",
+   "currentTask": "Cycle 1046: Chaos and Recovery Tester retest, CRT-R1 solvers",
+   "lastHeartbeat": "2026-12-02T01:02:00.000Z",
+   "observedAt": "2026-12-02T01:02:00.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
   },
   {
    "agentId": "cse-page-comment-watch",
@@ -2677,6 +2705,20 @@
    "category": "pandorabook"
   },
   {
+   "agentId": "crt-r1-generic",
+   "name": "CRT-R1 generic solver",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CRT-R1 generic solver",
+   "detail": "CRT-R1 generic solver started: poller-death drill in sandbox.",
+   "currentTask": "CRT-R1 poller-death drill, generic side",
+   "lastHeartbeat": "2026-12-02T01:03:30.000Z",
+   "observedAt": null,
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
    "agentId": "sase-landing-portal-audit",
    "name": "Audit Coordinator",
    "role": "coordinator",
@@ -2893,26 +2935,12 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead check ran clean: 0 new leads, 0 alerts sent, exit 0.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-02T00:57:00.000Z",
-   "observedAt": "2026-12-02T00:57:00.000Z",
+   "detail": "Check ran OK: 0 new leads, 0 alerts sent.",
+   "currentTask": "Lead alert check done, no new leads",
+   "lastHeartbeat": "2026-12-02T01:01:49.000Z",
+   "observedAt": "2026-12-02T01:01:49.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team validation loop cycle 1045",
-   "detail": "Cycle 1045 routing check done: 2 of 5, rule 79 added (F6 cycles to Data Integrity Auditor). Scoreboard 53/13/13.",
-   "currentTask": "Cycle 1045 routing check done: 2 of 5, rule 79 added",
-   "lastHeartbeat": "2026-12-02T00:53:40.000Z",
-   "observedAt": "2026-12-02T00:53:40.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-improvement-cycle-judge-drt-r1",
@@ -4281,6 +4309,20 @@
    "title": "CRT-T2 generic drill",
    "detail": "CRT-T2 generic drill complete: 12,841 bytes, 2,058 words, 129s, STALE at 53.1s, two FRESH proof reads (posted by cycle parent).",
    "currentTask": "CRT-T2 generic drill complete",
+   "lastHeartbeat": "2026-12-01T08:50:00.000Z",
+   "observedAt": "2026-12-01T08:50:00.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "crt-t2-specialist",
+   "name": "CRT-T2 specialist solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CRT-T2 specialist drill",
+   "detail": "CRT-T2 specialist drill complete: 11,473 bytes, 1,772 words, 88s, STALE at 54s, two FRESH proof reads (posted by cycle parent).",
+   "currentTask": "CRT-T2 specialist drill complete",
    "lastHeartbeat": "2026-12-01T08:50:00.000Z",
    "observedAt": "2026-12-01T08:50:00.000Z",
    "needsUser": false,
