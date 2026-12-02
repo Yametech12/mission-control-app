@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-02T15:14:15.000Z",
- "summary": "KM-S3 generic solver complete.",
+ "generatedAt": "2026-12-02T15:21:34.000Z",
+ "summary": "Improvement cycle 1113 sealing KM retest 2.",
  "agents": [
+  {
+   "agentId": null,
+   "name": "Memory daily backup to Google Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "28 consecutive failures; last run Dec 1 23:26 PHT failed, last success Nov 4. Next run Dec 2 23:30 PHT. No failure reason recorded.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-02T15:16:28.000Z",
+   "needsUser": false,
+   "category": "Backup"
+  },
   {
    "agentId": null,
    "name": "Chatsuki x Manus keep-alive exchange",
@@ -9,12 +23,26 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: 272nd consecutive blocked run, no owner Chrome browser free and no Manus session available. Next item in queue is vertical copy drafts. A run is also in flight now.",
+   "detail": "Failed 23:04 PHT, 276th consecutive blocked run: device browser unavailable, no owner Chrome profile listed. Queue unchanged; next probe 23:34 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-02T14:16:28.000Z",
+   "observedAt": "2026-12-02T15:16:11.000Z",
    "needsUser": true,
    "category": "Chatsuki"
+  },
+  {
+   "agentId": null,
+   "name": "Zulti Monday promo code check",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Zulti Monday promo code check",
+   "detail": "4 consecutive failures; last run Nov 30 failed on spawn error (binding_retired) before finishing. Next run Mon Dec 7 09:00 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-02T15:16:11.000Z",
+   "needsUser": false,
+   "category": "Zulti"
   },
   {
    "agentId": null,
@@ -85,20 +113,6 @@
    "observedAt": "2026-12-02T00:08:17.000Z",
    "needsUser": true,
    "category": "api-trading-strategy-system"
-  },
-  {
-   "agentId": null,
-   "name": "Memory daily backup to Google Drive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Memory daily backup to Google Drive",
-   "detail": "Attention: 28 consecutive failures, last success Nov 4. Last run Dec 1 failed with no recorded reason. Next run tonight 23:30 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-01T15:26:47.000Z",
-   "needsUser": false,
-   "category": "Backup"
   },
   {
    "agentId": "team-typography-specialist",
@@ -941,46 +955,32 @@
    "category": "Trading sprint"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 1113: KM retest 2 sealing",
+   "detail": "Cycle 1113 started: sealing Knowledge Manager retest 2 pairs KM-S1, KM-S2, KM-S3 for blind judging.",
+   "currentTask": "Cycle 1113: sealing KM retest 2 pairs KM-S1 to KM-S3",
+   "lastHeartbeat": "2026-12-02T15:21:34.000Z",
+   "observedAt": "2026-12-02T15:21:34.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "gt-294-coordinator",
    "name": "gt-294-coordinator",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
    "title": "GT-294 Chatsuki full audit and fix",
-   "detail": "Audit started on baseline 995bc8e (GT-293). Six audit areas: pages, APIs, dashboard, codebase, runtime, responsive.",
-   "currentTask": "Starting full audit of live site and codebase",
-   "lastHeartbeat": "2026-12-02T15:12:00.000Z",
-   "observedAt": "2026-12-02T15:12:00.000Z",
+   "detail": "Blocker found and fixed: website bot grounded on earliest business sheet. Commit dc814e3 deployed, awaiting READY, then QA and live verification.",
+   "currentTask": "Deployment building; QA review running in parallel",
+   "lastHeartbeat": "2026-12-02T15:19:00.000Z",
+   "observedAt": "2026-12-02T15:19:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-km-s3-specialist",
-   "name": "KM-S3 specialist solver",
-   "role": "researcher",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "KM-S3 specialist solver",
-   "detail": "KM-S3 specialist solver started; reading the task brief, role card, and knowledge-organization skill.",
-   "currentTask": "Reading KM-S3 brief, Knowledge Manager card, and skill",
-   "lastHeartbeat": "2026-12-02T15:12:00.000Z",
-   "observedAt": "2026-12-02T15:12:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 1112: KM-S3 solvers",
-   "detail": "Cycle 1112 started: KM-S3 solver pair for Knowledge Manager retest 2",
-   "currentTask": "Cycle 1112: KM-S3 solvers for Knowledge Manager retest 2",
-   "lastHeartbeat": "2026-12-02T15:11:00.000Z",
-   "observedAt": "2026-12-02T15:11:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "gt-287-coordinator",
@@ -2963,10 +2963,24 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "KM-S3 generic solver",
-   "detail": "KM-S3 generic solver done: record.md 18718 bytes, md5 b4d78619, 3217 words; discrepancy unresolved, file 20 vs log 11.",
-   "currentTask": "KM-S3 record and delivery note complete",
-   "lastHeartbeat": "2026-12-02T15:14:15.000Z",
-   "observedAt": "2026-12-02T15:14:15.000Z",
+   "detail": "KM-S3 generic done (posted by cycle lead): record 18,718 bytes, 3,217 words, 150s",
+   "currentTask": "KM-S3 generic record done",
+   "lastHeartbeat": "2026-12-02T15:21:00.000Z",
+   "observedAt": "2026-12-02T15:21:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "team-km-s3-specialist",
+   "name": "KM-S3 specialist solver",
+   "role": "researcher",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "KM-S3 specialist solver",
+   "detail": "KM-S3 specialist done (posted by cycle lead): record 21,657 bytes, 3,817 words, 345s",
+   "currentTask": "KM-S3 specialist record done",
+   "lastHeartbeat": "2026-12-02T15:21:00.000Z",
+   "observedAt": "2026-12-02T15:21:00.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
   },
@@ -2977,10 +2991,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Exit 0: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "detail": "Check complete, exit 0: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T15:12:00.000Z",
-   "observedAt": "2026-12-02T15:12:00.000Z",
+   "lastHeartbeat": "2026-12-02T15:17:30.000Z",
+   "observedAt": "2026-12-02T15:17:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4313,20 +4327,6 @@
    "observedAt": "2026-12-02T07:33:41.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
-  },
-  {
-   "agentId": "team-knowledge-manager-km-r3-generic",
-   "name": "Knowledge Manager KM-R3 generic",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "KM-R3 generic solver",
-   "detail": "KM-R3 generic solver complete: record 11,303 bytes, 1,970 words, 50s (posted by parent).",
-   "currentTask": "KM-R3 record complete and verified",
-   "lastHeartbeat": "2026-12-02T06:58:00.000Z",
-   "observedAt": "2026-12-02T06:58:00.000Z",
-   "needsUser": false,
-   "category": "validation-loop"
   }
  ]
 }
