@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T14:11:30.000Z",
- "summary": "GT-291: desk bookings complete (migration 007, booking action, desk form, 26/26 desk tests). Order intake still building.",
+ "generatedAt": "2026-12-02T14:17:30.000Z",
+ "summary": "GT-291: all 5 specialists complete, suite 233/233. Independent QA review running over the integrated change set before commit and deploy.",
  "agents": [
   {
    "agentId": null,
@@ -947,12 +947,40 @@
    "agentStatus": "active",
    "status": "working",
    "title": "GT-291 Chatsuki Part D builds",
-   "detail": "Wave 1: spam hardening and desk bookings done. One integration edit queued: booking-form pointer sentence in api/chat.ts. Waiting on order intake.",
-   "currentTask": "Wave 1 integration watch: 2 of 3 specialists complete",
-   "lastHeartbeat": "2026-12-02T14:11:30.000Z",
-   "observedAt": "2026-12-02T14:11:30.000Z",
+   "detail": "All specialists done. Alerts wired fail-soft; durable limiter implemented behind migration 011. QA review running; then commit, deploy, live verification.",
+   "currentTask": "QA pass over the integrated tree, then commit and deploy",
+   "lastHeartbeat": "2026-12-02T14:17:30.000Z",
+   "observedAt": "2026-12-02T14:17:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "gt-291-qa",
+   "name": "gt-291-qa",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-291 independent QA review",
+   "detail": "Running: read-only audit of the full change set against the hard rules, plus test, lint, and build runs. Posted by job lead.",
+   "currentTask": "Auditing the integrated diff and running the suites",
+   "lastHeartbeat": "2026-12-02T14:17:30.000Z",
+   "observedAt": "2026-12-02T14:17:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 1107: Scheduler retest 2 sealing",
+   "detail": "Cycle 1107 sealing Scheduler retest 2 (SCH-S1 to SCH-S3); judging follows next cycle.",
+   "currentTask": "Sealing the three Scheduler retest 2 pairs",
+   "lastHeartbeat": "2026-12-02T14:15:08.000Z",
+   "observedAt": "2026-12-02T14:15:08.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
   },
   {
    "agentId": "gt-287-coordinator",
@@ -2845,48 +2873,6 @@
    "category": "validation"
   },
   {
-   "agentId": "gt-291-order-intake",
-   "name": "gt-291-order-intake",
-   "role": "builder",
-   "agentStatus": "idle",
-   "status": "scheduled",
-   "title": "GT-291 deposit order intake",
-   "detail": "Queued: order intake in the widget flow up to the collection step, orders table migration 008. Posted by job lead.",
-   "currentTask": "Waiting for dispatch",
-   "lastHeartbeat": "2026-12-02T14:07:00.000Z",
-   "observedAt": "2026-12-02T14:07:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-291-pipeline",
-   "name": "gt-291-pipeline",
-   "role": "builder",
-   "agentStatus": "idle",
-   "status": "scheduled",
-   "title": "GT-291 lead pipeline dashboard",
-   "detail": "Queued: lead and booking statuses with counts in the dashboard, migration 009. Posted by job lead.",
-   "currentTask": "Waiting for wave 2 dispatch",
-   "lastHeartbeat": "2026-12-02T14:07:00.000Z",
-   "observedAt": "2026-12-02T14:07:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-291-alerts-limiter",
-   "name": "gt-291-alerts-limiter",
-   "role": "builder",
-   "agentStatus": "idle",
-   "status": "scheduled",
-   "title": "GT-291 booking and order alerts, durable limiter",
-   "detail": "Queued: extend the lead alert checker to bookings and orders; durable rate limiter verdict. Posted by job lead.",
-   "currentTask": "Waiting for wave 2 dispatch",
-   "lastHeartbeat": "2026-12-02T14:07:00.000Z",
-   "observedAt": "2026-12-02T14:07:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
    "agentId": "gt88-jokoy-posting",
    "name": "clipp-team-poster",
    "role": "poster",
@@ -2943,6 +2929,62 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt-291-alerts-limiter",
+   "name": "gt-291-alerts-limiter",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-291 booking and order alerts, durable limiter",
+   "detail": "Done: booking and order feeds added to the alert checker (fail-soft, own watermarks, 33/33 harness checks); durable limiter implemented, activates when owner applies 011. Posted by job lead.",
+   "currentTask": "Complete: report d5-alerts-limiter.md filed",
+   "lastHeartbeat": "2026-12-02T14:17:30.000Z",
+   "observedAt": "2026-12-02T14:17:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "gt-291-pipeline",
+   "name": "gt-291-pipeline",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-291 lead pipeline dashboard",
+   "detail": "Done: migration 009, data helpers, Sales pipeline section with counts, booking status controls, 6 new tests, suite 224/224. Owner step: apply 009 after 007 and 008. Posted by job lead.",
+   "currentTask": "Complete: report d2-pipeline.md filed",
+   "lastHeartbeat": "2026-12-02T14:15:30.000Z",
+   "observedAt": "2026-12-02T14:15:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "gt-291-order-intake",
+   "name": "gt-291-order-intake",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-291 deposit order intake",
+   "detail": "Done: migration 008 orders table, orderDelivery module, post-lead order branch in the widget stopping at the collection step, 13 new tests. Owner step: apply 008 in Supabase SQL Editor. Posted by job lead.",
+   "currentTask": "Complete: report d3-order-intake.md filed",
+   "lastHeartbeat": "2026-12-02T14:13:00.000Z",
+   "observedAt": "2026-12-02T14:13:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done: 0 new leads, 0 rows fetched. No alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T14:12:30.000Z",
+   "observedAt": "2026-12-02T14:12:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt-291-desk-bookings",
    "name": "gt-291-desk-bookings",
    "role": "builder",
@@ -2971,20 +3013,6 @@
    "category": "chatsuki"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1106: SCH-S3 pair collected",
-   "detail": "Cycle 1106 done: SCH-S3 pair parent-verified, both sides agree on all core figures, gap-sum 842 equals 842. Scoreboard still 58/13/8.",
-   "currentTask": "Cycle 1106 complete",
-   "lastHeartbeat": "2026-12-02T14:08:30.000Z",
-   "observedAt": "2026-12-02T14:08:30.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
    "agentId": "team-scheduler-sch-s3-generic",
    "name": "SCH-S3 Generic",
    "role": "builder",
@@ -3011,20 +3039,6 @@
    "observedAt": "2026-12-02T14:08:30.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK: 0 new leads, 0 alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T14:07:30.000Z",
-   "observedAt": "2026-12-02T14:07:30.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "gt-290-coordinator",
@@ -4313,34 +4327,6 @@
    "observedAt": "2026-12-02T04:16:30.000Z",
    "needsUser": false,
    "category": "validation"
-  },
-  {
-   "agentId": "team-scheduler-generic",
-   "name": "Scheduler generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Scheduler generic solver (SCH-R2)",
-   "detail": "Done: conversion sheet 6049 bytes, 1168 words; note 2550 bytes; wall 114s; all figures verified, 0 em dashes.",
-   "currentTask": "SCH-R2 generic conversion sheet delivered",
-   "lastHeartbeat": "2026-12-02T04:13:40.000Z",
-   "observedAt": "2026-12-02T04:13:40.000Z",
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
-   "agentId": "team-scheduler-r1-generic",
-   "name": "Scheduler R1 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "SCH-R1 generic solver",
-   "detail": "SCH-R1 generic done: 4,258 bytes, 809 words, 231s. Posted by cycle lead.",
-   "currentTask": "SCH-R1 timeline delivered and verified",
-   "lastHeartbeat": "2026-12-02T04:07:07.000Z",
-   "observedAt": "2026-12-02T04:07:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
