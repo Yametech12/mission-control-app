@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T11:05:00.000Z",
- "summary": "Chatsuki lead alert check complete: 0 new leads.",
+ "generatedAt": "2026-12-02T11:10:52.000Z",
+ "summary": "GT-287: build committed (ecec821), tests 158/158 and tsc clean per builder. Design audit and independent QA now running.",
  "agents": [
   {
    "agentId": null,
@@ -939,6 +939,48 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "gt-287-coordinator",
+   "name": "GT-287 Coordinator",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-287 Chatsuki 10x improvement pass",
+   "detail": "S2 build done: commit ecec821, 5 fixes plus FAQ. S3 design audit and S4 QA running in parallel.",
+   "currentTask": "S3 and S4 audits in flight; deploy is next",
+   "lastHeartbeat": "2026-12-02T11:10:52.000Z",
+   "observedAt": "2026-12-02T11:10:52.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-design-auditor",
+   "name": "Design Auditor",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Design Auditor: FAQ audit",
+   "detail": "Posted by job lead. Running: fresh-eye audit of commit ecec821 against Still Space language and owner bans.",
+   "currentTask": "Auditing the FAQ section and diff",
+   "lastHeartbeat": "2026-12-02T11:10:52.000Z",
+   "observedAt": "2026-12-02T11:10:52.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-qa-tester",
+   "name": "QA Tester",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "QA Tester: regression check",
+   "detail": "Posted by job lead. Running: independent tests, tsc, build, diff-scope and re-pin judgment on ecec821.",
+   "currentTask": "Re-running suite and inspecting the diff",
+   "lastHeartbeat": "2026-12-02T11:10:52.000Z",
+   "observedAt": "2026-12-02T11:10:52.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2817,6 +2859,20 @@
    "category": "validation"
   },
   {
+   "agentId": "team-live-verifier",
+   "name": "Live Verifier",
+   "role": "auditor",
+   "agentStatus": "idle",
+   "status": "scheduled",
+   "title": "Live Verifier: 13-point live check",
+   "detail": "Posted by job lead. Briefed: post-deploy 13-point checklist plus 5 Nit greps.",
+   "currentTask": "Waiting for deploy",
+   "lastHeartbeat": "2026-12-02T11:07:53.000Z",
+   "observedAt": "2026-12-02T11:07:53.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt88-jokoy-posting",
    "name": "clipp-team-poster",
    "role": "poster",
@@ -2873,16 +2929,44 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki Lead Alert",
+   "agentId": "team-site-builder",
+   "name": "Site Builder",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Site Builder: Chatsuki fixes and FAQ",
+   "detail": "Posted by job lead. Done: commit ecec821, tests 158/158, tsc clean, build pass. One disclosed test re-pin (theme-color) flagged for QA.",
+   "currentTask": "S2 complete",
+   "lastHeartbeat": "2026-12-02T11:10:52.000Z",
+   "observedAt": "2026-12-02T11:10:52.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team validation loop cycle 1093",
+   "detail": "Cycle 1093 done: all three CRT retest 2 pairs sealed (SEAL_OK, 0 identity hits, mapping md5 ee3c0f43); judging cycle 1094. Scoreboard still 56/13/10.",
+   "currentTask": "Cycle 1093 complete: CRT retest 2 pairs sealed, judging cycle 1094",
+   "lastHeartbeat": "2026-12-02T11:09:14.000Z",
+   "observedAt": "2026-12-02T11:09:14.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
+   "agentId": "chatsuki-scout-cycle",
+   "name": "Chatsuki Scout",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Chatsuki Lead Alert Check",
-   "detail": "Lead alert check complete: 0 new leads, 0 alerts sent.",
-   "currentTask": "Lead alert check complete, 0 new leads",
-   "lastHeartbeat": "2026-12-02T11:05:00.000Z",
-   "observedAt": "2026-12-02T11:05:00.000Z",
+   "title": "Chatsuki scout cycle 6",
+   "detail": "Cycle 6 clean: 0 Blockers, 0 Majors, known Minor plus 6 Nits unchanged. Final cycle, scout stopped by owner order.",
+   "currentTask": "Cycle 6 complete, final cycle, scout stopped by owner order",
+   "lastHeartbeat": "2026-12-02T11:08:00.000Z",
+   "observedAt": "2026-12-02T11:08:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -2913,34 +2997,6 @@
    "observedAt": "2026-12-02T11:01:31.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1092: CRT-S3 pair collected",
-   "detail": "CRT-S3 pair collected and parent-verified (specialist 21,859 bytes, 3,465 words, 203s; generic 17,052 bytes, 2,735 words, 188s); no verdict; scoreboard 56/13/10.",
-   "currentTask": "Cycle 1092 complete",
-   "lastHeartbeat": "2026-12-02T11:01:31.000Z",
-   "observedAt": "2026-12-02T11:01:31.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
-   "agentId": "chatsuki-scout-cycle",
-   "name": "Chatsuki Scout Cycle",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki scout cycle 5",
-   "detail": "Cycle 5 clean: 0 Blockers, 0 Majors, 1 known Minor, 6 known Nits unchanged. Deployment READY, same commit, chat API grounded.",
-   "currentTask": "Cycle 5 complete",
-   "lastHeartbeat": "2026-12-02T10:57:30.000Z",
-   "observedAt": "2026-12-02T10:57:30.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-routing-panel-1090",
