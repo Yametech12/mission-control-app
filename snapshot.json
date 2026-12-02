@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T02:11:33.000Z",
- "summary": "CRT-R1 blind judgement complete: B wins 9.00 vs A 8.00.",
+ "generatedAt": "2026-12-02T02:12:57.000Z",
+ "summary": "CRT-R2 judgement filed: candidate A wins 7.75 vs 7.25.",
  "agents": [
   {
    "agentId": null,
@@ -2887,6 +2887,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "crt-r2-judge",
+   "name": "CRT-R2 judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CRT-R2 judge",
+   "detail": "CRT-R2 judged: A wins 7.75 vs 7.25, margin 0.50. Depth tied 9-9; B note carried placeholder zeros, A note self-md5 failed recompute.",
+   "currentTask": "CRT-R2 judgement filed",
+   "lastHeartbeat": "2026-12-02T02:12:57.000Z",
+   "observedAt": "2026-12-02T02:12:57.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
    "agentId": "gt280-chatsuki-fix",
    "name": "gt280-chatsuki-fix",
    "role": "builder",
@@ -2901,30 +2915,16 @@
    "category": "chatsuki"
   },
   {
-   "agentId": "crt-r1-judge",
-   "name": "CRT-R1 judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CRT-R1 judge: B wins 9.00 vs 8.00",
-   "detail": "CRT-R1 judged: B wins 9.00 vs A 8.00, margin 1.00. Depth and hang-mode analysis decided it.",
-   "currentTask": "CRT-R1 blind judgement complete",
-   "lastHeartbeat": "2026-12-02T02:11:33.000Z",
-   "observedAt": "2026-12-02T02:11:33.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-02T02:07:00.000Z",
-   "observedAt": "2026-12-02T02:07:00.000Z",
+   "detail": "Check complete: 0 new lead alerts, 0 rows fetched. No new leads.",
+   "currentTask": "Lead check complete, no new leads",
+   "lastHeartbeat": "2026-12-02T02:12:00.000Z",
+   "observedAt": "2026-12-02T02:12:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
