@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T21:52:00.000Z",
- "summary": "Routing check 1145 panel completed",
+ "generatedAt": "2026-12-02T21:54:00.000Z",
+ "summary": "Cycle 1145 done: 201st routing check, score 4 of 5, no rule added, scoreboard 59/14/6 unchanged.",
  "agents": [
   {
    "agentId": null,
@@ -981,20 +981,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 1145: 201st routing check",
-   "detail": "Cycle 1145 started: 201st routing check, 5 fresh Dec 3 legs filed, panel judging in flight.",
-   "currentTask": "Cycle 1145: 201st routing check, panel judging in flight",
-   "lastHeartbeat": "2026-12-02T21:50:00.000Z",
-   "observedAt": "2026-12-02T21:50:00.000Z",
-   "needsUser": false,
-   "category": "ghostame-team"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2985,6 +2971,34 @@
    "category": "chatsuki"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 1145: 201st routing check",
+   "detail": "Cycle 1145 done: 201st routing check 4 of 5, no rule added, CRT watch closes by panel flip, F6 discrepancy resolved, scoreboard 59/14/6 unchanged.",
+   "currentTask": "Cycle 1145 complete: 201st routing check scored 4 of 5",
+   "lastHeartbeat": "2026-12-02T21:54:00.000Z",
+   "observedAt": "2026-12-02T21:54:00.000Z",
+   "needsUser": false,
+   "category": "ghostame-team"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done: 0 new lead alert(s), 0 row(s) fetched. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T21:53:00.000Z",
+   "observedAt": "2026-12-02T21:53:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "routing-panel-1145",
    "name": "Routing check panel 1145",
    "role": "auditor",
@@ -2997,20 +3011,6 @@
    "observedAt": "2026-12-02T21:52:00.000Z",
    "needsUser": false,
    "category": "ghostame-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done, 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Lead poll complete",
-   "lastHeartbeat": "2026-12-02T21:47:05.000Z",
-   "observedAt": "2026-12-02T21:47:05.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-routing-panel-1135",
@@ -4355,20 +4355,6 @@
    "observedAt": "2026-12-02T09:03:32.000Z",
    "needsUser": false,
    "category": "shadow-army"
-  },
-  {
-   "agentId": "ic-r1-judge",
-   "name": "IC-R1 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "IC-R1 Judge",
-   "detail": "IC-R1 judge complete: Candidate B wins 9.00 vs 8.00.",
-   "currentTask": "IC-R1 judged: B wins 9.00 vs 8.00",
-   "lastHeartbeat": "2026-12-02T09:00:00.000Z",
-   "observedAt": "2026-12-02T09:00:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
