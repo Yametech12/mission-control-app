@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-02T12:08:00.000Z",
- "summary": "GT-289: owner added Phase 2 (improve login; remove and improve pass), sequenced after Phase 1 in the same deploy chain. Phase 1 BEFORE audit still running.",
+ "generatedAt": "2026-12-02T12:16:04.000Z",
+ "summary": "2 runs active now; Chatsuki lead check and CSE slots completed today. 4 jobs need attention: Manus keep-alive blocked on the owner browser, Whop posts blocked on WhatsApp, plus repeated backup and keep-alive failures.",
  "agents": [
+  {
+   "agentId": null,
+   "name": "Chatsuki x Manus keep-alive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Chatsuki x Manus keep-alive",
+   "detail": "Failed at 20:06 PHT, 7 consecutive failures; blocked because no owner browser was free. Last success 15:31 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-02T12:16:04.000Z",
+   "needsUser": true,
+   "category": "Chatsuki"
+  },
   {
    "agentId": null,
    "name": "Epimetheus Supabase keep-alive",
@@ -9,7 +23,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Epimetheus Supabase keep-alive",
-   "detail": "Failed on spawn error (binding retired). 10 consecutive failures; last success Nov 2. Next attempt Dec 5.",
+   "detail": "Failed Dec 2 at 19:05 PHT, 10 consecutive failures; last success Nov 2. Next run Sat Dec 5 at 19:05 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-02T11:05:58.000Z",
@@ -18,26 +32,12 @@
   },
   {
    "agentId": null,
-   "name": "Chatsuki x Manus keep-alive exchange",
+   "name": "Whop Townhall product posts",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: owner browser unavailable, 261st consecutive blocked run. 6 consecutive failures; last success 15:31 PST. Queue unchanged, next item is vertical copy drafts.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-02T11:05:42.000Z",
-   "needsUser": true,
-   "category": "Chatsuki"
-  },
-  {
-   "agentId": null,
-   "name": "Whop Townhall posts blocked by WhatsApp delivery",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Whop Townhall posts blocked by WhatsApp delivery",
-   "detail": "Paused: the WhatsApp chat it posts to can no longer receive results; 116 consecutive failures, last success Nov 3. Needs the delivery chat fixed or moved.",
+   "title": "Whop Townhall product posts",
+   "detail": "Blocked: the WhatsApp chat it posts to needs account action; 116 consecutive failures, last success Nov 3. Retries automatically once fixed.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-02T08:35:21.000Z",
@@ -88,17 +88,17 @@
   },
   {
    "agentId": null,
-   "name": "Memory Drive backup failing repeatedly",
+   "name": "Memory daily backup to Google Drive",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Memory Drive backup failing repeatedly",
-   "detail": "28 consecutive failures; last run Dec 1 failed on a spawn error before finishing. Next attempt 23:30 PHT Dec 2.",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "Failed Dec 1 at 23:26 PHT, 28 consecutive failures with a spawn error; last success Nov 4. Next run tonight 23:30 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-01T15:26:47.000Z",
    "needsUser": false,
-   "category": "System"
+   "category": "Backup"
   },
   {
    "agentId": "team-typography-specialist",
@@ -939,6 +939,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1099",
+   "detail": "Cycle 1099 started: sealing all three DIA retest 2 pairs for blind judging cycle 1101.",
+   "currentTask": "Sealing DIA retest 2 pairs DIA-S1, DIA-S2, DIA-S3 for blind judging",
+   "lastHeartbeat": "2026-12-02T12:12:00.000Z",
+   "observedAt": "2026-12-02T12:12:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "gt-289-coordinator",
@@ -2930,15 +2944,15 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new leads, 0 rows fetched, no alerts sent.",
+   "detail": "Check done 20:12 PHT: 0 new leads, 0 rows fetched, no alerts needed.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T12:07:00.000Z",
-   "observedAt": "2026-12-02T12:07:00.000Z",
+   "lastHeartbeat": "2026-12-02T12:12:05.000Z",
+   "observedAt": "2026-12-02T12:12:05.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -2965,20 +2979,6 @@
    "title": "DIA-S3 specialist solver",
    "detail": "DIA-S3 specialist done: 32,726 bytes, 6,113 words, 405s (parent-carried item).",
    "currentTask": "DIA-S3 audit done",
-   "lastHeartbeat": "2026-12-02T12:07:00.000Z",
-   "observedAt": "2026-12-02T12:07:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team validation cycle 1098",
-   "detail": "Cycle 1098 done: DIA-S3 pair collected and parent-verified. Scoreboard still 57/13/9.",
-   "currentTask": "Cycle 1098 done: DIA-S3 pair collected",
    "lastHeartbeat": "2026-12-02T12:07:00.000Z",
    "observedAt": "2026-12-02T12:07:00.000Z",
    "needsUser": false,
@@ -4327,6 +4327,20 @@
    "observedAt": "2026-12-02T01:40:30.000Z",
    "needsUser": false,
    "category": "team"
+  },
+  {
+   "agentId": "cse-quick-check-0930",
+   "name": "CSE Quick Check 09:30 poster",
+   "role": "poster",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CSE Quick Check 09:30",
+   "detail": "Done: C1-G006 (Senate size, answer D 24) live on CSE Page; both group copies posted-pending admin approval; no removal or flag.",
+   "currentTask": "Run complete",
+   "lastHeartbeat": "2026-12-02T01:33:30.000Z",
+   "observedAt": "2026-12-02T01:33:30.000Z",
+   "needsUser": false,
+   "category": "cse-posting"
   }
  ]
 }
