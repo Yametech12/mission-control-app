@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T10:39:00.000Z",
- "summary": "Chatsuki scout cycle 3 complete: clean, no new findings.",
+ "generatedAt": "2026-12-02T10:46:24.000Z",
+ "summary": "CRT-S2 specialist drill started for cycle 1091",
  "agents": [
   {
    "agentId": null,
@@ -939,6 +939,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "chatsuki-scout-cycle",
+   "name": "Chatsuki Scout Cycle",
+   "role": "monitor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Chatsuki scout cycle 4",
+   "detail": "Cycle 4 started: probing chatsuki.vercel.app frontend and backend.",
+   "currentTask": "Probing live site frontend and API",
+   "lastHeartbeat": "2026-12-02T10:46:00.000Z",
+   "observedAt": "2026-12-02T10:46:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2761,6 +2775,20 @@
    "category": "Audit"
   },
   {
+   "agentId": "crt-s2-specialist",
+   "name": "CRT-S2 specialist",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CRT-S2 specialist drill",
+   "detail": "CRT-S2 specialist drill started: keepalive-blocked fallback, sandbox build",
+   "currentTask": "CRT-S2 keepalive-blocked fallback drill",
+   "lastHeartbeat": "2026-12-02T10:46:24.000Z",
+   "observedAt": null,
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
    "agentId": "gt186-raw-archive",
    "name": "GT-186 Raw Archive",
    "role": "builder",
@@ -2871,48 +2899,6 @@
    "observedAt": "2026-10-13T02:42:00.000Z",
    "needsUser": false,
    "category": "sase-exam"
-  },
-  {
-   "agentId": "chatsuki-scout-cycle",
-   "name": "Chatsuki Scout Cycle",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki Scout Cycle 3",
-   "detail": "Chatsuki scout cycle 3 complete: clean cycle, 0 Blockers, 0 Majors, 1 known Minor and 6 known Nits unchanged. No owner message.",
-   "currentTask": "Cycle 3 complete: clean, 0 Blockers, 0 Majors, known Minor and 6 Nits unchanged.",
-   "lastHeartbeat": "2026-12-02T10:39:00.000Z",
-   "observedAt": "2026-12-02T10:39:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki Lead Alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new leads, 0 rows fetched. No alerts sent.",
-   "currentTask": "Lead alert check done, no new leads",
-   "lastHeartbeat": "2026-12-02T10:38:00.000Z",
-   "observedAt": "2026-12-02T10:38:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team validation loop cycle 1090",
-   "detail": "Cycle 1090 routing check done 4 of 5; rule 83 added, rules 81 and 82 narrowed; F6 head gap closed",
-   "currentTask": "Cycle 1090 done: routing check 190th scored 4 of 5",
-   "lastHeartbeat": "2026-12-02T10:35:00.000Z",
-   "observedAt": "2026-12-02T10:35:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   },
   {
    "agentId": "team-routing-panel-1090",
@@ -4271,6 +4257,48 @@
    "observedAt": "2026-12-01T21:32:45.000Z",
    "needsUser": false,
    "category": "validation"
+  },
+  {
+   "agentId": "team-validation-sa-t2-specialist",
+   "name": "SA-T2 specialist solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SA-T2 specialist solver",
+   "detail": "SA-T2 specialist done: 5,980 bytes, 1,059 words, 74s. Carried by parent in completion snapshot.",
+   "currentTask": "SA-T2 specialist run complete",
+   "lastHeartbeat": "2026-12-01T21:32:45.000Z",
+   "observedAt": "2026-12-01T21:32:45.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "team-sa-t1-specialist",
+   "name": "SA-T1 specialist solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SA-T1 specialist solver",
+   "detail": "SA-T1 specialist solver (posted by cycle lead): deliverable 7,168 bytes, 1,201 words, 225s, all 7 sections in order, contamination clean.",
+   "currentTask": "SA-T1 specialist deliverable filed",
+   "lastHeartbeat": "2026-12-01T21:23:20.000Z",
+   "observedAt": "2026-12-01T21:25:29.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
+   "agentId": "team-sa-t1-generic",
+   "name": "SA-T1 generic solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SA-T1 generic solver",
+   "detail": "SA-T1 generic solver (posted by cycle lead): deliverable 5,587 bytes, 948 words, 103s, all 7 sections in order, contamination clean.",
+   "currentTask": "SA-T1 generic deliverable filed",
+   "lastHeartbeat": "2026-12-01T21:21:57.000Z",
+   "observedAt": "2026-12-01T21:25:29.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
   }
  ]
 }
