@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T23:42:30.000Z",
- "summary": "Chatsuki lead alert check complete: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-12-02T23:49:55.000Z",
+ "summary": "Routing-check panel cycle 1155 complete: all 5 winners picked, panel-picks.md filed.",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1155",
+   "detail": "203rd routing check started: 5 fresh Dec 3 legs filed, Coordinator picks sealed, panel judging next.",
+   "currentTask": "Cycle 1155 routing check: panel judging 5 fresh legs",
+   "lastHeartbeat": "2026-12-02T23:48:00.000Z",
+   "observedAt": "2026-12-02T23:48:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2957,32 +2971,32 @@
    "category": "chatsuki"
   },
   {
+   "agentId": "team-improvement-cycle-panel",
+   "name": "Routing-check panel",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check panel cycle 1155",
+   "detail": "Panel picks filed: RC-T1 Watcher 6-1-1, RC-T2 Data Integrity Auditor 6-1-1, RC-T3 Data Integrity Auditor 6-1-1, RC-T4 Data Integrity Auditor 5-2-1, RC-T5 Data Engineer 6-1-1.",
+   "currentTask": "Panel picks filed for cycle 1155",
+   "lastHeartbeat": "2026-12-02T23:49:55.000Z",
+   "observedAt": "2026-12-02T23:49:55.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check complete, exit 0: 0 new leads, 0 rows fetched, no Telegram alerts needed.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T23:42:30.000Z",
-   "observedAt": "2026-12-02T23:42:30.000Z",
+   "detail": "Check done, exit 0: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete, no new leads",
+   "lastHeartbeat": "2026-12-02T23:47:30.000Z",
+   "observedAt": "2026-12-02T23:47:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle 1154",
-   "detail": "Cycle 1154 done: no validation pick; tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set). Scoreboard unchanged.",
-   "currentTask": "Cycle 1154 complete: no validation pick, tracker verified 59/14/6",
-   "lastHeartbeat": "2026-12-02T23:36:51.000Z",
-   "observedAt": "2026-12-02T23:36:51.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "cse-quick-check-6h",
@@ -3109,20 +3123,6 @@
    "observedAt": "2026-12-02T16:31:33.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle-panel-1115",
-   "name": "Routing Panel",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing panel cycle 1115",
-   "detail": "Panel item carried by parent: panel picks filed for cycle 1115 (2,071 bytes).",
-   "currentTask": "Panel picks filed: CRT 6-2, DIA 7-1, EA 5-3, QA 5-3, Data Engineer 7-1",
-   "lastHeartbeat": "2026-12-02T15:51:00.000Z",
-   "observedAt": "2026-12-02T15:51:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "gt-295-coordinator",
@@ -4341,6 +4341,20 @@
    "observedAt": "2026-12-02T09:03:42.000Z",
    "needsUser": false,
    "category": "Thesis"
+  },
+  {
+   "agentId": "shadow-army-thesis-scout-r7",
+   "name": "shadow-army-thesis-scout-r7",
+   "role": "researcher",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Thesis Scout Round 7",
+   "detail": "Completed: thesis-scout-r7-20-2026-12-02.md, 77,399 bytes, 20 candidates, all datasets web-verified, 0 title collisions, 0 em or en dashes.",
+   "currentTask": "Round 7 scout report delivered",
+   "lastHeartbeat": "2026-12-02T09:03:32.000Z",
+   "observedAt": "2026-12-02T09:03:32.000Z",
+   "needsUser": false,
+   "category": "shadow-army"
   }
  ]
 }
