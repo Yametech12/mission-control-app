@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T12:51:32.000Z",
- "summary": "GT-289 Phase 2 resumed: coordinator staffing Site Builder for S9 on top of production commit 248e03c.",
+ "generatedAt": "2026-12-02T12:56:29.000Z",
+ "summary": "Cycle 1102: DIA-S3 re-judgement in progress.",
  "agents": [
   {
    "agentId": null,
@@ -941,6 +941,20 @@
    "category": "Trading sprint"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 1102: DIA-S3 re-judgement",
+   "detail": "Cycle 1102 started: DIA-S3 re-judgement, one fresh-context QA judge on sealed neutral files.",
+   "currentTask": "DIA-S3 re-judgement, cycle 1102",
+   "lastHeartbeat": "2026-12-02T12:56:29.000Z",
+   "observedAt": "2026-12-02T12:56:29.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "gt-289-coordinator",
    "name": "gt-289-coordinator",
    "role": "coordinator",
@@ -967,20 +981,6 @@
    "observedAt": "2026-12-02T12:51:32.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 1101: DIA retest 2 judging",
-   "detail": "Cycle 1101 started: three fresh-context QA judges score DIA-S1, DIA-S2, DIA-S3 blind.",
-   "currentTask": "Judging DIA retest 2, three blind QA judges",
-   "lastHeartbeat": "2026-12-02T12:45:34.000Z",
-   "observedAt": "2026-12-02T12:45:34.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "cse-page-comment-watch",
@@ -2943,6 +2943,62 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-dia-judge-s1",
+   "name": "DIA Judge S1",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DIA retest 2 judging, S1",
+   "detail": "Posted by job lead: S1 judged, specialist win 8.75 vs 8.00. Judgement filed.",
+   "currentTask": "S1 judging complete",
+   "lastHeartbeat": "2026-12-02T12:54:42.000Z",
+   "observedAt": "2026-12-02T12:54:42.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "team-dia-judge-s2",
+   "name": "DIA Judge S2",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DIA retest 2 judging, S2",
+   "detail": "Posted by job lead: S2 judged, specialist win 8.75 vs 7.50. Judgement filed.",
+   "currentTask": "S2 judging complete",
+   "lastHeartbeat": "2026-12-02T12:54:42.000Z",
+   "observedAt": "2026-12-02T12:54:42.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "team-dia-judge-s3",
+   "name": "DIA Judge S3",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DIA retest 2 judging, S3",
+   "detail": "Posted by job lead: S3 judgement filed but VOIDED (defective, central finding inverted); re-judged cycle 1102.",
+   "currentTask": "S3 judging complete, voided",
+   "lastHeartbeat": "2026-12-02T12:54:42.000Z",
+   "observedAt": "2026-12-02T12:54:42.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Lead check done: 0 new leads, 0 rows fetched, exit 0",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-02T12:52:00.000Z",
+   "observedAt": "2026-12-02T12:52:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-design-auditor",
    "name": "Design Auditor",
    "role": "auditor",
@@ -2971,20 +3027,6 @@
    "category": "chatsuki"
   },
   {
-   "agentId": "team-dia-judge-s2",
-   "name": "DIA Judge S2",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DIA retest 2 judging, S2",
-   "detail": "DIA-S2 judged: A wins 8.75 vs B 7.50, margin 1.25. A re-derived prior window, caught $0.01 slip, 136-row evidence table.",
-   "currentTask": "DIA-S2 judging complete",
-   "lastHeartbeat": "2026-12-02T12:48:19.000Z",
-   "observedAt": "2026-12-02T12:48:19.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
    "agentId": "team-device-rendering-tester",
    "name": "Device and Rendering Tester",
    "role": "auditor",
@@ -2995,20 +3037,6 @@
    "currentTask": "Audit work done for GT-289",
    "lastHeartbeat": "2026-12-02T12:48:00.000Z",
    "observedAt": "2026-12-02T12:48:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alert(s), 0 row(s) fetched. Exit 0.",
-   "currentTask": "Lead check complete, no new leads",
-   "lastHeartbeat": "2026-12-02T12:47:00.000Z",
-   "observedAt": "2026-12-02T12:47:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4313,34 +4341,6 @@
    "observedAt": "2026-12-02T02:12:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "gt279-chatsuki-fulltest",
-   "name": "gt279-chatsuki-fulltest",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki Full Test (GT-279)",
-   "detail": "Complete: 37 of 40 checks pass, 3 Minor defects, verdict ship-ready. Report in GT-20261202-279-reports.",
-   "currentTask": "Full test complete, report filed",
-   "lastHeartbeat": "2026-12-02T01:55:07.000Z",
-   "observedAt": "2026-12-02T01:55:07.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "crt-r3-generic",
-   "name": "CRT-R3 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CRT-R3 generic solver",
-   "detail": "Generic solver done: drill record 13,373 bytes, 1,747 words, detector PASS after restore. Posted by cycle parent.",
-   "currentTask": "CRT-R3 drill complete",
-   "lastHeartbeat": "2026-12-02T01:40:30.000Z",
-   "observedAt": "2026-12-02T01:40:30.000Z",
-   "needsUser": false,
-   "category": "team"
   }
  ]
 }
