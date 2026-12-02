@@ -1,34 +1,34 @@
 {
- "generatedAt": "2026-12-02T10:07:03.000Z",
- "summary": "Chatsuki lead alert check 18:06 PHT: 0 new leads, 0 alerts sent.",
+ "generatedAt": "2026-12-02T10:16:21.000Z",
+ "summary": "2 runs working now, 4 items need attention (Manus keep-alive blocked by offline browser, Drive backup failing, Whop posts blocked on WhatsApp, Zulti promo failed), plus recent Chatsuki, thesis, and trading completions.",
  "agents": [
   {
    "agentId": null,
-   "name": "Whop Townhall product posts",
+   "name": "Chatsuki Manus keep-alive blocked, browser offline",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Whop Townhall product posts",
-   "detail": "Paused: the WhatsApp chat it posts to can no longer receive results; 115 consecutive failures since Nov 3.",
+   "title": "Chatsuki Manus keep-alive blocked, browser offline",
+   "detail": "Blocked: owner browser offline, no windows open. 260th consecutive blocked run; last success 15:31 PHT. Open the owner browser to resume.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-02T18:35:21.000Z",
+   "observedAt": "2026-12-02T10:05:24.000Z",
    "needsUser": true,
-   "category": "Whop"
+   "category": "Chatsuki"
   },
   {
    "agentId": null,
-   "name": "Chatsuki x Manus keep-alive exchange",
+   "name": "Whop Townhall posts blocked by WhatsApp delivery",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Failed 4 times in a row; owner's Chrome with Manus session is offline, queue item 2 unfinished. Open Chrome signed in to Manus to resume.",
+   "title": "Whop Townhall posts blocked by WhatsApp delivery",
+   "detail": "Paused: the WhatsApp chat it posts to can no longer receive results; 116 consecutive failures, last success Nov 3. Needs the delivery chat fixed or moved.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-02T09:04:45.000Z",
+   "observedAt": "2026-12-02T08:35:21.000Z",
    "needsUser": true,
-   "category": "Chatsuki"
+   "category": "Whop"
   },
   {
    "agentId": null,
@@ -88,17 +88,17 @@
   },
   {
    "agentId": null,
-   "name": "Memory daily backup to Google Drive",
+   "name": "Memory Drive backup failing repeatedly",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Memory daily backup to Google Drive",
-   "detail": "Daily backup failed Dec 1, 28 consecutive failures; last success Nov 4. Next attempt 23:30 PHT today.",
+   "title": "Memory Drive backup failing repeatedly",
+   "detail": "28 consecutive failures; last run Dec 1 failed on a spawn error before finishing. Next attempt 23:30 PHT Dec 2.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-01T15:26:47.000Z",
    "needsUser": false,
-   "category": "Backup"
+   "category": "System"
   },
   {
    "agentId": "team-typography-specialist",
@@ -939,6 +939,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "chatsuki-scout-cycle",
+   "name": "Chatsuki scout cycle",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Chatsuki scout cycle 1",
+   "detail": "Scouting chatsuki.vercel.app frontend and backend, cycle 1.",
+   "currentTask": "Probing live site frontend and backend",
+   "lastHeartbeat": "2026-12-02T10:16:30.000Z",
+   "observedAt": "2026-12-02T10:16:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team validation loop cycle 1089",
+   "detail": "Cycle 1089: CRT retest 2 opened (row 68, rewrite 2); CRT-S1 solver pair dispatched first.",
+   "currentTask": "CRT retest 2 opened; CRT-S1 solvers running",
+   "lastHeartbeat": "2026-12-02T10:15:26.000Z",
+   "observedAt": "2026-12-02T10:15:26.000Z",
+   "needsUser": false,
+   "category": "validation"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2873,6 +2901,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki Lead Alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. No new leads.",
+   "currentTask": "Lead check complete, no new leads",
+   "lastHeartbeat": "2026-12-02T10:12:00.000Z",
+   "observedAt": "2026-12-02T10:12:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "ghostname-team-gt286-chatsuki-scout",
    "name": "chatsuki-scout-gt286",
    "role": "auditor",
@@ -2885,34 +2927,6 @@
    "observedAt": "2026-12-02T10:09:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert check",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done 18:06 PHT: 0 new leads, 0 alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T10:07:03.000Z",
-   "observedAt": "2026-12-02T10:07:03.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team validation cycle 1088",
-   "detail": "Cycle 1088 done: Subscriptions Auditor VALIDATED on retest, 8.25 vs 6.50, 3 wins. Scoreboard now 56/13/10.",
-   "currentTask": "Cycle 1088 complete: Subscriptions Auditor validated",
-   "lastHeartbeat": "2026-12-02T10:02:00.000Z",
-   "observedAt": "2026-12-02T10:02:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "sa-r1-judge",
@@ -3207,20 +3221,6 @@
    "observedAt": "2026-12-02T08:03:00.000Z",
    "needsUser": false,
    "category": "cse-reviewer"
-  },
-  {
-   "agentId": "cf53b21e-eb22-4492-b4e9-a98c7b3192e2",
-   "name": "CSE Quick Check poster",
-   "role": "poster",
-   "agentStatus": "idle",
-   "status": "completed",
-   "title": "CSE Quick Check afternoon 16:00",
-   "detail": "16:00 Quick Check posted: one group live, one pending admin approval; 09:30 answer drops skipped, both copies still pending approval.",
-   "currentTask": "CSE Quick Check 16:00 poster and answer drop",
-   "lastHeartbeat": "2026-12-02T08:01:08.000Z",
-   "observedAt": "2026-12-02T08:01:46.000Z",
-   "needsUser": false,
-   "category": "CSE Reviewer"
   },
   {
    "agentId": "team-ic-r1-specialist",
@@ -4271,6 +4271,34 @@
    "observedAt": "2026-12-01T20:30:00.000Z",
    "needsUser": false,
    "category": "ghostnames team"
+  },
+  {
+   "agentId": "cfm-t3-generic",
+   "name": "CFM-T3 generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CFM-T3 generic solver",
+   "detail": "CFM-T3 generic solver completed: 11,106 bytes, 1,902 words, 115s (posted by job lead).",
+   "currentTask": "CFM-T3 token-fallback audit complete",
+   "lastHeartbeat": "2026-12-01T20:30:00.000Z",
+   "observedAt": "2026-12-01T20:30:00.000Z",
+   "needsUser": false,
+   "category": "ghostnames team"
+  },
+  {
+   "agentId": "cfm-t1-generic",
+   "name": "CFM-T1 generic solver",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CFM-T1 generic solver",
+   "detail": "Posted by cycle parent: CFM-T1 generic deliverable 13,256 bytes, 2,203 words, 200s, verified on disk.",
+   "currentTask": "CFM-T1 generic deliverable done",
+   "lastHeartbeat": "2026-12-01T20:06:00.000Z",
+   "observedAt": "2026-12-01T20:06:00.000Z",
+   "needsUser": false,
+   "category": "validation"
   }
  ]
 }
