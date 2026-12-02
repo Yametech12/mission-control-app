@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T15:05:00.000Z",
- "summary": "GT-293 Phase C: both build waves verified (276/276 tests, build succeeds). QA and screenshot specialist running; commit and deploy follow.",
+ "generatedAt": "2026-12-02T15:04:11.000Z",
+ "summary": "KM-S2 generic solver completed",
  "agents": [
   {
    "agentId": null,
@@ -947,24 +947,10 @@
    "agentStatus": "active",
    "status": "working",
    "title": "GT-293 Chatsuki Phase C visual",
-   "detail": "Waves 1 and 2 verified. Wave 3: independent QA, cat inventory re-check, production build, phone-width screenshots at 360 and 390.",
-   "currentTask": "Wave 3: QA, screenshots, then commit and deploy",
-   "lastHeartbeat": "2026-12-02T15:05:00.000Z",
-   "observedAt": "2026-12-02T15:05:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-293-qa",
-   "name": "gt-293-qa",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-293 QA and screenshots",
-   "detail": "Posted by job lead: QA specialist re-running the suite, re-verifying the cat inventory and hard rules, and capturing phone-width screenshots from the local production build.",
-   "currentTask": "Independent QA and screenshot capture",
-   "lastHeartbeat": "2026-12-02T15:05:00.000Z",
-   "observedAt": "2026-12-02T15:05:00.000Z",
+   "detail": "QA Part 1 all PASS. Wave 3b: temp harness renders the real DashboardPage for true header shots at 360 and 390, then cleans up.",
+   "currentTask": "Wave 3b: real dashboard header screenshots via temp harness",
+   "lastHeartbeat": "2026-12-02T15:10:00.000Z",
+   "observedAt": "2026-12-02T15:10:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -2943,6 +2929,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt-293-qa",
+   "name": "gt-293-qa",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-293 QA and screenshots",
+   "detail": "Posted by job lead: Part 1 all PASS (276/276 tests, tsc clean, hard rules, cat inventory, sign-out behavior). Landing shots good; dashboard shots showed the preview fixture header, being corrected in wave 3b.",
+   "currentTask": "QA complete; dashboard header shots superseded by wave 3b",
+   "lastHeartbeat": "2026-12-02T15:10:00.000Z",
+   "observedAt": "2026-12-02T15:10:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt-293-interactions",
    "name": "gt-293-interactions",
    "role": "builder",
@@ -2953,6 +2953,20 @@
    "currentTask": "Interactions complete",
    "lastHeartbeat": "2026-12-02T15:05:00.000Z",
    "observedAt": "2026-12-02T15:05:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T15:02:00.000Z",
+   "observedAt": "2026-12-02T15:02:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -2995,20 +3009,6 @@
    "currentTask": "Complete: b-phase-b-features.md filed",
    "lastHeartbeat": "2026-12-02T14:58:00.000Z",
    "observedAt": "2026-12-02T14:58:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check done, 0 new leads",
-   "lastHeartbeat": "2026-12-02T14:57:28.000Z",
-   "observedAt": "2026-12-02T14:57:28.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4327,20 +4327,6 @@
    "observedAt": "2026-12-02T06:44:00.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
-  },
-  {
-   "agentId": "team-routing-check-1070-coordinator",
-   "name": "Routing check Coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check 1070 Coordinator",
-   "detail": "Routing check 1070 Coordinator picks sealed (posted by cycle parent; Coordinator posted its own start and completion snapshots)",
-   "currentTask": "Cycle 1070 Coordinator picks sealed",
-   "lastHeartbeat": "2026-12-02T06:27:58.000Z",
-   "observedAt": "2026-12-02T06:30:42.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
