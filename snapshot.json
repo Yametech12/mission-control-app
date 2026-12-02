@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T19:26:31.000Z",
- "summary": "Ghostname Team improvement cycle 1133 started: tracker re-verification, no validation pick expected.",
+ "generatedAt": "2026-12-02T19:28:24.000Z",
+ "summary": "Ghostname Team improvement cycle 1133 done: no validation pick; tracker re-verified 59/14/6, scoreboard unchanged.",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1133",
-   "detail": "Re-verifying tracker 59/14/6; no non-deferred pick expected; routing check due cycle 1135.",
-   "currentTask": "Re-verify tracker and file cycle 1133 records",
-   "lastHeartbeat": "2026-12-02T19:26:31.000Z",
-   "observedAt": "2026-12-02T19:26:31.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2971,16 +2957,30 @@
    "category": "chatsuki"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1133",
+   "detail": "No validation pick; tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set); no routing check due; scoreboard unchanged.",
+   "currentTask": "Cycle 1133 filed; next cycle 1134, routing check on 1135",
+   "lastHeartbeat": "2026-12-02T19:28:24.000Z",
+   "observedAt": "2026-12-02T19:28:24.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent, exit 0.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T19:22:00.000Z",
-   "observedAt": "2026-12-02T19:22:00.000Z",
+   "lastHeartbeat": "2026-12-02T19:27:00.000Z",
+   "observedAt": "2026-12-02T19:27:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4337,20 +4337,6 @@
    "title": "IC-R2 Judge",
    "detail": "IC-R2 judge complete: Candidate A wins 8.25 vs 8.00.",
    "currentTask": "IC-R2 judged: A wins 8.25 vs 8.00",
-   "lastHeartbeat": "2026-12-02T09:00:00.000Z",
-   "observedAt": "2026-12-02T09:00:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "ic-r3-judge",
-   "name": "IC-R3 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "IC-R3 Judge",
-   "detail": "IC-R3 judge complete, carried by parent: Candidate A wins 8.50 vs 6.50.",
-   "currentTask": "IC-R3 judged: A wins 8.50 vs 6.50 (carried by parent)",
    "lastHeartbeat": "2026-12-02T09:00:00.000Z",
    "observedAt": "2026-12-02T09:00:00.000Z",
    "needsUser": false,
