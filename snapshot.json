@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T02:35:00.000Z",
- "summary": "Cycle 1053: Data Integrity Auditor retest, DIA-R2 solver pair running.",
+ "generatedAt": "2026-12-02T02:40:25.000Z",
+ "summary": "DIA R2 generic audit complete: VERITY snapshots 110 to 119 audited, 7 minor mismatches, sharpest finding is snapshot 119",
  "agents": [
   {
    "agentId": null,
@@ -939,20 +939,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-dia-r2-generic",
-   "name": "DIA R2 Generic",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "DIA-R2 generic solver",
-   "detail": "DIA-R2 generic solver running (VERITY snapshots 110 to 119 audit). Posted by cycle lead.",
-   "currentTask": "DIA-R2 audit from the task file only",
-   "lastHeartbeat": "2026-12-02T02:35:00.000Z",
-   "observedAt": "2026-12-02T02:35:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-dia-r2-specialist",
@@ -2915,6 +2901,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-dia-r2-generic",
+   "name": "DIA R2 Generic",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DIA R2 generic audit",
+   "detail": "DIA-R2 generic audit done: 10/10 moves and streaks pass; 3 revivals, none held; snap 119 fresh state, dead process",
+   "currentTask": "DIA-R2 audit complete",
+   "lastHeartbeat": "2026-12-02T02:40:25.000Z",
+   "observedAt": "2026-12-02T02:40:25.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran 10:36 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T02:37:02.000Z",
+   "observedAt": "2026-12-02T02:37:02.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-dia-r1-generic",
    "name": "DIA-R1 generic solver",
    "role": "auditor",
@@ -2941,20 +2955,6 @@
    "observedAt": "2026-12-02T02:33:30.000Z",
    "needsUser": false,
    "category": "ghostnam-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Watermark unchanged.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T02:32:00.000Z",
-   "observedAt": "2026-12-02T02:32:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "gt280-chatsuki-fix",
@@ -4297,20 +4297,6 @@
    "currentTask": "GT-267 complete; report written to GT-267-final-fix-report.md",
    "lastHeartbeat": "2026-12-01T10:32:00.000Z",
    "observedAt": "2026-12-01T10:32:00.000Z",
-   "needsUser": false,
-   "category": "thesis"
-  },
-  {
-   "agentId": "gt-268-v12-minor-fix",
-   "name": "gt-268-v12-minor-fix",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-268 v12 minor fix pass",
-   "detail": "Done: updateFields set, TOC field completed, Figure 9 fragment cropped, 87 pp, 0 list mismatches, verdict MINOR 1 (provenance note)",
-   "currentTask": "Complete, report filed",
-   "lastHeartbeat": "2026-12-01T10:24:00.000Z",
-   "observedAt": "2026-12-01T10:24:00.000Z",
    "needsUser": false,
    "category": "thesis"
   }
