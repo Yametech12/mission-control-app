@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T17:28:00.000Z",
- "summary": "Improvement cycle 1124 complete: no validation pick available, tracker verified 59/14/6, scoreboard unchanged; 197th routing check due cycle 1125.",
+ "generatedAt": "2026-12-02T17:32:00.000Z",
+ "summary": "Clipster MSM Thrasher clip 1 build started; downloading campaign assets.",
  "agents": [
   {
    "agentId": null,
@@ -953,6 +953,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "clipster-msm-clip1",
+   "name": "clipster-msm-clip-builder",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Clipster MSM Thrasher clip 1 build",
+   "detail": "Started: downloading campaign assets from Drive folders",
+   "currentTask": "Downloading Thrasher Verchuoso assets from Drive",
+   "lastHeartbeat": "2026-12-02T17:32:00.000Z",
+   "observedAt": "2026-12-02T17:32:00.000Z",
+   "needsUser": false,
+   "category": "clipping"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2943,6 +2957,20 @@
    "category": "chatsuki"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. Booking and order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T17:33:00.000Z",
+   "observedAt": "2026-12-02T17:33:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Ghostname Team Improvement Cycle",
    "role": "coordinator",
@@ -2955,20 +2983,6 @@
    "observedAt": "2026-12-02T17:28:00.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-02T17:27:00.000Z",
-   "observedAt": "2026-12-02T17:27:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-routing-panel-1120",
