@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T09:55:34.000Z",
- "summary": "Cycle 1088 judging the Subscriptions Auditor retest blind.",
+ "generatedAt": "2026-12-02T10:09:00.000Z",
+ "summary": "GT-286 Chatsuki scout complete: 0 blockers, 0 majors, 1 carried Minor (refund policy, owner decision), 5 nits. GT-280/282/283 fixes all verified live on production.",
  "agents": [
   {
    "agentId": null,
@@ -2887,16 +2887,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "ghostname-team-gt286-chatsuki-scout",
+   "name": "chatsuki-scout-gt286",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-286 Chatsuki Scout",
+   "detail": "Scout complete. Report filed: 0 blockers, 0 majors, 1 carried Minor, 5 nits (1 new: dead pulse-ring CSS). GT-280/282/283 all live, no regressions.",
+   "currentTask": "Complete: report at GT-20261202-286-reports/scout-report.md",
+   "lastHeartbeat": "2026-12-02T10:09:00.000Z",
+   "observedAt": "2026-12-02T10:09:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK: 0 new lead alerts, 0 rows fetched.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T09:52:30.000Z",
-   "observedAt": "2026-12-02T09:52:30.000Z",
+   "detail": "Lead check done: 0 new leads, 0 rows fetched, exit 0",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-02T09:57:00.000Z",
+   "observedAt": "2026-12-02T09:57:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4267,20 +4281,6 @@
    "title": "IC-T3 generic solver",
    "detail": "IC-T3 generic done: 10,776 bytes, 1,771 words, 101s, md5 691baa894c677896f0a9572452e3c83b (posted by cycle lead).",
    "currentTask": "IC-T3 generic run complete",
-   "lastHeartbeat": "2026-12-01T19:11:39.000Z",
-   "observedAt": "2026-12-01T19:11:39.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "ic-t3-specialist",
-   "name": "IC-T3 Specialist Solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "IC-T3 specialist solver",
-   "detail": "IC-T3 specialist done: 14,286 bytes, 2,372 words, 102s, md5 1765d1a6aee51a483410c75c7047e5a1 (posted by cycle lead).",
-   "currentTask": "IC-T3 specialist run complete",
    "lastHeartbeat": "2026-12-01T19:11:39.000Z",
    "observedAt": "2026-12-01T19:11:39.000Z",
    "needsUser": false,
