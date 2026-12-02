@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T00:23:00.000Z",
- "summary": "Chatsuki lead alert check done: no new leads",
+ "generatedAt": "2026-12-02T00:29:47.000Z",
+ "summary": "DRT-R1 blind judge started.",
  "agents": [
   {
    "agentId": null,
@@ -939,6 +939,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle-judge-drt-r1",
+   "name": "DRT R1 Judge",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "DRT-R1 blind judge",
+   "detail": "DRT-R1 blind judge started: scoring two rendering reports against the DRT-R1 brief.",
+   "currentTask": "Blind judging DRT-R1: scoring Candidate A vs Candidate B.",
+   "lastHeartbeat": "2026-12-02T00:29:47.000Z",
+   "observedAt": "2026-12-02T00:29:47.000Z",
+   "needsUser": false,
+   "category": "validation-loop"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team validation loop cycle 1044",
+   "detail": "Judging Device and Rendering Tester retest: 3 blind QA judges on sealed DRT-R1 to R3 pairs.",
+   "currentTask": "Judging DRT retest DRT-R1 to R3 blind (cycle 1044)",
+   "lastHeartbeat": "2026-12-02T00:29:00.000Z",
+   "observedAt": "2026-12-02T00:29:00.000Z",
+   "needsUser": false,
+   "category": "validation-loop"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2879,26 +2907,12 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Lead check complete, no new leads",
-   "lastHeartbeat": "2026-12-02T00:23:00.000Z",
-   "observedAt": "2026-12-02T00:23:00.000Z",
+   "detail": "Check done, exit 0: 0 new leads, 0 rows fetched. No alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T00:28:00.000Z",
+   "observedAt": "2026-12-02T00:28:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team validation cycle 1043",
-   "detail": "Cycle 1043 done: DRT-R1, DRT-R2, DRT-R3 sealed, SEAL_OK on second run (70 changed lines, 12 neutral files, 0 identity hits). Judging cycle 1044.",
-   "currentTask": "Cycle 1043 sealed; judging cycle 1044",
-   "lastHeartbeat": "2026-12-02T00:19:55.000Z",
-   "observedAt": "2026-12-02T00:19:55.000Z",
-   "needsUser": false,
-   "category": "validation"
   },
   {
    "agentId": "routing-check-1040-panel",
@@ -4271,6 +4285,20 @@
    "observedAt": "2026-12-01T08:50:00.000Z",
    "needsUser": false,
    "category": "validation"
+  },
+  {
+   "agentId": "team-improvement-cycle-panel",
+   "name": "Routing Check Panel",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check panel cycle 970",
+   "detail": "Panel picks filed: Watcher x3 (8-0), Data Integrity Auditor 6-2 and 7-1. Dashboard post failed on schema; carried by parent.",
+   "currentTask": "Panel picks filed for cycle 970",
+   "lastHeartbeat": "2026-12-01T08:38:00.000Z",
+   "observedAt": "2026-12-01T08:38:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   }
  ]
 }
