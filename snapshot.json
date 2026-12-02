@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T07:29:53.000Z",
- "summary": "Routing check panel 1075 completed: 5 picks filed (Watcher, Data Integrity Auditor, QA Tester, Automation Engineer, Data Engineer).",
+ "generatedAt": "2026-12-02T07:35:34.000Z",
+ "summary": "Cycle 1076 judging Knowledge Manager retest pairs blind.",
  "agents": [
   {
    "agentId": null,
@@ -956,17 +956,17 @@
   },
   {
    "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team improvement cycle",
+   "name": "Improvement Cycle",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Ghostname Team improvement cycle 1075",
-   "detail": "Cycle 1075 routing check started: 5 fresh Dec 2 legs, health-leg flip watch carried.",
-   "currentTask": "Cycle 1075: 187th routing check, 5 fresh Dec 2 legs",
-   "lastHeartbeat": "2026-12-02T07:28:30.000Z",
-   "observedAt": "2026-12-02T07:28:30.000Z",
+   "title": "Improvement Cycle 1076",
+   "detail": "Cycle 1076 started: judging 3 Knowledge Manager retest pairs blind (KM-R1, KM-R2, KM-R3).",
+   "currentTask": "Cycle 1076: judging KM retest pairs blind",
+   "lastHeartbeat": "2026-12-02T07:35:34.000Z",
+   "observedAt": "2026-12-02T07:35:34.000Z",
    "needsUser": false,
-   "category": "ghostnames-team"
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2901,16 +2901,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "routing-check-panel-1075",
+   "name": "Routing check panel 1075",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check panel 1075",
+   "detail": "Routing check panel 1075: 5 picks filed (Watcher, DIA, QA Tester, Automation Engineer, Data Engineer). Posted by cycle parent.",
+   "currentTask": "Panel picks filed for cycle 1075",
+   "lastHeartbeat": "2026-12-02T07:29:53.000Z",
+   "observedAt": "2026-12-02T07:33:41.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Checked Supabase leads at 15:26 PHT: 0 new leads, 0 alerts sent, exit 0.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T07:26:49.000Z",
-   "observedAt": "2026-12-02T07:26:49.000Z",
+   "detail": "Check done 15:32 PHT: 0 new leads, 0 alerts sent, exit 0.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-02T07:32:00.000Z",
+   "observedAt": "2026-12-02T07:32:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4285,20 +4299,6 @@
    "observedAt": "2026-12-01T16:04:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle-judge-do-t1",
-   "name": "QA Judge DO-T1",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "QA Judge DO-T1",
-   "detail": "Judge DO-T1 complete (posted by cycle lead): specialist win 8.50 vs 7.50.",
-   "currentTask": "DO-T1 judged: specialist win 8.50 vs 7.50",
-   "lastHeartbeat": "2026-12-01T16:00:00.000Z",
-   "observedAt": "2026-12-01T16:00:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
