@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T22:22:09.000Z",
- "summary": "Chatsuki lead alert check completed: 0 new leads.",
+ "generatedAt": "2026-12-02T22:30:00.000Z",
+ "summary": "CSE Quick Check 06:30 running: Numerical C1-N006, poster verified, Page post in progress.",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "cse-quick-check-6h",
+   "name": "CSE Quick Check 06:30",
+   "role": "poster",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CSE Quick Check 06:30",
+   "detail": "06:30 Quick Check running: Numerical C1-N006 poster built and verified, posting to CSE Page next.",
+   "currentTask": "Posting Dec 3 06:30 Quick Check, Numerical C1-N006",
+   "lastHeartbeat": "2026-12-02T22:30:00.000Z",
+   "observedAt": "2026-12-02T22:30:00.000Z",
+   "needsUser": false,
+   "category": "cse-reviewer"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2963,10 +2977,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T22:22:09.000Z",
-   "observedAt": "2026-12-02T22:22:09.000Z",
+   "detail": "Check complete: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404), lead feed OK.",
+   "currentTask": "Lead check complete",
+   "lastHeartbeat": "2026-12-02T22:27:30.000Z",
+   "observedAt": "2026-12-02T22:27:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
