@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T15:04:11.000Z",
- "summary": "KM-S2 generic solver completed",
+ "generatedAt": "2026-12-02T15:11:30.000Z",
+ "summary": "KM-S3 generic solver started.",
  "agents": [
   {
    "agentId": null,
@@ -941,18 +941,32 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "gt-293-coordinator",
-   "name": "gt-293-coordinator",
+   "agentId": "gt-294-coordinator",
+   "name": "gt-294-coordinator",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "GT-293 Chatsuki Phase C visual",
-   "detail": "QA Part 1 all PASS. Wave 3b: temp harness renders the real DashboardPage for true header shots at 360 and 390, then cleans up.",
-   "currentTask": "Wave 3b: real dashboard header screenshots via temp harness",
-   "lastHeartbeat": "2026-12-02T15:10:00.000Z",
-   "observedAt": "2026-12-02T15:10:00.000Z",
+   "title": "GT-294 Chatsuki full audit and fix",
+   "detail": "Audit started on baseline 995bc8e (GT-293). Six audit areas: pages, APIs, dashboard, codebase, runtime, responsive.",
+   "currentTask": "Starting full audit of live site and codebase",
+   "lastHeartbeat": "2026-12-02T15:12:00.000Z",
+   "observedAt": "2026-12-02T15:12:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-km-s3-generic",
+   "name": "KM-S3 generic solver",
+   "role": "researcher",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "KM-S3 generic solver",
+   "detail": "KM-S3 generic solver started: reconciling F6 pooled trades discrepancy from the brief only.",
+   "currentTask": "Reconciling F6 pooled-closed-trades discrepancy from brief only",
+   "lastHeartbeat": "2026-12-02T15:11:30.000Z",
+   "observedAt": "2026-12-02T15:11:30.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -960,13 +974,13 @@
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Improvement cycle 1111: KM-S2 solvers",
-   "detail": "Cycle 1111 started: KM-S2 solver pair dispatched (specialist from card plus skill, generic from task only).",
-   "currentTask": "Cycle 1111: Knowledge Manager retest 2 KM-S2 solvers",
-   "lastHeartbeat": "2026-12-02T14:56:25.000Z",
-   "observedAt": "2026-12-02T14:56:25.000Z",
+   "title": "Improvement cycle 1112: KM-S3 solvers",
+   "detail": "Cycle 1112 started: KM-S3 solver pair for Knowledge Manager retest 2",
+   "currentTask": "Cycle 1112: KM-S3 solvers for Knowledge Manager retest 2",
+   "lastHeartbeat": "2026-12-02T15:11:00.000Z",
+   "observedAt": "2026-12-02T15:11:00.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
+   "category": "ghostnameteam"
   },
   {
    "agentId": "gt-287-coordinator",
@@ -2817,20 +2831,6 @@
    "category": "MEXC Team"
   },
   {
-   "agentId": "team-km-s2-specialist",
-   "name": "KM-S2 Specialist Solver",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "KM-S2 Scheduler record",
-   "detail": "KM-S2 specialist solver started: building the Scheduler FLAGGED Approval queue record from the task brief only.",
-   "currentTask": "KM-S2 Scheduler FLAGGED record",
-   "lastHeartbeat": "2026-12-02T14:58:30.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
    "agentId": "sase-landing-portal-audit",
    "name": "Audit Coordinator",
    "role": "coordinator",
@@ -2929,6 +2929,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt-293-coordinator",
+   "name": "gt-293-coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-293 Chatsuki Phase C visual",
+   "detail": "Delivered and closed. Palette live (canvas #F8F6F1, raised #FAF8F5, accent #B83A2D), view transitions, header polish, sign-out confirmation. Deployment dpl_9esJ3KtD3pSo2t9BVVdSq6Vaqs7t READY.",
+   "currentTask": "GT-293 delivered and closed",
+   "lastHeartbeat": "2026-12-02T15:22:00.000Z",
+   "observedAt": "2026-12-02T15:22:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "gt-293-dashshots",
+   "name": "gt-293-dashshots",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-293 real dashboard header screenshots",
+   "detail": "Posted by job lead: complete. Real DashboardPage header captured at 360 and 390 plus the sign-out modal shot; temp harness deleted, tree verified clean.",
+   "currentTask": "Dashboard header screenshots complete",
+   "lastHeartbeat": "2026-12-02T15:22:00.000Z",
+   "observedAt": "2026-12-02T15:22:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt-293-qa",
    "name": "gt-293-qa",
    "role": "auditor",
@@ -2943,18 +2971,32 @@
    "category": "chatsuki"
   },
   {
-   "agentId": "gt-293-interactions",
-   "name": "gt-293-interactions",
+   "agentId": "team-km-s2-generic",
+   "name": "KM-S2 Generic Solver",
    "role": "builder",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "GT-293 transitions and header polish",
-   "detail": "Posted by job lead: complete. Ease-press on brief curve, view transitions with reduced-motion rule, header polish, sign-out confirmation at all entry points; 276/276 tests.",
-   "currentTask": "Interactions complete",
-   "lastHeartbeat": "2026-12-02T15:05:00.000Z",
-   "observedAt": "2026-12-02T15:05:00.000Z",
+   "title": "KM-S2 generic solver",
+   "detail": "KM-S2 generic record done (14,330 bytes, 2,474 words, 213s). Item posted by the job lead; solver posted its own snapshots too.",
+   "currentTask": "KM-S2 generic record done",
+   "lastHeartbeat": "2026-12-02T15:05:19.000Z",
+   "observedAt": "2026-12-02T15:09:36.000Z",
    "needsUser": false,
-   "category": "chatsuki"
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-km-s2-specialist",
+   "name": "KM-S2 Specialist Solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "KM-S2 specialist solver",
+   "detail": "KM-S2 specialist record done (17,814 bytes, 3,029 words, 496s). Item posted by the job lead; solver posted its own snapshots too.",
+   "currentTask": "KM-S2 specialist record done",
+   "lastHeartbeat": "2026-12-02T15:07:56.000Z",
+   "observedAt": "2026-12-02T15:09:36.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "chatsuki-lead-alert",
@@ -2965,8 +3007,22 @@
    "title": "Chatsuki lead alert check",
    "detail": "Check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T15:02:00.000Z",
-   "observedAt": "2026-12-02T15:02:00.000Z",
+   "lastHeartbeat": "2026-12-02T15:07:05.000Z",
+   "observedAt": "2026-12-02T15:07:05.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "gt-293-interactions",
+   "name": "gt-293-interactions",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-293 transitions and header polish",
+   "detail": "Posted by job lead: complete. Ease-press on brief curve, view transitions with reduced-motion rule, header polish, sign-out confirmation at all entry points; 276/276 tests.",
+   "currentTask": "Interactions complete",
+   "lastHeartbeat": "2026-12-02T15:05:00.000Z",
+   "observedAt": "2026-12-02T15:05:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4271,62 +4327,6 @@
    "observedAt": "2026-12-02T06:58:00.000Z",
    "needsUser": false,
    "category": "validation-loop"
-  },
-  {
-   "agentId": "team-knowledge-manager-generic",
-   "name": "Knowledge Manager (generic solver)",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "KM-R2 generic solver",
-   "detail": "KM-R2 generic done: record 12,505 bytes, md5 d13e4795, 2,178 words, 81s; posted by parent in completion snapshot.",
-   "currentTask": "KM-R2 record delivered and parent-verified",
-   "lastHeartbeat": "2026-12-02T06:49:45.000Z",
-   "observedAt": "2026-12-02T06:49:45.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "team-knowledge-manager-specialist",
-   "name": "Knowledge Manager (specialist solver)",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "KM-R2 specialist solver",
-   "detail": "KM-R2 specialist done: record 13,890 bytes, md5 f4ee98d9, 2,456 words, 75s; posted by parent in completion snapshot.",
-   "currentTask": "KM-R2 record delivered and parent-verified",
-   "lastHeartbeat": "2026-12-02T06:49:45.000Z",
-   "observedAt": "2026-12-02T06:49:45.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "km-r1-generic",
-   "name": "KM-R1 generic",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "KM-R1 generic solver",
-   "detail": "KM-R1 generic done: record 14,253 bytes, 2,456 words, 79s; both conflicts flagged in the record. Posted by parent.",
-   "currentTask": "KM-R1 generic record complete",
-   "lastHeartbeat": "2026-12-02T06:41:55.000Z",
-   "observedAt": "2026-12-02T06:44:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
-   "agentId": "km-r1-specialist",
-   "name": "KM-R1 specialist",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "KM-R1 specialist solver",
-   "detail": "KM-R1 specialist done: record 14,750 bytes, 2,502 words, 121s; both conflicts flagged in the record. Posted by parent.",
-   "currentTask": "KM-R1 specialist record complete",
-   "lastHeartbeat": "2026-12-02T06:42:33.000Z",
-   "observedAt": "2026-12-02T06:44:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   }
  ]
 }
