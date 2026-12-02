@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T08:28:50.000Z",
- "summary": "Cycle 1080 running: 188th routing check, 5 fresh Dec 2 legs",
+ "generatedAt": "2026-12-02T08:33:24.000Z",
+ "summary": "Cycle 1080 done: routing check 188th scored 4 of 5, no rule added, scoreboard 54/13/12",
  "agents": [
   {
    "agentId": null,
@@ -953,20 +953,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1080",
-   "detail": "Routing check 188th running: 5 fresh Dec 2 legs, health-leg QA Tester watch carried",
-   "currentTask": "Routing check cycle 1080: gathering fresh legs",
-   "lastHeartbeat": "2026-12-02T08:28:50.000Z",
-   "observedAt": "2026-12-02T08:28:50.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2901,16 +2887,44 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1080",
+   "detail": "Routing check 188th done: 4 of 5 (miss health leg, panel DIA 5-2-1); no rule added; sealing cycle 1081",
+   "currentTask": "Cycle 1080 complete",
+   "lastHeartbeat": "2026-12-02T08:33:24.000Z",
+   "observedAt": "2026-12-02T08:33:24.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "routing-check-panel-1080",
+   "name": "Routing check panel 1080",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check panel 1080",
+   "detail": "Panel 1080 done (parent-carried record; panel start snapshot failed on schema, completion posted by panel)",
+   "currentTask": "Panel 1080 complete",
+   "lastHeartbeat": "2026-12-02T08:33:24.000Z",
+   "observedAt": "2026-12-02T08:33:24.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert check",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
+   "detail": "Check complete: 0 new leads, 0 rows fetched, no alerts sent.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T08:27:03.000Z",
-   "observedAt": "2026-12-02T08:27:03.000Z",
+   "lastHeartbeat": "2026-12-02T08:32:00.000Z",
+   "observedAt": "2026-12-02T08:32:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3375,20 +3389,6 @@
    "observedAt": "2026-12-02T04:41:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "routing-panel-1060",
-   "name": "routing-panel-1060",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing panel cycle 1060",
-   "detail": "Panel picks filed for cycle 1060: Watcher 6-2, Data Integrity Auditor 6-1-1, Watcher 5-2-1, Watcher 6-1-1, Data Engineer 6-1-1.",
-   "currentTask": "Panel picks filed for RC-T1 to RC-T5",
-   "lastHeartbeat": "2026-12-02T04:30:03.000Z",
-   "observedAt": "2026-12-02T04:30:03.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "cse-qc-reel-1215",
@@ -4285,20 +4285,6 @@
    "observedAt": "2026-12-01T17:33:57.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
-  },
-  {
-   "agentId": "km-t1-generic",
-   "name": "KM-T1 generic",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "KM-T1 generic solver",
-   "detail": "KM-T1 generic done (posted by parent): 14,073 bytes, 2,270 words, 371s end to end; 11 entries, all 7 sections in order.",
-   "currentTask": "KM-T1 deliverable filed and verified",
-   "lastHeartbeat": "2026-12-01T17:27:00.000Z",
-   "observedAt": "2026-12-01T17:27:00.000Z",
-   "needsUser": false,
-   "category": "team-improvement"
   }
  ]
 }
