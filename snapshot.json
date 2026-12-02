@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T03:46:42.000Z",
- "summary": "DIA-R2 blind judging complete: B wins 8.75 vs A 7.50, decided by the snapshot 112 volume-share reconciliation.",
+ "generatedAt": "2026-12-02T03:51:00.000Z",
+ "summary": "GT-285 complete: four full-question suggestion chips live in the Chatsuki chat widget, tap-through verified at 360px.",
  "agents": [
   {
    "agentId": null,
@@ -939,34 +939,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "gt285-chips",
-   "name": "Chat Suggestions GT-285",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-285 chat suggestion chips",
-   "detail": "Started: reading ChatWidget and wiring suggestion chips into the chat panel.",
-   "currentTask": "Reading ChatWidget.tsx and planning the chips implementation",
-   "lastHeartbeat": "2026-12-02T03:45:00.000Z",
-   "observedAt": "2026-12-02T03:45:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt284-dashboard",
-   "name": "gt284-dashboard",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Chatsuki dashboard plan and improve (GT-284)",
-   "detail": "GT-284 started: scouting the client dashboard, writing the roadmap plan, then safe fixes only.",
-   "currentTask": "Scouting current client dashboard components",
-   "lastHeartbeat": "2026-12-02T03:44:00.000Z",
-   "observedAt": "2026-12-02T03:44:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "gt283-animator",
@@ -2929,16 +2901,44 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt285-chips",
+   "name": "Chat Suggestions GT-285",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-285 chat suggestion chips",
+   "detail": "Done and live: 4 question chips above the composer, hide after first send. Commit 98c6211, deployment dpl_GersHp39bVZHCDBao9xcCoJEkanZ READY, tests 158/158.",
+   "currentTask": "Complete: chips shipped and verified live",
+   "lastHeartbeat": "2026-12-02T03:51:00.000Z",
+   "observedAt": "2026-12-02T03:51:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "gt284-dashboard",
+   "name": "gt284-dashboard",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki dashboard plan and improve (GT-284)",
+   "detail": "Plan written (additions, 12 limitations, 3 phases, self-service section). 4 safe fixes shipped: commit c6d52f7, deployment dpl_jBmMNSpffJePuKMcmbppbm7g6Bgx READY, tests 158/158, live verified.",
+   "currentTask": "GT-284 complete",
+   "lastHeartbeat": "2026-12-02T03:49:41.000Z",
+   "observedAt": "2026-12-02T03:49:41.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alert(s), 0 row(s) fetched. Exit 0.",
-   "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-12-02T03:42:00.000Z",
-   "observedAt": "2026-12-02T03:42:00.000Z",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. No new leads.",
+   "currentTask": "Lead check complete, no new leads",
+   "lastHeartbeat": "2026-12-02T03:48:00.000Z",
+   "observedAt": "2026-12-02T03:48:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4299,34 +4299,6 @@
    "observedAt": "2026-12-01T11:31:00.000Z",
    "needsUser": false,
    "category": "cse"
-  },
-  {
-   "agentId": "it-t3-specialist",
-   "name": "IT-T3 specialist solver",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "IT-T3 specialist solver",
-   "detail": "IT-T3 specialist done: audit 8,418 bytes, 1,326 words, 61s, live verify.py script. Posted by parent in completion snapshot.",
-   "currentTask": "IT-T3 audit complete",
-   "lastHeartbeat": "2026-12-01T11:08:01.000Z",
-   "observedAt": "2026-12-01T11:08:01.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
-  },
-  {
-   "agentId": "it-t3-generic",
-   "name": "IT-T3 generic solver",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "IT-T3 generic solver",
-   "detail": "IT-T3 generic done: audit 6,982 bytes, 1,105 words, 35s. Posted by parent in completion snapshot.",
-   "currentTask": "IT-T3 audit complete",
-   "lastHeartbeat": "2026-12-01T11:08:01.000Z",
-   "observedAt": "2026-12-01T11:08:01.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
   }
  ]
 }
