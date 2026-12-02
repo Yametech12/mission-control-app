@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T05:52:00.000Z",
- "summary": "Cycle 1066 done: Bookkeeper retest BK-R2 pair collected and parent-verified.",
+ "generatedAt": "2026-12-02T05:57:00.000Z",
+ "summary": "BK-R3 specialist run started: building December subscription inventory as of Dec 2, 2026.",
  "agents": [
   {
    "agentId": null,
@@ -939,6 +939,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "team-improvement-cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1067",
+   "detail": "Cycle 1067 running: Bookkeeper retest BK-R3 solver pair dispatched; sealing after BK-R3, judging after sealing.",
+   "currentTask": "Cycle 1067: BK-R3 solver pair running",
+   "lastHeartbeat": "2026-12-02T05:56:05.000Z",
+   "observedAt": "2026-12-02T05:56:05.000Z",
+   "needsUser": false,
+   "category": "improvement-cycle"
+  },
+  {
+   "agentId": "team-bk-r3-generic",
+   "name": "bk-r3-generic",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "BK-R3 generic solver",
+   "detail": "BK-R3 generic solver running (posted by cycle lead).",
+   "currentTask": "BK-R3 inventory from task file only",
+   "lastHeartbeat": "2026-12-02T05:56:05.000Z",
+   "observedAt": "2026-12-02T05:56:05.000Z",
+   "needsUser": false,
+   "category": "improvement-cycle"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2901,30 +2929,16 @@
    "category": "ghostname-team"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1066: Bookkeeper retest BK-R2",
-   "detail": "BK-R2 pair verified (specialist 7,888 bytes, 1,563 words, 166s; generic 8,143 bytes, 1,580 words, 225s). Both agree books do NOT close. No verdict; BK-R3 next.",
-   "currentTask": "Cycle 1066 complete",
-   "lastHeartbeat": "2026-12-02T05:52:00.000Z",
-   "observedAt": "2026-12-02T05:52:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean, exit 0: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-02T05:46:58.000Z",
-   "observedAt": "2026-12-02T05:46:58.000Z",
+   "detail": "Check done, 0 new leads, 0 alerts sent. Exit 0.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T05:52:00.000Z",
+   "observedAt": "2026-12-02T05:52:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4271,6 +4285,20 @@
    "observedAt": "2026-12-01T15:05:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "do-t2-generic-solver",
+   "name": "DO-T2 generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DO-T2 generic solver",
+   "detail": "DO-T2 generic plan delivered (posted by parent): 6,599 bytes, 1,117 words, 86s.",
+   "currentTask": "DO-T2 generic plan delivered",
+   "lastHeartbeat": "2026-12-01T14:49:03.000Z",
+   "observedAt": "2026-12-01T14:53:00.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
   }
  ]
 }
