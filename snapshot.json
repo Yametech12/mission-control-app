@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-02T15:52:00.000Z",
- "summary": "Chatsuki lead alert check completed: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-12-02T15:58:00.000Z",
+ "summary": "Cycle 1116 done: no validation pick available; scoreboard unchanged 59/14/6; owner call on the deferred set is the blocker.",
  "agents": [
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "attention",
+   "title": "Improvement cycle 1116",
+   "detail": "Cycle 1116 done: no non-deferred pick; 6 unvalidated are the deferred set (rows 57, 59, 61, 63, 64, 65); owner call needed.",
+   "currentTask": "Cycle 1116 done: blocked on owner call for the deferred set",
+   "lastHeartbeat": "2026-12-02T15:58:00.000Z",
+   "observedAt": "2026-12-02T15:58:00.000Z",
+   "needsUser": true,
+   "category": "ghostnameteam"
+  },
   {
    "agentId": null,
    "name": "Memory daily backup to Google Drive",
@@ -2916,31 +2930,17 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T15:52:00.000Z",
-   "observedAt": "2026-12-02T15:52:00.000Z",
+   "detail": "No new leads. 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Check complete, no new leads",
+   "lastHeartbeat": "2026-12-02T15:57:00.000Z",
+   "observedAt": "2026-12-02T15:57:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1115: routing check 195",
-   "detail": "Cycle 1115 routing check 195 done: 2 of 5. Rules 78, 83, 80 stand; watches convert to substance-change watches.",
-   "currentTask": "Cycle 1115 done: routing check 195 scored 2 of 5",
-   "lastHeartbeat": "2026-12-02T15:51:00.000Z",
-   "observedAt": "2026-12-02T15:51:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-improvement-cycle-panel-1115",
@@ -4313,6 +4313,20 @@
    "observedAt": "2026-12-02T08:03:00.000Z",
    "needsUser": false,
    "category": "cse-reviewer"
+  },
+  {
+   "agentId": "team-ic-r1-specialist",
+   "name": "IC-R1 Specialist",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "IC-R1 specialist solver",
+   "detail": "IC-R1 specialist done: 12,427 bytes, 2,128 words, 59s, 0 em/en dashes.",
+   "currentTask": "IC-R1 specialist record delivered",
+   "lastHeartbeat": "2026-12-02T07:53:36.000Z",
+   "observedAt": "2026-12-02T07:53:36.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   }
  ]
 }
