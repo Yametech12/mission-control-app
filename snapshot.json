@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T06:22:00.000Z",
- "summary": "Chatsuki lead alert check done: 0 new leads.",
+ "generatedAt": "2026-12-02T06:30:42.000Z",
+ "summary": "Cycle 1070 routing check (186th) done: 4 of 5",
  "agents": [
   {
    "agentId": null,
@@ -2873,32 +2873,60 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1070",
+   "detail": "Cycle 1070 routing check done: 4 of 5 (miss health leg, panel DIA 4-1-1-1-1 vs Coordinator Watcher rule 81); no rule added, flip watch set for cycle 1075",
+   "currentTask": "Cycle 1070 routing check complete: 4 of 5",
+   "lastHeartbeat": "2026-12-02T06:30:42.000Z",
+   "observedAt": "2026-12-02T06:30:42.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-routing-check-1070-coordinator",
+   "name": "Routing check Coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check 1070 Coordinator",
+   "detail": "Routing check 1070 Coordinator picks sealed (posted by cycle parent; Coordinator posted its own start and completion snapshots)",
+   "currentTask": "Cycle 1070 Coordinator picks sealed",
+   "lastHeartbeat": "2026-12-02T06:27:58.000Z",
+   "observedAt": "2026-12-02T06:30:42.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-routing-check-1070-panel",
+   "name": "Routing check panel",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check 1070 panel",
+   "detail": "Routing check 1070 panel picks filed (posted by cycle parent; panel posted its own start and completion snapshots)",
+   "currentTask": "Cycle 1070 panel picks filed",
+   "lastHeartbeat": "2026-12-02T06:29:09.000Z",
+   "observedAt": "2026-12-02T06:30:42.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. No new leads.",
-   "currentTask": "Lead check complete",
-   "lastHeartbeat": "2026-12-02T06:22:00.000Z",
-   "observedAt": "2026-12-02T06:22:00.000Z",
+   "detail": "Check done, 0 new leads, 0 alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T06:27:00.000Z",
+   "observedAt": "2026-12-02T06:27:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "bk-r3-judge-1069",
-   "name": "BK-R3 judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "BK-R3 judge (cycle 1069)",
-   "detail": "BK-R3 judge done: A wins 8.75 vs 5.75 (posted by cycle lead).",
-   "currentTask": "BK-R3 judged: A wins 8.75 vs 5.75",
-   "lastHeartbeat": "2026-12-02T06:21:18.000Z",
-   "observedAt": "2026-12-02T06:21:18.000Z",
-   "needsUser": false,
-   "category": "validation"
   },
   {
    "agentId": "team-bk-r3-specialist",
@@ -4243,34 +4271,6 @@
    "observedAt": "2026-12-01T15:12:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-274-logo-header",
-   "name": "gt-274-logo-header",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-274 Chatsuki logo integration and header pass",
-   "detail": "GT-274 done: cat badge in all brand assets, pills 44px, CTA label centered (8.5px offset to 0.00), wink patch removed, tests 158/158, commit 531531a",
-   "currentTask": "Complete: committed 531531a, ready for parent deploy",
-   "lastHeartbeat": "2026-12-01T15:12:00.000Z",
-   "observedAt": "2026-12-01T15:12:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "do-t3-generic-solver",
-   "name": "DO-T3 Generic Solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DO-T3 generic solver",
-   "detail": "DO-T3 generic done: record 7,849 bytes, 1,273 words, 75s, 10 of 10 rubric checks.",
-   "currentTask": "DO-T3 generic record delivered",
-   "lastHeartbeat": "2026-12-01T15:08:30.000Z",
-   "observedAt": "2026-12-01T15:10:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
