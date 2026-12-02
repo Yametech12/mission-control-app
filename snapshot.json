@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T10:36:00.000Z",
- "summary": "Chatsuki scout cycle 3 in progress.",
+ "generatedAt": "2026-12-02T10:39:00.000Z",
+ "summary": "Chatsuki scout cycle 3 complete: clean, no new findings.",
  "agents": [
   {
    "agentId": null,
@@ -939,20 +939,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "chatsuki-scout-cycle",
-   "name": "Chatsuki Scout Cycle",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Chatsuki Scout Cycle 3",
-   "detail": "Chatsuki scout cycle 3 started: probing landing, pricing, chat API, desk, domains and backend.",
-   "currentTask": "Scouting chatsuki.vercel.app frontend and backend, cycle 3",
-   "lastHeartbeat": "2026-12-02T10:36:00.000Z",
-   "observedAt": "2026-12-02T10:36:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2887,6 +2873,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-scout-cycle",
+   "name": "Chatsuki Scout Cycle",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki Scout Cycle 3",
+   "detail": "Chatsuki scout cycle 3 complete: clean cycle, 0 Blockers, 0 Majors, 1 known Minor and 6 known Nits unchanged. No owner message.",
+   "currentTask": "Cycle 3 complete: clean, 0 Blockers, 0 Majors, known Minor and 6 Nits unchanged.",
+   "lastHeartbeat": "2026-12-02T10:39:00.000Z",
+   "observedAt": "2026-12-02T10:39:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki Lead Alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done, exit 0: 0 new leads, 0 rows fetched. No alerts sent.",
+   "currentTask": "Lead alert check done, no new leads",
+   "lastHeartbeat": "2026-12-02T10:38:00.000Z",
+   "observedAt": "2026-12-02T10:38:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Team Improvement Cycle",
    "role": "coordinator",
@@ -2913,20 +2927,6 @@
    "observedAt": "2026-12-02T10:35:00.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran 18:31 PHT, exit 0: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Lead alert check complete, no new leads",
-   "lastHeartbeat": "2026-12-02T10:32:00.000Z",
-   "observedAt": "2026-12-02T10:32:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "crt-retest2-s1-generic",
@@ -4267,20 +4267,6 @@
    "title": "SA-T2 generic solver",
    "detail": "SA-T2 generic done: 6,119 bytes, 1,111 words, 73s. Carried by parent in completion snapshot.",
    "currentTask": "SA-T2 generic run complete",
-   "lastHeartbeat": "2026-12-01T21:32:45.000Z",
-   "observedAt": "2026-12-01T21:32:45.000Z",
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
-   "agentId": "team-validation-sa-t2-specialist",
-   "name": "SA-T2 specialist solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "SA-T2 specialist solver",
-   "detail": "SA-T2 specialist done: 5,980 bytes, 1,059 words, 74s. Carried by parent in completion snapshot.",
-   "currentTask": "SA-T2 specialist run complete",
    "lastHeartbeat": "2026-12-01T21:32:45.000Z",
    "observedAt": "2026-12-01T21:32:45.000Z",
    "needsUser": false,
