@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T21:42:05.000Z",
- "summary": "Chatsuki lead alert check done: 0 new leads.",
+ "generatedAt": "2026-12-02T21:52:00.000Z",
+ "summary": "Routing check 1145 panel completed",
  "agents": [
   {
    "agentId": null,
@@ -981,6 +981,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 1145: 201st routing check",
+   "detail": "Cycle 1145 started: 201st routing check, 5 fresh Dec 3 legs filed, panel judging in flight.",
+   "currentTask": "Cycle 1145: 201st routing check, panel judging in flight",
+   "lastHeartbeat": "2026-12-02T21:50:00.000Z",
+   "observedAt": "2026-12-02T21:50:00.000Z",
+   "needsUser": false,
+   "category": "ghostame-team"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2971,32 +2985,32 @@
    "category": "chatsuki"
   },
   {
+   "agentId": "routing-panel-1145",
+   "name": "Routing check panel 1145",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check 1145 panel",
+   "detail": "Panel done: Watcher 6-2, Data Integrity Auditor 6-2 and 5-3, Data Analyst 5-3, Data Engineer 7-1. All triggers verified verbatim.",
+   "currentTask": "Panel picks filed for routing check 1145",
+   "lastHeartbeat": "2026-12-02T21:52:00.000Z",
+   "observedAt": "2026-12-02T21:52:00.000Z",
+   "needsUser": false,
+   "category": "ghostame-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alert(s), 0 row(s) fetched. Exit 0.",
-   "currentTask": "Lead alert check complete.",
-   "lastHeartbeat": "2026-12-02T21:42:05.000Z",
-   "observedAt": "2026-12-02T21:42:05.000Z",
+   "detail": "Check done, 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead poll complete",
+   "lastHeartbeat": "2026-12-02T21:47:05.000Z",
+   "observedAt": "2026-12-02T21:47:05.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle 1144",
-   "detail": "Cycle 1144: no validation pick; tracker verified 59 validated, 14 flagged, 6 unvalidated; deferred set rows 57, 59, 61, 63, 64, 65; scoreboard unchanged; 201st routing check on cycle 1145.",
-   "currentTask": "Cycle 1144 complete: no validation pick available",
-   "lastHeartbeat": "2026-12-02T21:36:47.000Z",
-   "observedAt": "2026-12-02T21:36:47.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-routing-panel-1135",
