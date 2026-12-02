@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T11:01:31.000Z",
- "summary": "Cycle 1092 done: CRT-S3 pair collected and parent-verified; sealing cycle 1093, judging cycle 1094.",
+ "generatedAt": "2026-12-02T11:05:00.000Z",
+ "summary": "Chatsuki lead alert check complete: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2873,6 +2873,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki Lead Alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki Lead Alert Check",
+   "detail": "Lead alert check complete: 0 new leads, 0 alerts sent.",
+   "currentTask": "Lead alert check complete, 0 new leads",
+   "lastHeartbeat": "2026-12-02T11:05:00.000Z",
+   "observedAt": "2026-12-02T11:05:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-crt-s3-generic",
    "name": "CRT-S3 Generic Solver",
    "role": "auditor",
@@ -2913,20 +2927,6 @@
    "observedAt": "2026-12-02T11:01:31.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check done: 0 new lead alerts, 0 rows fetched. Exit 0.",
-   "currentTask": "Chatsuki lead alert check done, 0 new leads",
-   "lastHeartbeat": "2026-12-02T10:58:00.000Z",
-   "observedAt": "2026-12-02T10:58:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "chatsuki-scout-cycle",
