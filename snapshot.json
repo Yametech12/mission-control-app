@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T16:24:13.000Z",
- "summary": "GT-296 started: Test Your Bot gets its own dashboard tab in Chatsuki, building on the ce69c6f baseline.",
+ "generatedAt": "2026-12-02T16:31:33.000Z",
+ "summary": "GT-296 delivered: Test Your Bot now has its own dashboard tab, live on chatsuki.vercel.app (commit 07d04a7, deployment READY, tests 282/282).",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "gt-296-coordinator",
-   "name": "gt-296-coordinator",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-296 Test Your Bot dashboard tab",
-   "detail": "Started: reading the dashboard code and planning the new Test your bot tab.",
-   "currentTask": "Reading RealDashboard.tsx and planning the tab change",
-   "lastHeartbeat": "2026-12-02T16:24:13.000Z",
-   "observedAt": "2026-12-02T16:24:13.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "gt-294-coordinator",
@@ -2943,16 +2929,44 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt-296-coordinator",
+   "name": "gt-296-coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-296 Test Your Bot dashboard tab",
+   "detail": "Delivered and live: commit 07d04a7, deployment dpl_EKZVd6iq2ZksssGvbUbjQ7YUAQ8C READY, 282/282 tests. Sandbox has one home on its own tab; screenshots in the job reports folder.",
+   "currentTask": "Complete: final report filed, job record closed",
+   "lastHeartbeat": "2026-12-02T16:31:33.000Z",
+   "observedAt": "2026-12-02T16:31:33.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 1119",
+   "detail": "No validation pick available. Tracker recount 59 validated, 14 flagged, 6 unvalidated; the 6 are the deferred set. Scoreboard unchanged.",
+   "currentTask": "Cycle 1119 complete: blocked state logged, no validation run",
+   "lastHeartbeat": "2026-12-02T16:27:38.000Z",
+   "observedAt": "2026-12-02T16:27:38.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T16:23:00.000Z",
-   "observedAt": "2026-12-02T16:23:00.000Z",
+   "detail": "Check ran OK, 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check done, no new leads",
+   "lastHeartbeat": "2026-12-02T16:27:00.000Z",
+   "observedAt": "2026-12-02T16:27:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4313,34 +4327,6 @@
    "observedAt": "2026-12-02T08:04:28.000Z",
    "needsUser": false,
    "category": "validation"
-  },
-  {
-   "agentId": "cse-quick-check-1600",
-   "name": "CSE Quick Check 16:00",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Quick Check 16:00",
-   "detail": "09:30 answer (D, 24) dropped on Page, verified; both 09:30 group copies still pending so drops skipped. New Verbal C1-V020 posted to Page (D, calm), hook 9; group 832426539069120 live, 1462849333798229 pending.",
-   "currentTask": "Done: Page post live, group copies done, logs updated",
-   "lastHeartbeat": "2026-12-02T08:03:00.000Z",
-   "observedAt": "2026-12-02T08:03:00.000Z",
-   "needsUser": false,
-   "category": "cse-reviewer"
-  },
-  {
-   "agentId": "team-ic-r1-specialist",
-   "name": "IC-R1 Specialist",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "IC-R1 specialist solver",
-   "detail": "IC-R1 specialist done: 12,427 bytes, 2,128 words, 59s, 0 em/en dashes.",
-   "currentTask": "IC-R1 specialist record delivered",
-   "lastHeartbeat": "2026-12-02T07:53:36.000Z",
-   "observedAt": "2026-12-02T07:53:36.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
