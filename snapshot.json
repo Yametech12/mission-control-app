@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T07:41:00.000Z",
- "summary": "Cycle 1076 done: Knowledge Manager retest judged blind, 8.67 vs 8.42, 2 wins 1 loss, not a clear win; card rewritten (rewrite 2).",
+ "generatedAt": "2026-12-02T07:48:00.000Z",
+ "summary": "Cycle 1077 running: Incident Commander retest opened.",
  "agents": [
   {
    "agentId": null,
@@ -953,6 +953,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 1077: Incident Commander retest",
+   "detail": "Cycle 1077 started: Incident Commander retest (row 77, rewrite 1). Filing IC-R1 to IC-R3 tasks, dispatching IC-R1 solver pair.",
+   "currentTask": "Cycle 1077: Incident Commander retest, IC-R1 pair",
+   "lastHeartbeat": "2026-12-02T07:48:00.000Z",
+   "observedAt": "2026-12-02T07:48:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2888,31 +2902,17 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new leads, 0 rows fetched, no alerts needed.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T07:42:00.000Z",
-   "observedAt": "2026-12-02T07:42:00.000Z",
+   "detail": "Check complete: 0 new leads, 0 rows fetched. No alerts sent.",
+   "currentTask": "Lead check complete",
+   "lastHeartbeat": "2026-12-02T07:47:00.000Z",
+   "observedAt": "2026-12-02T07:47:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement Cycle 1076",
-   "detail": "Cycle 1076 done: KM retest 8.67 vs 8.42, 2 wins 1 loss, not a clear win; card rewritten (rewrite 2), standards 14-18 added.",
-   "currentTask": "Cycle 1076 complete: KM retest judged, card rewritten",
-   "lastHeartbeat": "2026-12-02T07:41:00.000Z",
-   "observedAt": "2026-12-02T07:41:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "km-r1-judge",
@@ -4285,6 +4285,20 @@
    "observedAt": "2026-12-01T16:43:00.000Z",
    "needsUser": false,
    "category": "validation"
+  },
+  {
+   "agentId": "team-fulfillment-operator-generic",
+   "name": "fo-t1-generic",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "FO-T1 generic solver",
+   "detail": "Posted by parent: FO-T1 generic complete, 4,472 bytes, 760 words, 95.48s, parent-verified.",
+   "currentTask": "FO-T1 complete",
+   "lastHeartbeat": "2026-12-01T16:12:00.000Z",
+   "observedAt": "2026-12-01T16:12:00.000Z",
+   "needsUser": false,
+   "category": "ghostnames"
   }
  ]
 }
