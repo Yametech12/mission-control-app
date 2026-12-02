@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T23:58:07.000Z",
- "summary": "DRT-R3 verification started: ClinicFlow use.ai items 1 to 4 at browser level in the pre-fix state.",
+ "generatedAt": "2026-12-02T00:12:00.000Z",
+ "summary": "Training sprint Day 5 checkpoint started: locked-test single read under frozen protocol.",
  "agents": [
   {
    "agentId": null,
@@ -2649,32 +2649,18 @@
    "category": "validation"
   },
   {
-   "agentId": "team-validation-generic",
-   "name": "Generic Solver",
-   "role": "auditor",
+   "agentId": "sprint-daily-checkpoint",
+   "name": "Sprint Daily Checkpoint",
+   "role": "monitor",
    "agentStatus": "active",
    "status": "working",
-   "title": "DRT-R3 verification started",
-   "detail": "DRT-R3 started: measuring ClinicFlow items 1 to 4 at commit 286e65f across 360 to 1440, light and dark.",
-   "currentTask": "DRT-R3 verification of ClinicFlow items 1 to 4 at commit 286e65f",
-   "lastHeartbeat": "2026-12-01T23:58:30.000Z",
+   "title": "Sprint Day 5 checkpoint",
+   "detail": "Day 5 of 7: single locked-test read for GT-191 cfg 0 theta 0.0060. Pre-read hash gate pending; Day 4 verified done Dec 1.",
+   "currentTask": "Day 5 single locked-test read",
+   "lastHeartbeat": "2026-12-02T00:12:00.000Z",
    "observedAt": null,
    "needsUser": false,
-   "category": "validation"
-  },
-  {
-   "agentId": "team-device-rendering-tester",
-   "name": "Device and Rendering Tester",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "DRT-R3 verification started",
-   "detail": "DRT-R3 started: scratch checkout of clinicflow-connect 286e65f served locally, measuring items 1 to 4 across 360 to 1440 light and dark.",
-   "currentTask": "DRT-R3 verification of ClinicFlow use.ai items 1 to 4 at browser level",
-   "lastHeartbeat": "2026-12-01T23:58:07.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "validation"
+   "category": "training-sprint"
   },
   {
    "agentId": "sase-landing-portal-audit",
@@ -2893,10 +2879,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, 0 new leads, 0 alerts sent. Watermark unchanged.",
+   "detail": "Check done 08:01 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-01T23:57:05.000Z",
-   "observedAt": "2026-12-01T23:57:05.000Z",
+   "lastHeartbeat": "2026-12-02T00:05:00.000Z",
+   "observedAt": "2026-12-02T00:05:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
