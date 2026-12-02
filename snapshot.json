@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T11:56:28.000Z",
- "summary": "Cycle 1098 started: Data Integrity Auditor retest 2, DIA-S3 solvers dispatched.",
+ "generatedAt": "2026-12-02T11:58:00.000Z",
+ "summary": "GT-288 DELIVERED: both Chatsuki bugs fixed and live on commit 208275b (deployment dpl_3YtVAZah READY). QA PASS, tests 163/163, live verification PASS with the live viewport check closed on a labeled fallback.",
  "agents": [
   {
    "agentId": null,
@@ -941,32 +941,32 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "team-dia-s3-generic",
-   "name": "DIA-S3 generic solver",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "DIA-S3 generic solver",
-   "detail": "DIA-S3 generic solver dispatched (parent-carried item).",
-   "currentTask": "DIA-S3 audit from the task file only",
-   "lastHeartbeat": "2026-12-02T11:56:28.000Z",
-   "observedAt": "2026-12-02T11:56:28.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
-  },
-  {
    "agentId": "team-dia-s3-specialist",
    "name": "DIA-S3 specialist solver",
    "role": "auditor",
    "agentStatus": "active",
    "status": "working",
    "title": "DIA-S3 specialist solver",
-   "detail": "DIA-S3 specialist solver dispatched (parent-carried item).",
-   "currentTask": "DIA-S3 audit from the DIA card",
-   "lastHeartbeat": "2026-12-02T11:56:28.000Z",
-   "observedAt": "2026-12-02T11:56:28.000Z",
+   "detail": "DIA-S3 specialist started: re-audit of VALIDATION.md flagged rows, best scores, Notes coverage.",
+   "currentTask": "DIA-S3 re-audit of VALIDATION.md tracker vs Approval queue",
+   "lastHeartbeat": "2026-12-02T11:57:45.000Z",
+   "observedAt": "2026-12-02T11:57:45.000Z",
    "needsUser": false,
-   "category": "ghostnam-team"
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "team-dia-s3-generic",
+   "name": "DIA-S3 generic solver",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "DIA-S3 generic solver",
+   "detail": "DIA-S3 generic audit started: re-audit of VALIDATION.md flagged rows, tracker Score vs queue Best.",
+   "currentTask": "Reading VALIDATION.md and auditing flagged rows row by row",
+   "lastHeartbeat": "2026-12-02T11:57:40.000Z",
+   "observedAt": "2026-12-02T11:57:40.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -981,34 +981,6 @@
    "observedAt": "2026-12-02T11:56:28.000Z",
    "needsUser": false,
    "category": "ghostnam-team"
-  },
-  {
-   "agentId": "gt-288-coordinator",
-   "name": "gt-288-coordinator",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-288: Chatsuki overflow + dashboard bounce fixes",
-   "detail": "S3 QA PASS, S4 deployed (dpl_3YtVAZah, READY, commit 208275b). S5 live verification running. Posted by lead gt-288-coordinator.",
-   "currentTask": "S5: Live Verifier post-deploy checks on production",
-   "lastHeartbeat": "2026-12-02T11:55:00.000Z",
-   "observedAt": "2026-12-02T11:55:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-live-verifier",
-   "name": "team-live-verifier",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Live Verifier: GT-288 production checks",
-   "detail": "Staffed by lead gt-288-coordinator; bundle evidence, 360px and 390px viewport overflow check, core scout checks on production.",
-   "currentTask": "Fetching served assets and running viewport checks",
-   "lastHeartbeat": "2026-12-02T11:55:00.000Z",
-   "observedAt": "2026-12-02T11:55:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "gt-287-coordinator",
@@ -2957,6 +2929,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt-288-coordinator",
+   "name": "gt-288-coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-288: Chatsuki overflow + dashboard bounce fixes",
+   "detail": "DELIVERED: commit 208275b live (dpl_3YtVAZah READY). Overflow and dashboard bounce fixed; fix-report.md filed. Posted by lead gt-288-coordinator.",
+   "currentTask": "Complete: GT-288 delivered",
+   "lastHeartbeat": "2026-12-02T11:58:00.000Z",
+   "observedAt": "2026-12-02T11:58:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-live-verifier",
+   "name": "team-live-verifier",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Live Verifier: GT-288 production checks",
+   "detail": "Done (posted by lead): PASS. Deployment record, bundle evidence, all scout checks live; viewport live load blocked by environment, closed on labeled fallback.",
+   "currentTask": "Complete: live-verifier-report.md filed",
+   "lastHeartbeat": "2026-12-02T11:58:00.000Z",
+   "observedAt": "2026-12-02T11:58:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-dia-s2-specialist",
    "name": "DIA S2 Specialist",
    "role": "auditor",
@@ -2995,20 +2995,6 @@
    "currentTask": "Complete: qa-tester-report.md filed",
    "lastHeartbeat": "2026-12-02T11:55:00.000Z",
    "observedAt": "2026-12-02T11:55:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-02T11:52:00.000Z",
-   "observedAt": "2026-12-02T11:52:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4336,20 +4322,6 @@
    "status": "completed",
    "title": "CRT-R2 generic solver",
    "detail": "CRT-R2 generic drill done (posted by cycle parent): 15966 bytes, 1849 words, 151s. Note self-md5 fails parent recompute, recorded for judging.",
-   "currentTask": "CRT-R2 drill done",
-   "lastHeartbeat": "2026-12-02T01:26:00.000Z",
-   "observedAt": "2026-12-02T01:26:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam team"
-  },
-  {
-   "agentId": "team-chaos-recovery-tester",
-   "name": "CRT-R2 Specialist",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CRT-R2 specialist solver",
-   "detail": "CRT-R2 specialist drill done (posted by cycle parent): 14740 bytes, 1861 words, 320s. Note filed with placeholders, recorded for judging.",
    "currentTask": "CRT-R2 drill done",
    "lastHeartbeat": "2026-12-02T01:26:00.000Z",
    "observedAt": "2026-12-02T01:26:00.000Z",
