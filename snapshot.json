@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T02:17:00.000Z",
- "summary": "Cycle 1051 done: Chaos and Recovery Tester retest judged blind, run 8.42 vs 7.50, 2 wins 1 loss, card rewritten a second time.",
+ "generatedAt": "2026-12-02T02:24:46.000Z",
+ "summary": "DIA-R1 specialist audit started",
  "agents": [
   {
    "agentId": null,
@@ -939,6 +939,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-dia-r1-generic",
+   "name": "DIA-R1 generic solver",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "DIA-R1 generic solver",
+   "detail": "DIA-R1 generic solver running the F6 file-vs-log audit from the task file only. Posted by the cycle parent.",
+   "currentTask": "DIA-R1 F6 discrepancy audit from the task file only",
+   "lastHeartbeat": "2026-12-02T02:22:00.000Z",
+   "observedAt": "2026-12-02T02:22:00.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 1052: DIA retest",
+   "detail": "Cycle 1052: Data Integrity Auditor retest opened (row 69, rewrite 1); DIA-R1 solver pair dispatched, tasks DIA-R1 to DIA-R3 filed.",
+   "currentTask": "Cycle 1052: DIA retest opened, DIA-R1 solvers running",
+   "lastHeartbeat": "2026-12-02T02:22:00.000Z",
+   "observedAt": "2026-12-02T02:22:00.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2761,6 +2789,20 @@
    "category": "Audit"
   },
   {
+   "agentId": "team-dia-r1-specialist",
+   "name": "DIA-R1 Specialist",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "DIA-R1 F6 pooled closed trades audit",
+   "detail": "DIA-R1 audit started; reading fleet_f6_last.json and the Dec 2 memory log.",
+   "currentTask": "DIA-R1 F6 pooled closed trades discrepancy audit",
+   "lastHeartbeat": "2026-12-02T02:24:46.000Z",
+   "observedAt": null,
+   "needsUser": false,
+   "category": "Validation"
+  },
+  {
    "agentId": "gt186-raw-archive",
    "name": "GT-186 Raw Archive",
    "role": "builder",
@@ -2879,26 +2921,12 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead check done: 0 new leads, 0 alerts sent, exit 0.",
-   "currentTask": "Chatsuki lead alert check done",
-   "lastHeartbeat": "2026-12-02T02:17:00.000Z",
-   "observedAt": "2026-12-02T02:17:00.000Z",
+   "detail": "Check ran clean, exit 0: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-02T02:22:00.000Z",
+   "observedAt": "2026-12-02T02:22:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "crt-r3-judge",
-   "name": "CRT-R3 judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CRT-R3 judge",
-   "detail": "CRT-R3 judged blind: candidate A wins 9.00 vs 6.75.",
-   "currentTask": "CRT-R3 judged: A wins 9.00 vs 6.75",
-   "lastHeartbeat": "2026-12-02T02:12:06.000Z",
-   "observedAt": "2026-12-02T02:12:06.000Z",
-   "needsUser": false,
-   "category": "ghostnames"
   },
   {
    "agentId": "gt280-chatsuki-fix",
@@ -4267,6 +4295,20 @@
    "title": "DIA-T3 generic solver",
    "detail": "Posted by job lead: DIA-T3 generic audit 11,223 bytes, 1,983 words, 152s; counts reconcile, best-score drift counted 10 of 13.",
    "currentTask": "DIA-T3 generic audit complete",
+   "lastHeartbeat": "2026-12-01T10:10:30.000Z",
+   "observedAt": "2026-12-01T10:10:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-data-integrity-auditor-specialist",
+   "name": "DIA-T3 Specialist",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DIA-T3 specialist solver",
+   "detail": "Posted by job lead: DIA-T3 specialist audit 18,051 bytes, 3,133 words, 148s; counts reconcile, best-score drift on 9 of 13 flagged rows.",
+   "currentTask": "DIA-T3 specialist audit complete",
    "lastHeartbeat": "2026-12-01T10:10:30.000Z",
    "observedAt": "2026-12-01T10:10:30.000Z",
    "needsUser": false,
