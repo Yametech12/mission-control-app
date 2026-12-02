@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T20:36:30.000Z",
- "summary": "Improvement cycle 1138 started",
+ "generatedAt": "2026-12-02T20:38:00.000Z",
+ "summary": "Improvement cycle 1138 complete: no validation pick, scoreboard unchanged 59/14/6",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 1138",
-   "detail": "Cycle 1138 started: tracker re-verification, no validation pick expected (deferred set only)",
-   "currentTask": "Cycle 1138: re-verify tracker, no validation pick expected",
-   "lastHeartbeat": "2026-12-02T20:36:30.000Z",
-   "observedAt": "2026-12-02T20:36:30.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2971,16 +2957,30 @@
    "category": "chatsuki"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 1138",
+   "detail": "Cycle 1138 complete: no validation pick available, tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set); no run, no routing check",
+   "currentTask": "Cycle 1138 complete: no validation pick, scoreboard unchanged 59/14/6",
+   "lastHeartbeat": "2026-12-02T20:38:00.000Z",
+   "observedAt": "2026-12-02T20:38:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 and were skipped.",
+   "detail": "Check done, exit 0: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T20:32:30.000Z",
-   "observedAt": "2026-12-02T20:32:30.000Z",
+   "lastHeartbeat": "2026-12-02T20:37:00.000Z",
+   "observedAt": "2026-12-02T20:37:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4337,20 +4337,6 @@
    "title": "IC-R1 Judge",
    "detail": "IC-R1 judge complete: Candidate B wins 9.00 vs 8.00.",
    "currentTask": "IC-R1 judged: B wins 9.00 vs 8.00",
-   "lastHeartbeat": "2026-12-02T09:00:00.000Z",
-   "observedAt": "2026-12-02T09:00:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "ic-r2-judge",
-   "name": "IC-R2 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "IC-R2 Judge",
-   "detail": "IC-R2 judge complete: Candidate A wins 8.25 vs 8.00.",
-   "currentTask": "IC-R2 judged: A wins 8.25 vs 8.00",
    "lastHeartbeat": "2026-12-02T09:00:00.000Z",
    "observedAt": "2026-12-02T09:00:00.000Z",
    "needsUser": false,
