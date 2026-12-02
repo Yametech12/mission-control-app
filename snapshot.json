@@ -1,7 +1,35 @@
 {
- "generatedAt": "2026-12-02T21:16:46.000Z",
- "summary": "Ghostname Team improvement cycle 1142 complete: no validation pick, tracker re-verified 59/14/6.",
+ "generatedAt": "2026-12-02T21:16:36.000Z",
+ "summary": "1 run working, 3 attention items (Manus blocked, backup and Zulti spawn failures), 8 recent completions, 7 scheduled; no artifact builds or workflow runs active.",
  "agents": [
+  {
+   "agentId": null,
+   "name": "Memory daily backup to Google Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "Failed Dec 2 at 23:30 PHT, 29 consecutive failures, last success Nov 4. Spawn error: message admission authority unavailable, binding retired.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-02T21:16:20.000Z",
+   "needsUser": false,
+   "category": "Backup"
+  },
+  {
+   "agentId": null,
+   "name": "Zulti Monday promo code check",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Zulti Monday promo code check",
+   "detail": "Failed Nov 30, 4 consecutive failures, last success Nov 4. Same spawn error as the backup job: message admission authority unavailable, binding retired.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-02T21:16:20.000Z",
+   "needsUser": false,
+   "category": "Zulti"
+  },
   {
    "agentId": null,
    "name": "Chatsuki x Manus keep-alive exchange",
@@ -9,12 +37,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: device offline (muse_chrome_extension). Last run failed 03:47 PHT, 2 consecutive failures; last success 03:30 PHT.",
+   "detail": "Failed and paused: device browser offline, no owner Chrome session. 303rd consecutive blocked run; Manus thread was not read and no queue item advanced.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-02T19:47:21.000Z",
+   "observedAt": "2026-12-02T21:16:12.000Z",
    "needsUser": true,
-   "category": "chatsuki"
+   "category": "Chatsuki"
   },
   {
    "agentId": null,
@@ -71,20 +99,6 @@
    "observedAt": "2026-12-02T16:08:12.000Z",
    "needsUser": true,
    "category": "Ghostname Team"
-  },
-  {
-   "agentId": null,
-   "name": "Memory daily backup to Google Drive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Memory daily backup to Google Drive",
-   "detail": "Failed 29 consecutive times; last run failed Dec 2 23:26 PHT and last success was Nov 4. No reason recorded.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-02T15:26:47.000Z",
-   "needsUser": false,
-   "category": "backup"
   },
   {
    "agentId": null,
@@ -2957,6 +2971,20 @@
    "category": "chatsuki"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done, 0 new leads, 0 alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T21:17:05.000Z",
+   "observedAt": "2026-12-02T21:17:05.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Ghostname Team Improvement Cycle",
    "role": "coordinator",
@@ -2969,20 +2997,6 @@
    "observedAt": "2026-12-02T21:16:46.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alert(s), 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Lead check complete, no new leads",
-   "lastHeartbeat": "2026-12-02T21:12:15.000Z",
-   "observedAt": "2026-12-02T21:12:15.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-routing-panel-1135",
