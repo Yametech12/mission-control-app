@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T03:56:00.000Z",
- "summary": "Cycle 1058: Scheduler retest opening.",
+ "generatedAt": "2026-12-02T04:06:43.000Z",
+ "summary": "SCH-R1 generic solver done: merged Dec 2 morning timeline delivered, 8 items, min gap 17 min, 15-min PASS, 30-min watch FAIL (one violation).",
  "agents": [
   {
    "agentId": null,
@@ -2887,16 +2887,44 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-scheduler-r1-generic",
+   "name": "SCH-R1 generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SCH-R1 generic solver: Dec 2 morning timeline",
+   "detail": "Done. Timeline 4258 bytes, 809 words. Min gap 17 min; 15-min rule PASS, 30-min watch rule FAIL (06:47 check 17 min after 06:30 post).",
+   "currentTask": "SCH-R1 generic run complete, deliverables verified",
+   "lastHeartbeat": "2026-12-02T04:06:43.000Z",
+   "observedAt": "2026-12-02T04:06:43.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "team-scheduler-r1-specialist",
+   "name": "SCH-R1 specialist solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SCH-R1 specialist solver",
+   "detail": "Complete: merged Dec 2 morning timeline delivered, min gap 17 min, 15-min and 30-min watch verdicts both PASS.",
+   "currentTask": "Delivered sch-r1-specialist.md and sch-r1-specialist-note.md",
+   "lastHeartbeat": "2026-12-02T04:05:50.000Z",
+   "observedAt": "2026-12-02T04:05:50.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert check",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new lead alerts, 0 rows fetched. No new leads.",
-   "currentTask": "Lead check complete",
-   "lastHeartbeat": "2026-12-02T03:57:00.000Z",
-   "observedAt": "2026-12-02T03:57:00.000Z",
+   "detail": "Lead alert check exit 0: 0 new lead alerts, 0 rows fetched.",
+   "currentTask": "Lead alert check done: 0 new leads",
+   "lastHeartbeat": "2026-12-02T04:02:00.000Z",
+   "observedAt": "2026-12-02T04:02:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4255,34 +4283,6 @@
    "currentTask": "Done: alignment audit, fixes, deploy, and verification complete",
    "lastHeartbeat": "2026-12-01T12:28:51.000Z",
    "observedAt": "2026-12-01T12:28:51.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-routing-panel-990",
-   "name": "Routing panel",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing panel cycle 990",
-   "detail": "Panel picks filed, carried by parent (panel snapshots failed on schema): 5 of 5 matches, ML Engineer 5-3, Data Integrity Auditor 6-1-1, Data Engineer 6-2, Watcher 7-1, Page Operator 6-1-1.",
-   "currentTask": "Panel picks filed for cycle 990",
-   "lastHeartbeat": "2026-12-01T12:20:01.000Z",
-   "observedAt": "2026-12-01T12:20:01.000Z",
-   "needsUser": false,
-   "category": "team-improvement"
-  },
-  {
-   "agentId": "gt-270-frontend-10x",
-   "name": "gt-270-frontend-10x",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki frontend 10x improvement (GT-270)",
-   "detail": "Deployed dpl_9SneW57LTbYd81REDTg18MMY5bVM (commit a5e560a), READY. Tests 158/158, tsc clean, live smoke all pass. Full report in the GT-270 job folder.",
-   "currentTask": "Complete",
-   "lastHeartbeat": "2026-12-01T12:12:00.000Z",
-   "observedAt": "2026-12-01T12:12:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   }
