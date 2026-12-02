@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T06:21:18.000Z",
- "summary": "Improvement cycle 1069 done: Bookkeeper VALIDATED 8.75 vs 7.00.",
+ "generatedAt": "2026-12-02T06:22:00.000Z",
+ "summary": "Chatsuki lead alert check done: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2873,6 +2873,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. No new leads.",
+   "currentTask": "Lead check complete",
+   "lastHeartbeat": "2026-12-02T06:22:00.000Z",
+   "observedAt": "2026-12-02T06:22:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "bk-r3-judge-1069",
    "name": "BK-R3 judge",
    "role": "auditor",
@@ -2885,20 +2899,6 @@
    "observedAt": "2026-12-02T06:21:18.000Z",
    "needsUser": false,
    "category": "validation"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-02T06:17:00.000Z",
-   "observedAt": "2026-12-02T06:17:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-bk-r3-specialist",
