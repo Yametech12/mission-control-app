@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T18:27:00.000Z",
- "summary": "Chatsuki lead alert check complete: 0 new leads.",
+ "generatedAt": "2026-12-02T18:36:12.000Z",
+ "summary": "Cycle 1128: no validation pick available; tracker re-verification in progress.",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 1128",
+   "detail": "Cycle 1128 started: re-verifying tracker (59/14/6 expected); no non-deferred pick, no routing check due.",
+   "currentTask": "Re-verifying VALIDATION.md tracker for cycle 1128",
+   "lastHeartbeat": "2026-12-02T18:36:12.000Z",
+   "observedAt": "2026-12-02T18:36:12.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "cse-page-comment-watch",
+   "name": "CSE Page Comment Watcher",
+   "role": "monitor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CSE Page Comment Watch",
+   "detail": "CSE comment watch started: checking Page posts Nov 26-Dec 3 for new genuine comments.",
+   "currentTask": "Checking CSE Page posts Nov 26-Dec 3 for new comments",
+   "lastHeartbeat": "2026-12-02T18:32:24.000Z",
+   "observedAt": "2026-12-02T18:32:24.000Z",
+   "needsUser": false,
+   "category": "cse-reviewer"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2958,31 +2986,17 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "detail": "Check done, 0 new leads, no alerts sent. Booking/order feeds skipped (404).",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T18:27:00.000Z",
-   "observedAt": "2026-12-02T18:27:00.000Z",
+   "lastHeartbeat": "2026-12-02T18:32:30.000Z",
+   "observedAt": "2026-12-02T18:32:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "improvement-cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1127",
-   "detail": "Cycle 1127 done: no validation pick; tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set only); scoreboard unchanged.",
-   "currentTask": "Cycle 1127 complete: no validation pick, tracker verified 59/14/6",
-   "lastHeartbeat": "2026-12-02T18:17:39.000Z",
-   "observedAt": "2026-12-02T18:17:39.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "clipster-msm-clip1",
@@ -3713,20 +3727,6 @@
    "category": "chatsuki"
   },
   {
-   "agentId": "cse-page-comment-watch",
-   "name": "CSE comment watcher",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Page comment watch",
-   "detail": "CSE comment watch complete: 1 new comment hearted and replied (Farslyn Sali, Finger Quick Check). No payment claims, no order intent.",
-   "currentTask": "Run complete: 1 comment hearted and replied, no payment claims or order intent.",
-   "lastHeartbeat": "2026-12-02T13:08:00.000Z",
-   "observedAt": "2026-12-02T13:08:00.000Z",
-   "needsUser": false,
-   "category": "cse-reviewer"
-  },
-  {
    "agentId": "team-dia-s3-rejudge",
    "name": "DIA-S3 Re-judge",
    "role": "auditor",
@@ -4341,6 +4341,34 @@
    "observedAt": "2026-12-02T09:00:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
+  },
+  {
+   "agentId": "ic-r3-generic",
+   "name": "ic-r3-generic",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "IC-R3 generic solver",
+   "detail": "IC-R3 generic done, posted by cycle parent: 11,433 bytes, 1,915 words, 36s, 0 em dashes.",
+   "currentTask": "IC-R3 generic solver done",
+   "lastHeartbeat": "2026-12-02T08:19:29.000Z",
+   "observedAt": "2026-12-02T08:19:29.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "ic-r3-specialist",
+   "name": "ic-r3-specialist",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "IC-R3 specialist solver",
+   "detail": "IC-R3 specialist done, posted by cycle parent: 14,669 bytes, 2,453 words, 105s, 0 em dashes.",
+   "currentTask": "IC-R3 specialist solver done",
+   "lastHeartbeat": "2026-12-02T08:19:29.000Z",
+   "observedAt": "2026-12-02T08:19:29.000Z",
+   "needsUser": false,
+   "category": "validation"
   }
  ]
 }
