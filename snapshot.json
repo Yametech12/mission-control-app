@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T09:18:05.000Z",
- "summary": "Cycle 1084 done: SA-R2 pair collected and verified. No verdict.",
+ "generatedAt": "2026-12-02T09:22:00.000Z",
+ "summary": "Chatsuki lead alert check ran clean: 0 new leads, no alerts needed.",
  "agents": [
   {
    "agentId": null,
@@ -2873,6 +2873,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts needed.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T09:22:00.000Z",
+   "observedAt": "2026-12-02T09:22:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Team improvement cycle",
    "role": "coordinator",
@@ -2913,20 +2927,6 @@
    "observedAt": "2026-12-02T09:18:05.000Z",
    "needsUser": false,
    "category": "validation"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alert(s), 0 row(s) fetched. No new leads.",
-   "currentTask": "Lead check complete, no new leads",
-   "lastHeartbeat": "2026-12-02T09:17:00.000Z",
-   "observedAt": "2026-12-02T09:17:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "sa-r1-generic",
