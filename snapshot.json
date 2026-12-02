@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T15:22:30.000Z",
- "summary": "Chatsuki lead alert check complete: 0 new leads.",
+ "generatedAt": "2026-12-02T15:30:37.000Z",
+ "summary": "Improvement cycle 1113 done: KM retest 2 sealed, judging brief filed.",
  "agents": [
   {
    "agentId": null,
@@ -953,20 +953,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 1113: KM retest 2 sealing",
-   "detail": "Cycle 1113 started: sealing Knowledge Manager retest 2 pairs KM-S1, KM-S2, KM-S3 for blind judging.",
-   "currentTask": "Cycle 1113: sealing KM retest 2 pairs KM-S1 to KM-S3",
-   "lastHeartbeat": "2026-12-02T15:21:34.000Z",
-   "observedAt": "2026-12-02T15:21:34.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "gt-294-coordinator",
@@ -2929,16 +2915,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 1113: KM retest 2 sealed",
+   "detail": "Cycle 1113 done: KM retest 2 sealed SEAL_OK (12 neutral files, 0 identity hits, mapping md5 7d56d051). Judging cycle 1114 next. Scoreboard 58/14/7.",
+   "currentTask": "Cycle 1113 done: KM retest 2 sealed, judging brief filed for cycle 1114",
+   "lastHeartbeat": "2026-12-02T15:30:37.000Z",
+   "observedAt": "2026-12-02T15:30:37.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T15:22:30.000Z",
-   "observedAt": "2026-12-02T15:22:30.000Z",
+   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check done, 0 new leads",
+   "lastHeartbeat": "2026-12-02T15:27:00.000Z",
+   "observedAt": "2026-12-02T15:27:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4313,20 +4313,6 @@
    "observedAt": "2026-12-02T07:41:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "routing-check-panel-1075",
-   "name": "Routing check panel 1075",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check panel 1075",
-   "detail": "Routing check panel 1075: 5 picks filed (Watcher, DIA, QA Tester, Automation Engineer, Data Engineer). Posted by cycle parent.",
-   "currentTask": "Panel picks filed for cycle 1075",
-   "lastHeartbeat": "2026-12-02T07:29:53.000Z",
-   "observedAt": "2026-12-02T07:33:41.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   }
  ]
 }
