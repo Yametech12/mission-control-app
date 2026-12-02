@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T01:21:27.000Z",
- "summary": "CRT-R2 generic solver completed the session-drop drill; both files written.",
+ "generatedAt": "2026-12-02T01:26:00.000Z",
+ "summary": "Cycle 1047 done: CRT-R2 pair collected and parent-verified. No verdict; CRT-R3 cycle 1048.",
  "agents": [
   {
    "agentId": null,
@@ -953,20 +953,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team validation cycle 1047",
-   "detail": "Cycle 1047 running CRT-R2 solvers for Chaos and Recovery Tester retest (Manus keepalive session-drop drill).",
-   "currentTask": "Cycle 1047: CRT-R2 solver pair running",
-   "lastHeartbeat": "2026-12-02T01:16:00.000Z",
-   "observedAt": "2026-12-02T01:16:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2691,20 +2677,6 @@
    "category": "pandorabook"
   },
   {
-   "agentId": "team-chaos-recovery-tester",
-   "name": "Chaos and Recovery Tester",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "CRT-R2 drill started",
-   "detail": "CRT-R2 session-drop drill started. Building sandbox harness under /tmp/crt-r2-sandbox-specialist.",
-   "currentTask": "CRT-R2 session-drop drill, cycle 1047",
-   "lastHeartbeat": "2026-12-02T01:17:55.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "ghostnam team"
-  },
-  {
    "agentId": "sase-landing-portal-audit",
    "name": "Audit Coordinator",
    "role": "coordinator",
@@ -2929,6 +2901,62 @@
    "category": "chatsuki"
   },
   {
+   "agentId": "team-crt-r2-generic",
+   "name": "CRT-R2 Generic",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CRT-R2 generic solver",
+   "detail": "CRT-R2 generic drill done (posted by cycle parent): 15966 bytes, 1849 words, 151s. Note self-md5 fails parent recompute, recorded for judging.",
+   "currentTask": "CRT-R2 drill done",
+   "lastHeartbeat": "2026-12-02T01:26:00.000Z",
+   "observedAt": "2026-12-02T01:26:00.000Z",
+   "needsUser": false,
+   "category": "ghostnam team"
+  },
+  {
+   "agentId": "team-chaos-recovery-tester",
+   "name": "CRT-R2 Specialist",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CRT-R2 specialist solver",
+   "detail": "CRT-R2 specialist drill done (posted by cycle parent): 14740 bytes, 1861 words, 320s. Note filed with placeholders, recorded for judging.",
+   "currentTask": "CRT-R2 drill done",
+   "lastHeartbeat": "2026-12-02T01:26:00.000Z",
+   "observedAt": "2026-12-02T01:26:00.000Z",
+   "needsUser": false,
+   "category": "ghostnam team"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team validation cycle 1047",
+   "detail": "Cycle 1047 done: CRT-R2 pair collected and verified (specialist 1861 words 320s, generic 1849 words 151s). Note defects filed for judging. No verdict.",
+   "currentTask": "Cycle 1047 complete: CRT-R2 pair collected",
+   "lastHeartbeat": "2026-12-02T01:26:00.000Z",
+   "observedAt": "2026-12-02T01:26:00.000Z",
+   "needsUser": false,
+   "category": "ghostnam team"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T01:23:00.000Z",
+   "observedAt": "2026-12-02T01:23:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "cse-page-comment-watch",
    "name": "CSE comment watcher",
    "role": "monitor",
@@ -2941,20 +2969,6 @@
    "observedAt": "2026-12-02T01:18:05.000Z",
    "needsUser": false,
    "category": "cse-reviewer"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK, 0 new leads, 0 alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T01:17:00.000Z",
-   "observedAt": "2026-12-02T01:17:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "crt-r1-specialist",
@@ -4271,48 +4285,6 @@
    "observedAt": "2026-12-01T09:19:06.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "65a06561-75dd-4955-aa29-8de46232b364",
-   "name": "CRT-T2 judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CRT-T2 blind judge",
-   "detail": "CRT-T2 judged: generic win 8.50 vs 7.50 (posted by cycle parent).",
-   "currentTask": "CRT-T2 judgement filed",
-   "lastHeartbeat": "2026-12-01T09:19:06.000Z",
-   "observedAt": "2026-12-01T09:19:06.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "7a69db53-a42d-4442-b35f-bcf7d467697b",
-   "name": "CRT-T3 judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CRT-T3 blind judge",
-   "detail": "CRT-T3 judged: generic win 8.50 vs 7.25 (posted by cycle parent).",
-   "currentTask": "CRT-T3 judgement filed",
-   "lastHeartbeat": "2026-12-01T09:19:06.000Z",
-   "observedAt": "2026-12-01T09:19:06.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "crt-t3-generic",
-   "name": "CRT-T3 Generic Solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CRT-T3 generic solver",
-   "detail": "CRT-T3 generic done: 17,123 bytes, 2,293 words, 197s; full healthy PASS on real tools, recovery sha256 match (posted by cycle parent).",
-   "currentTask": "CRT-T3 drill complete and verified",
-   "lastHeartbeat": "2026-12-01T09:01:00.000Z",
-   "observedAt": "2026-12-01T09:01:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   }
  ]
 }
