@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T09:32:00.000Z",
- "summary": "Cycle 1085 done: 189th routing check 4 of 5, rule 82 added.",
+ "generatedAt": "2026-12-02T09:41:19.000Z",
+ "summary": "Cycle 1086 done: SA-R3 pair collected and parent-verified for the Subscriptions Auditor retest; sealing cycle 1087, judging cycle 1088.",
  "agents": [
   {
    "agentId": null,
@@ -2873,32 +2873,60 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done, 0 new lead alerts, 0 rows fetched. No alert needed.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T09:34:00.000Z",
-   "observedAt": "2026-12-02T09:34:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
    "agentId": "team-improvement-cycle",
    "name": "Team Improvement Cycle",
    "role": "coordinator",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Ghostname Team improvement cycle 1085",
-   "detail": "Cycle 1085 done: 189th routing check 4 of 5, rule 82 added (verification inside a recurring run is a method, not the job). Scoreboard 55/13/11.",
-   "currentTask": "Cycle 1085 done: 189th routing check scored 4 of 5, rule 82 added",
-   "lastHeartbeat": "2026-12-02T09:32:00.000Z",
-   "observedAt": "2026-12-02T09:32:00.000Z",
+   "title": "Ghostname Team validation cycle 1086",
+   "detail": "Cycle 1086 done: SA-R3 pair collected and parent-verified (specialist 938 words, generic 625 words). No verdict; sealing 1087, judging 1088.",
+   "currentTask": "Cycle 1086 done: SA-R3 pair collected",
+   "lastHeartbeat": "2026-12-02T09:41:19.000Z",
+   "observedAt": "2026-12-02T09:41:19.000Z",
    "needsUser": false,
-   "category": "ghostnameteam"
+   "category": "ghostnames-team"
+  },
+  {
+   "agentId": "team-generic-solver",
+   "name": "SA-R3 generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SA-R3 generic solver",
+   "detail": "SA-R3 generic done: 3,569 bytes, 625 words, 48s. Posted by parent in cycle completion snapshot.",
+   "currentTask": "SA-R3 generic deliverable done",
+   "lastHeartbeat": "2026-12-02T09:38:20.000Z",
+   "observedAt": "2026-12-02T09:41:19.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
+   "agentId": "team-subscriptions-auditor",
+   "name": "SA-R3 specialist solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SA-R3 specialist solver",
+   "detail": "SA-R3 specialist done: 5,496 bytes, 938 words, 89s. Posted by parent in cycle completion snapshot.",
+   "currentTask": "SA-R3 specialist deliverable done",
+   "lastHeartbeat": "2026-12-02T09:38:55.000Z",
+   "observedAt": "2026-12-02T09:41:19.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts needed.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-02T09:37:00.000Z",
+   "observedAt": "2026-12-02T09:37:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "routing-panel-cycle-1085",
@@ -4241,34 +4269,6 @@
    "currentTask": "IC-T3 generic run complete",
    "lastHeartbeat": "2026-12-01T19:11:39.000Z",
    "observedAt": "2026-12-01T19:11:39.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "ic-t3-specialist",
-   "name": "IC-T3 Specialist Solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "IC-T3 specialist solver",
-   "detail": "IC-T3 specialist done: 14,286 bytes, 2,372 words, 102s, md5 1765d1a6aee51a483410c75c7047e5a1 (posted by cycle lead).",
-   "currentTask": "IC-T3 specialist run complete",
-   "lastHeartbeat": "2026-12-01T19:11:39.000Z",
-   "observedAt": "2026-12-01T19:11:39.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "ic-t2-generic",
-   "name": "IC-T2 Generic Solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "IC-T2 generic solver",
-   "detail": "IC-T2 generic solver complete: 6,444 bytes, 1,129 words, 88s. Posted by cycle parent.",
-   "currentTask": "IC-T2 generic deliverable done: 6,444 bytes, 1,129 words",
-   "lastHeartbeat": "2026-12-01T19:00:04.000Z",
-   "observedAt": "2026-12-01T19:00:04.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
   }
