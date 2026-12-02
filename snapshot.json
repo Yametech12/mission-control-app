@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T17:02:21.000Z",
- "summary": "Chatsuki lead alert check completed, no new leads.",
+ "generatedAt": "2026-12-02T17:07:34.000Z",
+ "summary": "Improvement cycle 1123 done: no validation pick, scoreboard unchanged 59/14/6.",
  "agents": [
   {
    "agentId": null,
@@ -2957,32 +2957,32 @@
    "category": "chatsuki"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 1123",
+   "detail": "Cycle 1123 done: no validation pick available, tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set rows 57, 59, 61, 63, 64, 65); no routing check due; scoreboard unchanged.",
+   "currentTask": "Cycle 1123 done: no pick, blocker carried",
+   "lastHeartbeat": "2026-12-02T17:07:34.000Z",
+   "observedAt": "2026-12-02T17:07:34.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK, 0 new lead alerts, 0 rows fetched. Booking and order feeds skipped (404).",
-   "currentTask": "Lead alert check complete, no new leads",
-   "lastHeartbeat": "2026-12-02T17:02:21.000Z",
-   "observedAt": "2026-12-02T17:02:21.000Z",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T17:07:30.000Z",
+   "observedAt": "2026-12-02T17:07:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1122",
-   "detail": "Cycle 1122 done: no validation pick, tracker verified 59/14/6, deferred set still blocks, next routing check cycle 1125",
-   "currentTask": "Cycle 1122 done: no pick available",
-   "lastHeartbeat": "2026-12-02T16:58:00.000Z",
-   "observedAt": "2026-12-02T16:58:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
   },
   {
    "agentId": "team-routing-panel-1120",
