@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T05:57:00.000Z",
- "summary": "BK-R3 specialist run started: building December subscription inventory as of Dec 2, 2026.",
+ "generatedAt": "2026-12-02T05:59:14.000Z",
+ "summary": "Cycle 1067 done: BK-R3 pair collected and parent-verified; sealing cycle 1068, judging after sealing.",
  "agents": [
   {
    "agentId": null,
@@ -939,34 +939,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "team-improvement-cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1067",
-   "detail": "Cycle 1067 running: Bookkeeper retest BK-R3 solver pair dispatched; sealing after BK-R3, judging after sealing.",
-   "currentTask": "Cycle 1067: BK-R3 solver pair running",
-   "lastHeartbeat": "2026-12-02T05:56:05.000Z",
-   "observedAt": "2026-12-02T05:56:05.000Z",
-   "needsUser": false,
-   "category": "improvement-cycle"
-  },
-  {
-   "agentId": "team-bk-r3-generic",
-   "name": "bk-r3-generic",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "BK-R3 generic solver",
-   "detail": "BK-R3 generic solver running (posted by cycle lead).",
-   "currentTask": "BK-R3 inventory from task file only",
-   "lastHeartbeat": "2026-12-02T05:56:05.000Z",
-   "observedAt": "2026-12-02T05:56:05.000Z",
-   "needsUser": false,
-   "category": "improvement-cycle"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2901,6 +2873,62 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "team-improvement-cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1067",
+   "detail": "Cycle 1067 done: BK-R3 pair collected and parent-verified (specialist 7,201 bytes, 1,335 words; generic 5,433 bytes, 1,009 words). No verdict; sealing cycle 1068.",
+   "currentTask": "Cycle 1067 done: BK-R3 pair collected",
+   "lastHeartbeat": "2026-12-02T05:59:14.000Z",
+   "observedAt": "2026-12-02T05:59:14.000Z",
+   "needsUser": false,
+   "category": "improvement-cycle"
+  },
+  {
+   "agentId": "team-bk-r3-specialist",
+   "name": "bk-r3-specialist",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "BK-R3 specialist solver",
+   "detail": "BK-R3 specialist done: 7,201 bytes, 1,335 words, 91s (posted by cycle lead).",
+   "currentTask": "BK-R3 inventory delivered",
+   "lastHeartbeat": "2026-12-02T05:59:14.000Z",
+   "observedAt": "2026-12-02T05:59:14.000Z",
+   "needsUser": false,
+   "category": "improvement-cycle"
+  },
+  {
+   "agentId": "team-bk-r3-generic",
+   "name": "bk-r3-generic",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "BK-R3 generic solver",
+   "detail": "BK-R3 generic done: 5,433 bytes, 1,009 words, about 112s; start item carried by cycle lead.",
+   "currentTask": "BK-R3 inventory delivered",
+   "lastHeartbeat": "2026-12-02T05:59:14.000Z",
+   "observedAt": "2026-12-02T05:59:14.000Z",
+   "needsUser": false,
+   "category": "improvement-cycle"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done 13:56 PHT: 0 new leads, 0 alerts sent, watermark unchanged.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T05:58:00.000Z",
+   "observedAt": "2026-12-02T05:58:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "bk-r2-generic",
    "name": "BK-R2 generic solver",
    "role": "builder",
@@ -2927,20 +2955,6 @@
    "observedAt": "2026-12-02T05:52:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done, 0 new leads, 0 alerts sent. Exit 0.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T05:52:00.000Z",
-   "observedAt": "2026-12-02T05:52:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "routing-coordinator-cycle-1065",
@@ -4257,48 +4271,6 @@
    "observedAt": "2026-12-01T15:10:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "do-t3-specialist-solver",
-   "name": "DO-T3 Specialist Solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DO-T3 specialist solver",
-   "detail": "DO-T3 specialist done: record 7,879 bytes, 1,255 words, 71s, 10 of 10 rubric checks.",
-   "currentTask": "DO-T3 specialist record delivered",
-   "lastHeartbeat": "2026-12-01T15:08:36.000Z",
-   "observedAt": "2026-12-01T15:10:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "gt-272-fix",
-   "name": "gt-272-fix",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-272 Chatsuki fix pass",
-   "detail": "GT-272 done: all 12 scout fixes implemented, tests 158/158, tsc clean, build OK, commit 328bd68 on main (not deployed)",
-   "currentTask": "Fix pass complete; report written, commit 328bd68 ready for parent deploy",
-   "lastHeartbeat": "2026-12-01T15:05:00.000Z",
-   "observedAt": "2026-12-01T15:05:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "do-t2-generic-solver",
-   "name": "DO-T2 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DO-T2 generic solver",
-   "detail": "DO-T2 generic plan delivered (posted by parent): 6,599 bytes, 1,117 words, 86s.",
-   "currentTask": "DO-T2 generic plan delivered",
-   "lastHeartbeat": "2026-12-01T14:49:03.000Z",
-   "observedAt": "2026-12-01T14:53:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   }
  ]
 }
