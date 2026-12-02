@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T01:48:00.000Z",
- "summary": "Chatsuki lead alert check completed: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-12-02T01:55:07.000Z",
+ "summary": "GT-279 Chatsuki full test complete: 40 checks, 37 pass, 3 Minor fails (pulse ring animation, brand links under 44px, icon-512 link unversioned). No Blockers or Majors. Verdict ship-ready.",
  "agents": [
   {
    "agentId": null,
@@ -953,20 +953,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "gt279-chatsuki-fulltest",
-   "name": "gt279-chatsuki-fulltest",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Chatsuki Full Test (GT-279)",
-   "detail": "Started: running automated suite, tsc, build, and production probes",
-   "currentTask": "Automated suite and production probes",
-   "lastHeartbeat": "2026-12-02T01:45:30.000Z",
-   "observedAt": "2026-12-02T01:45:30.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2915,16 +2901,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt279-chatsuki-fulltest",
+   "name": "gt279-chatsuki-fulltest",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki Full Test (GT-279)",
+   "detail": "Complete: 37 of 40 checks pass, 3 Minor defects, verdict ship-ready. Report in GT-20261202-279-reports.",
+   "currentTask": "Full test complete, report filed",
+   "lastHeartbeat": "2026-12-02T01:55:07.000Z",
+   "observedAt": "2026-12-02T01:55:07.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check done: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Chatsuki lead alert check done, no new leads",
-   "lastHeartbeat": "2026-12-02T01:48:00.000Z",
-   "observedAt": "2026-12-02T01:48:00.000Z",
+   "detail": "Check ran OK: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T01:52:00.000Z",
+   "observedAt": "2026-12-02T01:52:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4299,20 +4299,6 @@
    "observedAt": "2026-12-01T09:56:00.000Z",
    "needsUser": false,
    "category": "cse-outreach"
-  },
-  {
-   "agentId": "team-dia-t1-generic",
-   "name": "DIA-T1 generic solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DIA-T1 generic solver",
-   "detail": "DIA-T1 generic done: drill live, 30 TEST threads, 0 mismatches, 10,983 bytes, 8s. Posted by cycle parent.",
-   "currentTask": "DIA-T1 drill complete",
-   "lastHeartbeat": "2026-12-01T09:39:28.000Z",
-   "observedAt": "2026-12-01T09:40:00.000Z",
-   "needsUser": false,
-   "category": "ghost name-team"
   }
  ]
 }
