@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T08:01:46.000Z",
- "summary": "IC-R2 generic solver complete: incident record written and verified.",
+ "generatedAt": "2026-12-02T08:04:28.000Z",
+ "summary": "Cycle 1078 complete: Incident Commander retest IC-R2 pair collected and parent-verified; no verdict.",
  "agents": [
   {
    "agentId": null,
@@ -953,34 +953,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-ic-r2-specialist",
-   "name": "IC-R2 specialist solver",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "IC-R2 specialist solver",
-   "detail": "Writing the Manus keepalive block incident record from the task brief, card, and two skills.",
-   "currentTask": "Writing the IC-R2 incident record",
-   "lastHeartbeat": "2026-12-02T07:59:17.000Z",
-   "observedAt": "2026-12-02T07:59:17.000Z",
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 1078: Incident Commander retest IC-R2",
-   "detail": "Cycle 1078 running IC-R2 solver pair (specialist vs generic) for the Manus keepalive block incident record.",
-   "currentTask": "Cycle 1078: IC-R2 solver pair running",
-   "lastHeartbeat": "2026-12-02T07:58:20.000Z",
-   "observedAt": "2026-12-02T07:58:20.000Z",
-   "needsUser": false,
-   "category": "validation"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2915,6 +2887,48 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-ic-r2-generic",
+   "name": "IC-R2 generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "IC-R2 generic solver",
+   "detail": "IC-R2 generic solver done: record 6,989 bytes, 1,210 words, 130.7s, posted by the solver; carried here by the parent.",
+   "currentTask": "IC-R2 generic record filed and verified",
+   "lastHeartbeat": "2026-12-02T08:04:28.000Z",
+   "observedAt": "2026-12-02T08:04:28.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "team-ic-r2-specialist",
+   "name": "IC-R2 specialist solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "IC-R2 specialist solver",
+   "detail": "IC-R2 specialist solver done: record 8,751 bytes, 1,444 words, 108s/132s, posted by the solver; carried here by the parent.",
+   "currentTask": "IC-R2 specialist record filed and verified",
+   "lastHeartbeat": "2026-12-02T08:04:28.000Z",
+   "observedAt": "2026-12-02T08:04:28.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 1078: Incident Commander retest IC-R2",
+   "detail": "Cycle 1078 done: IC-R2 pair collected and parent-verified, specialist 8,751 bytes 1,444 words vs generic 6,989 bytes 1,210 words; no verdict, IC stays unvalidated.",
+   "currentTask": "Cycle 1078 complete: IC-R2 pair filed",
+   "lastHeartbeat": "2026-12-02T08:04:28.000Z",
+   "observedAt": "2026-12-02T08:04:28.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
    "agentId": "cse-quick-check-1600",
    "name": "CSE Quick Check 16:00",
    "role": "poster",
@@ -2929,30 +2943,16 @@
    "category": "cse-reviewer"
   },
   {
-   "agentId": "team-ic-r2-generic",
-   "name": "IC-R2 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "IC-R2 generic solver",
-   "detail": "IC-R2 generic solver done: record 6989 bytes, md5 66ed6fc7, 7 sections, 0 em/en dashes.",
-   "currentTask": "IC-R2 incident record complete and verified",
-   "lastHeartbeat": "2026-12-02T08:01:46.000Z",
-   "observedAt": "2026-12-02T08:01:46.000Z",
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new lead alerts, 0 rows fetched. Exit 0.",
-   "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-12-02T07:57:00.000Z",
-   "observedAt": "2026-12-02T07:57:00.000Z",
+   "detail": "Check done: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-02T08:02:00.000Z",
+   "observedAt": "2026-12-02T08:02:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4285,34 +4285,6 @@
    "observedAt": "2026-12-01T17:27:00.000Z",
    "needsUser": false,
    "category": "team-improvement"
-  },
-  {
-   "agentId": "dc61fc81-5193-4537-aaa6-991e366a5729",
-   "name": "FO-T1 QA judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "FO-T1 blind judge",
-   "detail": "Cycle 1013 judge FO-T1 filed (posted by cycle parent): A 8.25 vs B 7.75, A win",
-   "currentTask": "FO-T1 judged: A 8.25 vs B 7.75, A win",
-   "lastHeartbeat": "2026-12-01T17:09:00.000Z",
-   "observedAt": "2026-12-01T17:09:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "45c59e9f-4d87-47fc-98d2-57c5007c27bf",
-   "name": "FO-T2 QA judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "FO-T2 blind judge",
-   "detail": "Cycle 1013 judge FO-T2 filed (posted by cycle parent): A 8.0 vs B 7.5, A win",
-   "currentTask": "FO-T2 judged: A 8.0 vs B 7.5, A win",
-   "lastHeartbeat": "2026-12-01T17:09:00.000Z",
-   "observedAt": "2026-12-01T17:09:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
