@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T13:00:00.000Z",
- "summary": "GT-289 Phase 2: S9 build delivered (commit fde5293, tests 186/186); S10 independent QA running.",
+ "generatedAt": "2026-12-02T13:03:56.000Z",
+ "summary": "DIA-S3 blind rejudgement complete: A wins 8.50 vs 7.00.",
  "agents": [
   {
    "agentId": null,
@@ -947,24 +947,24 @@
    "agentStatus": "active",
    "status": "working",
    "title": "GT-289 Chatsuki all-device pass, Phase 2 (login + remove/improve)",
-   "detail": "S9 done: all 20 Phase 2 items, commit fde5293, tests 186/186; QA S10 running (posted by job lead)",
-   "currentTask": "S9 done (commit fde5293); S10 QA Tester running",
-   "lastHeartbeat": "2026-12-02T13:00:00.000Z",
-   "observedAt": "2026-12-02T13:00:00.000Z",
+   "detail": "S10 QA PASS; S11 deployed fde5293 READY on production; S12 live verification running (posted by job lead)",
+   "currentTask": "S11 deployed (dpl_9QR5NcdHrnzEXnREuhUoQS2DAT1S READY); S12 Live Verifier running",
+   "lastHeartbeat": "2026-12-02T13:05:00.000Z",
+   "observedAt": "2026-12-02T13:05:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
   {
-   "agentId": "team-qa-tester",
-   "name": "team-qa-tester",
+   "agentId": "team-live-verifier",
+   "name": "team-live-verifier",
    "role": "auditor",
    "agentStatus": "active",
    "status": "working",
-   "title": "QA Tester: GT-289 Phase 2 verification",
-   "detail": "S10 running: suite, tsc, build, diff trace to L/P2R/P2I ids, guardrail check (posted by job lead)",
-   "currentTask": "S10 Phase 2 independent QA in /tmp worktree (posted by job lead)",
-   "lastHeartbeat": "2026-12-02T13:00:00.000Z",
-   "observedAt": "2026-12-02T13:00:00.000Z",
+   "title": "Live Verifier: GT-289 Phase 2 live verification",
+   "detail": "S12 running: bundle evidence, scout checks re-run, GT-288 and Phase 1 regression greps (posted by job lead)",
+   "currentTask": "S12 Phase 2 live verification on production (posted by job lead)",
+   "lastHeartbeat": "2026-12-02T13:05:00.000Z",
+   "observedAt": "2026-12-02T13:05:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -2943,6 +2943,48 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-qa-tester",
+   "name": "team-qa-tester",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "QA Tester: GT-289 Phase 2 verification",
+   "detail": "S10 complete: PASS, tests 186/186 own runs, diff fully traced, guardrails green (posted by job lead)",
+   "currentTask": "S10 complete: verdict PASS, no defects (posted by job lead)",
+   "lastHeartbeat": "2026-12-02T13:05:00.000Z",
+   "observedAt": "2026-12-02T13:05:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-dia-s3-rejudge",
+   "name": "DIA-S3 rejudge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DIA-S3 blind rejudgement",
+   "detail": "DIA-S3 rejudgement done: A wins 8.50 vs 7.00, margin 1.50. Coherent counts: 11 of 13 Notes best-pair, 13 of 13 flag-event.",
+   "currentTask": "Judgement filed.",
+   "lastHeartbeat": "2026-12-02T13:03:56.000Z",
+   "observedAt": "2026-12-02T13:03:56.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert check",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "21:01 run done: 0 new leads, 0 rows fetched, exit 0. No alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T13:02:00.000Z",
+   "observedAt": "2026-12-02T13:02:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-site-builder",
    "name": "team-site-builder",
    "role": "builder",
@@ -2953,20 +2995,6 @@
    "currentTask": "S9 complete: commit fde5293 pushed (posted by job lead)",
    "lastHeartbeat": "2026-12-02T13:00:00.000Z",
    "observedAt": "2026-12-02T13:00:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done 20:56 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T12:57:00.000Z",
-   "observedAt": "2026-12-02T12:57:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3023,20 +3051,6 @@
    "currentTask": "Phase 2 audit delivered",
    "lastHeartbeat": "2026-12-02T12:51:00.000Z",
    "observedAt": "2026-12-02T12:51:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-live-verifier",
-   "name": "Live Verifier",
-   "role": "auditor",
-   "agentStatus": "idle",
-   "status": "completed",
-   "title": "Live Verifier: GT-289 Phase 1 live checks",
-   "detail": "Posted by the job lead. S6 complete: overall PASS. All scout checks green live; shipped CSS audit matches local measurements; GT-288 intact.",
-   "currentTask": "Phase 1 verification done; returns for Phase 2 verification at S12",
-   "lastHeartbeat": "2026-12-02T12:50:00.000Z",
-   "observedAt": "2026-12-02T12:50:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4327,20 +4341,6 @@
    "observedAt": "2026-12-02T02:33:30.000Z",
    "needsUser": false,
    "category": "ghostnam-team"
-  },
-  {
-   "agentId": "gt280-chatsuki-fix",
-   "name": "gt280-chatsuki-fix",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki Fix Pass (GT-280)",
-   "detail": "Done and live-verified: pulse dot static, brand links 44px, icon-512 ?v=3, sitemap.xml and robots.txt serving 200. 158/158 tests, commit db5f160, deployment READY.",
-   "currentTask": "GT-280 complete: fixes deployed and live-verified",
-   "lastHeartbeat": "2026-12-02T02:12:00.000Z",
-   "observedAt": "2026-12-02T02:12:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   }
  ]
 }
