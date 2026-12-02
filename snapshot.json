@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T01:03:28.000Z",
- "summary": "CRT-R1 specialist solver running the poller-death drill in sandbox.",
+ "generatedAt": "2026-12-02T01:18:00.000Z",
+ "summary": "GT-278 scout complete, 6 verified defects, fix phase starting.",
  "agents": [
   {
    "agentId": null,
@@ -939,6 +939,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "gt278-chatsuki-improve",
+   "name": "gt278-chatsuki-improve",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Chatsuki Improvement (GT-278)",
+   "detail": "GT-278 scout done: live icons are cat-only (owner tab icon is favicon cache); favicon.ico 404s; white logo tiles, 38px nav CTA, relative og:image, sub-16px chat inputs found",
+   "currentTask": "Scout complete: 6 verified defects. Writing scout report, then fixing",
+   "lastHeartbeat": "2026-12-02T01:18:00.000Z",
+   "observedAt": "2026-12-02T01:18:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "crt-r1-specialist",
@@ -2705,20 +2719,6 @@
    "category": "pandorabook"
   },
   {
-   "agentId": "crt-r1-generic",
-   "name": "CRT-R1 generic solver",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "CRT-R1 generic solver",
-   "detail": "CRT-R1 generic solver started: poller-death drill in sandbox.",
-   "currentTask": "CRT-R1 poller-death drill, generic side",
-   "lastHeartbeat": "2026-12-02T01:03:30.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
    "agentId": "sase-landing-portal-audit",
    "name": "Audit Coordinator",
    "role": "coordinator",
@@ -2930,15 +2930,15 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK: 0 new leads, 0 alerts sent.",
-   "currentTask": "Lead alert check done, no new leads",
-   "lastHeartbeat": "2026-12-02T01:01:49.000Z",
-   "observedAt": "2026-12-02T01:01:49.000Z",
+   "detail": "Check done: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T01:07:15.000Z",
+   "observedAt": "2026-12-02T01:07:15.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
