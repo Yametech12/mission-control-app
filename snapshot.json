@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T05:59:14.000Z",
- "summary": "Cycle 1067 done: BK-R3 pair collected and parent-verified; sealing cycle 1068, judging after sealing.",
+ "generatedAt": "2026-12-02T06:02:00.000Z",
+ "summary": "Chatsuki lead alert check completed: 0 new leads, 0 alerts sent.",
  "agents": [
   {
    "agentId": null,
@@ -2873,6 +2873,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert check",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done: 0 new leads, 0 alerts sent, exit 0.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T06:02:00.000Z",
+   "observedAt": "2026-12-02T06:02:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "team-improvement-cycle",
    "role": "coordinator",
@@ -2913,20 +2927,6 @@
    "observedAt": "2026-12-02T05:59:14.000Z",
    "needsUser": false,
    "category": "improvement-cycle"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done 13:56 PHT: 0 new leads, 0 alerts sent, watermark unchanged.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T05:58:00.000Z",
-   "observedAt": "2026-12-02T05:58:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "bk-r2-generic",
