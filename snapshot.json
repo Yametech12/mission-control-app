@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T23:16:16.000Z",
- "summary": "Cycle 1152 running: tracker re-verification, no validation pick expected.",
+ "generatedAt": "2026-12-02T23:17:05.000Z",
+ "summary": "Chatsuki lead alert check: 0 new leads, no alerts needed.",
  "agents": [
   {
    "agentId": null,
@@ -9,10 +9,10 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: owner Chrome with Manus session unavailable; 314th consecutive blocked run, no message read or pasted. Owner must open Chrome with the Manus session signed in.",
+   "detail": "Blocked: owner Chrome with Manus session unavailable, no windows open. 323rd consecutive blocked run; no Manus read or message pasted.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-02T21:57:13.000Z",
+   "observedAt": "2026-12-02T23:05:34.000Z",
    "needsUser": true,
    "category": "Chatsuki"
   },
@@ -79,7 +79,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Google Drive",
-   "detail": "29 consecutive failures; last run failed with platform spawn error (binding_retired), last success Nov 4. Backup is not running.",
+   "detail": "Failed 29 times in a row. Last failure was a spawn error: message admission authority unavailable, binding retired. Next run is tonight at 23:30 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-02T15:26:47.000Z",
@@ -967,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team Improvement Cycle 1152",
-   "detail": "Cycle 1152 started: re-verifying tracker 59/14/6, deferred set only, no validation pick expected.",
-   "currentTask": "Cycle 1152: re-verifying tracker, no validation pick expected",
-   "lastHeartbeat": "2026-12-02T23:16:16.000Z",
-   "observedAt": "2026-12-02T23:16:16.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2977,12 +2963,26 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T23:12:00.000Z",
-   "observedAt": "2026-12-02T23:12:00.000Z",
+   "lastHeartbeat": "2026-12-02T23:17:05.000Z",
+   "observedAt": "2026-12-02T23:17:05.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team Improvement Cycle 1152",
+   "detail": "Cycle 1152 done: no validation pick; tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set); no routing check due; scoreboard unchanged.",
+   "currentTask": "Cycle 1152 done: no validation pick, tracker re-verified 59/14/6",
+   "lastHeartbeat": "2026-12-02T23:16:53.000Z",
+   "observedAt": "2026-12-02T23:16:53.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "cse-quick-check-6h",
@@ -4341,20 +4341,6 @@
    "observedAt": "2026-12-02T09:03:42.000Z",
    "needsUser": false,
    "category": "Thesis"
-  },
-  {
-   "agentId": "shadow-army-thesis-scout-r7",
-   "name": "shadow-army-thesis-scout-r7",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Thesis Scout Round 7",
-   "detail": "Completed: thesis-scout-r7-20-2026-12-02.md, 77,399 bytes, 20 candidates, all datasets web-verified, 0 title collisions, 0 em or en dashes.",
-   "currentTask": "Round 7 scout report delivered",
-   "lastHeartbeat": "2026-12-02T09:03:32.000Z",
-   "observedAt": "2026-12-02T09:03:32.000Z",
-   "needsUser": false,
-   "category": "shadow-army"
   }
  ]
 }
