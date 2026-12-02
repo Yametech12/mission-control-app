@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T03:43:00.000Z",
- "summary": "GT-283 in progress: animated cat for the Chatsuki chat launcher",
+ "generatedAt": "2026-12-02T03:46:42.000Z",
+ "summary": "DIA-R2 blind judging complete: B wins 8.75 vs A 7.50, decided by the snapshot 112 volume-share reconciliation.",
  "agents": [
   {
    "agentId": null,
@@ -941,6 +941,34 @@
    "category": "Trading sprint"
   },
   {
+   "agentId": "gt285-chips",
+   "name": "Chat Suggestions GT-285",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-285 chat suggestion chips",
+   "detail": "Started: reading ChatWidget and wiring suggestion chips into the chat panel.",
+   "currentTask": "Reading ChatWidget.tsx and planning the chips implementation",
+   "lastHeartbeat": "2026-12-02T03:45:00.000Z",
+   "observedAt": "2026-12-02T03:45:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "gt284-dashboard",
+   "name": "gt284-dashboard",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Chatsuki dashboard plan and improve (GT-284)",
+   "detail": "GT-284 started: scouting the client dashboard, writing the roadmap plan, then safe fixes only.",
+   "currentTask": "Scouting current client dashboard components",
+   "lastHeartbeat": "2026-12-02T03:44:00.000Z",
+   "observedAt": "2026-12-02T03:44:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt283-animator",
    "name": "Chatsuki Animator GT-283",
    "role": "builder",
@@ -953,6 +981,20 @@
    "observedAt": "2026-12-02T03:43:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 1057: DIA retest judging",
+   "detail": "Cycle 1057 judging: three blind QA judges score DIA-R1, DIA-R2, DIA-R3.",
+   "currentTask": "Judging DIA retest pairs blind, cycle 1057",
+   "lastHeartbeat": "2026-12-02T03:41:46.000Z",
+   "observedAt": "2026-12-02T03:41:46.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2887,30 +2929,16 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1056",
-   "detail": "Cycle 1056 done: DIA-R1, DIA-R2, DIA-R3 sealed, SEAL_OK second run, 0 identity hits, mapping md5 ddc32f33, judging cycle 1057.",
-   "currentTask": "Cycle 1056 done: DIA retest pairs sealed",
-   "lastHeartbeat": "2026-12-02T03:39:11.000Z",
-   "observedAt": "2026-12-02T03:39:11.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new lead alert(s), 0 row(s) fetched. No Telegram alert needed.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T03:37:00.000Z",
-   "observedAt": "2026-12-02T03:37:00.000Z",
+   "detail": "Done: 0 new lead alert(s), 0 row(s) fetched. Exit 0.",
+   "currentTask": "Check complete, no new leads",
+   "lastHeartbeat": "2026-12-02T03:42:00.000Z",
+   "observedAt": "2026-12-02T03:42:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4280,6 +4308,20 @@
    "status": "completed",
    "title": "IT-T3 specialist solver",
    "detail": "IT-T3 specialist done: audit 8,418 bytes, 1,326 words, 61s, live verify.py script. Posted by parent in completion snapshot.",
+   "currentTask": "IT-T3 audit complete",
+   "lastHeartbeat": "2026-12-01T11:08:01.000Z",
+   "observedAt": "2026-12-01T11:08:01.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
+  },
+  {
+   "agentId": "it-t3-generic",
+   "name": "IT-T3 generic solver",
+   "role": "researcher",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "IT-T3 generic solver",
+   "detail": "IT-T3 generic done: audit 6,982 bytes, 1,105 words, 35s. Posted by parent in completion snapshot.",
    "currentTask": "IT-T3 audit complete",
    "lastHeartbeat": "2026-12-01T11:08:01.000Z",
    "observedAt": "2026-12-01T11:08:01.000Z",
