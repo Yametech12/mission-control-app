@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T10:29:46.000Z",
- "summary": "Cycle 1089 done: CRT retest 2 opened, CRT-S1 pair collected",
+ "generatedAt": "2026-12-02T10:36:00.000Z",
+ "summary": "Chatsuki scout cycle 3 in progress.",
  "agents": [
   {
    "agentId": null,
@@ -939,6 +939,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "chatsuki-scout-cycle",
+   "name": "Chatsuki Scout Cycle",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Chatsuki Scout Cycle 3",
+   "detail": "Chatsuki scout cycle 3 started: probing landing, pricing, chat API, desk, domains and backend.",
+   "currentTask": "Scouting chatsuki.vercel.app frontend and backend, cycle 3",
+   "lastHeartbeat": "2026-12-02T10:36:00.000Z",
+   "observedAt": "2026-12-02T10:36:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2873,6 +2887,48 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team validation loop cycle 1090",
+   "detail": "Cycle 1090 routing check done 4 of 5; rule 83 added, rules 81 and 82 narrowed; F6 head gap closed",
+   "currentTask": "Cycle 1090 done: routing check 190th scored 4 of 5",
+   "lastHeartbeat": "2026-12-02T10:35:00.000Z",
+   "observedAt": "2026-12-02T10:35:00.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
+   "agentId": "team-routing-panel-1090",
+   "name": "Routing Panel 1090",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing panel cycle 1090",
+   "detail": "Panel picks filed by job lead: Watcher 6-2, DIA 6-1-1, DIA 6-2, Watcher 7-1, Data Engineer 6-2",
+   "currentTask": "Panel picks filed for cycle 1090",
+   "lastHeartbeat": "2026-12-02T10:32:48.000Z",
+   "observedAt": "2026-12-02T10:35:00.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran 18:31 PHT, exit 0: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Lead alert check complete, no new leads",
+   "lastHeartbeat": "2026-12-02T10:32:00.000Z",
+   "observedAt": "2026-12-02T10:32:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "crt-retest2-s1-generic",
    "name": "CRT-S1 generic",
    "role": "auditor",
@@ -2899,48 +2955,6 @@
    "observedAt": "2026-12-02T10:29:46.000Z",
    "needsUser": false,
    "category": "validation"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team validation loop cycle 1089",
-   "detail": "Cycle 1089 done: CRT retest 2 opened (row 68); CRT-S1 pair collected (spec 4,725w 538s, gen 3,675w 247s); no verdict.",
-   "currentTask": "Cycle 1089 done; CRT-S1 pair collected",
-   "lastHeartbeat": "2026-12-02T10:29:46.000Z",
-   "observedAt": "2026-12-02T10:29:46.000Z",
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
-   "agentId": "chatsuki-scout-cycle",
-   "name": "Chatsuki scout",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki scout cycle 2",
-   "detail": "Clean cycle: 0 Blockers, 0 Majors, 1 known Minor, 6 known Nits unchanged. No owner message.",
-   "currentTask": "Cycle 2 complete, report filed",
-   "lastHeartbeat": "2026-12-02T10:28:00.000Z",
-   "observedAt": "2026-12-02T10:28:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T10:27:01.000Z",
-   "observedAt": "2026-12-02T10:27:01.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "chatsuki-scout-cycle",
