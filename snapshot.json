@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T16:31:33.000Z",
- "summary": "GT-296 delivered: Test Your Bot now has its own dashboard tab, live on chatsuki.vercel.app (commit 07d04a7, deployment READY, tests 282/282).",
+ "generatedAt": "2026-12-02T16:32:00.000Z",
+ "summary": "Chatsuki lead alert check ran clean: 0 new leads, 0 alerts sent.",
  "agents": [
   {
    "agentId": null,
@@ -2929,6 +2929,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking and order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T16:32:00.000Z",
+   "observedAt": "2026-12-02T16:32:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt-296-coordinator",
    "name": "gt-296-coordinator",
    "role": "coordinator",
@@ -2955,20 +2969,6 @@
    "observedAt": "2026-12-02T16:27:38.000Z",
    "needsUser": false,
    "category": "validation"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK, 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check done, no new leads",
-   "lastHeartbeat": "2026-12-02T16:27:00.000Z",
-   "observedAt": "2026-12-02T16:27:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-improvement-cycle-panel-1115",
