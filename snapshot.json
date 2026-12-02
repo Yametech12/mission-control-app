@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T01:55:07.000Z",
- "summary": "GT-279 Chatsuki full test complete: 40 checks, 37 pass, 3 Minor fails (pulse ring animation, brand links under 44px, icon-512 link unversioned). No Blockers or Majors. Verdict ship-ready.",
+ "generatedAt": "2026-12-02T01:57:00.000Z",
+ "summary": "Cycle 1049 done: CRT retest pairs sealed; judging cycle 1051.",
  "agents": [
   {
    "agentId": null,
@@ -953,20 +953,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 1049",
-   "detail": "Cycle 1049 sealing Chaos and Recovery Tester retest pairs CRT-R1 to CRT-R3 under the cycle 199 differential rule.",
-   "currentTask": "Cycle 1049: sealing CRT retest pairs CRT-R1 to CRT-R3",
-   "lastHeartbeat": "2026-12-02T01:43:00.000Z",
-   "observedAt": "2026-12-02T01:43:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2901,6 +2887,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done 09:56 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T01:58:00.000Z",
+   "observedAt": "2026-12-02T01:58:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 1049",
+   "detail": "Cycle 1049 done: CRT retest pairs sealed, SEAL_OK on second run, 0 identity hits, mapping sealed unread; judging brief filed for cycle 1051.",
+   "currentTask": "Cycle 1049 complete: CRT retest pairs sealed",
+   "lastHeartbeat": "2026-12-02T01:57:00.000Z",
+   "observedAt": "2026-12-02T01:57:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "gt279-chatsuki-fulltest",
    "name": "gt279-chatsuki-fulltest",
    "role": "auditor",
@@ -2911,20 +2925,6 @@
    "currentTask": "Full test complete, report filed",
    "lastHeartbeat": "2026-12-02T01:55:07.000Z",
    "observedAt": "2026-12-02T01:55:07.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T01:52:00.000Z",
-   "observedAt": "2026-12-02T01:52:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4285,20 +4285,6 @@
    "observedAt": "2026-12-01T10:10:30.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "cse-group-outreach",
-   "name": "CSE Group Outreach",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Group Outreach",
-   "detail": "Done: 1 reply to LivelySloth1073 (group 1874873903166428), verified live as CSE Page. No order intent or payment claims.",
-   "currentTask": "Run complete: 1 reply posted",
-   "lastHeartbeat": "2026-12-01T09:56:00.000Z",
-   "observedAt": "2026-12-01T09:56:00.000Z",
-   "needsUser": false,
-   "category": "cse-outreach"
   }
  ]
 }
