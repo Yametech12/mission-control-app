@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-02T08:07:00.000Z",
- "summary": "Chatsuki lead alert check ran OK: 0 new leads, 0 alerts sent.",
+ "generatedAt": "2026-12-03T00:16:09.000Z",
+ "summary": "2 runs working, 4 items need attention (Manus keep-alive blocked on offline browser; Whop posts paused on undeliverable chat), 6 tasks completed in the last hour, 5 schedules armed. No artifact builds or workflow runs active.",
  "agents": [
+  {
+   "agentId": null,
+   "name": "Chatsuki x Manus keep-alive exchange",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Chatsuki x Manus keep-alive exchange",
+   "detail": "Blocked: owner Chrome with the Manus session is offline; 258th consecutive blocked run, queue unchanged at item 2.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-03T00:04:07.000Z",
+   "needsUser": true,
+   "category": "Chatsuki"
+  },
   {
    "agentId": null,
    "name": "Whop Townhall product posts",
@@ -9,10 +23,10 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Whop Townhall product posts",
-   "detail": "Blocked: destination chat needs account action; 115 consecutive failures. Last run failed 10:35 PHT; last success Nov 3.",
+   "detail": "Paused: the WhatsApp chat it posts to can no longer receive results; 115 consecutive failures since Nov 3.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-02T07:16:19.000Z",
+   "observedAt": "2026-12-02T18:35:21.000Z",
    "needsUser": true,
    "category": "Whop"
   },
@@ -23,10 +37,10 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Google Drive",
-   "detail": "28 consecutive failures; last run failed Dec 1 at 23:26 PHT. Last success Nov 4. Next run tonight 23:30 PHT.",
+   "detail": "Daily Drive backup failed 28 times in a row; last attempt Dec 1, 23:26 PST, no recorded reason.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-02T07:16:19.000Z",
+   "observedAt": "2026-12-02T07:26:47.000Z",
    "needsUser": false,
    "category": "Backup"
   },
@@ -43,34 +57,6 @@
    "observedAt": "2026-12-02T07:16:19.000Z",
    "needsUser": false,
    "category": "Epimetheus"
-  },
-  {
-   "agentId": null,
-   "name": "Chatsuki x Manus keep-alive exchange",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: device offline since 14:30 PHT; 3 consecutive failures. Last success 13:59 PHT. Retries automatically once the device is back.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-02T07:16:12.000Z",
-   "needsUser": true,
-   "category": "Chatsuki"
-  },
-  {
-   "agentId": null,
-   "name": "Zulti Monday promo code check",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Zulti Monday promo code check",
-   "detail": "4 consecutive failures; last run failed Nov 30 at 08:56 PHT. Last success Nov 4. Next run Mon Dec 7 at 09:00 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-02T07:16:12.000Z",
-   "needsUser": false,
-   "category": "Zulti"
   },
   {
    "agentId": null,
@@ -953,6 +939,48 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "ic-r3-specialist",
+   "name": "ic-r3-specialist",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "IC-R3 specialist solver",
+   "detail": "Writing the post-routing-check resume verification for the KM retest judging, cycle 1076.",
+   "currentTask": "Writing the IC-R3 resume verification record",
+   "lastHeartbeat": "2026-12-02T08:16:48.000Z",
+   "observedAt": "2026-12-02T08:16:48.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "ic-r3-generic",
+   "name": "ic-r3-generic",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "IC-R3 generic solver",
+   "detail": "Writing the IC-R3 resume verification report from the task brief.",
+   "currentTask": "Writing IC-R3 resume verification report",
+   "lastHeartbeat": "2026-12-02T08:16:35.000Z",
+   "observedAt": "2026-12-02T08:16:35.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "team-improvement-cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1079",
+   "detail": "Cycle 1079: IC-R3 solver pair running, Incident Commander retest resume verification",
+   "currentTask": "IC-R3 solver pair running",
+   "lastHeartbeat": "2026-12-02T08:16:01.000Z",
+   "observedAt": "2026-12-02T08:16:01.000Z",
+   "needsUser": false,
+   "category": "validation"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2888,15 +2916,15 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK, 0 new leads, 0 alerts sent.",
-   "currentTask": "Lead alert check complete, no new leads.",
-   "lastHeartbeat": "2026-12-02T08:07:00.000Z",
-   "observedAt": "2026-12-02T08:07:00.000Z",
+   "detail": "Lead check done: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
+   "currentTask": "Chatsuki lead alert check done, 0 new leads",
+   "lastHeartbeat": "2026-12-02T08:14:00.000Z",
+   "observedAt": "2026-12-02T08:14:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -2923,20 +2951,6 @@
    "title": "IC-R2 specialist solver",
    "detail": "IC-R2 specialist solver done: record 8,751 bytes, 1,444 words, 108s/132s, posted by the solver; carried here by the parent.",
    "currentTask": "IC-R2 specialist record filed and verified",
-   "lastHeartbeat": "2026-12-02T08:04:28.000Z",
-   "observedAt": "2026-12-02T08:04:28.000Z",
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1078: Incident Commander retest IC-R2",
-   "detail": "Cycle 1078 done: IC-R2 pair collected and parent-verified, specialist 8,751 bytes 1,444 words vs generic 6,989 bytes 1,210 words; no verdict, IC stays unvalidated.",
-   "currentTask": "Cycle 1078 complete: IC-R2 pair filed",
    "lastHeartbeat": "2026-12-02T08:04:28.000Z",
    "observedAt": "2026-12-02T08:04:28.000Z",
    "needsUser": false,
@@ -4285,6 +4299,20 @@
    "observedAt": "2026-12-01T17:27:00.000Z",
    "needsUser": false,
    "category": "team-improvement"
+  },
+  {
+   "agentId": "dc61fc81-5193-4537-aaa6-991e366a5729",
+   "name": "FO-T1 QA judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "FO-T1 blind judge",
+   "detail": "Cycle 1013 judge FO-T1 filed (posted by cycle parent): A 8.25 vs B 7.75, A win",
+   "currentTask": "FO-T1 judged: A 8.25 vs B 7.75, A win",
+   "lastHeartbeat": "2026-12-01T17:09:00.000Z",
+   "observedAt": "2026-12-01T17:09:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   }
  ]
 }
