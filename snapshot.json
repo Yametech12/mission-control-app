@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T05:19:00.000Z",
- "summary": "1 Ghostname cycle running; 5 schedules need attention, led by the blocked Manus keepalive and WhatsApp delivery failures; recent CSE, Chatsuki, trading and Shadow Army checks completed.",
+ "generatedAt": "2026-12-02T05:26:30.000Z",
+ "summary": "Cycle 1064: Bookkeeper retest, BK-R1 solvers running.",
  "agents": [
   {
    "agentId": null,
@@ -939,6 +939,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1064",
+   "detail": "Cycle 1064 started: Bookkeeper retest (row 73, rewrite 1); BK-R1 solver pair dispatched first.",
+   "currentTask": "Cycle 1064: Bookkeeper retest, BK-R1 solver pair",
+   "lastHeartbeat": "2026-12-02T05:26:30.000Z",
+   "observedAt": "2026-12-02T05:26:30.000Z",
+   "needsUser": false,
+   "category": "ghostnam-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2873,18 +2887,18 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Improvement cycle 1063: Scheduler retest judging",
-   "detail": "Scheduler retest judged 7.83 vs 8.17, 1 win 2 losses, not a clear win; card rewritten (rewrite 2). Scoreboard still 53/13/13.",
-   "currentTask": "Cycle 1063 complete: Scheduler retest judged, card rewritten",
-   "lastHeartbeat": "2026-12-02T05:17:50.000Z",
-   "observedAt": "2026-12-02T05:17:50.000Z",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check complete: 0 new leads, 0 rows fetched. No alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T05:22:00.000Z",
+   "observedAt": "2026-12-02T05:22:00.000Z",
    "needsUser": false,
-   "category": "ghostnam-team"
+   "category": "chatsuki"
   },
   {
    "agentId": "team-improvement-cycle-judge-sch-r1",
@@ -2927,20 +2941,6 @@
    "observedAt": "2026-12-02T05:17:50.000Z",
    "needsUser": false,
    "category": "ghostnam-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "No new leads. 0 alerts sent, 0 rows fetched. Exit 0.",
-   "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-12-02T05:17:05.000Z",
-   "observedAt": "2026-12-02T05:17:05.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-scheduler-sch-r3-generic",
@@ -4271,6 +4271,20 @@
    "observedAt": "2026-12-01T14:00:57.000Z",
    "needsUser": false,
    "category": "ghostname-team"
+  },
+  {
+   "agentId": "bk-t3-generic",
+   "name": "BK-T3 generic",
+   "role": "researcher",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "BK-T3 generic solver (posted by cycle lead)",
+   "detail": "BK-T3 generic done: inventory 5,455 bytes, 978 words, 54s. Task file only; no verdict yet.",
+   "currentTask": "BK-T3 generic complete",
+   "lastHeartbeat": "2026-12-01T13:37:26.000Z",
+   "observedAt": "2026-12-01T13:38:34.000Z",
+   "needsUser": false,
+   "category": "validation"
   }
  ]
 }
