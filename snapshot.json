@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T07:48:00.000Z",
- "summary": "Cycle 1077 running: Incident Commander retest opened.",
+ "generatedAt": "2026-12-02T07:55:00.000Z",
+ "summary": "Cycle 1077 complete: Incident Commander retest opened, IC-R1 pair collected and verified. No verdict yet.",
  "agents": [
   {
    "agentId": null,
@@ -953,20 +953,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 1077: Incident Commander retest",
-   "detail": "Cycle 1077 started: Incident Commander retest (row 77, rewrite 1). Filing IC-R1 to IC-R3 tasks, dispatching IC-R1 solver pair.",
-   "currentTask": "Cycle 1077: Incident Commander retest, IC-R1 pair",
-   "lastHeartbeat": "2026-12-02T07:48:00.000Z",
-   "observedAt": "2026-12-02T07:48:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2901,16 +2887,58 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 1077: Incident Commander retest",
+   "detail": "Cycle 1077 done: Incident Commander retest opened, IC-R1 pair collected and parent-verified (specialist 12,427 bytes 2,128 words 59s; generic 8,125 bytes 1,417 words 55s). No verdict; scoreboard 54/13/12.",
+   "currentTask": "Cycle 1077 complete: IC-R1 pair collected",
+   "lastHeartbeat": "2026-12-02T07:55:00.000Z",
+   "observedAt": "2026-12-02T07:55:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-ic-r1-specialist",
+   "name": "IC-R1 Specialist",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "IC-R1 specialist solver",
+   "detail": "IC-R1 specialist done: 12,427 bytes, 2,128 words, 59s, 0 em/en dashes.",
+   "currentTask": "IC-R1 specialist record delivered",
+   "lastHeartbeat": "2026-12-02T07:53:36.000Z",
+   "observedAt": "2026-12-02T07:53:36.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-ic-r1-generic",
+   "name": "IC-R1 Generic",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "IC-R1 generic solver",
+   "detail": "IC-R1 generic done: 8,125 bytes, 1,417 words, 55s, 0 em/en dashes.",
+   "currentTask": "IC-R1 generic record delivered",
+   "lastHeartbeat": "2026-12-02T07:53:30.000Z",
+   "observedAt": "2026-12-02T07:53:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new leads, 0 rows fetched. No alerts sent.",
-   "currentTask": "Lead check complete",
-   "lastHeartbeat": "2026-12-02T07:47:00.000Z",
-   "observedAt": "2026-12-02T07:47:00.000Z",
+   "detail": "Check done, exit 0: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T07:52:00.000Z",
+   "observedAt": "2026-12-02T07:52:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4257,48 +4285,6 @@
    "observedAt": "2026-12-01T17:09:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "fo-t3-generic",
-   "name": "FO-T3 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "FO-T3 generic solver",
-   "detail": "FO-T3 report delivered and verified: 9,059 bytes, 1,628 words, 183s. Posted by parent.",
-   "currentTask": "FO-T3 report delivered",
-   "lastHeartbeat": "2026-12-01T16:43:00.000Z",
-   "observedAt": "2026-12-01T16:43:00.000Z",
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
-   "agentId": "fo-t3-specialist",
-   "name": "FO-T3 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "FO-T3 specialist solver",
-   "detail": "FO-T3 report delivered and verified: 12,208 bytes, 2,189 words, 129s. Posted by parent.",
-   "currentTask": "FO-T3 report delivered",
-   "lastHeartbeat": "2026-12-01T16:43:00.000Z",
-   "observedAt": "2026-12-01T16:43:00.000Z",
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
-   "agentId": "team-fulfillment-operator-generic",
-   "name": "fo-t1-generic",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "FO-T1 generic solver",
-   "detail": "Posted by parent: FO-T1 generic complete, 4,472 bytes, 760 words, 95.48s, parent-verified.",
-   "currentTask": "FO-T1 complete",
-   "lastHeartbeat": "2026-12-01T16:12:00.000Z",
-   "observedAt": "2026-12-01T16:12:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames"
   }
  ]
 }
