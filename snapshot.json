@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T13:42:45.000Z",
- "summary": "Cycle 1105 done: routing check 193rd scored 3 of 5. Scoreboard 58 validated, 13 flagged, 8 unvalidated.",
+ "generatedAt": "2026-12-02T13:52:00.000Z",
+ "summary": "GT-290: B3 complete (live anon probes all denied; 005 revocations evidently live; 006 not applied, owner step). C5 complete (no split). B1 still running.",
  "agents": [
   {
    "agentId": null,
@@ -939,6 +939,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "gt-290-coordinator",
+   "name": "gt-290-coordinator",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-290 Chatsuki hardening (coordinator)",
+   "detail": "B3 verified live: anon access denied across tables, Vault RPC locked, 006 application is an owner step. B1 in flight; wave 2 (B2, C4) next.",
+   "currentTask": "B3 and C5 done; waiting on B1, then wave 2",
+   "lastHeartbeat": "2026-12-02T13:52:00.000Z",
+   "observedAt": "2026-12-02T13:52:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "gt-290-b1",
+   "name": "gt-290-b1",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-290 B1 API rate limits and caps",
+   "detail": "Posted by the job lead: verifying existing per-IP throttle, 500-char cap, history cap; fixing only confirmed residual gaps with tests.",
+   "currentTask": "Auditing existing throttle and caps in api/chat.ts and api/desk.ts",
+   "lastHeartbeat": "2026-12-02T13:50:00.000Z",
+   "observedAt": "2026-12-02T13:50:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "gt-287-coordinator",
@@ -2887,6 +2915,48 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt-290-b3",
+   "name": "gt-290-b3",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-290 B3 RLS and Vault verification",
+   "detail": "Posted by the job lead: migrations sound as written; anon probes 401 on leads, connections, businesses, price sheets; Vault RPC denies anon; 006 not applied live (owner step). No 007 needed.",
+   "currentTask": "Complete: RLS and Vault verification filed",
+   "lastHeartbeat": "2026-12-02T13:52:00.000Z",
+   "observedAt": "2026-12-02T13:52:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "gt-290-c5",
+   "name": "gt-290-c5",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-290 C5 bundle measurement",
+   "detail": "Posted by the job lead: entry chunk 497.88 kB raw / 142.58 kB gzip already excludes DashboardPage (41.30 kB lazy) and ChatWidget (21.57 kB lazy). Split already shipped; no change.",
+   "currentTask": "Complete: bundle measurement filed",
+   "lastHeartbeat": "2026-12-02T13:50:28.000Z",
+   "observedAt": "2026-12-02T13:50:28.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done 21:46 PHT: 0 new leads, 0 alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T13:47:06.000Z",
+   "observedAt": "2026-12-02T13:47:06.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Improvement cycle",
    "role": "coordinator",
@@ -2913,20 +2983,6 @@
    "observedAt": "2026-12-02T13:42:45.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T13:42:30.000Z",
-   "observedAt": "2026-12-02T13:42:30.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "sch-s1-specialist",
@@ -4255,34 +4311,6 @@
    "currentTask": "Scout complete, report filed",
    "lastHeartbeat": "2026-12-02T03:24:00.000Z",
    "observedAt": "2026-12-02T03:24:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "a651802a-241e-461d-8d6a-66190781fb2e",
-   "name": "GT-282 worker",
-   "role": "builder",
-   "agentStatus": "idle",
-   "status": "completed",
-   "title": "GT-282: Chatsuki login fixes live",
-   "detail": "Both owner-approved code fixes are live on production and verified.",
-   "currentTask": "GT-282 Chatsuki fix pass",
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-02T03:14:10.000Z",
-   "needsUser": false,
-   "category": "Chatsuki"
-  },
-  {
-   "agentId": "gt282-fixer",
-   "name": "Chatsuki Fixer GT-282",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki fix pass GT-282",
-   "detail": "GT-282 done: login inputs 16px and madeBy strings removed, commit 75b4537, deployment dpl_EMWTRkjrUnpEbK3jK7Hh4dF4BExS READY, 158/158 tests, live bundle index-ChYeB-LO.js with zero owner name occurrences",
-   "currentTask": "GT-282 complete: both fixes live and verified on production",
-   "lastHeartbeat": "2026-12-02T03:14:03.000Z",
-   "observedAt": "2026-12-02T03:14:03.000Z",
    "needsUser": false,
    "category": "chatsuki"
   }
