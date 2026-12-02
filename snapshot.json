@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T17:07:34.000Z",
- "summary": "Improvement cycle 1123 done: no validation pick, scoreboard unchanged 59/14/6.",
+ "generatedAt": "2026-12-02T17:16:13.000Z",
+ "summary": "No runs active at check time. Five items need attention, including the blocked Chatsuki keep-alive and WhatsApp delivery blocks; recent Ghostname, Shadow Army and lead checks completed healthy and CSE and trading watches are scheduled.",
  "agents": [
   {
    "agentId": null,
@@ -9,54 +9,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: required device is offline. 4 consecutive failures; last failure Dec 2 at 23:34 PHT, last success 22:16 PHT.",
+   "detail": "Blocked: device offline, 5 consecutive failures. Last success Dec 2, 22:16 PHT; last run Dec 3, 00:35 PHT failed. Bring the device back online to resume.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-02T16:16:34.000Z",
+   "observedAt": "2026-12-02T16:35:27.000Z",
    "needsUser": true,
    "category": "Chatsuki"
-  },
-  {
-   "agentId": null,
-   "name": "Whop Townhall product posts",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Whop Townhall product posts",
-   "detail": "Blocked: the WhatsApp chat it posts to can no longer receive results. 117 consecutive failures; last success Nov 3.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-02T16:16:23.000Z",
-   "needsUser": true,
-   "category": "Whop"
-  },
-  {
-   "agentId": null,
-   "name": "Memory daily backup to Google Drive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Memory daily backup to Google Drive",
-   "detail": "Failed again Dec 2 at 23:26 PHT, 29 consecutive failures with a spawn error (binding retired). Last success Nov 4.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-02T16:16:23.000Z",
-   "needsUser": false,
-   "category": "Backup"
-  },
-  {
-   "agentId": null,
-   "name": "Zulti Monday promo code check",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Zulti Monday promo code check",
-   "detail": "Failed Nov 30, 4 consecutive failures with a spawn error (binding retired). Last success Nov 4; next run Mon Dec 7 at 09:00 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-02T16:16:23.000Z",
-   "needsUser": false,
-   "category": "Zulti"
   },
   {
    "agentId": null,
@@ -74,6 +32,48 @@
   },
   {
    "agentId": null,
+   "name": "Memory daily backup to Google Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "Failed 29 times in a row; last success Nov 4. Last run Dec 2, 23:26 PHT failed with no recorded reason. Backup is not currently completing.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-02T15:26:47.000Z",
+   "needsUser": true,
+   "category": "Backup"
+  },
+  {
+   "agentId": null,
+   "name": "Whop Townhall product posts",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Whop Townhall product posts",
+   "detail": "Blocked: WhatsApp chat can no longer receive results; 117 consecutive failures. Last success Nov 3. Delivery must be fixed or moved before it can run again.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-02T14:35:21.000Z",
+   "needsUser": true,
+   "category": "Whop"
+  },
+  {
+   "agentId": null,
+   "name": "TG session watchdog",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "TG session watchdog",
+   "detail": "Blocked: WhatsApp chat can no longer receive results; 119 consecutive failures. Last success Oct 6. Delivery must be fixed or moved before it can run again.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-02T13:46:38.000Z",
+   "needsUser": true,
+   "category": "Messaging"
+  },
+  {
+   "agentId": null,
    "name": "Epimetheus Supabase keep-alive",
    "role": null,
    "agentStatus": null,
@@ -85,20 +85,6 @@
    "observedAt": "2026-12-02T11:05:58.000Z",
    "needsUser": false,
    "category": "Epimetheus"
-  },
-  {
-   "agentId": null,
-   "name": "TG session watchdog",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "TG session watchdog",
-   "detail": "Paused: destination chat can no longer receive results; 118 consecutive failures, last success Oct 6. Delivery must be moved or the chat reconnected.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-02T07:46:37.000Z",
-   "needsUser": true,
-   "category": "Telegram"
   },
   {
    "agentId": null,
@@ -2957,6 +2943,20 @@
    "category": "chatsuki"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran clean: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T17:12:11.000Z",
+   "observedAt": "2026-12-02T17:12:11.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Improvement cycle",
    "role": "coordinator",
@@ -2969,20 +2969,6 @@
    "observedAt": "2026-12-02T17:07:34.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T17:07:30.000Z",
-   "observedAt": "2026-12-02T17:07:30.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-routing-panel-1120",
