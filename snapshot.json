@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T12:05:05.000Z",
- "summary": "DIA-S3 generic audit complete: 9 of 13 differ, Summary stale by one verdict, one log line missing.",
+ "generatedAt": "2026-12-02T12:08:00.000Z",
+ "summary": "GT-289: owner added Phase 2 (improve login; remove and improve pass), sequenced after Phase 1 in the same deploy chain. Phase 1 BEFORE audit still running.",
  "agents": [
   {
    "agentId": null,
@@ -941,18 +941,32 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
+   "agentId": "gt-289-coordinator",
+   "name": "GT-289 Coordinator",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Ghostname Team validation cycle 1098",
-   "detail": "Cycle 1098 started: Data Integrity Auditor retest 2, DIA-S3 solvers dispatched.",
-   "currentTask": "Cycle 1098: DIA-S3 solvers running",
-   "lastHeartbeat": "2026-12-02T11:56:28.000Z",
-   "observedAt": "2026-12-02T11:56:28.000Z",
+   "title": "GT-289 Chatsuki responsive pass, all devices",
+   "detail": "Phase 2 added by owner order: 2A improve the login, 2B remove and improve pass. Sequenced after Phase 1. BEFORE audit running.",
+   "currentTask": "S1 BEFORE audit in flight; Phase 2 briefed in job record (S8 to S13)",
+   "lastHeartbeat": "2026-12-02T12:08:00.000Z",
+   "observedAt": "2026-12-02T12:08:00.000Z",
    "needsUser": false,
-   "category": "ghostnam-team"
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-device-rendering-tester",
+   "name": "Device and Rendering Tester",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Device and Rendering Tester: GT-289 width audit",
+   "detail": "Posted by the job lead. Auditing local build of 208275b at 10 widths plus landscape, all surfaces.",
+   "currentTask": "BEFORE audit: build, serve, measure all widths",
+   "lastHeartbeat": "2026-12-02T12:06:17.000Z",
+   "observedAt": "2026-12-02T12:06:17.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "gt-287-coordinator",
@@ -2845,6 +2859,20 @@
    "category": "validation"
   },
   {
+   "agentId": "team-design-auditor",
+   "name": "Design Auditor",
+   "role": "auditor",
+   "agentStatus": "idle",
+   "status": "scheduled",
+   "title": "Design Auditor: GT-289 Phase 2 audit",
+   "detail": "Posted by the job lead. Staffed for Phase 2 (login audit + remove and improve list) after Phase 1 completes.",
+   "currentTask": "Waiting for Phase 1 to finish before the Phase 2 audit",
+   "lastHeartbeat": "2026-12-02T12:08:00.000Z",
+   "observedAt": "2026-12-02T12:08:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt88-jokoy-posting",
    "name": "clipp-team-poster",
    "role": "poster",
@@ -2901,18 +2929,32 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done, exit 0: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T12:07:00.000Z",
+   "observedAt": "2026-12-02T12:07:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-dia-s3-generic",
    "name": "DIA-S3 generic solver",
    "role": "auditor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "DIA-S3 generic solver",
-   "detail": "DIA-S3 generic audit done: tracker vs queue 9 differ 4 match; Notes best-pair 8 of 13; flag-event 10 of 13; Summary stale 56/10 vs tracker 57/9; APM log line missing.",
-   "currentTask": "DIA-S3 generic audit filed: 9 of 13 differ, 8 of 13 best-pair, 10 of 13 flag-event, Summary stale",
-   "lastHeartbeat": "2026-12-02T12:05:05.000Z",
-   "observedAt": "2026-12-02T12:05:05.000Z",
+   "detail": "DIA-S3 generic done: 35,104 bytes, 6,324 words, 428s (parent-carried item).",
+   "currentTask": "DIA-S3 audit done",
+   "lastHeartbeat": "2026-12-02T12:07:00.000Z",
+   "observedAt": "2026-12-02T12:07:00.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
+   "category": "ghostnam-team"
   },
   {
    "agentId": "team-dia-s3-specialist",
@@ -2921,26 +2963,26 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "DIA-S3 specialist solver",
-   "detail": "DIA-S3 done: 9 of 13 differ, 4 match; Notes best pair 11 of 13; flag event 13 of 13; Summary stale by 1 validation.",
-   "currentTask": "DIA-S3 re-audit complete",
-   "lastHeartbeat": "2026-12-02T12:04:10.000Z",
-   "observedAt": "2026-12-02T12:04:10.000Z",
+   "detail": "DIA-S3 specialist done: 32,726 bytes, 6,113 words, 405s (parent-carried item).",
+   "currentTask": "DIA-S3 audit done",
+   "lastHeartbeat": "2026-12-02T12:07:00.000Z",
+   "observedAt": "2026-12-02T12:07:00.000Z",
    "needsUser": false,
-   "category": "ghostnameteam"
+   "category": "ghostnam-team"
   },
   {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 alerts sent, watermark unchanged.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T12:02:00.000Z",
-   "observedAt": "2026-12-02T12:02:00.000Z",
+   "title": "Ghostname Team validation cycle 1098",
+   "detail": "Cycle 1098 done: DIA-S3 pair collected and parent-verified. Scoreboard still 57/13/9.",
+   "currentTask": "Cycle 1098 done: DIA-S3 pair collected",
+   "lastHeartbeat": "2026-12-02T12:07:00.000Z",
+   "observedAt": "2026-12-02T12:07:00.000Z",
    "needsUser": false,
-   "category": "chatsuki"
+   "category": "ghostnam-team"
   },
   {
    "agentId": "gt-288-coordinator",
@@ -3123,20 +3165,6 @@
    "observedAt": "2026-12-02T11:20:00.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "team-design-auditor",
-   "name": "Design Auditor",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Design Auditor: FAQ audit",
-   "detail": "Posted by job lead. Done: PASS, no defects. One wording note recorded, not a defect.",
-   "currentTask": "S3 complete",
-   "lastHeartbeat": "2026-12-02T11:12:35.000Z",
-   "observedAt": "2026-12-02T11:12:35.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "chatsuki-scout-cycle",
