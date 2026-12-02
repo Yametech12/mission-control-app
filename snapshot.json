@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T01:26:00.000Z",
- "summary": "Cycle 1047 done: CRT-R2 pair collected and parent-verified. No verdict; CRT-R3 cycle 1048.",
+ "generatedAt": "2026-12-02T01:28:57.000Z",
+ "summary": "CRT-R3 specialist solver started the ledger-discrepancy drill in sandbox.",
  "agents": [
   {
    "agentId": null,
@@ -953,6 +953,62 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "crt-r3-specialist",
+   "name": "CRT-R3 specialist solver",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CRT-R3 specialist solver",
+   "detail": "CRT-R3 specialist solver started: building mock ledger and detector in sandbox, then injecting pooled-total fault.",
+   "currentTask": "CRT-R3 ledger-discrepancy drill in sandbox",
+   "lastHeartbeat": "2026-12-02T01:28:57.000Z",
+   "observedAt": "2026-12-02T01:28:57.000Z",
+   "needsUser": false,
+   "category": "team"
+  },
+  {
+   "agentId": "cse-quick-check-0930",
+   "name": "CSE Quick Check 09:30 poster",
+   "role": "poster",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CSE Quick Check 09:30",
+   "detail": "Page post live (C1-G006, Senate size, answer D 24). Group copies in progress.",
+   "currentTask": "Posting group copies as CSE Page",
+   "lastHeartbeat": "2026-12-02T01:28:57.000Z",
+   "observedAt": "2026-12-02T01:28:57.000Z",
+   "needsUser": false,
+   "category": "cse-posting"
+  },
+  {
+   "agentId": "crt-r3-generic",
+   "name": "CRT-R3 generic solver",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CRT-R3 generic solver",
+   "detail": "Generic solver started CRT-R3 ledger-discrepancy drill in /tmp sandbox; mock figures only.",
+   "currentTask": "CRT-R3 generic ledger-discrepancy drill",
+   "lastHeartbeat": "2026-12-02T01:28:20.000Z",
+   "observedAt": "2026-12-02T01:28:20.000Z",
+   "needsUser": false,
+   "category": "team"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 1048: Chaos and Recovery Tester retest CRT-R3",
+   "detail": "Cycle 1048 running: CRT-R3 solver pair dispatched (specialist vs generic) on the F6 pooled-closed-trades ledger drill.",
+   "currentTask": "CRT-R3 solver pair running",
+   "lastHeartbeat": "2026-12-02T01:27:30.000Z",
+   "observedAt": "2026-12-02T01:27:30.000Z",
+   "needsUser": false,
+   "category": "team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2901,6 +2957,20 @@
    "category": "chatsuki"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done: 0 new lead alert(s), 0 row(s) fetched. No alerts needed.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-02T01:26:49.000Z",
+   "observedAt": "2026-12-02T01:26:49.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-crt-r2-generic",
    "name": "CRT-R2 Generic",
    "role": "auditor",
@@ -2927,34 +2997,6 @@
    "observedAt": "2026-12-02T01:26:00.000Z",
    "needsUser": false,
    "category": "ghostnam team"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team validation cycle 1047",
-   "detail": "Cycle 1047 done: CRT-R2 pair collected and verified (specialist 1861 words 320s, generic 1849 words 151s). Note defects filed for judging. No verdict.",
-   "currentTask": "Cycle 1047 complete: CRT-R2 pair collected",
-   "lastHeartbeat": "2026-12-02T01:26:00.000Z",
-   "observedAt": "2026-12-02T01:26:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T01:23:00.000Z",
-   "observedAt": "2026-12-02T01:23:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "cse-page-comment-watch",
@@ -4281,6 +4323,20 @@
    "title": "CRT-T1 blind judge",
    "detail": "CRT-T1 judged: specialist win 8.50 vs 7.25 (posted by cycle parent).",
    "currentTask": "CRT-T1 judgement filed",
+   "lastHeartbeat": "2026-12-01T09:19:06.000Z",
+   "observedAt": "2026-12-01T09:19:06.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "65a06561-75dd-4955-aa29-8de46232b364",
+   "name": "CRT-T2 judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CRT-T2 blind judge",
+   "detail": "CRT-T2 judged: generic win 8.50 vs 7.50 (posted by cycle parent).",
+   "currentTask": "CRT-T2 judgement filed",
    "lastHeartbeat": "2026-12-01T09:19:06.000Z",
    "observedAt": "2026-12-01T09:19:06.000Z",
    "needsUser": false,
