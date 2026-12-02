@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T04:22:00.000Z",
- "summary": "Chatsuki lead alert check complete, no new leads",
+ "generatedAt": "2026-12-02T04:30:03.000Z",
+ "summary": "Routing panel cycle 1060 complete",
  "agents": [
   {
    "agentId": null,
@@ -939,6 +939,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Team improvement cycle 1060: routing check 184",
+   "detail": "Cycle 1060: 184th routing check running. Health-leg Watcher watch from cycle 1055 rides on it.",
+   "currentTask": "Routing check 184: 5 fresh Dec 2 legs, Coordinator picks sealed, panel voting",
+   "lastHeartbeat": "2026-12-02T04:28:05.000Z",
+   "observedAt": "2026-12-02T04:28:05.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2873,16 +2887,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "routing-panel-1060",
+   "name": "routing-panel-1060",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing panel cycle 1060",
+   "detail": "Panel picks filed for cycle 1060: Watcher 6-2, Data Integrity Auditor 6-1-1, Watcher 5-2-1, Watcher 6-1-1, Data Engineer 6-1-1.",
+   "currentTask": "Panel picks filed for RC-T1 to RC-T5",
+   "lastHeartbeat": "2026-12-02T04:30:03.000Z",
+   "observedAt": "2026-12-02T04:30:03.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched",
-   "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-12-02T04:22:00.000Z",
-   "observedAt": "2026-12-02T04:22:00.000Z",
+   "detail": "Check done: 0 new lead alerts, 0 rows fetched. No action needed.",
+   "currentTask": "Lead check complete",
+   "lastHeartbeat": "2026-12-02T04:27:00.000Z",
+   "observedAt": "2026-12-02T04:27:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -2899,20 +2927,6 @@
    "observedAt": "2026-12-02T04:19:26.000Z",
    "needsUser": false,
    "category": "cse-quick-check"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1059",
-   "detail": "SCH-R2 pair collected: specialist 6,825 bytes, 1,370 words, 143s vs generic 6,049 bytes, 1,168 words, 114s; both agree on all core figures, open split depth and presentation only",
-   "currentTask": "Cycle 1059 complete",
-   "lastHeartbeat": "2026-12-02T04:16:30.000Z",
-   "observedAt": "2026-12-02T04:16:30.000Z",
-   "needsUser": false,
-   "category": "validation"
   },
   {
    "agentId": "team-scheduler-specialist",
