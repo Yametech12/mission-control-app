@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T16:16:34.000Z",
- "summary": "2 runs working now, 3 recent completions, 4 items need attention including Ghostname deferred validation, Whop delivery block, and repeated backup and Zulti failures.",
+ "generatedAt": "2026-12-02T16:24:13.000Z",
+ "summary": "GT-296 started: Test Your Bot gets its own dashboard tab in Chatsuki, building on the ce69c6f baseline.",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "gt-296-coordinator",
+   "name": "gt-296-coordinator",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-296 Test Your Bot dashboard tab",
+   "detail": "Started: reading the dashboard code and planning the new Test your bot tab.",
+   "currentTask": "Reading RealDashboard.tsx and planning the tab change",
+   "lastHeartbeat": "2026-12-02T16:24:13.000Z",
+   "observedAt": "2026-12-02T16:24:13.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "gt-294-coordinator",
@@ -2930,15 +2944,15 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK at 00:16 PHT: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check done: 0 new leads",
-   "lastHeartbeat": "2026-12-02T16:17:00.000Z",
-   "observedAt": "2026-12-02T16:17:00.000Z",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T16:23:00.000Z",
+   "observedAt": "2026-12-02T16:23:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
