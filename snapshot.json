@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-02T02:12:57.000Z",
- "summary": "CRT-R2 judgement filed: candidate A wins 7.75 vs 7.25.",
+ "generatedAt": "2026-12-02T02:17:00.000Z",
+ "summary": "Cycle 1051 done: Chaos and Recovery Tester retest judged blind, run 8.42 vs 7.50, 2 wins 1 loss, card rewritten a second time.",
  "agents": [
   {
    "agentId": null,
-   "name": "Whop Townhall product posts",
+   "name": "Chatsuki x Manus keep-alive exchange",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Whop Townhall product posts",
-   "detail": "Blocked: the chat it posts to can no longer receive results; 114 consecutive failures, last success Nov 3.",
+   "title": "Chatsuki x Manus keep-alive exchange",
+   "detail": "Blocked: owner Chrome with the Manus session is not open, so no Manus thread can be read or messaged. 216th consecutive blocked run.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-02T01:16:53.000Z",
+   "observedAt": "2026-12-02T02:10:35.000Z",
    "needsUser": true,
-   "category": "Whop"
+   "category": "Chatsuki"
   },
   {
    "agentId": null,
@@ -29,48 +29,6 @@
    "observedAt": "2026-12-02T01:16:53.000Z",
    "needsUser": true,
    "category": "Telegram"
-  },
-  {
-   "agentId": null,
-   "name": "Memory daily backup to Google Drive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Memory daily backup to Google Drive",
-   "detail": "Failed 28 times in a row; last run failed Dec 1 at 23:26 PHT and last success was Nov 4.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-02T01:16:53.000Z",
-   "needsUser": false,
-   "category": "Backup"
-  },
-  {
-   "agentId": null,
-   "name": "Chatsuki x Manus keep-alive exchange",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: device offline, 5 consecutive failures; last success 06:10 PHT, last run failed 08:15 PHT. A probe run is in progress.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-02T01:16:27.000Z",
-   "needsUser": true,
-   "category": "Chatsuki"
-  },
-  {
-   "agentId": null,
-   "name": "Zulti Monday promo code check",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Zulti Monday promo code check",
-   "detail": "Failed 4 times in a row; last run failed Nov 30 and last success was Nov 4.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-02T01:16:27.000Z",
-   "needsUser": false,
-   "category": "Zulti"
   },
   {
    "agentId": null,
@@ -102,6 +60,20 @@
   },
   {
    "agentId": null,
+   "name": "Whop Townhall product posts",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Whop Townhall product posts",
+   "detail": "Blocked: the WhatsApp chat it posts to can no longer receive results. 114 consecutive failures; last success Nov 3.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-01T20:35:21.000Z",
+   "needsUser": true,
+   "category": "Whop"
+  },
+  {
+   "agentId": null,
    "name": "Epimetheus Supabase keep-alive failing",
    "role": null,
    "agentStatus": null,
@@ -113,6 +85,20 @@
    "observedAt": "2026-12-01T18:16:27.000Z",
    "needsUser": false,
    "category": "Epimetheus"
+  },
+  {
+   "agentId": null,
+   "name": "Memory daily backup to Google Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "Failed again Dec 1 at 23:26 PHT with no recorded reason; 28 consecutive failures, last success Nov 4.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-01T15:26:47.000Z",
+   "needsUser": false,
+   "category": "Backups"
   },
   {
    "agentId": "team-typography-specialist",
@@ -2887,18 +2873,32 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "crt-r2-judge",
-   "name": "CRT-R2 judge",
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Lead check done: 0 new leads, 0 alerts sent, exit 0.",
+   "currentTask": "Chatsuki lead alert check done",
+   "lastHeartbeat": "2026-12-02T02:17:00.000Z",
+   "observedAt": "2026-12-02T02:17:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "crt-r3-judge",
+   "name": "CRT-R3 judge",
    "role": "auditor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "CRT-R2 judge",
-   "detail": "CRT-R2 judged: A wins 7.75 vs 7.25, margin 0.50. Depth tied 9-9; B note carried placeholder zeros, A note self-md5 failed recompute.",
-   "currentTask": "CRT-R2 judgement filed",
-   "lastHeartbeat": "2026-12-02T02:12:57.000Z",
-   "observedAt": "2026-12-02T02:12:57.000Z",
+   "title": "CRT-R3 judge",
+   "detail": "CRT-R3 judged blind: candidate A wins 9.00 vs 6.75.",
+   "currentTask": "CRT-R3 judged: A wins 9.00 vs 6.75",
+   "lastHeartbeat": "2026-12-02T02:12:06.000Z",
+   "observedAt": "2026-12-02T02:12:06.000Z",
    "needsUser": false,
-   "category": "ghostnam-team"
+   "category": "ghostnames"
   },
   {
    "agentId": "gt280-chatsuki-fix",
@@ -2909,20 +2909,6 @@
    "title": "Chatsuki Fix Pass (GT-280)",
    "detail": "Done and live-verified: pulse dot static, brand links 44px, icon-512 ?v=3, sitemap.xml and robots.txt serving 200. 158/158 tests, commit db5f160, deployment READY.",
    "currentTask": "GT-280 complete: fixes deployed and live-verified",
-   "lastHeartbeat": "2026-12-02T02:12:00.000Z",
-   "observedAt": "2026-12-02T02:12:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new lead alerts, 0 rows fetched. No new leads.",
-   "currentTask": "Lead check complete, no new leads",
    "lastHeartbeat": "2026-12-02T02:12:00.000Z",
    "observedAt": "2026-12-02T02:12:00.000Z",
    "needsUser": false,
