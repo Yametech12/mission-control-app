@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T01:33:27.000Z",
- "summary": "CRT-R3 generic solver completed: drill record and note filed, detector PASS after restore",
+ "generatedAt": "2026-12-02T01:40:30.000Z",
+ "summary": "Improvement cycle 1048 done: CRT-R3 pair collected and parent-verified, no verdict; sealing 1049, judging 1051.",
  "agents": [
   {
    "agentId": null,
@@ -953,34 +953,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "crt-r3-specialist",
-   "name": "CRT-R3 specialist solver",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "CRT-R3 specialist solver",
-   "detail": "CRT-R3 specialist solver started: building mock ledger and detector in sandbox, then injecting pooled-total fault.",
-   "currentTask": "CRT-R3 ledger-discrepancy drill in sandbox",
-   "lastHeartbeat": "2026-12-02T01:28:57.000Z",
-   "observedAt": "2026-12-02T01:28:57.000Z",
-   "needsUser": false,
-   "category": "team"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 1048: Chaos and Recovery Tester retest CRT-R3",
-   "detail": "Cycle 1048 running: CRT-R3 solver pair dispatched (specialist vs generic) on the F6 pooled-closed-trades ledger drill.",
-   "currentTask": "CRT-R3 solver pair running",
-   "lastHeartbeat": "2026-12-02T01:27:30.000Z",
-   "observedAt": "2026-12-02T01:27:30.000Z",
-   "needsUser": false,
-   "category": "team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2915,6 +2887,62 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "crt-r3-generic",
+   "name": "CRT-R3 generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CRT-R3 generic solver",
+   "detail": "Generic solver done: drill record 13,373 bytes, 1,747 words, detector PASS after restore. Posted by cycle parent.",
+   "currentTask": "CRT-R3 drill complete",
+   "lastHeartbeat": "2026-12-02T01:40:30.000Z",
+   "observedAt": "2026-12-02T01:40:30.000Z",
+   "needsUser": false,
+   "category": "team"
+  },
+  {
+   "agentId": "crt-r3-specialist",
+   "name": "CRT-R3 specialist solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CRT-R3 specialist solver",
+   "detail": "Specialist solver done: drill record 22,573 bytes, 2,981 words, detector PASS after restore. Posted by cycle parent.",
+   "currentTask": "CRT-R3 drill complete",
+   "lastHeartbeat": "2026-12-02T01:40:30.000Z",
+   "observedAt": "2026-12-02T01:40:30.000Z",
+   "needsUser": false,
+   "category": "team"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 1048: Chaos and Recovery Tester retest CRT-R3",
+   "detail": "Cycle 1048 done: CRT-R3 pair collected and parent-verified (specialist 2,981 words, generic 1,747 words; both detector PASS after restore; no verdict). Sealing 1049, judging 1051.",
+   "currentTask": "Cycle 1048 complete",
+   "lastHeartbeat": "2026-12-02T01:40:30.000Z",
+   "observedAt": "2026-12-02T01:40:30.000Z",
+   "needsUser": false,
+   "category": "team"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done, 0 new leads, 0 alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T01:37:00.000Z",
+   "observedAt": "2026-12-02T01:37:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "cse-quick-check-0930",
    "name": "CSE Quick Check 09:30 poster",
    "role": "poster",
@@ -2929,20 +2957,6 @@
    "category": "cse-posting"
   },
   {
-   "agentId": "crt-r3-generic",
-   "name": "CRT-R3 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CRT-R3 generic solver",
-   "detail": "CRT-R3 generic drill done: A and B fired on injected 14 vs 9, C passed, restore proved with all checks PASS; sandbox removed.",
-   "currentTask": "CRT-R3 generic ledger-discrepancy drill",
-   "lastHeartbeat": "2026-12-02T01:33:27.000Z",
-   "observedAt": "2026-12-02T01:33:27.000Z",
-   "needsUser": false,
-   "category": "team"
-  },
-  {
    "agentId": "gt278-chatsuki-improve",
    "name": "gt278-chatsuki-improve",
    "role": "builder",
@@ -2951,20 +2965,6 @@
    "title": "Chatsuki Improvement (GT-278)",
    "detail": "GT-278 complete: 6 defects fixed, deployed dpl_E2UgqYf7TweohvWBdEibMLzMndGm READY, 158/158 tests. Live icons already cat-only; owner tab badge is favicon cache, now busted with ?v=3 links and a real favicon.ico",
    "currentTask": "Complete: 6 defects fixed, deployed and live-verified",
-   "lastHeartbeat": "2026-12-02T01:32:00.000Z",
-   "observedAt": "2026-12-02T01:32:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. No new leads.",
-   "currentTask": "Check complete",
    "lastHeartbeat": "2026-12-02T01:32:00.000Z",
    "observedAt": "2026-12-02T01:32:00.000Z",
    "needsUser": false,
@@ -4285,34 +4285,6 @@
    "observedAt": "2026-12-01T09:56:00.000Z",
    "needsUser": false,
    "category": "cse-outreach"
-  },
-  {
-   "agentId": "team-dia-t1-generic",
-   "name": "DIA-T1 generic solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DIA-T1 generic solver",
-   "detail": "DIA-T1 generic done: drill live, 30 TEST threads, 0 mismatches, 10,983 bytes, 8s. Posted by cycle parent.",
-   "currentTask": "DIA-T1 drill complete",
-   "lastHeartbeat": "2026-12-01T09:39:28.000Z",
-   "observedAt": "2026-12-01T09:40:00.000Z",
-   "needsUser": false,
-   "category": "ghost name-team"
-  },
-  {
-   "agentId": "team-dia-t1-specialist",
-   "name": "DIA-T1 specialist solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DIA-T1 specialist solver",
-   "detail": "DIA-T1 specialist done: drill live, 30 TEST threads, 0 mismatches, 11,510 bytes, 6s. Posted by cycle parent.",
-   "currentTask": "DIA-T1 drill complete",
-   "lastHeartbeat": "2026-12-01T09:39:50.000Z",
-   "observedAt": "2026-12-01T09:40:00.000Z",
-   "needsUser": false,
-   "category": "ghost name-team"
   }
  ]
 }
