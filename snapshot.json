@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T08:22:00.000Z",
- "summary": "Chatsuki lead alert check: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-12-02T08:28:50.000Z",
+ "summary": "Cycle 1080 running: 188th routing check, 5 fresh Dec 2 legs",
  "agents": [
   {
    "agentId": null,
@@ -953,6 +953,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1080",
+   "detail": "Routing check 188th running: 5 fresh Dec 2 legs, health-leg QA Tester watch carried",
+   "currentTask": "Routing check cycle 1080: gathering fresh legs",
+   "lastHeartbeat": "2026-12-02T08:28:50.000Z",
+   "observedAt": "2026-12-02T08:28:50.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2888,31 +2902,17 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "Chatsuki lead alert check",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done 16:21 PHT: 0 new leads, 0 alerts sent, exit 0.",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T08:22:00.000Z",
-   "observedAt": "2026-12-02T08:22:00.000Z",
+   "lastHeartbeat": "2026-12-02T08:27:03.000Z",
+   "observedAt": "2026-12-02T08:27:03.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "team-improvement-cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1079",
-   "detail": "Cycle 1079 done: IC-R3 pair verified (specialist 14,669 bytes, 2,453 words; generic 11,433 bytes, 1,915 words). No verdict; scoreboard 54/13/12.",
-   "currentTask": "Cycle 1079 complete: IC-R3 pair collected and verified",
-   "lastHeartbeat": "2026-12-02T08:19:29.000Z",
-   "observedAt": "2026-12-02T08:19:29.000Z",
-   "needsUser": false,
-   "category": "validation"
   },
   {
    "agentId": "ic-r3-generic",
@@ -4285,6 +4285,20 @@
    "observedAt": "2026-12-01T17:33:57.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
+  },
+  {
+   "agentId": "km-t1-generic",
+   "name": "KM-T1 generic",
+   "role": "researcher",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "KM-T1 generic solver",
+   "detail": "KM-T1 generic done (posted by parent): 14,073 bytes, 2,270 words, 371s end to end; 11 entries, all 7 sections in order.",
+   "currentTask": "KM-T1 deliverable filed and verified",
+   "lastHeartbeat": "2026-12-01T17:27:00.000Z",
+   "observedAt": "2026-12-01T17:27:00.000Z",
+   "needsUser": false,
+   "category": "team-improvement"
   }
  ]
 }
