@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T14:26:00.000Z",
- "summary": "SCH-S1 Judge started: blind judging of Scheduler retest 2 task SCH-S1.",
+ "generatedAt": "2026-12-02T14:27:36.000Z",
+ "summary": "SCH-S3 judged: Candidate A wins 8.25 vs 8.00.",
  "agents": [
   {
    "agentId": null,
@@ -939,34 +939,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "sch-s1-judge",
-   "name": "SCH-S1 Judge",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "SCH-S1 Judge",
-   "detail": "Blind judging SCH-S1: scoring Candidates A and B on accuracy, depth, usefulness, originality.",
-   "currentTask": "Blind judging SCH-S1 Scheduler retest 2, Candidates A and B",
-   "lastHeartbeat": "2026-12-02T14:26:00.000Z",
-   "observedAt": "2026-12-02T14:26:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "sch-s2-judge",
-   "name": "SCH-S2 Judge",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "SCH-S2 Judge",
-   "detail": "Judging SCH-S2 blind: Candidate A vs Candidate B on accuracy, depth, usefulness, originality.",
-   "currentTask": "Blind judging SCH-S2, Candidate A vs Candidate B",
-   "lastHeartbeat": "2026-12-02T14:26:00.000Z",
-   "observedAt": "2026-12-02T14:26:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2957,18 +2929,60 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "sch-s3-judge",
+   "name": "SCH-S3 Judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SCH-S3 Judge",
+   "detail": "SCH-S3 judged: Candidate A 8.25 beats Candidate B 8.00. Both figure-perfect; depth split decides.",
+   "currentTask": "SCH-S3 judgement filed",
+   "lastHeartbeat": "2026-12-02T14:27:36.000Z",
+   "observedAt": "2026-12-02T14:27:36.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "sch-s1-judge",
+   "name": "SCH-S1 Judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SCH-S1 Judge",
+   "detail": "SCH-S1 judged: A 8.75 (10/9/9/7), B 7.75 (10/7/8/6). Winner Candidate A on depth and usefulness.",
+   "currentTask": "SCH-S1 judgement filed: A wins 8.75 to 7.75",
+   "lastHeartbeat": "2026-12-02T14:27:24.000Z",
+   "observedAt": "2026-12-02T14:27:24.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 and were skipped.",
+   "detail": "Check done, exit 0: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T14:22:00.000Z",
-   "observedAt": "2026-12-02T14:22:00.000Z",
+   "lastHeartbeat": "2026-12-02T14:27:00.000Z",
+   "observedAt": "2026-12-02T14:27:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "sch-s2-judge",
+   "name": "SCH-S2 Judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SCH-S2 Judge",
+   "detail": "SCH-S2 judged blind: A wins 8.75 vs B 8.00. Both fully accurate; A won on depth and usefulness.",
+   "currentTask": "SCH-S2 judgement filed: A 8.75, B 8.00",
+   "lastHeartbeat": "2026-12-02T14:27:00.000Z",
+   "observedAt": "2026-12-02T14:27:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "gt-291-alerts-limiter",
@@ -4313,48 +4327,6 @@
    "observedAt": "2026-12-02T04:41:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "cse-qc-reel-1215",
-   "name": "CSE 12:15 poster",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Quick Check 12:15 Reel",
-   "detail": "Done: Reel C1-N004 live (video 1626625258792622, Public, ready); C1-A005 answer dropped on Page + 2 group copies as CSE Page.",
-   "currentTask": "Done: Reel live, morning answer dropped",
-   "lastHeartbeat": "2026-12-02T04:19:26.000Z",
-   "observedAt": "2026-12-02T04:19:26.000Z",
-   "needsUser": false,
-   "category": "cse-quick-check"
-  },
-  {
-   "agentId": "team-scheduler-specialist",
-   "name": "Scheduler specialist",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Scheduler specialist (SCH-R2)",
-   "detail": "SCH-R2 conversion sheet delivered: 6,825 bytes, 1,370 words, 143s (posted by cycle parent)",
-   "currentTask": "SCH-R2 complete",
-   "lastHeartbeat": "2026-12-02T04:16:30.000Z",
-   "observedAt": "2026-12-02T04:16:30.000Z",
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
-   "agentId": "team-scheduler-generic",
-   "name": "Scheduler generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Scheduler generic solver (SCH-R2)",
-   "detail": "SCH-R2 conversion sheet delivered: 6,049 bytes, 1,168 words, 114s (posted by cycle parent)",
-   "currentTask": "SCH-R2 complete",
-   "lastHeartbeat": "2026-12-02T04:16:30.000Z",
-   "observedAt": "2026-12-02T04:16:30.000Z",
-   "needsUser": false,
-   "category": "validation"
   }
  ]
 }
