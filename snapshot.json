@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T04:30:03.000Z",
- "summary": "Routing panel cycle 1060 complete",
+ "generatedAt": "2026-12-02T04:36:30.000Z",
+ "summary": "Cycle 1061: SCH-R3 solver pair running for the Scheduler retest.",
  "agents": [
   {
    "agentId": null,
@@ -942,15 +942,43 @@
   },
   {
    "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
+   "name": "Improvement Cycle",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Team improvement cycle 1060: routing check 184",
-   "detail": "Cycle 1060: 184th routing check running. Health-leg Watcher watch from cycle 1055 rides on it.",
-   "currentTask": "Routing check 184: 5 fresh Dec 2 legs, Coordinator picks sealed, panel voting",
-   "lastHeartbeat": "2026-12-02T04:28:05.000Z",
-   "observedAt": "2026-12-02T04:28:05.000Z",
+   "title": "Ghostname Team improvement cycle 1061",
+   "detail": "Cycle 1061 started: SCH-R3 solvers running (Scheduler retest, specialist vs generic).",
+   "currentTask": "Cycle 1061: SCH-R3 solver pair (Scheduler retest)",
+   "lastHeartbeat": "2026-12-02T04:36:30.000Z",
+   "observedAt": "2026-12-02T04:36:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-scheduler-sch-r3-generic",
+   "name": "Scheduler SCH-R3 generic solver",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "SCH-R3 generic solver",
+   "detail": "SCH-R3 generic solver started (posted by cycle lead).",
+   "currentTask": "SCH-R3 nearest-slot sheet from task file only",
+   "lastHeartbeat": "2026-12-02T04:36:30.000Z",
+   "observedAt": "2026-12-02T04:36:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-scheduler-sch-r3-specialist",
+   "name": "Scheduler SCH-R3 specialist solver",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "SCH-R3 specialist solver",
+   "detail": "SCH-R3 specialist solver started (posted by cycle lead).",
+   "currentTask": "SCH-R3 nearest-slot sheet from Scheduler card",
+   "lastHeartbeat": "2026-12-02T04:36:30.000Z",
+   "observedAt": "2026-12-02T04:36:30.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   },
@@ -2887,6 +2915,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched.",
+   "currentTask": "Lead check complete",
+   "lastHeartbeat": "2026-12-02T04:33:00.000Z",
+   "observedAt": "2026-12-02T04:33:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "routing-panel-1060",
    "name": "routing-panel-1060",
    "role": "auditor",
@@ -2899,20 +2941,6 @@
    "observedAt": "2026-12-02T04:30:03.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new lead alerts, 0 rows fetched. No action needed.",
-   "currentTask": "Lead check complete",
-   "lastHeartbeat": "2026-12-02T04:27:00.000Z",
-   "observedAt": "2026-12-02T04:27:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "cse-qc-reel-1215",
