@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T14:17:30.000Z",
- "summary": "GT-291: all 5 specialists complete, suite 233/233. Independent QA review running over the integrated change set before commit and deploy.",
+ "generatedAt": "2026-12-02T14:16:55.000Z",
+ "summary": "63 enabled schedules; 3 runs active, 4 attention items. Manus keep-alive is blocked for the 272nd consecutive run and needs the owner to open Chrome with Manus; memory backup, Whop posts, and Zulti promo also failing repeatedly.",
  "agents": [
   {
    "agentId": null,
@@ -9,10 +9,10 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: owner device browser unavailable, no owner Chrome profile found; 263rd consecutive blocked run, last success 15:31 PHT. Needs owner browser open to resume.",
+   "detail": "Blocked: 272nd consecutive blocked run, no owner Chrome browser free and no Manus session available. Next item in queue is vertical copy drafts. A run is also in flight now.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-02T13:06:37.000Z",
+   "observedAt": "2026-12-02T14:16:28.000Z",
    "needsUser": true,
    "category": "Chatsuki"
   },
@@ -37,7 +37,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Whop Townhall product posts",
-   "detail": "Paused: destination chat can no longer receive results; 116 consecutive failures, last success Nov 3. Delivery must be moved or the chat reconnected.",
+   "detail": "Attention: 116 consecutive failures, blocked because the WhatsApp chat it posts to can no longer receive results. Last success Nov 3.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-02T08:35:21.000Z",
@@ -93,12 +93,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Google Drive",
-   "detail": "28 consecutive failures; latest run failed before finishing with a spawn error (binding retired). Last success Nov 4. No backup completed since.",
+   "detail": "Attention: 28 consecutive failures, last success Nov 4. Last run Dec 1 failed with no recorded reason. Next run tonight 23:30 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-01T15:26:47.000Z",
    "needsUser": false,
-   "category": "Backups"
+   "category": "Backup"
   },
   {
    "agentId": "team-typography-specialist",
@@ -2929,6 +2929,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran OK: 0 new leads, 0 alerts sent, baseline set.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T14:17:30.000Z",
+   "observedAt": "2026-12-02T14:17:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt-291-alerts-limiter",
    "name": "gt-291-alerts-limiter",
    "role": "builder",
@@ -2967,20 +2981,6 @@
    "currentTask": "Complete: report d3-order-intake.md filed",
    "lastHeartbeat": "2026-12-02T14:13:00.000Z",
    "observedAt": "2026-12-02T14:13:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new leads, 0 rows fetched. No alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T14:12:30.000Z",
-   "observedAt": "2026-12-02T14:12:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
