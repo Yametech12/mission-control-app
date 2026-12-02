@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T19:01:00.000Z",
- "summary": "Routing check panel cycle 1130 complete: 5 picks filed, no ties, Data Integrity Auditor picked twice.",
+ "generatedAt": "2026-12-02T19:06:11.000Z",
+ "summary": "Ghostname Team improvement cycle 1131 running: re-verifying the no-pick state, tracker 59 validated, 14 flagged, 6 unvalidated.",
  "agents": [
   {
    "agentId": null,
@@ -970,17 +970,17 @@
   },
   {
    "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team improvement cycle",
+   "name": "Improvement Cycle",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Ghostname Team improvement cycle 1130",
-   "detail": "Cycle 1130 routing check started: 5 fresh Dec 3 legs filed, Coordinator picks sealed, panel voting.",
-   "currentTask": "Cycle 1130 routing check (198th): panel voting on 5 fresh legs",
-   "lastHeartbeat": "2026-12-02T18:58:36.000Z",
-   "observedAt": "2026-12-02T18:58:36.000Z",
+   "title": "Improvement cycle 1131",
+   "detail": "Cycle 1131 started: verifying tracker, no non-deferred pick expected, 199th routing check falls on cycle 1135.",
+   "currentTask": "Verifying tracker and no-pick state for cycle 1131",
+   "lastHeartbeat": "2026-12-02T19:06:11.000Z",
+   "observedAt": "2026-12-02T19:06:11.000Z",
    "needsUser": false,
-   "category": "ghostnames-team"
+   "category": "ghostnam-team"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2976,13 +2976,13 @@
    "role": "coordinator",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Routing check panel cycle 1130 complete",
-   "detail": "Picks: RC-T1 Chaos and Recovery Tester 6-2, RC-T2 Data Integrity Auditor 7-1, RC-T3 Data Integrity Auditor 6-2, RC-T4 QA Automation Engineer 5-3, RC-T5 Data Engineer 7-1. No ties.",
-   "currentTask": "Routing check panel cycle 1130 complete",
-   "lastHeartbeat": "2026-12-02T19:01:00.000Z",
-   "observedAt": "2026-12-02T19:01:00.000Z",
+   "title": "Routing check panel 1130",
+   "detail": "Panel picks filed (panel-picks.md, 2,051 bytes). Posted by parent: panel start snapshot failed on schema, completion posted.",
+   "currentTask": "Cycle 1130 panel voting complete",
+   "lastHeartbeat": "2026-12-02T18:59:47.000Z",
+   "observedAt": "2026-12-02T19:02:44.000Z",
    "needsUser": false,
-   "category": "routing"
+   "category": "ghostnames-team"
   },
   {
    "agentId": "chatsuki-lead-alert",
@@ -2991,10 +2991,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check done: 0 new leads",
-   "lastHeartbeat": "2026-12-02T18:57:00.000Z",
-   "observedAt": "2026-12-02T18:57:00.000Z",
+   "detail": "Check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T19:02:30.000Z",
+   "observedAt": "2026-12-02T19:02:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
