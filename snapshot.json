@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T14:44:00.000Z",
- "summary": "Improvement cycle 1109 done: Knowledge Manager retest 2 KM-S1 pair collected and parent-verified. Scoreboard 58 validated, 14 flagged, 7 unvalidated.",
+ "generatedAt": "2026-12-02T14:50:43.000Z",
+ "summary": "Routing check cycle 1110 complete: sealed picks filed, all five tasks routed by standing rule.",
  "agents": [
   {
    "agentId": null,
@@ -941,32 +941,18 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "gt-292-coordinator",
-   "name": "gt-292-coordinator",
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "GT-292 Chatsuki elevation Phases A+B",
-   "detail": "Five specialists complete; Phase B dashboard features still building, then integration, deploy, and live verification.",
-   "currentTask": "Awaiting Phase B feature build",
-   "lastHeartbeat": "2026-12-02T14:54:00.000Z",
-   "observedAt": "2026-12-02T14:54:00.000Z",
+   "title": "Ghostname Team improvement cycle 1110",
+   "detail": "Cycle 1110 started: 194th routing check, gathering 5 fresh Dec 2 legs.",
+   "currentTask": "Cycle 1110: 194th routing check, gathering fresh legs",
+   "lastHeartbeat": "2026-12-02T14:46:40.000Z",
+   "observedAt": "2026-12-02T14:46:40.000Z",
    "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-292-phaseb",
-   "name": "gt-292-phaseb",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-292 Phase B dashboard features",
-   "detail": "Posted by job lead: Test Your Bot sandbox on the real desk engine, price sheet placeholders and sample menu, connection status pills with walkthrough copy.",
-   "currentTask": "Building the in-dashboard bot sandbox",
-   "lastHeartbeat": "2026-12-02T14:52:00.000Z",
-   "observedAt": "2026-12-02T14:52:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
+   "category": "ghostname-team"
   },
   {
    "agentId": "gt-287-coordinator",
@@ -2915,6 +2901,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt-292-coordinator",
+   "name": "gt-292-coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-292 Chatsuki elevation Phases A+B",
+   "detail": "DELIVERED: commit ebe5d58, deployment READY, tests 268/268, live verification PASS. Final report filed; owner steps: apply SQL 007 to 012 plus feeds, Phase C verdict, deposit mechanism.",
+   "currentTask": "Complete: GT-292 delivered and closed",
+   "lastHeartbeat": "2026-12-02T14:58:00.000Z",
+   "observedAt": "2026-12-02T14:58:00.000Z",
+   "needsUser": true,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "gt-292-phaseb",
+   "name": "gt-292-phaseb",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-292 Phase B dashboard features",
+   "detail": "Posted by job lead: complete. Test Your Bot sandbox on the real desk engine in Sheet and Bookings views, price sheet placeholders and sample menu, connection pills and walkthrough steps live in ebe5d58.",
+   "currentTask": "Complete: b-phase-b-features.md filed",
+   "lastHeartbeat": "2026-12-02T14:58:00.000Z",
+   "observedAt": "2026-12-02T14:58:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt-292-api-validation",
    "name": "gt-292-api-validation",
    "role": "builder",
@@ -2941,6 +2955,20 @@
    "observedAt": "2026-12-02T14:52:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "routing-coordinator-1110",
+   "name": "Routing Coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check cycle 1110",
+   "detail": "Cycle 1110 picks sealed: RC-T1 Watcher (78), RC-T2 Data Integrity Auditor (79), RC-T3 Data Integrity Auditor (83), RC-T4 Watcher (80), RC-T5 Data Engineer (72). File 238 bytes.",
+   "currentTask": "Picks sealed and filed for cycle 1110.",
+   "lastHeartbeat": "2026-12-02T14:50:43.000Z",
+   "observedAt": "2026-12-02T14:50:43.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "gt-292-auth",
@@ -2971,6 +2999,20 @@
    "category": "chatsuki"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran OK, 0 new leads, 0 alerts sent. Booking/order feeds skipped (404, not live yet).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T14:47:00.000Z",
+   "observedAt": "2026-12-02T14:47:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt-292-phasec-evidence",
    "name": "gt-292-phasec-evidence",
    "role": "auditor",
@@ -2983,20 +3025,6 @@
    "observedAt": "2026-12-02T14:46:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Cycle 1109: Knowledge Manager retest 2",
-   "detail": "Cycle 1109 done: Knowledge Manager retest 2 KM-S1 pair collected (spec 20,760 bytes 3,652 words; gen 18,179 bytes 3,169 words). Scoreboard 58/14/7.",
-   "currentTask": "Cycle 1109 done: KM-S1 pair collected",
-   "lastHeartbeat": "2026-12-02T14:44:00.000Z",
-   "observedAt": "2026-12-02T14:44:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "km-s1-generic",
@@ -3025,20 +3053,6 @@
    "observedAt": "2026-12-02T14:44:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran 22:41 PHT, exit 0: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T14:42:00.000Z",
-   "observedAt": "2026-12-02T14:42:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "sch-s1-judge",
@@ -4285,34 +4299,6 @@
    "observedAt": "2026-12-02T05:59:14.000Z",
    "needsUser": false,
    "category": "improvement-cycle"
-  },
-  {
-   "agentId": "team-bk-r3-generic",
-   "name": "bk-r3-generic",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "BK-R3 generic solver",
-   "detail": "BK-R3 generic done: 5,433 bytes, 1,009 words, about 112s; start item carried by cycle lead.",
-   "currentTask": "BK-R3 inventory delivered",
-   "lastHeartbeat": "2026-12-02T05:59:14.000Z",
-   "observedAt": "2026-12-02T05:59:14.000Z",
-   "needsUser": false,
-   "category": "improvement-cycle"
-  },
-  {
-   "agentId": "bk-r2-generic",
-   "name": "BK-R2 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "BK-R2 generic solver",
-   "detail": "Posted by cycle lead: BK-R2 generic reconciliation delivered, 8,143 bytes, 1,580 words, 225s.",
-   "currentTask": "BK-R2 generic done",
-   "lastHeartbeat": "2026-12-02T05:52:00.000Z",
-   "observedAt": "2026-12-02T05:52:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
