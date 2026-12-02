@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T11:16:15.000Z",
- "summary": "1 run active (Ghostname improvement cycle), 3 items need attention (Manus keep-alive blocked on offline device, Epimetheus keep-alive failing, Zulti promo failing), recent completions clean across trading, Chatsuki and Mission Control.",
+ "generatedAt": "2026-12-02T11:20:00.000Z",
+ "summary": "Cycle 1094: Chaos and Recovery Tester VALIDATED on retest 2, 8.58 vs 7.92, 3 wins. Scoreboard 57 validated, 13 flagged, 9 unvalidated of 79.",
  "agents": [
   {
    "agentId": null,
@@ -939,20 +939,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team validation loop",
-   "detail": "Cycle 1094 started: blind judging of all three CRT retest 2 pairs (CRT-S1, CRT-S2, CRT-S3).",
-   "currentTask": "Judging CRT retest 2 pairs blind (cycle 1094)",
-   "lastHeartbeat": "2026-12-02T11:17:00.000Z",
-   "observedAt": "2026-12-02T11:17:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "gt-287-coordinator",
@@ -2915,6 +2901,76 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team validation loop",
+   "detail": "Cycle 1094 done: Chaos and Recovery Tester VALIDATED 8.58 vs 7.92, 3/3. Scoreboard 57/13/9.",
+   "currentTask": "Cycle 1094 complete",
+   "lastHeartbeat": "2026-12-02T11:20:00.000Z",
+   "observedAt": "2026-12-02T11:20:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "crt-judge-s1",
+   "name": "CRT S1 judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CRT-S1 blind judge",
+   "detail": "CRT-S1 judged: B wins 8.75 vs 8.25. (carried by cycle lead)",
+   "currentTask": "CRT-S1 blind judging filed",
+   "lastHeartbeat": "2026-12-02T11:20:00.000Z",
+   "observedAt": "2026-12-02T11:20:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "crt-judge-s2",
+   "name": "CRT S2 judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CRT-S2 blind judge",
+   "detail": "CRT-S2 judged: A wins 8.50 vs 7.25. (carried by cycle lead)",
+   "currentTask": "CRT-S2 blind judging filed",
+   "lastHeartbeat": "2026-12-02T11:20:00.000Z",
+   "observedAt": "2026-12-02T11:20:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "crt-judge-s3",
+   "name": "CRT S3 judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CRT-S3 blind judge",
+   "detail": "CRT-S3 judged: B wins 8.50 vs 8.25. (carried by cycle lead)",
+   "currentTask": "CRT-S3 blind judging filed",
+   "lastHeartbeat": "2026-12-02T11:20:00.000Z",
+   "observedAt": "2026-12-02T11:20:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T11:17:00.000Z",
+   "observedAt": "2026-12-02T11:17:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-design-auditor",
    "name": "Design Auditor",
    "role": "auditor",
@@ -2939,20 +2995,6 @@
    "currentTask": "S4 complete",
    "lastHeartbeat": "2026-12-02T11:12:35.000Z",
    "observedAt": "2026-12-02T11:12:35.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Exit 0.",
-   "currentTask": "Lead check complete, no new leads",
-   "lastHeartbeat": "2026-12-02T11:12:00.000Z",
-   "observedAt": "2026-12-02T11:12:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4257,62 +4299,6 @@
    "observedAt": "2026-12-02T00:38:00.000Z",
    "needsUser": false,
    "category": "validation-loop"
-  },
-  {
-   "agentId": "routing-check-1040-panel",
-   "name": "Routing Check Panel",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check 1040 panel",
-   "detail": "Panel done: Watcher, Data Integrity Auditor, Data Integrity Auditor, Watcher, Data Engineer. Picks filed, 3813 bytes.",
-   "currentTask": "Panel picks filed for routing check 1040",
-   "lastHeartbeat": "2026-12-01T23:29:43.000Z",
-   "observedAt": "2026-12-01T23:29:43.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "cse-quick-check-6h",
-   "name": "CSE Quick Check 06:30",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Quick Check 06:30",
-   "detail": "06:30 Quick Check done: Analytical C1-A005 (answer A, Foot) live on CSE Page; group copy live in 959140462089787, pending approval in 1874873903166428. Answer drop due 12:15.",
-   "currentTask": "Done: Analytical C1-A005 posted to Page + 2 group copies",
-   "lastHeartbeat": "2026-12-01T22:33:00.000Z",
-   "observedAt": "2026-12-01T22:33:00.000Z",
-   "needsUser": false,
-   "category": "cse-posting"
-  },
-  {
-   "agentId": "team-improvement-cycle-judge-sa-t1",
-   "name": "SA-T1 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "SA-T1 blind judge",
-   "detail": "SA-T1 judged blind: specialist win 8.5 vs 6.75.",
-   "currentTask": "SA-T1 judgement filed",
-   "lastHeartbeat": "2026-12-01T22:27:00.000Z",
-   "observedAt": "2026-12-01T22:27:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
-  },
-  {
-   "agentId": "team-improvement-cycle-judge-sa-t2",
-   "name": "SA-T2 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "SA-T2 blind judge",
-   "detail": "SA-T2 judged blind: generic win 8.5 vs 8.0.",
-   "currentTask": "SA-T2 judgement filed",
-   "lastHeartbeat": "2026-12-01T22:27:00.000Z",
-   "observedAt": "2026-12-01T22:27:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
   }
  ]
 }
