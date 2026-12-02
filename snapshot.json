@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T12:42:00.000Z",
- "summary": "GT-289 Phase 1: R1 fixed in commit 248e03c (tests 169/169). Targeted re-audit S3b and delta QA S4b running; deploy follows both passes.",
+ "generatedAt": "2026-12-02T12:45:34.000Z",
+ "summary": "Cycle 1101 judging DIA retest 2.",
  "agents": [
   {
    "agentId": null,
@@ -941,16 +941,30 @@
    "category": "Trading sprint"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 1101: DIA retest 2 judging",
+   "detail": "Cycle 1101 started: three fresh-context QA judges score DIA-S1, DIA-S2, DIA-S3 blind.",
+   "currentTask": "Judging DIA retest 2, three blind QA judges",
+   "lastHeartbeat": "2026-12-02T12:45:34.000Z",
+   "observedAt": "2026-12-02T12:45:34.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "gt-289-coordinator",
    "name": "GT-289 Coordinator",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
    "title": "GT-289 Chatsuki responsive pass, all devices",
-   "detail": "R1 fixed: hero CTA column reserves the launcher lane, overlap 0 at all phone widths. S3b re-audit and S4b delta QA running; S5 deploy next.",
-   "currentTask": "S3b and S4b in flight; S5 deploy gated on both",
-   "lastHeartbeat": "2026-12-02T12:42:00.000Z",
-   "observedAt": "2026-12-02T12:42:00.000Z",
+   "detail": "Delta QA PASS on the R1 commit. S3b targeted re-audit still running; Phase 1 deploy follows its pass.",
+   "currentTask": "S3b in flight; S5 deploy next on its pass",
+   "lastHeartbeat": "2026-12-02T12:44:00.000Z",
+   "observedAt": "2026-12-02T12:44:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -963,20 +977,6 @@
    "title": "Device and Rendering Tester: GT-289 width audit",
    "detail": "Posted by the job lead. S3b targeted re-audit running on 248e03c: phone widths, landscape, 320 hero-sub glyph question.",
    "currentTask": "S3b re-audit of the R1 fix",
-   "lastHeartbeat": "2026-12-02T12:42:00.000Z",
-   "observedAt": "2026-12-02T12:42:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-qa-tester",
-   "name": "QA Tester",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "QA Tester: GT-289 Phase 1 verification",
-   "detail": "Posted by the job lead. S4b delta QA running on the R1 commit in a separate worktree.",
-   "currentTask": "S4b delta QA on 248e03c",
    "lastHeartbeat": "2026-12-02T12:42:00.000Z",
    "observedAt": "2026-12-02T12:42:00.000Z",
    "needsUser": false,
@@ -2957,6 +2957,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-qa-tester",
+   "name": "QA Tester",
+   "role": "auditor",
+   "agentStatus": "idle",
+   "status": "completed",
+   "title": "QA Tester: GT-289 Phase 1 verification",
+   "detail": "Posted by the job lead. S4b delta QA PASS: 169/169 own runs, delta traced, re-pin claim true with scoping nuance. Returns for Phase 2 QA at S10.",
+   "currentTask": "Phase 1 QA fully done (S4 and S4b PASS)",
+   "lastHeartbeat": "2026-12-02T12:44:00.000Z",
+   "observedAt": "2026-12-02T12:44:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-site-builder",
    "name": "Site Builder",
    "role": "builder",
@@ -2977,26 +2991,12 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T12:41:00.000Z",
-   "observedAt": "2026-12-02T12:41:00.000Z",
+   "detail": "Lead alert check done: 0 new leads, 0 rows fetched, exit 0.",
+   "currentTask": "Lead alert check done: 0 new leads",
+   "lastHeartbeat": "2026-12-02T12:41:49.000Z",
+   "observedAt": "2026-12-02T12:41:49.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1100",
-   "detail": "Cycle 1100 routing check done: 5 of 5 clean sweep, clean sweeps now 41 in 192. No rule fixes. Scoreboard still 57/13/9.",
-   "currentTask": "Cycle 1100 routing check complete: 5 of 5 clean sweep",
-   "lastHeartbeat": "2026-12-02T12:29:30.000Z",
-   "observedAt": "2026-12-02T12:29:30.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "team-routing-panel-1100",
