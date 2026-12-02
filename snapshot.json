@@ -1,21 +1,7 @@
 {
- "generatedAt": "2026-12-02T07:12:49.000Z",
- "summary": "Improvement cycle 1074 sealing Knowledge Manager retest pairs.",
+ "generatedAt": "2026-12-02T07:17:47.000Z",
+ "summary": "Improvement cycle 1074 sealed Knowledge Manager retest pairs; judging cycle 1076.",
  "agents": [
-  {
-   "agentId": null,
-   "name": "Chatsuki x Manus keep-alive exchange",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: device browser unavailable, no owner Chrome Manus session. 253rd consecutive blocked run; queue unchanged, next unfinished is item 2.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-02T06:15:27.000Z",
-   "needsUser": true,
-   "category": "Chatsuki"
-  },
   {
    "agentId": null,
    "name": "Whop Townhall product posts",
@@ -23,12 +9,68 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Whop Townhall product posts",
-   "detail": "115 consecutive failures; delivery blocked because the WhatsApp chat it posts to can no longer receive results. Last success Nov 3.",
+   "detail": "Blocked: destination chat needs account action; 115 consecutive failures. Last run failed 10:35 PHT; last success Nov 3.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-02T02:35:21.000Z",
+   "observedAt": "2026-12-02T07:16:19.000Z",
    "needsUser": true,
    "category": "Whop"
+  },
+  {
+   "agentId": null,
+   "name": "Memory daily backup to Google Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "28 consecutive failures; last run failed Dec 1 at 23:26 PHT. Last success Nov 4. Next run tonight 23:30 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-02T07:16:19.000Z",
+   "needsUser": false,
+   "category": "Backup"
+  },
+  {
+   "agentId": null,
+   "name": "Epimetheus Supabase keep-alive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Epimetheus Supabase keep-alive",
+   "detail": "9 consecutive failures; last run failed Nov 29 at 19:05 PHT. Last success Nov 2. Next run today 19:05 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-02T07:16:19.000Z",
+   "needsUser": false,
+   "category": "Epimetheus"
+  },
+  {
+   "agentId": null,
+   "name": "Chatsuki x Manus keep-alive exchange",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Chatsuki x Manus keep-alive exchange",
+   "detail": "Blocked: device offline since 14:30 PHT; 3 consecutive failures. Last success 13:59 PHT. Retries automatically once the device is back.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-02T07:16:12.000Z",
+   "needsUser": true,
+   "category": "Chatsuki"
+  },
+  {
+   "agentId": null,
+   "name": "Zulti Monday promo code check",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Zulti Monday promo code check",
+   "detail": "4 consecutive failures; last run failed Nov 30 at 08:56 PHT. Last success Nov 4. Next run Mon Dec 7 at 09:00 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-02T07:16:12.000Z",
+   "needsUser": false,
+   "category": "Zulti"
   },
   {
    "agentId": null,
@@ -71,34 +113,6 @@
    "observedAt": "2026-12-02T00:08:17.000Z",
    "needsUser": true,
    "category": "api-trading-strategy-system"
-  },
-  {
-   "agentId": null,
-   "name": "Epimetheus Supabase keep-alive failing",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Epimetheus Supabase keep-alive failing",
-   "detail": "9 consecutive failures; last success Nov 2 and last run Nov 29 failed with no recorded reason.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-01T18:16:27.000Z",
-   "needsUser": false,
-   "category": "Epimetheus"
-  },
-  {
-   "agentId": null,
-   "name": "Memory daily backup to Google Drive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Memory daily backup to Google Drive",
-   "detail": "28 consecutive failures; last run failed Dec 1, last success Nov 4. No recorded failure reason in status.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-01T15:26:47.000Z",
-   "needsUser": false,
-   "category": "Backup"
   },
   {
    "agentId": "team-typography-specialist",
@@ -939,20 +953,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 1074: seal KM retest",
-   "detail": "Cycle 1074 started: sealing all three Knowledge Manager retest pairs for blind judging.",
-   "currentTask": "Sealing KM retest pairs KM-R1, KM-R2, KM-R3",
-   "lastHeartbeat": "2026-12-02T07:12:49.000Z",
-   "observedAt": "2026-12-02T07:12:49.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2887,16 +2887,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 1074: seal KM retest",
+   "detail": "Cycle 1074 done: KM retest sealed, SEAL_OK (12 neutral files, 0 identity hits). Judging cycle 1076.",
+   "currentTask": "Cycle 1074 complete: KM retest sealed",
+   "lastHeartbeat": "2026-12-02T07:17:47.000Z",
+   "observedAt": "2026-12-02T07:17:47.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK at 15:11 PHT: 0 new leads, 0 alerts sent.",
+   "detail": "Check complete: 0 new leads, 0 rows fetched, exit 0.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T07:12:00.000Z",
-   "observedAt": "2026-12-02T07:12:00.000Z",
+   "lastHeartbeat": "2026-12-02T07:17:30.000Z",
+   "observedAt": "2026-12-02T07:17:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4271,20 +4285,6 @@
    "observedAt": "2026-12-01T16:04:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle-judge-do-t1",
-   "name": "QA Judge DO-T1",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "QA Judge DO-T1",
-   "detail": "Judge DO-T1 complete (posted by cycle lead): specialist win 8.50 vs 7.50.",
-   "currentTask": "DO-T1 judged: specialist win 8.50 vs 7.50",
-   "lastHeartbeat": "2026-12-01T16:00:00.000Z",
-   "observedAt": "2026-12-01T16:00:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
