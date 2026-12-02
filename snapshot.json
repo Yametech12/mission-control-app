@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T05:35:44.000Z",
- "summary": "Cycle 1065: 185th routing check in progress.",
+ "generatedAt": "2026-12-02T05:39:23.000Z",
+ "summary": "Cycle 1065: 185th routing check complete, 5 of 5 clean sweep. Rule 81 holds on its first observation point.",
  "agents": [
   {
    "agentId": null,
@@ -939,20 +939,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1065",
-   "detail": "Cycle 1065 started: 185th routing check (rule 81 first observation point).",
-   "currentTask": "Cycle 1065: 185th routing check, harvesting 5 fresh legs",
-   "lastHeartbeat": "2026-12-02T05:35:44.000Z",
-   "observedAt": "2026-12-02T05:35:44.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2887,6 +2873,62 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1065",
+   "detail": "Cycle 1065 done: 185th routing check 5 of 5, clean sweep. Rule 81 holds on first observation point.",
+   "currentTask": "Cycle 1065 complete: 185th routing check, 5 of 5 clean sweep",
+   "lastHeartbeat": "2026-12-02T05:39:23.000Z",
+   "observedAt": "2026-12-02T05:39:23.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "routing-coordinator-cycle-1065",
+   "name": "Routing Coordinator 1065",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing Coordinator 1065",
+   "detail": "Coordinator picks sealed cycle 1065 (posted by cycle lead).",
+   "currentTask": "Coordinator picks sealed: Watcher, DIA, Watcher, Watcher, Data Engineer",
+   "lastHeartbeat": "2026-12-02T05:39:23.000Z",
+   "observedAt": "2026-12-02T05:39:23.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "routing-panel-cycle-1065",
+   "name": "Routing Panel 1065",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing Panel 1065",
+   "detail": "Panel picks filed cycle 1065 (posted by cycle lead).",
+   "currentTask": "Panel picks filed: Watcher 7-1, DIA 7-1, Watcher 5-2-1, Watcher 7-1, Data Engineer 7-1",
+   "lastHeartbeat": "2026-12-02T05:39:23.000Z",
+   "observedAt": "2026-12-02T05:39:23.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check complete: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T05:38:00.000Z",
+   "observedAt": "2026-12-02T05:38:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "bk-r1-generic",
    "name": "BK-R1 Generic",
    "role": "builder",
@@ -4229,62 +4271,6 @@
    "observedAt": "2026-12-01T14:53:00.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
-  },
-  {
-   "agentId": "team-devops-do-t1-generic",
-   "name": "DevOps DO-T1 generic",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DO-T1 generic solver",
-   "detail": "Posted by cycle lead: DO-T1 generic record done (6,804 bytes, 1,141 words, 124s).",
-   "currentTask": "DO-T1 record done",
-   "lastHeartbeat": "2026-12-01T14:33:06.000Z",
-   "observedAt": "2026-12-01T14:36:00.000Z",
-   "needsUser": false,
-   "category": "ghost name-team"
-  },
-  {
-   "agentId": "team-devops-do-t1-specialist",
-   "name": "DevOps DO-T1 specialist",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DO-T1 specialist solver",
-   "detail": "Posted by cycle lead: DO-T1 specialist record done (7,828 bytes, 1,295 words, 101s).",
-   "currentTask": "DO-T1 record done",
-   "lastHeartbeat": "2026-12-01T14:32:30.000Z",
-   "observedAt": "2026-12-01T14:36:00.000Z",
-   "needsUser": false,
-   "category": "ghost name-team"
-  },
-  {
-   "agentId": "team-bk-judge-t1",
-   "name": "BK-T1 blind judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "BK-T1 blind judge, cycle 1001",
-   "detail": "BK-T1 judged blind: A 8.25, B 8.75. Winner B by 0.50. No contamination flag. Judgement filed.",
-   "currentTask": "BK-T1 blind judgement filed",
-   "lastHeartbeat": "2026-12-01T14:08:23.000Z",
-   "observedAt": "2026-12-01T14:08:23.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "routing-panel-cycle-1000",
-   "name": "Routing Panel Cycle 1000",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing Panel Cycle 1000",
-   "detail": "Routing check cycle 1000 panel complete: panel-picks.md written (3822 bytes). Winners: Data Integrity Auditor, Watcher, Data Engineer, Incident Commander, Coursework Planner.",
-   "currentTask": "Panel picks written for RC-T1 to RC-T5",
-   "lastHeartbeat": "2026-12-01T14:00:57.000Z",
-   "observedAt": "2026-12-01T14:00:57.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
