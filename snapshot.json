@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T13:56:30.000Z",
- "summary": "Improvement cycle 1106 running: Scheduler retest 2 SCH-S3 solvers dispatched.",
+ "generatedAt": "2026-12-02T13:58:19.000Z",
+ "summary": "SCH-S3 specialist working on the Dec 2 nearest-slot sheet.",
  "agents": [
   {
    "agentId": null,
@@ -941,6 +941,34 @@
    "category": "Trading sprint"
   },
   {
+   "agentId": "team-scheduler-sch-s3-specialist",
+   "name": "Scheduler SCH-S3 specialist",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "SCH-S3 specialist: nearest posting slot sheet",
+   "detail": "SCH-S3 specialist started: nearest-slot sheet for the four Dec 2 watch runs.",
+   "currentTask": "Building SCH-S3 nearest-slot sheet for Dec 2 watch runs",
+   "lastHeartbeat": "2026-12-02T13:58:19.000Z",
+   "observedAt": "2026-12-02T13:58:19.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-scheduler-sch-s3-generic",
+   "name": "SCH-S3 generic solver",
+   "role": "researcher",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "SCH-S3 generic solver, Scheduler retest 2",
+   "detail": "Building nearest-slot sheet for 4 Dec 2 watch runs against 9 posting slots.",
+   "currentTask": "Computing nearest-slot arithmetic for SCH-S3",
+   "lastHeartbeat": "2026-12-02T13:57:34.000Z",
+   "observedAt": "2026-12-02T13:57:34.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Improvement Cycle",
    "role": "coordinator",
@@ -953,34 +981,6 @@
    "observedAt": "2026-12-02T13:56:30.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "gt-290-coordinator",
-   "name": "gt-290-coordinator",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-290 Chatsuki hardening (coordinator)",
-   "detail": "Four of five workstreams delivered. C4 dashboard save-path audit in flight; then full-suite integration, commit, deploy, live verification.",
-   "currentTask": "B2 done; waiting on C4, then integration",
-   "lastHeartbeat": "2026-12-02T13:55:00.000Z",
-   "observedAt": "2026-12-02T13:55:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-290-c4",
-   "name": "gt-290-c4",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-290 C4 dashboard save-path audit",
-   "detail": "Posted by the job lead: handler inventory on DashboardPage and dashboard save paths; fixes only for confirmed issues, with tests.",
-   "currentTask": "Auditing dashboard save paths for double-submit and silent errors",
-   "lastHeartbeat": "2026-12-02T13:53:00.000Z",
-   "observedAt": "2026-12-02T13:53:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "gt-287-coordinator",
@@ -2929,6 +2929,48 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt-290-coordinator",
+   "name": "gt-290-coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-290 Chatsuki hardening (coordinator)",
+   "detail": "GT-290 delivered: commit 29325c6, deployment READY, alias serving new build, chat grounded, desk and messenger 404s correct, tests 193/193. Final report filed; job record closed.",
+   "currentTask": "Complete: GT-290 delivered and closed",
+   "lastHeartbeat": "2026-12-02T13:58:13.000Z",
+   "observedAt": "2026-12-02T13:58:13.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "gt-290-c4",
+   "name": "gt-290-c4",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-290 C4 dashboard save-path audit",
+   "detail": "Posted by the job lead: DashboardPage has no write handlers; all 7 RealDashboard save handlers are guarded with rendered error states. Zero changes, per fix-only-if-confirmed.",
+   "currentTask": "Complete: dashboard audit filed, no confirmed issues",
+   "lastHeartbeat": "2026-12-02T13:58:13.000Z",
+   "observedAt": "2026-12-02T13:58:13.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done, 0 new leads, 0 rows fetched. No alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T13:57:00.000Z",
+   "observedAt": "2026-12-02T13:57:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt-290-b2",
    "name": "gt-290-b2",
    "role": "builder",
@@ -2953,20 +2995,6 @@
    "currentTask": "Complete: API hardening filed",
    "lastHeartbeat": "2026-12-02T13:53:00.000Z",
    "observedAt": "2026-12-02T13:53:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new lead alerts, 0 rows fetched.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T13:52:00.000Z",
-   "observedAt": "2026-12-02T13:52:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4297,34 +4325,6 @@
    "currentTask": "GT-283 complete: animated launcher cat live and verified",
    "lastHeartbeat": "2026-12-02T03:52:51.000Z",
    "observedAt": "2026-12-02T03:52:51.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt285-chips",
-   "name": "Chat Suggestions GT-285",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-285 chat suggestion chips",
-   "detail": "Done and live: 4 question chips above the composer, hide after first send. Commit 98c6211, deployment dpl_GersHp39bVZHCDBao9xcCoJEkanZ READY, tests 158/158.",
-   "currentTask": "Complete: chips shipped and verified live",
-   "lastHeartbeat": "2026-12-02T03:51:00.000Z",
-   "observedAt": "2026-12-02T03:51:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt284-dashboard",
-   "name": "gt284-dashboard",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki dashboard plan and improve (GT-284)",
-   "detail": "Plan written (additions, 12 limitations, 3 phases, self-service section). 4 safe fixes shipped: commit c6d52f7, deployment dpl_jBmMNSpffJePuKMcmbppbm7g6Bgx READY, tests 158/158, live verified.",
-   "currentTask": "GT-284 complete",
-   "lastHeartbeat": "2026-12-02T03:49:41.000Z",
-   "observedAt": "2026-12-02T03:49:41.000Z",
    "needsUser": false,
    "category": "chatsuki"
   }
