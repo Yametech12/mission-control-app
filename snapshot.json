@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T08:33:24.000Z",
- "summary": "Cycle 1080 done: routing check 188th scored 4 of 5, no rule added, scoreboard 54/13/12",
+ "generatedAt": "2026-12-02T08:37:00.000Z",
+ "summary": "Chatsuki lead alert check done: no new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2887,6 +2887,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Exit 0.",
+   "currentTask": "Lead check complete, no new leads",
+   "lastHeartbeat": "2026-12-02T08:37:00.000Z",
+   "observedAt": "2026-12-02T08:37:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Team improvement cycle",
    "role": "coordinator",
@@ -2913,20 +2927,6 @@
    "observedAt": "2026-12-02T08:33:24.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T08:32:00.000Z",
-   "observedAt": "2026-12-02T08:32:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "ic-r3-generic",
