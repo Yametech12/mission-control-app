@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T08:04:28.000Z",
- "summary": "Cycle 1078 complete: Incident Commander retest IC-R2 pair collected and parent-verified; no verdict.",
+ "generatedAt": "2026-12-02T08:07:00.000Z",
+ "summary": "Chatsuki lead alert check ran OK: 0 new leads, 0 alerts sent.",
  "agents": [
   {
    "agentId": null,
@@ -2887,6 +2887,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran OK, 0 new leads, 0 alerts sent.",
+   "currentTask": "Lead alert check complete, no new leads.",
+   "lastHeartbeat": "2026-12-02T08:07:00.000Z",
+   "observedAt": "2026-12-02T08:07:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-ic-r2-generic",
    "name": "IC-R2 generic solver",
    "role": "builder",
@@ -2941,20 +2955,6 @@
    "observedAt": "2026-12-02T08:03:00.000Z",
    "needsUser": false,
    "category": "cse-reviewer"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-02T08:02:00.000Z",
-   "observedAt": "2026-12-02T08:02:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-ic-r1-specialist",
