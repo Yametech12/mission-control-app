@@ -1,20 +1,76 @@
 {
- "generatedAt": "2026-12-02T01:14:00.000Z",
- "summary": "Cycle 1046 done: CRT-R1 pair collected and parent-verified; CRT-R2 runs cycle 1047.",
+ "generatedAt": "2026-12-02T01:21:27.000Z",
+ "summary": "CRT-R2 generic solver completed the session-drop drill; both files written.",
  "agents": [
   {
    "agentId": null,
-   "name": "Chatsuki x Manus keep-alive",
+   "name": "Whop Townhall product posts",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Chatsuki x Manus keep-alive",
-   "detail": "Blocked for the 207th consecutive run: device browser unavailable, no Manus session open. Open Chrome with an active Manus session to unblock.",
+   "title": "Whop Townhall product posts",
+   "detail": "Blocked: the chat it posts to can no longer receive results; 114 consecutive failures, last success Nov 3.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-02T00:16:58.000Z",
+   "observedAt": "2026-12-02T01:16:53.000Z",
+   "needsUser": true,
+   "category": "Whop"
+  },
+  {
+   "agentId": null,
+   "name": "TG session watchdog",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "TG session watchdog",
+   "detail": "Blocked: the chat it posts to can no longer receive results; 116 consecutive failures, last success Oct 6.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-02T01:16:53.000Z",
+   "needsUser": true,
+   "category": "Telegram"
+  },
+  {
+   "agentId": null,
+   "name": "Memory daily backup to Google Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "Failed 28 times in a row; last run failed Dec 1 at 23:26 PHT and last success was Nov 4.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-02T01:16:53.000Z",
+   "needsUser": false,
+   "category": "Backup"
+  },
+  {
+   "agentId": null,
+   "name": "Chatsuki x Manus keep-alive exchange",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Chatsuki x Manus keep-alive exchange",
+   "detail": "Blocked: device offline, 5 consecutive failures; last success 06:10 PHT, last run failed 08:15 PHT. A probe run is in progress.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-02T01:16:27.000Z",
    "needsUser": true,
    "category": "Chatsuki"
+  },
+  {
+   "agentId": null,
+   "name": "Zulti Monday promo code check",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Zulti Monday promo code check",
+   "detail": "Failed 4 times in a row; last run failed Nov 30 and last success was Nov 4.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-02T01:16:27.000Z",
+   "needsUser": false,
+   "category": "Zulti"
   },
   {
    "agentId": null,
@@ -31,20 +87,6 @@
    "category": "Trading"
   },
   {
-   "agentId": null,
-   "name": "Zulti Monday promo code check",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Zulti Monday promo code check",
-   "detail": "4 consecutive failures; the Nov 30 run failed at spawn (platform admission error). Next run Mon Dec 7, 09:00 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-02T00:16:58.000Z",
-   "needsUser": false,
-   "category": "Zulti"
-  },
-  {
    "agentId": "sprint-day5-test-read",
    "name": "Sprint Day 5 test-read specialist",
    "role": "researcher",
@@ -57,34 +99,6 @@
    "observedAt": "2026-12-02T00:08:17.000Z",
    "needsUser": true,
    "category": "api-trading-strategy-system"
-  },
-  {
-   "agentId": null,
-   "name": "Whop Townhall posts paused",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Whop Townhall posts paused",
-   "detail": "Paused: the WhatsApp chat it posts to can no longer receive results. 114 consecutive failures; last success Nov 3. Delivery must be fixed or moved.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-01T20:35:21.000Z",
-   "needsUser": true,
-   "category": "Whop"
-  },
-  {
-   "agentId": null,
-   "name": "TG session watchdog paused",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "TG session watchdog paused",
-   "detail": "Paused: the WhatsApp chat it posts to can no longer receive results. 116 consecutive failures; last success Oct 6. Delivery must be fixed or moved.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-01T19:46:36.000Z",
-   "needsUser": true,
-   "category": "Telegram"
   },
   {
    "agentId": null,
@@ -941,18 +955,18 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "cse-page-comment-watch",
-   "name": "CSE comment watcher",
-   "role": "monitor",
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "CSE Page comment watch",
-   "detail": "CSE comment watch started: checking Page posts Nov 25 to Dec 2 for new comments",
-   "currentTask": "Checking CSE Page posts Nov 25-Dec 2 for new comments",
-   "lastHeartbeat": "2026-12-02T00:32:05.000Z",
-   "observedAt": "2026-12-02T00:32:05.000Z",
+   "title": "Ghostname Team validation cycle 1047",
+   "detail": "Cycle 1047 running CRT-R2 solvers for Chaos and Recovery Tester retest (Manus keepalive session-drop drill).",
+   "currentTask": "Cycle 1047: CRT-R2 solver pair running",
+   "lastHeartbeat": "2026-12-02T01:16:00.000Z",
+   "observedAt": "2026-12-02T01:16:00.000Z",
    "needsUser": false,
-   "category": "cse-reviewer"
+   "category": "ghostnam team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2677,6 +2691,20 @@
    "category": "pandorabook"
   },
   {
+   "agentId": "team-chaos-recovery-tester",
+   "name": "Chaos and Recovery Tester",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CRT-R2 drill started",
+   "detail": "CRT-R2 session-drop drill started. Building sandbox harness under /tmp/crt-r2-sandbox-specialist.",
+   "currentTask": "CRT-R2 session-drop drill, cycle 1047",
+   "lastHeartbeat": "2026-12-02T01:17:55.000Z",
+   "observedAt": null,
+   "needsUser": false,
+   "category": "ghostnam team"
+  },
+  {
    "agentId": "sase-landing-portal-audit",
    "name": "Audit Coordinator",
    "role": "coordinator",
@@ -2901,18 +2929,32 @@
    "category": "chatsuki"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team improvement cycle",
-   "role": "coordinator",
+   "agentId": "cse-page-comment-watch",
+   "name": "CSE comment watcher",
+   "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Improvement cycle 1046: Chaos and Recovery Tester retest",
-   "detail": "Cycle 1046 done: CRT retest opened, CRT-R1 pair collected and verified (specialist 3,478 words 483s, generic 2,419 words 411s). No verdict; CRT-R2 next.",
-   "currentTask": "Cycle 1046 complete: CRT-R1 pair collected",
-   "lastHeartbeat": "2026-12-02T01:14:00.000Z",
-   "observedAt": "2026-12-02T01:14:00.000Z",
+   "title": "CSE Page comment watch",
+   "detail": "CSE comment watch done: 5 new Dec 2 Quick Check answers hearted and replied, no payment claims or order intent",
+   "currentTask": "Run complete: 5 new comments hearted and replied",
+   "lastHeartbeat": "2026-12-02T01:18:05.000Z",
+   "observedAt": "2026-12-02T01:18:05.000Z",
    "needsUser": false,
-   "category": "ghostnames-team"
+   "category": "cse-reviewer"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran OK, 0 new leads, 0 alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T01:17:00.000Z",
+   "observedAt": "2026-12-02T01:17:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "crt-r1-specialist",
@@ -2927,20 +2969,6 @@
    "observedAt": "2026-12-02T01:12:39.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new lead alerts, 0 rows fetched.",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-02T01:12:00.000Z",
-   "observedAt": "2026-12-02T01:12:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "crt-r1-generic",
