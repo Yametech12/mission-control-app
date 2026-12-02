@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T09:22:00.000Z",
- "summary": "Chatsuki lead alert check ran clean: 0 new leads, no alerts needed.",
+ "generatedAt": "2026-12-02T09:30:00.000Z",
+ "summary": "Routing panel cycle 1085 done.",
  "agents": [
   {
    "agentId": null,
@@ -939,6 +939,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1085",
+   "detail": "Cycle 1085 started: 189th routing check, 5 fresh Dec 2 legs, carrying the cycle 1080 DIA watch on the clean health leg.",
+   "currentTask": "Cycle 1085: 189th routing check on 5 fresh Dec 2 legs",
+   "lastHeartbeat": "2026-12-02T09:28:00.000Z",
+   "observedAt": "2026-12-02T09:28:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2873,32 +2887,32 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "routing-panel-cycle-1085",
+   "name": "Routing Panel",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing panel cycle 1085",
+   "detail": "Panel picks filed: Watcher 7-1, Data Integrity Auditor 6-1-1, Data Integrity Auditor 5-2-1, Watcher 6-1-1, Data Engineer 6-1-1.",
+   "currentTask": "Panel picks filed for cycle 1085",
+   "lastHeartbeat": "2026-12-02T09:30:00.000Z",
+   "observedAt": "2026-12-02T09:30:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts needed.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T09:22:00.000Z",
-   "observedAt": "2026-12-02T09:22:00.000Z",
+   "detail": "Check done: 0 new lead alerts, 0 rows fetched. Exit 0.",
+   "currentTask": "Lead check complete, no new leads",
+   "lastHeartbeat": "2026-12-02T09:27:00.000Z",
+   "observedAt": "2026-12-02T09:27:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team validation cycle 1084",
-   "detail": "Cycle 1084 done: SA-R2 pair collected and verified (specialist 1,252 words, 39s; generic 934 words, 36s). No verdict; scoreboard 55/13/11.",
-   "currentTask": "Cycle 1084 complete",
-   "lastHeartbeat": "2026-12-02T09:18:05.000Z",
-   "observedAt": "2026-12-02T09:18:05.000Z",
-   "needsUser": false,
-   "category": "validation"
   },
   {
    "agentId": "team-subscriptions-auditor-generic",
