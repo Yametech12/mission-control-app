@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T23:36:16.000Z",
- "summary": "Cycle 1154 running: tracker re-verification, no validation pick expected.",
+ "generatedAt": "2026-12-02T23:37:05.000Z",
+ "summary": "Chatsuki lead alert check: 0 new leads, no alerts sent.",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team Improvement Cycle 1154",
-   "detail": "Cycle 1154 started: tracker re-verification, no validation pick expected (deferred set only).",
-   "currentTask": "Cycle 1154: verify tracker, no validation pick expected",
-   "lastHeartbeat": "2026-12-02T23:36:16.000Z",
-   "observedAt": "2026-12-02T23:36:16.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2977,12 +2963,26 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-12-02T23:32:10.000Z",
-   "observedAt": "2026-12-02T23:32:10.000Z",
+   "detail": "Check complete, exit 0: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-02T23:37:05.000Z",
+   "observedAt": "2026-12-02T23:37:05.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team Improvement Cycle 1154",
+   "detail": "Cycle 1154 done: no validation pick; tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set). Scoreboard unchanged.",
+   "currentTask": "Cycle 1154 complete: no validation pick, tracker verified 59/14/6",
+   "lastHeartbeat": "2026-12-02T23:36:51.000Z",
+   "observedAt": "2026-12-02T23:36:51.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "cse-quick-check-6h",
@@ -4341,20 +4341,6 @@
    "observedAt": "2026-12-02T09:03:42.000Z",
    "needsUser": false,
    "category": "Thesis"
-  },
-  {
-   "agentId": "shadow-army-thesis-scout-r7",
-   "name": "shadow-army-thesis-scout-r7",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Thesis Scout Round 7",
-   "detail": "Completed: thesis-scout-r7-20-2026-12-02.md, 77,399 bytes, 20 candidates, all datasets web-verified, 0 title collisions, 0 em or en dashes.",
-   "currentTask": "Round 7 scout report delivered",
-   "lastHeartbeat": "2026-12-02T09:03:32.000Z",
-   "observedAt": "2026-12-02T09:03:32.000Z",
-   "needsUser": false,
-   "category": "shadow-army"
   }
  ]
 }
