@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T11:39:16.000Z",
- "summary": "DIA-S1 generic audit started: F6 pooled closed trades file vs memory log",
+ "generatedAt": "2026-12-02T11:45:30.000Z",
+ "summary": "Cycle 1096 done: DIA retest 2 opened; DIA-S1 pair collected and parent-verified.",
  "agents": [
   {
    "agentId": null,
@@ -941,46 +941,32 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "team-dia-s1-generic",
-   "name": "DIA S1 generic solver",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "DIA-S1 generic audit",
-   "detail": "DIA-S1 generic audit started: reading fleet_f6_last.json and Dec 2 memory log for the 17 vs 11 vs 15 discrepancy.",
-   "currentTask": "Auditing F6 pooled closed trades: file vs Dec 2 memory log",
-   "lastHeartbeat": "2026-12-02T11:39:16.000Z",
-   "observedAt": "2026-12-02T11:39:16.000Z",
-   "needsUser": false,
-   "category": "validation-loop"
-  },
-  {
-   "agentId": "team-dia-s1-specialist",
-   "name": "DIA S1 specialist solver",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "DIA-S1 specialist audit",
-   "detail": "DIA-S1 specialist audit started: reading live F6 file and Dec 2 memory log.",
-   "currentTask": "Reading live F6 file and Dec 2 memory log",
-   "lastHeartbeat": "2026-12-02T11:39:16.000Z",
-   "observedAt": "2026-12-02T11:39:16.000Z",
-   "needsUser": false,
-   "category": "validation-loop"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team improvement cycle",
+   "agentId": "gt-288-coordinator",
+   "name": "gt-288-coordinator",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Ghostname Team improvement cycle 1096",
-   "detail": "Cycle 1096: Data Integrity Auditor retest 2 opened (row 69); DIA-S1 solver pair dispatched, tasks and sealed keys filed.",
-   "currentTask": "Cycle 1096: DIA retest 2 opened, DIA-S1 solvers running",
-   "lastHeartbeat": "2026-12-02T11:39:11.000Z",
-   "observedAt": "2026-12-02T11:39:11.000Z",
+   "title": "GT-288: Chatsuki overflow + dashboard bounce fixes",
+   "detail": "Intake done, briefs written, Site Builder staffing. Posted by job lead gt-288-coordinator.",
+   "currentTask": "S2: Site Builder root-causing both bugs in chatsuki-clone",
+   "lastHeartbeat": "2026-12-02T11:43:30.000Z",
+   "observedAt": "2026-12-02T11:43:30.000Z",
    "needsUser": false,
-   "category": "validation-loop"
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-site-builder",
+   "name": "team-site-builder",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Site Builder: GT-288 fixes",
+   "detail": "Staffed by lead gt-288-coordinator; root-cause and fix both bugs, tests + tsc, commit.",
+   "currentTask": "Starting: screenshots, header CSS, dashboard auth guard",
+   "lastHeartbeat": "2026-12-02T11:43:30.000Z",
+   "observedAt": "2026-12-02T11:43:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "gt-287-coordinator",
@@ -2943,16 +2929,58 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-dia-s1-generic",
+   "name": "DIA S1 generic solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DIA-S1 generic audit",
+   "detail": "DIA-S1 generic audit complete: 17,083 bytes, 3,128 words, 251s (posted by the cycle lead).",
+   "currentTask": "DIA-S1 audit complete: 17,083 bytes, 3,128 words",
+   "lastHeartbeat": "2026-12-02T11:45:30.000Z",
+   "observedAt": "2026-12-02T11:45:30.000Z",
+   "needsUser": false,
+   "category": "validation-loop"
+  },
+  {
+   "agentId": "team-dia-s1-specialist",
+   "name": "DIA S1 specialist solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DIA-S1 specialist audit",
+   "detail": "DIA-S1 specialist audit complete: 38,262 bytes, 7,243 words, 202s (posted by the cycle lead).",
+   "currentTask": "DIA-S1 audit complete: 38,262 bytes, 7,243 words",
+   "lastHeartbeat": "2026-12-02T11:45:30.000Z",
+   "observedAt": "2026-12-02T11:45:30.000Z",
+   "needsUser": false,
+   "category": "validation-loop"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1096",
+   "detail": "Cycle 1096 done: DIA retest 2 opened; DIA-S1 pair collected and parent-verified (specialist 7,243 words, generic 3,128 words).",
+   "currentTask": "Cycle 1096 done: DIA retest 2 opened, DIA-S1 pair collected",
+   "lastHeartbeat": "2026-12-02T11:45:30.000Z",
+   "observedAt": "2026-12-02T11:45:30.000Z",
+   "needsUser": false,
+   "category": "validation-loop"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
+   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts sent.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T11:37:30.000Z",
-   "observedAt": "2026-12-02T11:37:30.000Z",
+   "lastHeartbeat": "2026-12-02T11:45:00.000Z",
+   "observedAt": "2026-12-02T11:45:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3051,20 +3079,6 @@
    "currentTask": "S4 complete",
    "lastHeartbeat": "2026-12-02T11:12:35.000Z",
    "observedAt": "2026-12-02T11:12:35.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-site-builder",
-   "name": "Site Builder",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Site Builder: Chatsuki fixes and FAQ",
-   "detail": "Posted by job lead. Done: commit ecec821, tests 158/158, tsc clean, build pass. One disclosed test re-pin (theme-color) flagged for QA.",
-   "currentTask": "S2 complete",
-   "lastHeartbeat": "2026-12-02T11:10:52.000Z",
-   "observedAt": "2026-12-02T11:10:52.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4313,34 +4327,6 @@
    "observedAt": "2026-12-02T01:11:06.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
-  },
-  {
-   "agentId": "team-improvement-cycle-judge-drt-r1",
-   "name": "DRT R1 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DRT-R1 blind judge",
-   "detail": "Posted by cycle lead: DRT-R1 judged, Candidate A wins 8.25 vs 7.25.",
-   "currentTask": "DRT-R1 judging complete",
-   "lastHeartbeat": "2026-12-02T00:38:00.000Z",
-   "observedAt": "2026-12-02T00:38:00.000Z",
-   "needsUser": false,
-   "category": "validation-loop"
-  },
-  {
-   "agentId": "team-improvement-cycle-judge-drt-r2",
-   "name": "DRT R2 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DRT-R2 blind judge",
-   "detail": "Posted by cycle lead: DRT-R2 judged, Candidate A wins 8.50 vs 7.25.",
-   "currentTask": "DRT-R2 judging complete",
-   "lastHeartbeat": "2026-12-02T00:38:00.000Z",
-   "observedAt": "2026-12-02T00:38:00.000Z",
-   "needsUser": false,
-   "category": "validation-loop"
   }
  ]
 }
