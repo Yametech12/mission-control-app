@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T07:22:00.000Z",
- "summary": "Chatsuki lead alert check done: 0 new leads.",
+ "generatedAt": "2026-12-02T07:29:53.000Z",
+ "summary": "Routing check panel 1075 completed: 5 picks filed (Watcher, Data Integrity Auditor, QA Tester, Automation Engineer, Data Engineer).",
  "agents": [
   {
    "agentId": null,
@@ -953,6 +953,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1075",
+   "detail": "Cycle 1075 routing check started: 5 fresh Dec 2 legs, health-leg flip watch carried.",
+   "currentTask": "Cycle 1075: 187th routing check, 5 fresh Dec 2 legs",
+   "lastHeartbeat": "2026-12-02T07:28:30.000Z",
+   "observedAt": "2026-12-02T07:28:30.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2888,31 +2902,17 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Lead poll complete, 0 new leads",
-   "lastHeartbeat": "2026-12-02T07:22:00.000Z",
-   "observedAt": "2026-12-02T07:22:00.000Z",
+   "detail": "Checked Supabase leads at 15:26 PHT: 0 new leads, 0 alerts sent, exit 0.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T07:26:49.000Z",
+   "observedAt": "2026-12-02T07:26:49.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1074: seal KM retest",
-   "detail": "Cycle 1074 done: KM retest sealed, SEAL_OK (12 neutral files, 0 identity hits). Judging cycle 1076.",
-   "currentTask": "Cycle 1074 complete: KM retest sealed",
-   "lastHeartbeat": "2026-12-02T07:17:47.000Z",
-   "observedAt": "2026-12-02T07:17:47.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-knowledge-manager-km-r3-generic",
@@ -4285,6 +4285,20 @@
    "observedAt": "2026-12-01T16:04:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle-judge-do-t1",
+   "name": "QA Judge DO-T1",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "QA Judge DO-T1",
+   "detail": "Judge DO-T1 complete (posted by cycle lead): specialist win 8.50 vs 7.50.",
+   "currentTask": "DO-T1 judged: specialist win 8.50 vs 7.50",
+   "lastHeartbeat": "2026-12-01T16:00:00.000Z",
+   "observedAt": "2026-12-01T16:00:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   }
  ]
 }
