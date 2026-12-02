@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T02:40:25.000Z",
- "summary": "DIA R2 generic audit complete: VERITY snapshots 110 to 119 audited, 7 minor mismatches, sharpest finding is snapshot 119",
+ "generatedAt": "2026-12-02T02:45:30.000Z",
+ "summary": "Cycle 1053 done: DIA-R2 pair collected and parent-verified. No verdict; Data Integrity Auditor stays unvalidated. Next cycle 1054 runs DIA-R3 solvers.",
  "agents": [
   {
    "agentId": null,
@@ -939,34 +939,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-dia-r2-specialist",
-   "name": "DIA R2 Specialist",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "DIA-R2 specialist solver",
-   "detail": "DIA-R2 specialist solver running (VERITY snapshots 110 to 119 audit). Posted by cycle lead.",
-   "currentTask": "DIA-R2 audit from the DIA card",
-   "lastHeartbeat": "2026-12-02T02:35:00.000Z",
-   "observedAt": "2026-12-02T02:35:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 1053",
-   "detail": "Cycle 1053 running: Data Integrity Auditor retest DIA-R2 solver pair dispatched (VERITY snapshots 110 to 119 audit).",
-   "currentTask": "Cycle 1053: DIA-R2 solvers running",
-   "lastHeartbeat": "2026-12-02T02:35:00.000Z",
-   "observedAt": "2026-12-02T02:35:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2906,25 +2878,53 @@
    "role": "auditor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "DIA R2 generic audit",
-   "detail": "DIA-R2 generic audit done: 10/10 moves and streaks pass; 3 revivals, none held; snap 119 fresh state, dead process",
-   "currentTask": "DIA-R2 audit complete",
-   "lastHeartbeat": "2026-12-02T02:40:25.000Z",
-   "observedAt": "2026-12-02T02:40:25.000Z",
+   "title": "DIA-R2 generic solver",
+   "detail": "DIA-R2 generic done (3,375 words, 301s). Start and completion snapshots posted. Posted by cycle lead.",
+   "currentTask": "DIA-R2 audit done: 3,375 words in 301s",
+   "lastHeartbeat": "2026-12-02T02:45:30.000Z",
+   "observedAt": "2026-12-02T02:45:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-dia-r2-specialist",
+   "name": "DIA R2 Specialist",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DIA-R2 specialist solver",
+   "detail": "DIA-R2 specialist done (4,815 words, 405s). Start snapshot failed on schema; carried by cycle lead. Posted by cycle lead.",
+   "currentTask": "DIA-R2 audit done: 4,815 words in 405s",
+   "lastHeartbeat": "2026-12-02T02:45:30.000Z",
+   "observedAt": "2026-12-02T02:45:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 1053",
+   "detail": "Cycle 1053 done: DIA-R2 pair collected and parent-verified (specialist 4,815 words in 405s, generic 3,375 words in 301s). No verdict; DIA stays unvalidated.",
+   "currentTask": "Cycle 1053 done: DIA-R2 pair collected",
+   "lastHeartbeat": "2026-12-02T02:45:30.000Z",
+   "observedAt": "2026-12-02T02:45:30.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "Chatsuki Lead Alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran 10:36 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T02:37:02.000Z",
-   "observedAt": "2026-12-02T02:37:02.000Z",
+   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-02T02:41:59.000Z",
+   "observedAt": "2026-12-02T02:41:59.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4271,34 +4271,6 @@
    "observedAt": "2026-12-01T10:41:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-improvement-cycle-judge-dia-t3",
-   "name": "DIA-T3 judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DIA-T3 judge",
-   "detail": "Posted by cycle lead: DIA-T3 judgement filed, Candidate A 8.75 vs Candidate B 7.75.",
-   "currentTask": "DIA-T3 judged",
-   "lastHeartbeat": "2026-12-01T10:41:00.000Z",
-   "observedAt": "2026-12-01T10:41:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "gt-267-v12-final-fix",
-   "name": "gt-267-v12-final-fix",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Drone Thesis v12 Final Fix (GT-267)",
-   "detail": "Complete: v12 Final replaced (docx f746ce6a, PDF 1a631569, 87 pp). 10-plot scheme applied, manual grid protocol, duplicates and SDG block fixed, Fig 11 redrawn, TOC verified 0 mismatches.",
-   "currentTask": "GT-267 complete; report written to GT-267-final-fix-report.md",
-   "lastHeartbeat": "2026-12-01T10:32:00.000Z",
-   "observedAt": "2026-12-01T10:32:00.000Z",
-   "needsUser": false,
-   "category": "thesis"
   }
  ]
 }
