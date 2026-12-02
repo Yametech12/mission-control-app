@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T09:51:35.000Z",
- "summary": "Cycle 1087 done: the three Subscriptions Auditor retest pairs are sealed for blind judging in cycle 1088; no verdict this cycle.",
+ "generatedAt": "2026-12-02T09:55:34.000Z",
+ "summary": "Cycle 1088 judging the Subscriptions Auditor retest blind.",
  "agents": [
   {
    "agentId": null,
@@ -939,6 +939,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team validation cycle 1088",
+   "detail": "Cycle 1088 judging: three fresh QA judges scoring SA-R1, SA-R2, SA-R3 blind from sealed inputs.",
+   "currentTask": "Cycle 1088: judging SA-R1, SA-R2, SA-R3 blind",
+   "lastHeartbeat": "2026-12-02T09:55:34.000Z",
+   "observedAt": "2026-12-02T09:55:34.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2873,30 +2887,16 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1087",
-   "detail": "Cycle 1087 done: SA-R1, SA-R2, SA-R3 sealed, SEAL_OK first run, 0 identity hits; judging cycle 1088.",
-   "currentTask": "Cycle 1087 done: SA pairs sealed, judging cycle 1088",
-   "lastHeartbeat": "2026-12-02T09:51:35.000Z",
-   "observedAt": "2026-12-02T09:51:35.000Z",
-   "needsUser": false,
-   "category": "ghostnam team"
-  },
-  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new leads, 0 rows fetched. No alerts sent.",
+   "detail": "Check ran OK: 0 new lead alerts, 0 rows fetched.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T09:47:00.000Z",
-   "observedAt": "2026-12-02T09:47:00.000Z",
+   "lastHeartbeat": "2026-12-02T09:52:30.000Z",
+   "observedAt": "2026-12-02T09:52:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4267,6 +4267,20 @@
    "title": "IC-T3 generic solver",
    "detail": "IC-T3 generic done: 10,776 bytes, 1,771 words, 101s, md5 691baa894c677896f0a9572452e3c83b (posted by cycle lead).",
    "currentTask": "IC-T3 generic run complete",
+   "lastHeartbeat": "2026-12-01T19:11:39.000Z",
+   "observedAt": "2026-12-01T19:11:39.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "ic-t3-specialist",
+   "name": "IC-T3 Specialist Solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "IC-T3 specialist solver",
+   "detail": "IC-T3 specialist done: 14,286 bytes, 2,372 words, 102s, md5 1765d1a6aee51a483410c75c7047e5a1 (posted by cycle lead).",
+   "currentTask": "IC-T3 specialist run complete",
    "lastHeartbeat": "2026-12-01T19:11:39.000Z",
    "observedAt": "2026-12-01T19:11:39.000Z",
    "needsUser": false,
