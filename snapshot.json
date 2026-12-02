@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-02T13:15:00.000Z",
- "summary": "SCH-S1 generic solver done: timeline and note filed, both collision rules PASS.",
+ "generatedAt": "2026-12-02T13:18:30.000Z",
+ "summary": "Cycle 1103 done: Scheduler retest 2 opened, SCH-S1 pair collected and parent-verified. Scoreboard still 58/13/8.",
  "agents": [
   {
    "agentId": null,
-   "name": "Chatsuki x Manus keep-alive",
+   "name": "Chatsuki x Manus keep-alive exchange",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Chatsuki x Manus keep-alive",
-   "detail": "Failed at 20:06 PHT, 7 consecutive failures; blocked because no owner browser was free. Last success 15:31 PHT.",
+   "title": "Chatsuki x Manus keep-alive exchange",
+   "detail": "Blocked: owner device browser unavailable, no owner Chrome profile found; 263rd consecutive blocked run, last success 15:31 PHT. Needs owner browser open to resume.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-02T12:16:04.000Z",
+   "observedAt": "2026-12-02T13:06:37.000Z",
    "needsUser": true,
    "category": "Chatsuki"
   },
@@ -37,7 +37,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Whop Townhall product posts",
-   "detail": "Blocked: the WhatsApp chat it posts to needs account action; 116 consecutive failures, last success Nov 3. Retries automatically once fixed.",
+   "detail": "Paused: destination chat can no longer receive results; 116 consecutive failures, last success Nov 3. Delivery must be moved or the chat reconnected.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-02T08:35:21.000Z",
@@ -51,12 +51,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "TG session watchdog",
-   "detail": "117 consecutive failures; same WhatsApp delivery block as Whop posts. Last success Oct 6. Auto re-login cannot report until delivery is restored.",
+   "detail": "Paused: destination chat can no longer receive results; 118 consecutive failures, last success Oct 6. Delivery must be moved or the chat reconnected.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-02T01:46:37.000Z",
+   "observedAt": "2026-12-02T07:46:37.000Z",
    "needsUser": true,
-   "category": "Messaging"
+   "category": "Telegram"
   },
   {
    "agentId": null,
@@ -93,12 +93,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Google Drive",
-   "detail": "Failed Dec 1 at 23:26 PHT, 28 consecutive failures with a spawn error; last success Nov 4. Next run tonight 23:30 PHT.",
+   "detail": "28 consecutive failures; latest run failed before finishing with a spawn error (binding retired). Last success Nov 4. No backup completed since.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-01T15:26:47.000Z",
    "needsUser": false,
-   "category": "Backup"
+   "category": "Backups"
   },
   {
    "agentId": "team-typography-specialist",
@@ -939,34 +939,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "sch-s1-specialist",
-   "name": "SCH-S1 Specialist",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "SCH-S1 Specialist: Dec 2 evening timeline",
-   "detail": "SCH-S1 specialist run started: merged Dec 2 evening timeline, cycle 1103.",
-   "currentTask": "Build Dec 2 evening timeline from fixtures, gaps, and watch-rule verdicts",
-   "lastHeartbeat": "2026-12-02T13:14:00.000Z",
-   "observedAt": "2026-12-02T13:14:00.000Z",
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team validation cycle 1103",
-   "detail": "Cycle 1103 started: Scheduler retest 2 (row 72) opened, SCH-S1 solver pair dispatched.",
-   "currentTask": "Cycle 1103: Scheduler retest 2 opened, SCH-S1 solver pair",
-   "lastHeartbeat": "2026-12-02T13:11:30.000Z",
-   "observedAt": "2026-12-02T13:11:30.000Z",
-   "needsUser": false,
-   "category": "ghostnam team"
   },
   {
    "agentId": "gt-287-coordinator",
@@ -2915,18 +2887,46 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team validation cycle 1103",
+   "detail": "Cycle 1103 done: Scheduler retest 2 opened, SCH-S1 pair collected and parent-verified; both agree on all core figures.",
+   "currentTask": "Cycle 1103 done: SCH-S1 pair collected, filed",
+   "lastHeartbeat": "2026-12-02T13:18:30.000Z",
+   "observedAt": "2026-12-02T13:18:30.000Z",
+   "needsUser": false,
+   "category": "ghostnam team"
+  },
+  {
+   "agentId": "sch-s1-specialist",
+   "name": "SCH-S1 Specialist",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SCH-S1 specialist solver",
+   "detail": "SCH-S1 specialist timeline filed: 6,651 bytes, 1,248 words, 198s. Posted by cycle lead.",
+   "currentTask": "SCH-S1 timeline filed (posted by cycle lead)",
+   "lastHeartbeat": "2026-12-02T13:18:30.000Z",
+   "observedAt": "2026-12-02T13:18:30.000Z",
+   "needsUser": false,
+   "category": "ghostnam team"
+  },
+  {
    "agentId": "sch-s1-generic",
    "name": "SCH-S1 Generic",
    "role": "auditor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "SCH-S1 Generic solver, cycle 1103",
-   "detail": "Timeline filed: 6 items, min gap 43 min, both collision rules PASS. Note filed with rubric self-check 10/10.",
-   "currentTask": "SCH-S1 generic timeline and delivery note filed",
-   "lastHeartbeat": "2026-12-02T13:15:00.000Z",
-   "observedAt": "2026-12-02T13:15:00.000Z",
+   "title": "SCH-S1 generic solver",
+   "detail": "SCH-S1 generic timeline filed: 4,144 bytes, 788 words, 99s. Posted by cycle lead.",
+   "currentTask": "SCH-S1 timeline filed (posted by cycle lead)",
+   "lastHeartbeat": "2026-12-02T13:18:30.000Z",
+   "observedAt": "2026-12-02T13:18:30.000Z",
    "needsUser": false,
-   "category": "ghostnameteam"
+   "category": "ghostnam team"
   },
   {
    "agentId": "chatsuki-lead-alert",
@@ -2935,10 +2935,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, 0 new leads, 0 alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T13:12:00.000Z",
-   "observedAt": "2026-12-02T13:12:00.000Z",
+   "detail": "Done: 0 new lead alert(s), 0 row(s) fetched. No Telegram alert needed.",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-12-02T13:17:30.000Z",
+   "observedAt": "2026-12-02T13:17:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4285,34 +4285,6 @@
    "observedAt": "2026-12-02T03:08:00.000Z",
    "needsUser": false,
    "category": "Chatsuki"
-  },
-  {
-   "agentId": "team-dia-r3-generic",
-   "name": "DIA-R3 generic solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DIA-R3 generic solver",
-   "detail": "DIA-R3 generic solver complete (parent-carried completion item): 3,876 words in 403s.",
-   "currentTask": "DIA-R3 audit complete",
-   "lastHeartbeat": "2026-12-02T02:59:22.000Z",
-   "observedAt": "2026-12-02T02:59:22.000Z",
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
-   "agentId": "team-dia-r3-specialist",
-   "name": "DIA-R3 specialist solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DIA-R3 specialist solver",
-   "detail": "DIA-R3 specialist solver complete (parent-carried completion item): 2,309 words in 230s.",
-   "currentTask": "DIA-R3 audit complete",
-   "lastHeartbeat": "2026-12-02T02:59:22.000Z",
-   "observedAt": "2026-12-02T02:59:22.000Z",
-   "needsUser": false,
-   "category": "validation"
   }
  ]
 }
