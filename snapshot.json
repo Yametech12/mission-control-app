@@ -1,35 +1,7 @@
 {
- "generatedAt": "2026-12-02T22:18:00.000Z",
- "summary": "Improvement cycle 1147 complete: no validation pick, tracker re-verified, scoreboard unchanged.",
+ "generatedAt": "2026-12-02T22:17:00.000Z",
+ "summary": "Chatsuki lead alert check: 0 new leads, 0 alerts sent.",
  "agents": [
-  {
-   "agentId": null,
-   "name": "Memory daily backup to Google Drive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Memory daily backup to Google Drive",
-   "detail": "Failed Dec 2 at 23:30 PHT, 29 consecutive failures, last success Nov 4. Spawn error: message admission authority unavailable, binding retired.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-02T21:16:20.000Z",
-   "needsUser": false,
-   "category": "Backup"
-  },
-  {
-   "agentId": null,
-   "name": "Zulti Monday promo code check",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Zulti Monday promo code check",
-   "detail": "Failed Nov 30, 4 consecutive failures, last success Nov 4. Same spawn error as the backup job: message admission authority unavailable, binding retired.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-02T21:16:20.000Z",
-   "needsUser": false,
-   "category": "Zulti"
-  },
   {
    "agentId": null,
    "name": "Chatsuki x Manus keep-alive exchange",
@@ -37,10 +9,10 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Failed and paused: device browser offline, no owner Chrome session. 303rd consecutive blocked run; Manus thread was not read and no queue item advanced.",
+   "detail": "Blocked: owner Chrome with Manus session unavailable; 314th consecutive blocked run, no message read or pasted. Owner must open Chrome with the Manus session signed in.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-02T21:16:12.000Z",
+   "observedAt": "2026-12-02T21:57:13.000Z",
    "needsUser": true,
    "category": "Chatsuki"
   },
@@ -99,6 +71,20 @@
    "observedAt": "2026-12-02T16:08:12.000Z",
    "needsUser": true,
    "category": "Ghostname Team"
+  },
+  {
+   "agentId": null,
+   "name": "Memory daily backup to Google Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "29 consecutive failures; last run failed with platform spawn error (binding_retired), last success Nov 4. Backup is not running.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-02T15:26:47.000Z",
+   "needsUser": false,
+   "category": "Backup"
   },
   {
    "agentId": null,
@@ -2991,10 +2977,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T22:12:15.000Z",
-   "observedAt": "2026-12-02T22:12:15.000Z",
+   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-02T22:17:00.000Z",
+   "observedAt": "2026-12-02T22:17:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
