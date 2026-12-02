@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-02T00:12:00.000Z",
- "summary": "Training sprint Day 5 checkpoint started: locked-test single read under frozen protocol.",
+ "generatedAt": "2026-12-02T00:16:00.000Z",
+ "summary": "Sprint Day 5 checkpoint closed BLOCKED: execution-risk check stopped the locked-test read; owner go-ahead needed.",
  "agents": [
+  {
+   "agentId": "sprint-day5-test-read",
+   "name": "Sprint Day 5 test-read specialist",
+   "role": "researcher",
+   "agentStatus": "error",
+   "status": "attention",
+   "title": "Sprint Day 5 locked-test read",
+   "detail": "BLOCKED: test hash verified OK, but runtime execution-risk check forbids running the frozen GT-191 script. Awaiting owner go-ahead via parent.",
+   "currentTask": "Day 5 single locked-test read blocked by execution-risk check",
+   "lastHeartbeat": "2026-12-02T00:08:17.000Z",
+   "observedAt": "2026-12-02T00:08:17.000Z",
+   "needsUser": true,
+   "category": "api-trading-strategy-system"
+  },
   {
    "agentId": null,
    "name": "Chatsuki x Manus keep-alive exchange",
@@ -799,6 +813,20 @@
    "observedAt": "2026-10-12T02:53:00.000Z",
    "needsUser": false,
    "category": "clipping"
+  },
+  {
+   "agentId": "sprint-daily-checkpoint",
+   "name": "Sprint Daily Checkpoint",
+   "role": "monitor",
+   "agentStatus": "error",
+   "status": "attention",
+   "title": "Sprint Day 5 checkpoint",
+   "detail": "Day 5 read BLOCKED: execution-risk check flagged the frozen protocol and GT-191 script. Test set never loaded; single-read allowance unspent. Owner go-ahead needed to proceed.",
+   "currentTask": "Day 5 blocked; awaiting owner go-ahead",
+   "lastHeartbeat": "2026-12-02T00:16:00.000Z",
+   "observedAt": null,
+   "needsUser": true,
+   "category": "training-sprint"
   },
   {
    "agentId": "cse-group-rollout-nov15",
@@ -2635,34 +2663,6 @@
    "category": "pandorabook"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Cycle 1042: DRT-R3 solvers running",
-   "detail": "Cycle 1042 running DRT-R3 solvers: ClinicFlow use.ai items 1 to 4 at browser level, pre-fix commit 286e65f. Sealing cycle 1043, judging 1044.",
-   "currentTask": "Cycle 1042: DRT-R3 solver pair (Device and Rendering Tester retest)",
-   "lastHeartbeat": "2026-12-01T23:57:13.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
-   "agentId": "sprint-daily-checkpoint",
-   "name": "Sprint Daily Checkpoint",
-   "role": "monitor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Sprint Day 5 checkpoint",
-   "detail": "Day 5 of 7: single locked-test read for GT-191 cfg 0 theta 0.0060. Pre-read hash gate pending; Day 4 verified done Dec 1.",
-   "currentTask": "Day 5 single locked-test read",
-   "lastHeartbeat": "2026-12-02T00:12:00.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "training-sprint"
-  },
-  {
    "agentId": "sase-landing-portal-audit",
    "name": "Audit Coordinator",
    "role": "coordinator",
@@ -2879,10 +2879,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done 08:01 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T00:05:00.000Z",
-   "observedAt": "2026-12-02T00:05:00.000Z",
+   "detail": "Check ran OK at 08:06 PHT: 0 new leads, 0 alerts sent.",
+   "currentTask": "Lead alert check done: 0 new leads",
+   "lastHeartbeat": "2026-12-02T00:07:00.000Z",
+   "observedAt": "2026-12-02T00:07:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
