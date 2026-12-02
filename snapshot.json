@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T10:19:00.000Z",
- "summary": "CRT-S1 specialist drill started",
+ "generatedAt": "2026-12-02T10:25:34.000Z",
+ "summary": "Chatsuki scout cycle 2 in progress.",
  "agents": [
   {
    "agentId": null,
@@ -941,18 +941,18 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "crt-retest2-s1-generic",
-   "name": "CRT-S1 generic",
+   "agentId": "chatsuki-scout-cycle",
+   "name": "Chatsuki scout",
    "role": "auditor",
    "agentStatus": "active",
    "status": "working",
-   "title": "CRT-S1 generic drill",
-   "detail": "Generic solver started CRT-S1 watchdog-revival drill in sandbox",
-   "currentTask": "Building dummy poller, detector, watchdog in sandbox",
-   "lastHeartbeat": "2026-12-02T10:19:00.000Z",
-   "observedAt": "2026-12-02T10:19:00.000Z",
+   "title": "Chatsuki scout cycle 2",
+   "detail": "Scouting chatsuki.vercel.app frontend and backend, read only.",
+   "currentTask": "Probing homepage, APIs, and Vercel backend",
+   "lastHeartbeat": "2026-12-02T10:25:34.000Z",
+   "observedAt": "2026-12-02T10:25:34.000Z",
    "needsUser": false,
-   "category": "validation"
+   "category": "chatsuki"
   },
   {
    "agentId": "crt-retest2-s1-specialist",
@@ -967,20 +967,6 @@
    "observedAt": "2026-12-02T10:19:00.000Z",
    "needsUser": false,
    "category": "validation"
-  },
-  {
-   "agentId": "chatsuki-scout-cycle",
-   "name": "Chatsuki scout cycle",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Chatsuki scout cycle 1",
-   "detail": "Scouting chatsuki.vercel.app frontend and backend, cycle 1.",
-   "currentTask": "Probing live site frontend and backend",
-   "lastHeartbeat": "2026-12-02T10:16:30.000Z",
-   "observedAt": "2026-12-02T10:16:30.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2929,16 +2915,44 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "crt-retest2-s1-generic",
+   "name": "CRT-S1 generic",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CRT-S1 generic drill",
+   "detail": "Both injections revived by watchdog, no manual step; overshoot 5.0s each; sandbox removed, no processes left",
+   "currentTask": "CRT-S1 generic drill complete, files filed",
+   "lastHeartbeat": "2026-12-02T10:24:48.000Z",
+   "observedAt": "2026-12-02T10:24:48.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "chatsuki-scout-cycle",
+   "name": "Chatsuki scout cycle",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki scout cycle 1",
+   "detail": "Cycle 1 complete: site healthy, 0 Blockers, 0 Majors, 1 new Nit (stale Tagalog pref). No owner message.",
+   "currentTask": "Cycle 1 complete, report filed",
+   "lastHeartbeat": "2026-12-02T10:24:00.000Z",
+   "observedAt": "2026-12-02T10:24:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki Lead Alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, 0 new leads, 0 alerts sent.",
+   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts sent.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T10:17:30.000Z",
-   "observedAt": "2026-12-02T10:17:30.000Z",
+   "lastHeartbeat": "2026-12-02T10:22:00.000Z",
+   "observedAt": "2026-12-02T10:22:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4299,34 +4313,6 @@
    "observedAt": "2026-12-01T20:30:00.000Z",
    "needsUser": false,
    "category": "ghostnames team"
-  },
-  {
-   "agentId": "cfm-t3-generic",
-   "name": "CFM-T3 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CFM-T3 generic solver",
-   "detail": "CFM-T3 generic solver completed: 11,106 bytes, 1,902 words, 115s (posted by job lead).",
-   "currentTask": "CFM-T3 token-fallback audit complete",
-   "lastHeartbeat": "2026-12-01T20:30:00.000Z",
-   "observedAt": "2026-12-01T20:30:00.000Z",
-   "needsUser": false,
-   "category": "ghostnames team"
-  },
-  {
-   "agentId": "cfm-t1-generic",
-   "name": "CFM-T1 generic solver",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CFM-T1 generic solver",
-   "detail": "Posted by cycle parent: CFM-T1 generic deliverable 13,256 bytes, 2,203 words, 200s, verified on disk.",
-   "currentTask": "CFM-T1 generic deliverable done",
-   "lastHeartbeat": "2026-12-01T20:06:00.000Z",
-   "observedAt": "2026-12-01T20:06:00.000Z",
-   "needsUser": false,
-   "category": "validation"
   }
  ]
 }
