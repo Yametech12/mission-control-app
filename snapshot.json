@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T03:14:03.000Z",
- "summary": "GT-282 complete: both GT-281 code fixes deployed to production and verified live.",
+ "generatedAt": "2026-12-02T03:17:33.000Z",
+ "summary": "Three runs working now; Manus keep-alive blocked for the 222nd run and needs the owner to open Chrome. GT-282 fixes are live; Whop, Zulti and memory backup still failing.",
  "agents": [
   {
    "agentId": null,
@@ -9,12 +9,26 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: owner Chrome with the Manus session is not open, so no Manus thread can be read or messaged. 216th consecutive blocked run.",
+   "detail": "222nd consecutive blocked run at 11:15 PHT: device browser unavailable, no Manus session; owner must open Chrome with the Manus session.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-02T02:10:35.000Z",
+   "observedAt": "2026-12-02T03:16:38.000Z",
    "needsUser": true,
    "category": "Chatsuki"
+  },
+  {
+   "agentId": null,
+   "name": "Whop Townhall product posts",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Whop Townhall product posts",
+   "detail": "Blocked: WhatsApp chat cannot receive results, account action required; 115 consecutive failures, last success Nov 3.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-02T02:35:21.000Z",
+   "needsUser": true,
+   "category": "Whop"
   },
   {
    "agentId": null,
@@ -60,20 +74,6 @@
   },
   {
    "agentId": null,
-   "name": "Whop Townhall product posts",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Whop Townhall product posts",
-   "detail": "Blocked: the WhatsApp chat it posts to can no longer receive results. 114 consecutive failures; last success Nov 3.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-01T20:35:21.000Z",
-   "needsUser": true,
-   "category": "Whop"
-  },
-  {
-   "agentId": null,
    "name": "Epimetheus Supabase keep-alive failing",
    "role": null,
    "agentStatus": null,
@@ -93,12 +93,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Google Drive",
-   "detail": "Failed again Dec 1 at 23:26 PHT with no recorded reason; 28 consecutive failures, last success Nov 4.",
+   "detail": "28 consecutive failures, last success Nov 4; Dec 1 run failed before starting (spawn/binding error).",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-01T15:26:47.000Z",
    "needsUser": false,
-   "category": "Backups"
+   "category": "Backup"
   },
   {
    "agentId": "team-typography-specialist",
@@ -2887,6 +2887,34 @@
    "category": "chatsuki"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done: 0 new leads, 0 rows fetched.",
+   "currentTask": "Lead check complete",
+   "lastHeartbeat": "2026-12-02T03:17:00.000Z",
+   "observedAt": "2026-12-02T03:17:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "a651802a-241e-461d-8d6a-66190781fb2e",
+   "name": "GT-282 worker",
+   "role": "builder",
+   "agentStatus": "idle",
+   "status": "completed",
+   "title": "GT-282: Chatsuki login fixes live",
+   "detail": "Both owner-approved code fixes are live on production and verified.",
+   "currentTask": "GT-282 Chatsuki fix pass",
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-02T03:14:10.000Z",
+   "needsUser": false,
+   "category": "Chatsuki"
+  },
+  {
    "agentId": "gt282-fixer",
    "name": "Chatsuki Fixer GT-282",
    "role": "builder",
@@ -2897,20 +2925,6 @@
    "currentTask": "GT-282 complete: both fixes live and verified on production",
    "lastHeartbeat": "2026-12-02T03:14:03.000Z",
    "observedAt": "2026-12-02T03:14:03.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Lead check complete.",
-   "lastHeartbeat": "2026-12-02T03:12:00.000Z",
-   "observedAt": "2026-12-02T03:12:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -2927,6 +2941,20 @@
    "observedAt": "2026-12-02T03:09:34.000Z",
    "needsUser": false,
    "category": "ghostnam team"
+  },
+  {
+   "agentId": "566f719d-528c-4846-9813-e4de08b183b8",
+   "name": "GT-281 scout",
+   "role": "auditor",
+   "agentStatus": "idle",
+   "status": "completed",
+   "title": "GT-281: Chatsuki full site scout",
+   "detail": "Fresh scout of production: 0 blockers, 0 majors, 3 minors, 4 nits.",
+   "currentTask": "GT-281 Chatsuki production scout",
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-02T03:08:00.000Z",
+   "needsUser": false,
+   "category": "Chatsuki"
   },
   {
    "agentId": "team-dia-r3-generic",
@@ -3081,6 +3109,20 @@
    "observedAt": "2026-12-02T01:33:30.000Z",
    "needsUser": false,
    "category": "cse-posting"
+  },
+  {
+   "agentId": "d745c77b-0410-42f4-afd9-04bcde2ff38c",
+   "name": "CSE Quick Check poster",
+   "role": "poster",
+   "agentStatus": "idle",
+   "status": "completed",
+   "title": "CSE Quick Check 09:30 group posts",
+   "detail": "Both posts published as CSE Practice Hub PH; both pending admin approval in their groups.",
+   "currentTask": "CSE Quick Check 09:30 group posts",
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-02T01:32:57.000Z",
+   "needsUser": false,
+   "category": "CSE"
   },
   {
    "agentId": "gt278-chatsuki-improve",
@@ -4229,48 +4271,6 @@
    "observedAt": "2026-12-01T11:08:01.000Z",
    "needsUser": false,
    "category": "ghostnam-team"
-  },
-  {
-   "agentId": "it-t3-generic",
-   "name": "IT-T3 generic solver",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "IT-T3 generic solver",
-   "detail": "IT-T3 generic done: audit 6,982 bytes, 1,105 words, 35s. Posted by parent in completion snapshot.",
-   "currentTask": "IT-T3 audit complete",
-   "lastHeartbeat": "2026-12-01T11:08:01.000Z",
-   "observedAt": "2026-12-01T11:08:01.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
-  },
-  {
-   "agentId": "team-inbox-triage-it-t2-generic",
-   "name": "Inbox Triage IT-T2 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Inbox Triage IT-T2 generic solver",
-   "detail": "IT-T2 chain record done: 9,922 bytes, 1,320 words, 75s, proof MATCH. Posted by parent.",
-   "currentTask": "IT-T2 generic chain record complete",
-   "lastHeartbeat": "2026-12-01T11:00:30.000Z",
-   "observedAt": "2026-12-01T11:00:30.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "team-inbox-triage-it-t2-specialist",
-   "name": "Inbox Triage IT-T2 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Inbox Triage IT-T2 specialist solver",
-   "detail": "IT-T2 chain record done: 19,630 bytes, 2,706 words, 148s, proof MATCH. Posted by parent.",
-   "currentTask": "IT-T2 specialist chain record complete",
-   "lastHeartbeat": "2026-12-01T11:00:30.000Z",
-   "observedAt": "2026-12-01T11:00:30.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   }
  ]
 }
