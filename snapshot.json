@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T07:07:00.000Z",
- "summary": "Chatsuki lead alert check done: no new leads.",
+ "generatedAt": "2026-12-02T07:12:49.000Z",
+ "summary": "Improvement cycle 1074 sealing Knowledge Manager retest pairs.",
  "agents": [
   {
    "agentId": null,
@@ -939,6 +939,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 1074: seal KM retest",
+   "detail": "Cycle 1074 started: sealing all three Knowledge Manager retest pairs for blind judging.",
+   "currentTask": "Sealing KM retest pairs KM-R1, KM-R2, KM-R3",
+   "lastHeartbeat": "2026-12-02T07:12:49.000Z",
+   "observedAt": "2026-12-02T07:12:49.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2879,26 +2893,12 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-12-02T07:07:00.000Z",
-   "observedAt": "2026-12-02T07:07:00.000Z",
+   "detail": "Check ran OK at 15:11 PHT: 0 new leads, 0 alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T07:12:00.000Z",
+   "observedAt": "2026-12-02T07:12:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1073: KM-R3 collected",
-   "detail": "Cycle 1073 done: KM-R3 pair collected and parent-verified (specialist 16,773 bytes, 2,933 words, 63s; generic 11,303 bytes, 1,970 words, 50s). No verdict; sealing cycle 1074.",
-   "currentTask": "Cycle 1073 complete: KM-R3 pair verified",
-   "lastHeartbeat": "2026-12-02T06:58:00.000Z",
-   "observedAt": "2026-12-02T06:58:00.000Z",
-   "needsUser": false,
-   "category": "validation-loop"
   },
   {
    "agentId": "team-knowledge-manager-km-r3-generic",
@@ -4271,6 +4271,20 @@
    "observedAt": "2026-12-01T16:04:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle-judge-do-t1",
+   "name": "QA Judge DO-T1",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "QA Judge DO-T1",
+   "detail": "Judge DO-T1 complete (posted by cycle lead): specialist win 8.50 vs 7.50.",
+   "currentTask": "DO-T1 judged: specialist win 8.50 vs 7.50",
+   "lastHeartbeat": "2026-12-01T16:00:00.000Z",
+   "observedAt": "2026-12-01T16:00:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   }
  ]
 }
