@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T04:12:30.000Z",
- "summary": "Scheduler specialist started SCH-R2 timezone conversions.",
+ "generatedAt": "2026-12-02T04:14:10.000Z",
+ "summary": "Scheduler specialist completed SCH-R2 timezone conversions.",
  "agents": [
   {
    "agentId": null,
@@ -941,32 +941,18 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "team-scheduler-specialist",
-   "name": "Scheduler specialist",
-   "role": "builder",
+   "agentId": "cse-qc-reel-1215",
+   "name": "CSE 12:15 poster",
+   "role": "poster",
    "agentStatus": "active",
    "status": "working",
-   "title": "Scheduler specialist (SCH-R2)",
-   "detail": "Started SCH-R2: converting three Dec 2, 2026 times across PHT, UTC, EST.",
-   "currentTask": "SCH-R2 timezone conversions, Dec 2, 2026",
-   "lastHeartbeat": "2026-12-02T04:12:30.000Z",
-   "observedAt": "2026-12-02T04:12:30.000Z",
+   "title": "CSE Quick Check 12:15 Reel",
+   "detail": "Started: token verified as CSE Practice Hub PH; dropping C1-A005 morning answer, then posting Day 6 Reel qc2.",
+   "currentTask": "Dropping C1-A005 morning answer, then posting Day 6 Reel",
+   "lastHeartbeat": "2026-12-02T04:13:16.000Z",
+   "observedAt": "2026-12-02T04:13:16.000Z",
    "needsUser": false,
-   "category": "validation"
-  },
-  {
-   "agentId": "team-scheduler-generic",
-   "name": "Scheduler generic solver",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Scheduler generic solver (SCH-R2)",
-   "detail": "Started SCH-R2 timezone conversion sheet from task fixtures only.",
-   "currentTask": "Writing SCH-R2 conversion sheet from task fixtures",
-   "lastHeartbeat": "2026-12-02T04:11:50.000Z",
-   "observedAt": "2026-12-02T04:11:50.000Z",
-   "needsUser": false,
-   "category": "validation"
+   "category": "cse-quick-check"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2929,6 +2915,48 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-scheduler-specialist",
+   "name": "Scheduler specialist",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Scheduler specialist (SCH-R2)",
+   "detail": "SCH-R2 done: 3 Dec 2 conversions in PHT, UTC, EST with margins 5h45m, 6h30m, 12m30s; 143s wall.",
+   "currentTask": "SCH-R2 complete: conversion sheet and note delivered",
+   "lastHeartbeat": "2026-12-02T04:14:10.000Z",
+   "observedAt": "2026-12-02T04:14:10.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "team-scheduler-generic",
+   "name": "Scheduler generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Scheduler generic solver (SCH-R2)",
+   "detail": "Done: conversion sheet 6049 bytes, 1168 words; note 2550 bytes; wall 114s; all figures verified, 0 em dashes.",
+   "currentTask": "SCH-R2 generic conversion sheet delivered",
+   "lastHeartbeat": "2026-12-02T04:13:40.000Z",
+   "observedAt": "2026-12-02T04:13:40.000Z",
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done 12:11 PHT: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T04:12:00.000Z",
+   "observedAt": "2026-12-02T04:12:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-scheduler-r1-generic",
    "name": "Scheduler R1 generic solver",
    "role": "builder",
@@ -2955,20 +2983,6 @@
    "observedAt": "2026-12-02T04:07:30.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Exit 0.",
-   "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-12-02T04:07:00.000Z",
-   "observedAt": "2026-12-02T04:07:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-dia-r1-judge",
@@ -4299,34 +4313,6 @@
    "observedAt": "2026-12-01T12:29:00.000Z",
    "needsUser": false,
    "category": "team"
-  },
-  {
-   "agentId": "team-improvement-cycle-sch-t3-specialist",
-   "name": "SCH-T3 specialist",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "SCH-T3 specialist solver",
-   "detail": "SCH-T3 specialist done: design 4,954 bytes, 923 words, 86s (posted by the cycle lead).",
-   "currentTask": "SCH-T3 design delivered",
-   "lastHeartbeat": "2026-12-01T12:29:00.000Z",
-   "observedAt": "2026-12-01T12:29:00.000Z",
-   "needsUser": false,
-   "category": "team"
-  },
-  {
-   "agentId": "gt-271-alignment",
-   "name": "gt-271-alignment",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-271 Chatsuki alignment pass",
-   "detail": "Complete: 2 defects fixed (pricing card 3px offset, demo frame 48 to 56px token). Commit 484f6bf, deployment READY, smoke tests pass. Report in GT-271 job folder.",
-   "currentTask": "Done: alignment audit, fixes, deploy, and verification complete",
-   "lastHeartbeat": "2026-12-01T12:28:51.000Z",
-   "observedAt": "2026-12-01T12:28:51.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   }
  ]
 }
