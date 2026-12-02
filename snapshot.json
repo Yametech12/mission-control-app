@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T15:47:00.000Z",
- "summary": "Improvement cycle 1115 routing check 195 started.",
+ "generatedAt": "2026-12-02T15:52:00.000Z",
+ "summary": "Chatsuki lead alert check completed: 0 new leads, no alerts sent.",
  "agents": [
   {
    "agentId": null,
@@ -953,34 +953,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 1115: routing check 195",
-   "detail": "Cycle 1115 routing check 195 started: 5 fresh Dec 2 legs sealed, coordinator picks filed.",
-   "currentTask": "Routing check 195: coordinator picks sealed, panel judging 5 fresh legs",
-   "lastHeartbeat": "2026-12-02T15:47:00.000Z",
-   "observedAt": "2026-12-02T15:47:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-improvement-cycle-panel-1115",
-   "name": "Routing Panel",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Routing panel cycle 1115",
-   "detail": "Panel item carried by parent: routing panel judging 5 tasks for cycle 1115.",
-   "currentTask": "Naming one specialist per task from ROSTER_INDEX.md triggers",
-   "lastHeartbeat": "2026-12-02T15:47:00.000Z",
-   "observedAt": "2026-12-02T15:47:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "gt-294-coordinator",
@@ -2949,12 +2921,40 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead check done: 0 new leads, 0 alerts sent.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-02T15:47:00.000Z",
-   "observedAt": "2026-12-02T15:47:00.000Z",
+   "detail": "Check ran clean: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-02T15:52:00.000Z",
+   "observedAt": "2026-12-02T15:52:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 1115: routing check 195",
+   "detail": "Cycle 1115 routing check 195 done: 2 of 5. Rules 78, 83, 80 stand; watches convert to substance-change watches.",
+   "currentTask": "Cycle 1115 done: routing check 195 scored 2 of 5",
+   "lastHeartbeat": "2026-12-02T15:51:00.000Z",
+   "observedAt": "2026-12-02T15:51:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-improvement-cycle-panel-1115",
+   "name": "Routing Panel",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing panel cycle 1115",
+   "detail": "Panel item carried by parent: panel picks filed for cycle 1115 (2,071 bytes).",
+   "currentTask": "Panel picks filed: CRT 6-2, DIA 7-1, EA 5-3, QA 5-3, Data Engineer 7-1",
+   "lastHeartbeat": "2026-12-02T15:51:00.000Z",
+   "observedAt": "2026-12-02T15:51:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "gt-295-coordinator",
@@ -4313,34 +4313,6 @@
    "observedAt": "2026-12-02T08:03:00.000Z",
    "needsUser": false,
    "category": "cse-reviewer"
-  },
-  {
-   "agentId": "team-ic-r1-specialist",
-   "name": "IC-R1 Specialist",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "IC-R1 specialist solver",
-   "detail": "IC-R1 specialist done: 12,427 bytes, 2,128 words, 59s, 0 em/en dashes.",
-   "currentTask": "IC-R1 specialist record delivered",
-   "lastHeartbeat": "2026-12-02T07:53:36.000Z",
-   "observedAt": "2026-12-02T07:53:36.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-ic-r1-generic",
-   "name": "IC-R1 Generic",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "IC-R1 generic solver",
-   "detail": "IC-R1 generic done: 8,125 bytes, 1,417 words, 55s, 0 em/en dashes.",
-   "currentTask": "IC-R1 generic record delivered",
-   "lastHeartbeat": "2026-12-02T07:53:30.000Z",
-   "observedAt": "2026-12-02T07:53:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
