@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T15:42:14.000Z",
- "summary": "Chatsuki lead alert check complete: 0 new leads.",
+ "generatedAt": "2026-12-02T15:47:00.000Z",
+ "summary": "Improvement cycle 1115 routing check 195 started.",
  "agents": [
   {
    "agentId": null,
@@ -953,6 +953,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 1115: routing check 195",
+   "detail": "Cycle 1115 routing check 195 started: 5 fresh Dec 2 legs sealed, coordinator picks filed.",
+   "currentTask": "Routing check 195: coordinator picks sealed, panel judging 5 fresh legs",
+   "lastHeartbeat": "2026-12-02T15:47:00.000Z",
+   "observedAt": "2026-12-02T15:47:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-improvement-cycle-panel-1115",
+   "name": "Routing Panel",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Routing panel cycle 1115",
+   "detail": "Panel item carried by parent: routing panel judging 5 tasks for cycle 1115.",
+   "currentTask": "Naming one specialist per task from ROSTER_INDEX.md triggers",
+   "lastHeartbeat": "2026-12-02T15:47:00.000Z",
+   "observedAt": "2026-12-02T15:47:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "gt-294-coordinator",
@@ -2915,6 +2943,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Lead check done: 0 new leads, 0 alerts sent.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-02T15:47:00.000Z",
+   "observedAt": "2026-12-02T15:47:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt-295-coordinator",
    "name": "gt-295-coordinator",
    "role": "coordinator",
@@ -2941,34 +2983,6 @@
    "observedAt": "2026-12-02T15:44:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-02T15:42:14.000Z",
-   "observedAt": "2026-12-02T15:42:14.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1114: Knowledge Manager VALIDATED",
-   "detail": "Retest 2 judged 8.83 vs 7.67, 3 wins, net +1.17. Scoreboard 59/14/6 of 79.",
-   "currentTask": "Cycle 1114 complete: Knowledge Manager validated",
-   "lastHeartbeat": "2026-12-02T15:39:30.000Z",
-   "observedAt": "2026-12-02T15:39:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "km-judge-s1",
@@ -3543,20 +3557,6 @@
    "observedAt": "2026-12-02T13:50:28.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle-panel",
-   "name": "Routing check panel",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check 193rd panel picks",
-   "detail": "Panel filed panel-picks.md (1,775 bytes): CRT 6-2, DIA 7-1, DIA 6-2, QA Automation Engineer 6-2, Data Engineer 6-2. Posted by parent.",
-   "currentTask": "Panel picks filed for cycle 1105",
-   "lastHeartbeat": "2026-12-02T13:42:45.000Z",
-   "observedAt": "2026-12-02T13:42:45.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "sch-s1-specialist",
@@ -4313,6 +4313,34 @@
    "observedAt": "2026-12-02T08:03:00.000Z",
    "needsUser": false,
    "category": "cse-reviewer"
+  },
+  {
+   "agentId": "team-ic-r1-specialist",
+   "name": "IC-R1 Specialist",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "IC-R1 specialist solver",
+   "detail": "IC-R1 specialist done: 12,427 bytes, 2,128 words, 59s, 0 em/en dashes.",
+   "currentTask": "IC-R1 specialist record delivered",
+   "lastHeartbeat": "2026-12-02T07:53:36.000Z",
+   "observedAt": "2026-12-02T07:53:36.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-ic-r1-generic",
+   "name": "IC-R1 Generic",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "IC-R1 generic solver",
+   "detail": "IC-R1 generic done: 8,125 bytes, 1,417 words, 55s, 0 em/en dashes.",
+   "currentTask": "IC-R1 generic record delivered",
+   "lastHeartbeat": "2026-12-02T07:53:30.000Z",
+   "observedAt": "2026-12-02T07:53:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   }
  ]
 }
