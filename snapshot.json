@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T09:11:02.000Z",
- "summary": "SA-R1 specialist solver done.",
+ "generatedAt": "2026-12-02T09:16:45.000Z",
+ "summary": "SA-R2 specialist solver started",
  "agents": [
   {
    "agentId": null,
@@ -956,17 +956,31 @@
   },
   {
    "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
+   "name": "Team improvement cycle",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Validation loop cycle 1083",
-   "detail": "Cycle 1083 started: Subscriptions Auditor retest (row 79). Filing SA-R1 to SA-R3 tasks and dispatching the SA-R1 solver pair.",
-   "currentTask": "Cycle 1083: Subscriptions Auditor retest, SA-R1 solvers",
-   "lastHeartbeat": "2026-12-02T09:05:34.000Z",
-   "observedAt": "2026-12-02T09:05:34.000Z",
+   "title": "Ghostname Team validation cycle 1084",
+   "detail": "Cycle 1084 running SA-R2 solvers (Subscriptions Auditor retest); SA-R1 pair collected cycle 1083.",
+   "currentTask": "SA-R2 solver pair running",
+   "lastHeartbeat": "2026-12-02T09:15:34.000Z",
+   "observedAt": "2026-12-02T09:15:34.000Z",
    "needsUser": false,
-   "category": "ghostnames-team"
+   "category": "validation"
+  },
+  {
+   "agentId": "team-subscriptions-auditor-generic",
+   "name": "SA-R2 generic solver",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "SA-R2 generic solver",
+   "detail": "Generic solver running SA-R2 from the task file only. Posted by the cycle parent.",
+   "currentTask": "SA-R2 retry loop open-item record",
+   "lastHeartbeat": "2026-12-02T09:15:34.000Z",
+   "observedAt": "2026-12-02T09:15:34.000Z",
+   "needsUser": false,
+   "category": "validation"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2831,6 +2845,20 @@
    "category": "SASE portal"
   },
   {
+   "agentId": "team-subscriptions-auditor",
+   "name": "Subscriptions Auditor specialist solver",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "SA-R2 specialist solver",
+   "detail": "SA-R2 specialist solver started: Shopify retry loop open-item record as of Dec 2, 2026.",
+   "currentTask": "SA-R2 Shopify retry loop open-item record",
+   "lastHeartbeat": "2026-12-02T09:16:45.000Z",
+   "observedAt": null,
+   "needsUser": false,
+   "category": "validation"
+  },
+  {
    "agentId": "team-site-builder-retest-specialist",
    "name": "Site Builder retest specialist",
    "role": "builder",
@@ -2901,18 +2929,18 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "sa-r1-specialist",
-   "name": "SA-R1 Specialist Solver",
-   "role": "auditor",
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "SA-R1 specialist solver",
-   "detail": "SA-R1 specialist deliverable done: 7176 bytes, 1216 words, 0 em/en dashes, 120s wall time.",
-   "currentTask": "SA-R1 specialist deliverable complete and verified",
-   "lastHeartbeat": "2026-12-02T09:11:02.000Z",
-   "observedAt": "2026-12-02T09:11:02.000Z",
+   "title": "Chatsuki lead alert check",
+   "detail": "Lead check done: 0 new lead alerts, 0 rows fetched. Exit 0.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-02T09:13:00.000Z",
+   "observedAt": "2026-12-02T09:13:00.000Z",
    "needsUser": false,
-   "category": "validation-loop"
+   "category": "chatsuki"
   },
   {
    "agentId": "sa-r1-generic",
@@ -2921,26 +2949,26 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "SA-R1 generic solver",
-   "detail": "SA-R1 generic solver done: 5429 bytes, 922 words, 68s, 0 em/en dashes.",
-   "currentTask": "SA-R1 generic deliverable written and verified",
-   "lastHeartbeat": "2026-12-02T09:10:09.000Z",
-   "observedAt": "2026-12-02T09:10:09.000Z",
+   "detail": "SA-R1 generic done: 5,429 bytes, 922 words, 68s. Posted by cycle parent.",
+   "currentTask": "SA-R1 generic deliverable done",
+   "lastHeartbeat": "2026-12-02T09:10:18.000Z",
+   "observedAt": "2026-12-02T09:12:00.000Z",
    "needsUser": false,
    "category": "validation-loop"
   },
   {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
+   "agentId": "sa-r1-specialist",
+   "name": "SA-R1 Specialist Solver",
+   "role": "auditor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran 17:06 PHT, exit 0: 0 new leads, 0 alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T09:07:30.000Z",
-   "observedAt": "2026-12-02T09:07:30.000Z",
+   "title": "SA-R1 specialist solver",
+   "detail": "SA-R1 specialist done: 7,176 bytes, 1,216 words, 120s. Posted by cycle parent.",
+   "currentTask": "SA-R1 specialist deliverable done",
+   "lastHeartbeat": "2026-12-02T09:11:10.000Z",
+   "observedAt": "2026-12-02T09:12:00.000Z",
    "needsUser": false,
-   "category": "chatsuki"
+   "category": "validation-loop"
   },
   {
    "agentId": "shadow-army-thesis-scout-r7",
