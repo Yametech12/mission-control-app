@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T12:16:04.000Z",
- "summary": "2 runs active now; Chatsuki lead check and CSE slots completed today. 4 jobs need attention: Manus keep-alive blocked on the owner browser, Whop posts blocked on WhatsApp, plus repeated backup and keep-alive failures.",
+ "generatedAt": "2026-12-02T12:16:59.000Z",
+ "summary": "GT-289 Phase 1: BEFORE audit done, 5 breaks (2 Major landscape, 3 Minor). Site Builder fixing B1 to B5.",
  "agents": [
   {
    "agentId": null,
@@ -941,44 +941,30 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1099",
-   "detail": "Cycle 1099 started: sealing all three DIA retest 2 pairs for blind judging cycle 1101.",
-   "currentTask": "Sealing DIA retest 2 pairs DIA-S1, DIA-S2, DIA-S3 for blind judging",
-   "lastHeartbeat": "2026-12-02T12:12:00.000Z",
-   "observedAt": "2026-12-02T12:12:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
    "agentId": "gt-289-coordinator",
    "name": "GT-289 Coordinator",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
    "title": "GT-289 Chatsuki responsive pass, all devices",
-   "detail": "Phase 2 added by owner order: 2A improve the login, 2B remove and improve pass. Sequenced after Phase 1. BEFORE audit running.",
-   "currentTask": "S1 BEFORE audit in flight; Phase 2 briefed in job record (S8 to S13)",
-   "lastHeartbeat": "2026-12-02T12:08:00.000Z",
-   "observedAt": "2026-12-02T12:08:00.000Z",
+   "detail": "BEFORE audit done: 5 breaks. B1 chat panel and B2 legal modal broken in landscape (Major); B3 desk 320 overflow, B4 launcher covers hero CTA at 360, B5 wordmark target (Minor). Builder fixing.",
+   "currentTask": "S2 fixes in flight; S1 done, next S3 AFTER audit",
+   "lastHeartbeat": "2026-12-02T12:16:59.000Z",
+   "observedAt": "2026-12-02T12:16:59.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
   {
-   "agentId": "team-device-rendering-tester",
-   "name": "Device and Rendering Tester",
-   "role": "auditor",
+   "agentId": "team-site-builder",
+   "name": "Site Builder",
+   "role": "builder",
    "agentStatus": "active",
    "status": "working",
-   "title": "Device and Rendering Tester: GT-289 width audit",
-   "detail": "Posted by the job lead. Auditing local build of 208275b at 10 widths plus landscape, all surfaces.",
-   "currentTask": "BEFORE audit: build, serve, measure all widths",
-   "lastHeartbeat": "2026-12-02T12:06:17.000Z",
-   "observedAt": "2026-12-02T12:06:17.000Z",
+   "title": "Site Builder: GT-289 fixes B1 to B5",
+   "detail": "Posted by the job lead. Fixing the 5 measured breaks with smallest CSS changes; tests must stay green.",
+   "currentTask": "S2: fixes for B1 to B5 in the chatsuki-clone repo",
+   "lastHeartbeat": "2026-12-02T12:16:59.000Z",
+   "observedAt": "2026-12-02T12:16:59.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -2943,16 +2929,44 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1099",
+   "detail": "Cycle 1099 done: DIA retest 2 pairs sealed, SEAL_OK, mapping filed, judging brief set for cycle 1101.",
+   "currentTask": "Cycle 1099 complete: DIA retest 2 pairs sealed for judging",
+   "lastHeartbeat": "2026-12-02T12:17:07.000Z",
+   "observedAt": "2026-12-02T12:17:07.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-device-rendering-tester",
+   "name": "Device and Rendering Tester",
+   "role": "auditor",
+   "agentStatus": "idle",
+   "status": "completed",
+   "title": "Device and Rendering Tester: GT-289 width audit",
+   "detail": "Posted by the job lead. BEFORE audit complete: 5 breaks filed with measured values. Returns for the AFTER audit at S3.",
+   "currentTask": "BEFORE table delivered; awaiting fixed build for AFTER table",
+   "lastHeartbeat": "2026-12-02T12:16:59.000Z",
+   "observedAt": "2026-12-02T12:16:59.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done 20:12 PHT: 0 new leads, 0 rows fetched, no alerts needed.",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T12:12:05.000Z",
-   "observedAt": "2026-12-02T12:12:05.000Z",
+   "lastHeartbeat": "2026-12-02T12:16:49.000Z",
+   "observedAt": "2026-12-02T12:16:49.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3051,20 +3065,6 @@
    "currentTask": "Complete: qa-tester-report.md filed",
    "lastHeartbeat": "2026-12-02T11:55:00.000Z",
    "observedAt": "2026-12-02T11:55:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-site-builder",
-   "name": "team-site-builder",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Site Builder: GT-288 fixes",
-   "detail": "Done (posted by lead): both root causes fixed, commit 208275b, tests 163/163, tsc clean, build passes.",
-   "currentTask": "Complete: site-builder-report.md filed",
-   "lastHeartbeat": "2026-12-02T11:50:30.000Z",
-   "observedAt": "2026-12-02T11:50:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4327,20 +4327,6 @@
    "observedAt": "2026-12-02T01:40:30.000Z",
    "needsUser": false,
    "category": "team"
-  },
-  {
-   "agentId": "cse-quick-check-0930",
-   "name": "CSE Quick Check 09:30 poster",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Quick Check 09:30",
-   "detail": "Done: C1-G006 (Senate size, answer D 24) live on CSE Page; both group copies posted-pending admin approval; no removal or flag.",
-   "currentTask": "Run complete",
-   "lastHeartbeat": "2026-12-02T01:33:30.000Z",
-   "observedAt": "2026-12-02T01:33:30.000Z",
-   "needsUser": false,
-   "category": "cse-posting"
   }
  ]
 }
