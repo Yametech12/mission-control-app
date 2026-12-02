@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T02:04:00.000Z",
- "summary": "Routing check cycle 1050 panel voting complete: Watcher, Data Integrity Auditor, Data Integrity Auditor, Watcher, Data Engineer. panel-picks.md filed (4606 bytes).",
+ "generatedAt": "2026-12-02T02:11:33.000Z",
+ "summary": "CRT-R1 blind judgement complete: B wins 9.00 vs A 8.00.",
  "agents": [
   {
    "agentId": null,
@@ -953,20 +953,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1050",
-   "detail": "Routing check 182nd started: 5 fresh Dec 2 legs, Coordinator picks sealed, panel voting next.",
-   "currentTask": "Routing check cycle 1050: panel voting",
-   "lastHeartbeat": "2026-12-02T02:01:30.000Z",
-   "observedAt": "2026-12-02T02:01:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-rt-t2-specialist",
@@ -2901,16 +2887,44 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt280-chatsuki-fix",
+   "name": "gt280-chatsuki-fix",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki Fix Pass (GT-280)",
+   "detail": "Done and live-verified: pulse dot static, brand links 44px, icon-512 ?v=3, sitemap.xml and robots.txt serving 200. 158/158 tests, commit db5f160, deployment READY.",
+   "currentTask": "GT-280 complete: fixes deployed and live-verified",
+   "lastHeartbeat": "2026-12-02T02:12:00.000Z",
+   "observedAt": "2026-12-02T02:12:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "crt-r1-judge",
+   "name": "CRT-R1 judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CRT-R1 judge: B wins 9.00 vs 8.00",
+   "detail": "CRT-R1 judged: B wins 9.00 vs A 8.00, margin 1.00. Depth and hang-mode analysis decided it.",
+   "currentTask": "CRT-R1 blind judgement complete",
+   "lastHeartbeat": "2026-12-02T02:11:33.000Z",
+   "observedAt": "2026-12-02T02:11:33.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 alerts sent, watermark unchanged.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-02T02:03:00.000Z",
-   "observedAt": "2026-12-02T02:03:00.000Z",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. No Telegram alert needed.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-02T02:07:00.000Z",
+   "observedAt": "2026-12-02T02:07:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4271,34 +4285,6 @@
    "observedAt": "2026-12-01T10:10:30.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-data-integrity-auditor-specialist",
-   "name": "DIA-T3 Specialist",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DIA-T3 specialist solver",
-   "detail": "Posted by job lead: DIA-T3 specialist audit 18,051 bytes, 3,133 words, 148s; counts reconcile, best-score drift on 9 of 13 flagged rows.",
-   "currentTask": "DIA-T3 specialist audit complete",
-   "lastHeartbeat": "2026-12-01T10:10:30.000Z",
-   "observedAt": "2026-12-01T10:10:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "cse-group-outreach",
-   "name": "CSE Group Outreach",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Group Outreach",
-   "detail": "Done: 1 reply to LivelySloth1073 (group 1874873903166428), verified live as CSE Page. No order intent or payment claims.",
-   "currentTask": "Run complete: 1 reply posted",
-   "lastHeartbeat": "2026-12-01T09:56:00.000Z",
-   "observedAt": "2026-12-01T09:56:00.000Z",
-   "needsUser": false,
-   "category": "cse-outreach"
   }
  ]
 }
