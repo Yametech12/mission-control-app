@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T06:35:00.000Z",
- "summary": "GT-306 delivered and verified live on production.",
+ "generatedAt": "2026-12-03T06:16:30.000Z",
+ "summary": "1 run working, 4 need attention: Manus keep-alive blocked on offline browser, memory backup and Zulti promo failing repeatedly, TikTok post hit creator cap. Recent CSE, trading and feed checks completed. No artifact builds or workflow runs active.",
  "agents": [
   {
    "agentId": null,
@@ -9,12 +9,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Uplika TikTok MSM watch",
-   "detail": "TikTok target failed with tiktok_creator_cap (cap full); Uplika retries hourly until about 23:42 PHT.",
+   "detail": "Post failed with tiktok_creator_cap; Uplika retries hourly until 23:42 PHT Dec 3. Monitoring continues, no alert sent.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-03T05:13:46.000Z",
+   "observedAt": "2026-12-03T06:13:38.000Z",
    "needsUser": false,
-   "category": "Clipping"
+   "category": "Video"
   },
   {
    "agentId": null,
@@ -23,10 +23,10 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: owner Chrome with the Manus session is unreachable; 355th consecutive blocked run, queue unchanged.",
+   "detail": "Blocked: owner browser device offline, no windows open. 357th consecutive blocked run; queue unchanged, next unfinished item is vertical copy drafts.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-03T05:08:21.000Z",
+   "observedAt": "2026-12-03T06:09:44.000Z",
    "needsUser": true,
    "category": "Chatsuki"
   },
@@ -135,7 +135,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Google Drive",
-   "detail": "29 consecutive failures; last run Dec 2 failed with no recorded reason and last success was Nov 4. Next run 23:30 PHT.",
+   "detail": "Last run Dec 2 failed with no recorded reason; 29 consecutive failures, last success Nov 4. Next run tonight 23:30 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-02T15:26:47.000Z",
@@ -981,6 +981,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team Improvement Cycle 1189",
+   "detail": "Cycle 1189 started: verifying tracker state, no validation pick expected (deferred set only).",
+   "currentTask": "Cycle 1189: verifying tracker, no validation pick expected",
+   "lastHeartbeat": "2026-12-03T06:16:04.000Z",
+   "observedAt": "2026-12-03T06:16:04.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "gt-307-auditor",
+   "name": "gt-307-auditor",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-307 Chatsuki full re-audit",
+   "detail": "GT-307 read-only full re-audit started at production commit 5710e55",
+   "currentTask": "Full re-audit of Chatsuki at 5710e55: migrations, APIs, frontend, copy, tests",
+   "lastHeartbeat": "2026-12-03T06:13:30.000Z",
+   "observedAt": "2026-12-03T06:13:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2985,30 +3013,16 @@
    "category": "chatsuki"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1188",
-   "detail": "Cycle 1188 done: tracker verified 59 validated, 14 flagged, 6 unvalidated; no pick (deferred set only), no routing check due; 210th check on cycle 1190.",
-   "currentTask": "Cycle 1188 complete",
-   "lastHeartbeat": "2026-12-03T06:08:30.000Z",
-   "observedAt": "2026-12-03T06:08:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "detail": "Check ran OK at 14:11 PHT: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-03T06:07:00.000Z",
-   "observedAt": "2026-12-03T06:07:00.000Z",
+   "lastHeartbeat": "2026-12-03T06:12:00.000Z",
+   "observedAt": "2026-12-03T06:12:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4355,6 +4369,20 @@
    "observedAt": "2026-12-02T10:02:00.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
+  },
+  {
+   "agentId": "team-generic-solver",
+   "name": "SA-R3 generic solver",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SA-R3 generic solver",
+   "detail": "SA-R3 generic done: 3,569 bytes, 625 words, 48s. Posted by parent in cycle completion snapshot.",
+   "currentTask": "SA-R3 generic deliverable done",
+   "lastHeartbeat": "2026-12-02T09:38:20.000Z",
+   "observedAt": "2026-12-02T09:41:19.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
   }
  ]
 }
