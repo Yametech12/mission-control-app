@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T12:07:00.000Z",
- "summary": "Chatsuki lead alert check complete: 0 new leads.",
+ "generatedAt": "2026-12-03T12:17:00.000Z",
+ "summary": "20 items verified Dec 3, 20:16 PHT: 2 runs active, 4 attention items (Manus keep-alive blocked on an offline device; Drive backup, Epimetheus keep-alive and Zulti promo failing repeatedly), plus recent completions and scheduled watches.",
  "agents": [
   {
    "agentId": null,
@@ -9,12 +9,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Uplika TikTok MSM watch",
-   "detail": "TikTok target failed with tiktok_creator_cap (platform cap full). Uplika stays on hourly retry until the 23:42 PHT cutoff.",
+   "detail": "TikTok post failed with creator cap error at 20:13 PHT; Uplika continues hourly retries until the 23:42 PHT deadline, so this is not terminal yet.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-03T11:13:36.000Z",
+   "observedAt": "2026-12-03T12:13:42.000Z",
    "needsUser": false,
-   "category": "Clipping"
+   "category": "Clip publishing"
   },
   {
    "agentId": null,
@@ -23,12 +23,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Failed at 19:03 PHT: owner browser unavailable, no windows open. 387th consecutive blocked run; queue unchanged, next item is vertical copy drafts.",
+   "detail": "Blocked: required device is offline. 2 consecutive failures; last failure 19:52 PHT, last success 19:36 PHT. Retries automatically once the device is back online.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-03T11:03:08.000Z",
+   "observedAt": "2026-12-03T11:52:51.000Z",
    "needsUser": true,
-   "category": "Chatsuki"
+   "category": "Chatsuki keep-alive"
   },
   {
    "agentId": null,
@@ -71,20 +71,6 @@
    "observedAt": "2026-12-03T04:16:52.000Z",
    "needsUser": true,
    "category": "Telegram"
-  },
-  {
-   "agentId": null,
-   "name": "Epimetheus Supabase keep-alive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Epimetheus Supabase keep-alive",
-   "detail": "Attention: 10 consecutive failures; last success Nov 2. Latest run Dec 2 failed without a recorded reason.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-03T02:16:31.000Z",
-   "needsUser": false,
-   "category": "Epimetheus"
   },
   {
    "agentId": null,
@@ -135,12 +121,26 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Google Drive",
-   "detail": "29 consecutive failures; last run failed with spawn error binding_retired. Last success was Nov 4, 2026.",
+   "detail": "29 consecutive failures with no recorded reason; last run Dec 2, 23:26 PHT failed, last success Nov 4. Next attempt tonight 23:30 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-02T15:26:47.000Z",
    "needsUser": false,
    "category": "Backup"
+  },
+  {
+   "agentId": null,
+   "name": "Epimetheus Supabase keep-alive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Epimetheus Supabase keep-alive",
+   "detail": "10 consecutive failures with no recorded reason; last run Dec 2, 19:05 PHT failed, last success Nov 2. Next attempt Dec 5, 19:05 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-02T11:05:58.000Z",
+   "needsUser": false,
+   "category": "Keep-alive"
   },
   {
    "agentId": "sprint-day5-test-read",
@@ -981,6 +981,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 1222",
+   "detail": "Cycle 1222 started: tracker re-verify, no validation pick expected, no routing check due.",
+   "currentTask": "Verifying tracker state for cycle 1222",
+   "lastHeartbeat": "2026-12-03T12:16:12.000Z",
+   "observedAt": "2026-12-03T12:16:12.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2957,30 +2971,16 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1221",
-   "detail": "Cycle 1221 done: no validation pick available, tracker verified 59 validated, 14 flagged, 6 unvalidated; no routing check due; scoreboard unchanged.",
-   "currentTask": "Cycle 1221 complete: records filed, state updated",
-   "lastHeartbeat": "2026-12-03T12:07:30.000Z",
-   "observedAt": "2026-12-03T12:07:30.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done 20:06 PHT: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "detail": "Check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-03T12:07:00.000Z",
-   "observedAt": "2026-12-03T12:07:00.000Z",
+   "lastHeartbeat": "2026-12-03T12:12:30.000Z",
+   "observedAt": "2026-12-03T12:12:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4355,6 +4355,20 @@
    "observedAt": "2026-12-02T11:08:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-crt-s3-generic",
+   "name": "CRT-S3 Generic Solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CRT-S3 generic solver",
+   "detail": "Posted by the cycle parent: CRT-S3 generic record 17,052 bytes, 2,735 words, 188s; sandbox removed, no leftover process.",
+   "currentTask": "CRT-S3 generic drill complete",
+   "lastHeartbeat": "2026-12-02T11:01:31.000Z",
+   "observedAt": "2026-12-02T11:01:31.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
   }
  ]
 }
