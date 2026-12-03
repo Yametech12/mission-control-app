@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T03:08:21.000Z",
- "summary": "Ghostname Team improvement cycle 1172 done: no validation pick available, scoreboard unchanged 59/14/6",
+ "generatedAt": "2026-12-03T03:16:30.000Z",
+ "summary": "Improvement cycle 1173 running: tracker re-verification, no validation pick expected.",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team Improvement Cycle",
+   "detail": "Cycle 1173 started: re-verifying tracker (59/14/6 expected), no non-deferred pick, 207th routing check due cycle 1175.",
+   "currentTask": "Cycle 1173: verifying tracker, no validation pick expected",
+   "lastHeartbeat": "2026-12-03T03:16:30.000Z",
+   "observedAt": "2026-12-03T03:16:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2943,30 +2957,16 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1172",
-   "detail": "Cycle 1172 done: no validation pick available, tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set), no routing check due, scoreboard unchanged.",
-   "currentTask": "Cycle 1172 complete",
-   "lastHeartbeat": "2026-12-03T03:08:21.000Z",
-   "observedAt": "2026-12-03T03:08:21.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alert(s), 0 row(s) fetched. Exit 0.",
-   "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-12-03T03:07:00.000Z",
-   "observedAt": "2026-12-03T03:07:00.000Z",
+   "detail": "Check complete: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-12-03T03:12:00.000Z",
+   "observedAt": "2026-12-03T03:12:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4338,6 +4338,20 @@
    "detail": "SA-R1 generic done: 5,429 bytes, 922 words, 68s. Posted by cycle parent.",
    "currentTask": "SA-R1 generic deliverable done",
    "lastHeartbeat": "2026-12-02T09:10:18.000Z",
+   "observedAt": "2026-12-02T09:12:00.000Z",
+   "needsUser": false,
+   "category": "validation-loop"
+  },
+  {
+   "agentId": "sa-r1-specialist",
+   "name": "SA-R1 Specialist Solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SA-R1 specialist solver",
+   "detail": "SA-R1 specialist done: 7,176 bytes, 1,216 words, 120s. Posted by cycle parent.",
+   "currentTask": "SA-R1 specialist deliverable done",
+   "lastHeartbeat": "2026-12-02T09:11:10.000Z",
    "observedAt": "2026-12-02T09:12:00.000Z",
    "needsUser": false,
    "category": "validation-loop"
