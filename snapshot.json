@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T06:02:00.000Z",
- "summary": "GT-306 build in progress: facts modules and migration 016 first.",
+ "generatedAt": "2026-12-03T06:20:00.000Z",
+ "summary": "GT-306 built and verified locally (335/335 tests); committing and deploying.",
  "agents": [
   {
    "agentId": null,
@@ -989,10 +989,10 @@
    "agentStatus": "active",
    "status": "working",
    "title": "GT-306 Chatsuki desk slugs, deposit reference, failure logging, shared facts",
-   "detail": "Repo exploration done. Building: businessFacts modules, migration 016 (slug + payment fields + owner RPC), then desk, dashboard, logging.",
-   "currentTask": "Building businessFacts modules and migration 016",
-   "lastHeartbeat": "2026-12-03T06:02:00.000Z",
-   "observedAt": "2026-12-03T06:02:00.000Z",
+   "detail": "All four workstreams built: migration 016, slug resolution, deposit reference flow, structured logging, shared facts. Tests 335/335, tsc clean, build passes. Committing now.",
+   "currentTask": "Committing and deploying GT-306",
+   "lastHeartbeat": "2026-12-03T06:20:00.000Z",
+   "observedAt": "2026-12-03T06:20:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -2991,10 +2991,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-03T05:57:30.000Z",
-   "observedAt": "2026-12-03T05:57:30.000Z",
+   "detail": "Lead alert check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-03T06:02:00.000Z",
+   "observedAt": "2026-12-03T06:02:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
