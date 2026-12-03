@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T01:34:00.000Z",
- "summary": "CSE Quick Check 09:30 done: Analytical C1-A006 posted, answer C, Page post live, both group copies pending admin approval.",
+ "generatedAt": "2026-12-03T01:37:00.000Z",
+ "summary": "Chatsuki lead alert check complete: 0 new leads, no alerts sent.",
  "agents": [
   {
    "agentId": null,
@@ -2929,6 +2929,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete: 0 new leads",
+   "lastHeartbeat": "2026-12-03T01:37:00.000Z",
+   "observedAt": "2026-12-03T01:37:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "cse-quick-check-0930",
    "name": "CSE Quick Check 09:30",
    "role": "poster",
@@ -2941,20 +2955,6 @@
    "observedAt": "2026-12-03T01:34:00.000Z",
    "needsUser": false,
    "category": "cse"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Exit 0: 0 new leads, 0 rows fetched. Booking/order feeds skipped (404, informational).",
-   "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-12-03T01:32:08.000Z",
-   "observedAt": "2026-12-03T01:32:08.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-improvement-cycle",
