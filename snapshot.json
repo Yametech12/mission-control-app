@@ -1,20 +1,48 @@
 {
- "generatedAt": "2026-12-03T09:16:30.000Z",
- "summary": "Cycle 1206 started: tracker re-verified 59/14/6, no validation pick, no routing check due.",
+ "generatedAt": "2026-12-03T09:16:36.000Z",
+ "summary": "20 items verified Dec 3, 17:16 PHT: 1 run working, 4 attention items, 7 completed, 8 scheduled. No artifact builds or workflow runs were active.",
  "agents": [
   {
    "agentId": null,
-   "name": "Chatsuki x Manus keep-alive",
+   "name": "Chatsuki x Manus keep-alive exchange",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Chatsuki x Manus keep-alive",
-   "detail": "Blocked: owner browser unavailable, no windows open; 362nd consecutive blocked run and 4 consecutive failures. Open owner Chrome to unblock.",
+   "title": "Chatsuki x Manus keep-alive exchange",
+   "detail": "Blocked: owner browser unavailable, 365th consecutive blocked run; queue unchanged at item 2.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-03T07:58:10.000Z",
+   "observedAt": "2026-12-03T09:15:13.000Z",
    "needsUser": true,
    "category": "Chatsuki"
+  },
+  {
+   "agentId": null,
+   "name": "Uplika TikTok MSM watch",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Uplika TikTok MSM watch",
+   "detail": "TikTok post failed with tiktok_creator_cap; Uplika retrying hourly until 23:42 PHT, no permalink yet.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-03T09:13:40.000Z",
+   "needsUser": false,
+   "category": "Clipping"
+  },
+  {
+   "agentId": null,
+   "name": "Whop Townhall product posts",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Whop Townhall product posts",
+   "detail": "120 consecutive failures; delivery paused because the WhatsApp chat can no longer receive results.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-03T08:35:21.000Z",
+   "needsUser": true,
+   "category": "Whop"
   },
   {
    "agentId": "gt-300-coordinator",
@@ -43,20 +71,6 @@
    "observedAt": "2026-12-03T04:16:52.000Z",
    "needsUser": true,
    "category": "Telegram"
-  },
-  {
-   "agentId": null,
-   "name": "Whop Townhall product posts",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Whop Townhall product posts",
-   "detail": "119 consecutive failures; blocked because the WhatsApp chat it posts to can no longer receive results. Last success was Nov 3.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-03T02:35:21.000Z",
-   "needsUser": true,
-   "category": "Whop"
   },
   {
    "agentId": null,
@@ -121,7 +135,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Google Drive",
-   "detail": "Attention: 29 consecutive failures; last run failed Dec 2 at 23:26 PHT and last success was Nov 4. Next run 23:30 PHT today.",
+   "detail": "29 consecutive failures; last run Dec 2, 23:26 PHT failed with no recorded reason.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-02T15:26:47.000Z",
@@ -967,20 +981,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team Improvement Cycle 1206",
-   "detail": "Cycle 1206 started: tracker re-verified 59 validated, 14 flagged, 6 unvalidated; no non-deferred pick; no routing check due.",
-   "currentTask": "Cycle 1206: re-verify tracker, no validation pick, no routing check due",
-   "lastHeartbeat": "2026-12-03T09:16:30.000Z",
-   "observedAt": "2026-12-03T09:16:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2957,6 +2957,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran 17:16 PHT: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-03T09:17:30.000Z",
+   "observedAt": "2026-12-03T09:17:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team Improvement Cycle 1206",
+   "detail": "Cycle 1206 done: tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set); no validation run, no routing check; scoreboard unchanged.",
+   "currentTask": "Cycle 1206 done: no validation pick, scoreboard unchanged 59/14/6",
+   "lastHeartbeat": "2026-12-03T09:17:10.000Z",
+   "observedAt": "2026-12-03T09:17:10.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "team-improvement-cycle-panel",
    "name": "Routing check panel",
    "role": "coordinator",
@@ -4327,34 +4355,6 @@
    "observedAt": "2026-12-02T10:24:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "ghostname-team-gt286-chatsuki-scout",
-   "name": "chatsuki-scout-gt286",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-286 Chatsuki Scout",
-   "detail": "Scout complete. Report filed: 0 blockers, 0 majors, 1 carried Minor, 5 nits (1 new: dead pulse-ring CSS). GT-280/282/283 all live, no regressions.",
-   "currentTask": "Complete: report at GT-20261202-286-reports/scout-report.md",
-   "lastHeartbeat": "2026-12-02T10:09:00.000Z",
-   "observedAt": "2026-12-02T10:09:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "sa-r1-judge",
-   "name": "SA-R1 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "SA-R1 blind judgement",
-   "detail": "SA-R1 judge: A wins 7.50 vs 6.75 (posted by cycle parent; judge snapshot failed once).",
-   "currentTask": "SA-R1 judged: A wins 7.50 vs 6.75",
-   "lastHeartbeat": "2026-12-02T10:02:00.000Z",
-   "observedAt": "2026-12-02T10:02:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   }
  ]
 }
