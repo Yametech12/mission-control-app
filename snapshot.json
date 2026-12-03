@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-03T03:16:30.000Z",
- "summary": "Improvement cycle 1173 running: tracker re-verification, no validation pick expected.",
+ "generatedAt": "2026-12-03T03:18:00.000Z",
+ "summary": "Cycle 1173 complete: no validation pick available, tracker verified 59/14/6, scoreboard unchanged.",
  "agents": [
+  {
+   "agentId": null,
+   "name": "Chatsuki x Manus keep-alive exchange",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Chatsuki x Manus keep-alive exchange",
+   "detail": "Blocked: 340th consecutive blocked run. No owner Chrome device profile or open browser windows found, so Manus thread cannot be read. Queue item 2 unchanged.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-03T03:09:34.000Z",
+   "needsUser": true,
+   "category": "Chatsuki"
+  },
   {
    "agentId": null,
    "name": "Whop Townhall product posts",
@@ -32,59 +46,17 @@
   },
   {
    "agentId": null,
-   "name": "Zulti Monday promo code check",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Zulti Monday promo code check",
-   "detail": "Attention: 4 consecutive failures; last success Nov 4. Latest run Nov 30 failed without a recorded reason.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-03T02:16:31.000Z",
-   "needsUser": false,
-   "category": "Zulti"
-  },
-  {
-   "agentId": null,
-   "name": "Memory daily backup to Google Drive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Memory daily backup to Google Drive",
-   "detail": "Attention: 29 consecutive failures; last success Nov 4. Latest run Dec 2 failed without a recorded reason.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-03T02:16:23.000Z",
-   "needsUser": false,
-   "category": "Backup"
-  },
-  {
-   "agentId": null,
    "name": "TG session watchdog",
    "role": null,
    "agentStatus": null,
    "status": "attention",
    "title": "TG session watchdog",
-   "detail": "Attention: 121 consecutive failures; last success Oct 6. Blocked because the WhatsApp chat it posts to needs account action.",
+   "detail": "121 consecutive failures; blocked because the WhatsApp chat it posts to can no longer receive results. Last success Oct 6.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-03T02:16:14.000Z",
+   "observedAt": "2026-12-03T01:46:38.000Z",
    "needsUser": true,
-   "category": "Messaging"
-  },
-  {
-   "agentId": null,
-   "name": "Chatsuki x Manus keep-alive exchange",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Attention: 4 consecutive failures; last success 08:54 PHT today. Paused because the browser device it needs was offline.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-03T02:16:14.000Z",
-   "needsUser": true,
-   "category": "Chatsuki"
+   "category": "Automation"
   },
   {
    "agentId": null,
@@ -127,6 +99,20 @@
    "observedAt": "2026-12-02T16:08:12.000Z",
    "needsUser": true,
    "category": "Ghostname Team"
+  },
+  {
+   "agentId": null,
+   "name": "Memory daily backup to Google Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "29 consecutive failures; last run Dec 2 failed before finishing with a platform spawn error (binding_retired). Last success Nov 4.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-02T15:26:47.000Z",
+   "needsUser": false,
+   "category": "Backup"
   },
   {
    "agentId": "sprint-day5-test-read",
@@ -967,20 +953,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team Improvement Cycle",
-   "detail": "Cycle 1173 started: re-verifying tracker (59/14/6 expected), no non-deferred pick, 207th routing check due cycle 1175.",
-   "currentTask": "Cycle 1173: verifying tracker, no validation pick expected",
-   "lastHeartbeat": "2026-12-03T03:16:30.000Z",
-   "observedAt": "2026-12-03T03:16:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2957,16 +2929,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team Improvement Cycle",
+   "detail": "Cycle 1173 done: no validation pick, tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set). Scoreboard unchanged.",
+   "currentTask": "Cycle 1173 complete: no pick, tracker verified 59/14/6",
+   "lastHeartbeat": "2026-12-03T03:18:00.000Z",
+   "observedAt": "2026-12-03T03:18:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-03T03:12:00.000Z",
-   "observedAt": "2026-12-03T03:12:00.000Z",
+   "detail": "Check ran 11:16 PHT: 0 new leads, 0 alerts sent. Booking and order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-03T03:17:10.000Z",
+   "observedAt": "2026-12-03T03:17:10.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4338,20 +4324,6 @@
    "detail": "SA-R1 generic done: 5,429 bytes, 922 words, 68s. Posted by cycle parent.",
    "currentTask": "SA-R1 generic deliverable done",
    "lastHeartbeat": "2026-12-02T09:10:18.000Z",
-   "observedAt": "2026-12-02T09:12:00.000Z",
-   "needsUser": false,
-   "category": "validation-loop"
-  },
-  {
-   "agentId": "sa-r1-specialist",
-   "name": "SA-R1 Specialist Solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "SA-R1 specialist solver",
-   "detail": "SA-R1 specialist done: 7,176 bytes, 1,216 words, 120s. Posted by cycle parent.",
-   "currentTask": "SA-R1 specialist deliverable done",
-   "lastHeartbeat": "2026-12-02T09:11:10.000Z",
    "observedAt": "2026-12-02T09:12:00.000Z",
    "needsUser": false,
    "category": "validation-loop"
