@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T07:57:00.000Z",
- "summary": "Chatsuki lead alert check complete: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-12-03T08:05:00.000Z",
+ "summary": "CSE Quick Check 16:00 complete. 09:30 answer dropped on Page post, verified. New General Information C1-G007 poster live on Page; both group copies posted-pending. Answer drop due 19:30.",
  "agents": [
   {
    "agentId": null,
@@ -981,20 +981,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "cse-quick-check-1600",
-   "name": "CSE Quick Check 16:00",
-   "role": "poster",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "CSE Quick Check 16:00",
-   "detail": "CSE Quick Check 16:00 run started. 09:30 Analytical C1-A006 answer dropped on Page post, verified as CSE Practice Hub PH.",
-   "currentTask": "Step 0 done: 09:30 answer dropped on Page post. Building the 16:00 General Information poster.",
-   "lastHeartbeat": "2026-12-03T08:00:00.000Z",
-   "observedAt": "2026-12-03T08:00:00.000Z",
-   "needsUser": false,
-   "category": "cse"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2971,16 +2957,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "cse-quick-check-1600",
+   "name": "CSE Quick Check 16:00",
+   "role": "poster",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CSE Quick Check 16:00",
+   "detail": "CSE Quick Check 16:00 done. 09:30 answer dropped on Page post (verified); group copies still pending approval, no drops. New General Information C1-G007 poster live on Page; both group copies posted-pending.",
+   "currentTask": "Done. Page post live, both group copies posted-pending.",
+   "lastHeartbeat": "2026-12-03T08:05:00.000Z",
+   "observedAt": "2026-12-03T08:05:00.000Z",
+   "needsUser": false,
+   "category": "cse"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "detail": "Lead alert check complete: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
    "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-03T07:57:00.000Z",
-   "observedAt": "2026-12-03T07:57:00.000Z",
+   "lastHeartbeat": "2026-12-03T08:02:00.000Z",
+   "observedAt": "2026-12-03T08:02:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4353,20 +4353,6 @@
    "currentTask": "Cycle 1 complete, report filed",
    "lastHeartbeat": "2026-12-02T10:24:00.000Z",
    "observedAt": "2026-12-02T10:24:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "ghostname-team-gt286-chatsuki-scout",
-   "name": "chatsuki-scout-gt286",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-286 Chatsuki Scout",
-   "detail": "Scout complete. Report filed: 0 blockers, 0 majors, 1 carried Minor, 5 nits (1 new: dead pulse-ring CSS). GT-280/282/283 all live, no regressions.",
-   "currentTask": "Complete: report at GT-20261202-286-reports/scout-report.md",
-   "lastHeartbeat": "2026-12-02T10:09:00.000Z",
-   "observedAt": "2026-12-02T10:09:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   }
