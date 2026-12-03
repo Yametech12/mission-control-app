@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T01:44:40.000Z",
- "summary": "Routing check cycle 1165 QA panel picks filed.",
+ "generatedAt": "2026-12-03T01:52:00.000Z",
+ "summary": "GT-299 build landed: precision fix live, remediation row seq 5938 appended, ledger 5938 rows, candidate-b net +84.45 and PF 1.823 unchanged. Independent QA and live verification now running.",
  "agents": [
   {
    "agentId": null,
@@ -955,18 +955,46 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle Coordinator",
+   "agentId": "gt-299-coordinator",
+   "name": "GT-299 Coordinator",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Ghostname Team improvement cycle 1165",
-   "detail": "Cycle 1165 started: 205th routing check on 5 fresh Dec 3 legs (keepalive 330th, F6 09:10, Shadow Army 09:33, scalping 09:32, feed 09:31).",
-   "currentTask": "Cycle 1165: 205th routing check, 5 fresh Dec 3 legs sealed",
-   "lastHeartbeat": "2026-12-03T01:43:39.000Z",
-   "observedAt": "2026-12-03T01:43:39.000Z",
+   "title": "GT-299 Coordinator: shadow price precision fix",
+   "detail": "Build delivered and drill passed 43/43. QA Tester and Live Verifier spawned for independent verification before closeout.",
+   "currentTask": "Coordinating independent QA and live verification of GT-299",
+   "lastHeartbeat": "2026-12-03T01:52:00.000Z",
+   "observedAt": "2026-12-03T01:52:00.000Z",
    "needsUser": false,
-   "category": "ghostnames team"
+   "category": "trading"
+  },
+  {
+   "agentId": "team-qa-tester",
+   "name": "QA Tester",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-299 QA Tester: independent ledger verification",
+   "detail": "Posted by the GT-299 job lead. Running: independent hash-chain verify and replay reconciliation from the raw ledger file.",
+   "currentTask": "Independent replay of the training ledger after GT-299",
+   "lastHeartbeat": "2026-12-03T01:52:00.000Z",
+   "observedAt": "2026-12-03T01:52:00.000Z",
+   "needsUser": false,
+   "category": "trading"
+  },
+  {
+   "agentId": "team-live-verifier",
+   "name": "Live Verifier",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-299 Live Verifier: drill, parity, state check",
+   "detail": "Posted by the GT-299 job lead. Running: fresh sub-0.01 drill against the production engine, parity spot check, state files after the 10:07 cycle.",
+   "currentTask": "Fresh drill and parity check against the fixed engine",
+   "lastHeartbeat": "2026-12-03T01:52:00.000Z",
+   "observedAt": "2026-12-03T01:52:00.000Z",
+   "needsUser": false,
+   "category": "trading"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2943,18 +2971,46 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-systems-builder",
+   "name": "Systems Builder",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-299 Systems Builder: precision fix and remediation",
+   "detail": "Posted by the GT-299 job lead. Build complete: fix live in shadow2.py, drill 43/43, remediation exit seq 5938 appended under flock, verify ok.",
+   "currentTask": "Build delivered; report filed in GT-20261203-299-reports",
+   "lastHeartbeat": "2026-12-03T01:52:00.000Z",
+   "observedAt": "2026-12-03T01:52:00.000Z",
+   "needsUser": false,
+   "category": "trading"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle Coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1165",
+   "detail": "Cycle 1165 done: 205th routing check 3 of 5. F6 file-vs-file RESOLVED at pooled 37; VERITY snapshot 143 recovered and fresh; no rule added; scoreboard 59/14/6.",
+   "currentTask": "Cycle 1165 done: 205th routing check scored 3 of 5",
+   "lastHeartbeat": "2026-12-03T01:48:31.000Z",
+   "observedAt": "2026-12-03T01:48:31.000Z",
+   "needsUser": false,
+   "category": "ghostnames team"
+  },
+  {
    "agentId": "team-improvement-cycle-panel",
-   "name": "Routing check panel cycle 1165",
+   "name": "Routing Check QA Panel",
    "role": "auditor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Routing check cycle 1165 panel picks",
-   "detail": "Panel picks filed: Chaos Recovery 5-2-1, Data Integrity Auditor 6-2, 5-2-1, 6-1-1, Data Engineer 5-2-1. No ties.",
-   "currentTask": "Panel picks filed for RC-T1 to RC-T5",
-   "lastHeartbeat": "2026-12-03T01:44:40.000Z",
-   "observedAt": "2026-12-03T01:44:40.000Z",
+   "title": "Routing check 205 QA panel",
+   "detail": "Cycle 1165 QA panel done: picks filed (CRT 5-2-1, DIA 6-2, DIA 5-2-1, DIA 6-1-1, Data Engineer 5-2-1); panel posted its own snapshots.",
+   "currentTask": "Done: panel picks filed, 3 of 5 for the Coordinator",
+   "lastHeartbeat": "2026-12-03T01:48:31.000Z",
+   "observedAt": "2026-12-03T01:48:31.000Z",
    "needsUser": false,
-   "category": "ghostnames-team"
+   "category": "ghostnames team"
   },
   {
    "agentId": "chatsuki-lead-alert",
@@ -2963,10 +3019,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean, exit 0: 0 new lead alerts, 0 rows fetched. Booking and order feeds skipped (404).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-03T01:42:17.000Z",
-   "observedAt": "2026-12-03T01:42:17.000Z",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-03T01:47:00.000Z",
+   "observedAt": "2026-12-03T01:47:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3769,20 +3825,6 @@
    "category": "chatsuki"
   },
   {
-   "agentId": "team-live-verifier",
-   "name": "team-live-verifier",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Live Verifier: GT-289 Phase 2 live verification",
-   "detail": "S12 complete: PASS on deployment record, bundle evidence, scout checks, regressions, em dash census (posted by job lead)",
-   "currentTask": "S12 complete: overall verdict PASS (posted by job lead)",
-   "lastHeartbeat": "2026-12-02T13:12:00.000Z",
-   "observedAt": "2026-12-02T13:12:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
    "agentId": "team-dia-s3-rejudge",
    "name": "DIA-S3 Re-judge",
    "role": "auditor",
@@ -3795,20 +3837,6 @@
    "observedAt": "2026-12-02T13:05:32.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-qa-tester",
-   "name": "team-qa-tester",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "QA Tester: GT-289 Phase 2 verification",
-   "detail": "S10 complete: PASS, tests 186/186 own runs, diff fully traced, guardrails green (posted by job lead)",
-   "currentTask": "S10 complete: verdict PASS, no defects (posted by job lead)",
-   "lastHeartbeat": "2026-12-02T13:05:00.000Z",
-   "observedAt": "2026-12-02T13:05:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-site-builder",
