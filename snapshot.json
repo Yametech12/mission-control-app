@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T09:47:00.000Z",
- "summary": "Ghostname Team improvement cycle 1209 started",
+ "generatedAt": "2026-12-03T09:47:10.000Z",
+ "summary": "Ghostname Team improvement cycle 1209 complete: no validation pick, scoreboard 59/14/6 unchanged",
  "agents": [
   {
    "agentId": null,
@@ -981,20 +981,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1209",
-   "detail": "Cycle 1209 started: tracker re-verification in progress, no non-deferred pick expected.",
-   "currentTask": "Cycle 1209 tracker re-verification",
-   "lastHeartbeat": "2026-12-03T09:47:00.000Z",
-   "observedAt": "2026-12-03T09:47:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2977,12 +2963,26 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK at 17:41 PHT: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-03T09:42:00.000Z",
-   "observedAt": "2026-12-03T09:42:00.000Z",
+   "detail": "Lead alert check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Chatsuki lead alert check done: 0 new leads",
+   "lastHeartbeat": "2026-12-03T09:49:00.000Z",
+   "observedAt": "2026-12-03T09:49:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1209",
+   "detail": "Cycle 1209 done: no validation pick; tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set); no routing check due; 214th check on cycle 1210.",
+   "currentTask": "Cycle 1209 complete",
+   "lastHeartbeat": "2026-12-03T09:47:10.000Z",
+   "observedAt": "2026-12-03T09:47:10.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "team-improvement-cycle-panel",
@@ -4353,20 +4353,6 @@
    "currentTask": "Cycle 1 complete, report filed",
    "lastHeartbeat": "2026-12-02T10:24:00.000Z",
    "observedAt": "2026-12-02T10:24:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "ghostname-team-gt286-chatsuki-scout",
-   "name": "chatsuki-scout-gt286",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-286 Chatsuki Scout",
-   "detail": "Scout complete. Report filed: 0 blockers, 0 majors, 1 carried Minor, 5 nits (1 new: dead pulse-ring CSS). GT-280/282/283 all live, no regressions.",
-   "currentTask": "Complete: report at GT-20261202-286-reports/scout-report.md",
-   "lastHeartbeat": "2026-12-02T10:09:00.000Z",
-   "observedAt": "2026-12-02T10:09:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   }
