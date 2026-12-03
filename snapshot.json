@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T06:20:00.000Z",
- "summary": "GT-306 built and verified locally (335/335 tests); committing and deploying.",
+ "generatedAt": "2026-12-03T06:35:00.000Z",
+ "summary": "GT-306 delivered and verified live on production.",
  "agents": [
   {
    "agentId": null,
@@ -981,20 +981,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "gt-306-coordinator",
-   "name": "gt-306-coordinator",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-306 Chatsuki desk slugs, deposit reference, failure logging, shared facts",
-   "detail": "All four workstreams built: migration 016, slug resolution, deposit reference flow, structured logging, shared facts. Tests 335/335, tsc clean, build passes. Committing now.",
-   "currentTask": "Committing and deploying GT-306",
-   "lastHeartbeat": "2026-12-03T06:20:00.000Z",
-   "observedAt": "2026-12-03T06:20:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2985,32 +2971,46 @@
    "category": "chatsuki"
   },
   {
+   "agentId": "gt-306-coordinator",
+   "name": "gt-306-coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-306 Chatsuki desk slugs, deposit reference, failure logging, shared facts",
+   "detail": "DELIVERED. Commits 450ddab + 5710e55; deployment dpl_H6N6R6FjJbzFu5gH8DbWSYkwEwNz READY on chatsuki.vercel.app; tests 335/335, tsc clean, build passes. Live verified: Messenger 404, desk UUID/slug 200, grounded deposit answer live.",
+   "currentTask": "GT-306 delivered",
+   "lastHeartbeat": "2026-12-03T06:35:00.000Z",
+   "observedAt": "2026-12-03T06:35:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1188",
+   "detail": "Cycle 1188 done: tracker verified 59 validated, 14 flagged, 6 unvalidated; no pick (deferred set only), no routing check due; 210th check on cycle 1190.",
+   "currentTask": "Cycle 1188 complete",
+   "lastHeartbeat": "2026-12-03T06:08:30.000Z",
+   "observedAt": "2026-12-03T06:08:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-03T06:02:00.000Z",
-   "observedAt": "2026-12-03T06:02:00.000Z",
+   "detail": "Check done, 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-03T06:07:00.000Z",
+   "observedAt": "2026-12-03T06:07:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle 1187",
-   "detail": "Cycle 1187 complete: no validation pick, tracker verified 59 validated, 14 flagged, 6 unvalidated; scoreboard unchanged.",
-   "currentTask": "Cycle 1187 complete: no validation pick, tracker verified 59/14/6",
-   "lastHeartbeat": "2026-12-03T05:57:10.000Z",
-   "observedAt": "2026-12-03T05:57:10.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "gt-303-coordinator",
@@ -4355,20 +4355,6 @@
    "observedAt": "2026-12-02T10:02:00.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "team-generic-solver",
-   "name": "SA-R3 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "SA-R3 generic solver",
-   "detail": "SA-R3 generic done: 3,569 bytes, 625 words, 48s. Posted by parent in cycle completion snapshot.",
-   "currentTask": "SA-R3 generic deliverable done",
-   "lastHeartbeat": "2026-12-02T09:38:20.000Z",
-   "observedAt": "2026-12-02T09:41:19.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   }
  ]
 }
