@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T09:00:34.000Z",
- "summary": "Ghostname Team improvement cycle 1205 running: 213th routing check.",
+ "generatedAt": "2026-12-03T09:05:00.000Z",
+ "summary": "Ghostname Team improvement cycle 1205 done: 213th routing check 4 of 5.",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1205",
-   "detail": "Cycle 1205 started: 213th routing check on 5 fresh Dec 3 legs (Yame Bridge 16:46, F6 16:10, Shadow Army 16:52, scalping 16:51, feed 16:51).",
-   "currentTask": "Cycle 1205: 213th routing check, 5 fresh Dec 3 legs",
-   "lastHeartbeat": "2026-12-03T09:00:34.000Z",
-   "observedAt": "2026-12-03T09:00:34.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2957,32 +2943,46 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1205",
+   "detail": "Cycle 1205 done: 213th routing check 4 of 5 (miss: scalping Automation Engineer 4-2-1-1, rule 80 stands). Scoreboard 59/14/6.",
+   "currentTask": "Cycle 1205 done: 213th routing check 4 of 5",
+   "lastHeartbeat": "2026-12-03T09:05:00.000Z",
+   "observedAt": "2026-12-03T09:05:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-improvement-cycle-panel",
+   "name": "Routing check panel",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check panel 1205",
+   "detail": "Panel item carried by the job lead: cycle 1205 panel complete, 4 of 5, all splits sum to 8, triggers verified.",
+   "currentTask": "Cycle 1205 panel done: 4 of 5, splits filed",
+   "lastHeartbeat": "2026-12-03T09:05:00.000Z",
+   "observedAt": "2026-12-03T09:05:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check done, no new leads",
-   "lastHeartbeat": "2026-12-03T08:58:00.000Z",
-   "observedAt": "2026-12-03T08:58:00.000Z",
+   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Chatsuki lead alert check done",
+   "lastHeartbeat": "2026-12-03T09:02:00.000Z",
+   "observedAt": "2026-12-03T09:02:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle-panel",
-   "name": "Routing check panel",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check panel cycle 1200",
-   "detail": "Panel item posted by job lead: cycle 1200 panel voted Watcher 7-1, Watcher 7-1, DIA 6-1-1, Watcher 5-2-1, Data Engineer 6-1-1",
-   "currentTask": "Cycle 1200 panel voting done",
-   "lastHeartbeat": "2026-12-03T08:12:40.000Z",
-   "observedAt": "2026-12-03T08:12:40.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "cse-quick-check-1600",
@@ -4339,20 +4339,6 @@
    "currentTask": "Cycle 1 complete, report filed",
    "lastHeartbeat": "2026-12-02T10:24:00.000Z",
    "observedAt": "2026-12-02T10:24:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "ghostname-team-gt286-chatsuki-scout",
-   "name": "chatsuki-scout-gt286",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-286 Chatsuki Scout",
-   "detail": "Scout complete. Report filed: 0 blockers, 0 majors, 1 carried Minor, 5 nits (1 new: dead pulse-ring CSS). GT-280/282/283 all live, no regressions.",
-   "currentTask": "Complete: report at GT-20261202-286-reports/scout-report.md",
-   "lastHeartbeat": "2026-12-02T10:09:00.000Z",
-   "observedAt": "2026-12-02T10:09:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   }
