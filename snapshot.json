@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T10:27:00.000Z",
- "summary": "Chatsuki lead alert check completed: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-12-03T10:36:30.000Z",
+ "summary": "Ghostname Team improvement cycle 1214 complete: no validation pick available, scoreboard unchanged 59/14/6.",
  "agents": [
   {
    "agentId": null,
@@ -967,34 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "gt-310-deposit-fix",
-   "name": "gt-310-deposit-fix",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-310 Deposit Grounding Fix",
-   "detail": "Root cause pinned: STATIC_PRICE_BLOCK in api/chat.ts anchors 5,500 before the deposit figure; handler returns raw 502 upstream JSON. Builder dispatched to fix, test, ship.",
-   "currentTask": "Builder dispatched; bug reproduced live by coordinator pre-fix",
-   "lastHeartbeat": "2026-12-03T10:25:05.000Z",
-   "observedAt": "2026-12-03T10:25:05.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-310-builder",
-   "name": "gt-310-builder",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-310 Builder",
-   "detail": "Dispatched by GT-310 coordinator (item carried by the lead): rewrite price block deposit statement, add deposit rule, friendly fallback on upstream failure, tests, commit, deploy, live probes.",
-   "currentTask": "Implementing deposit grounding fix and friendly 502 fallback",
-   "lastHeartbeat": "2026-12-03T10:25:05.000Z",
-   "observedAt": "2026-12-03T10:25:05.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2971,32 +2943,60 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "team-improvement-cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1214",
+   "detail": "Cycle 1214 done: no validation pick, tracker re-verified 59 validated, 14 flagged, 6 unvalidated of 79; deferred set unchanged; 215th routing check due cycle 1215.",
+   "currentTask": "Cycle 1214 complete, no validation run",
+   "lastHeartbeat": "2026-12-03T10:36:30.000Z",
+   "observedAt": "2026-12-03T10:36:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "gt-310-deposit-fix",
+   "name": "gt-310-deposit-fix",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-310 Deposit Grounding Fix",
+   "detail": "GT-310 delivered: commit 49e4742, deployment dpl_2YsdZxNroTprvSP3sPVrSFNG3yRX READY with alias, tests 346/346. Coordinator live probes 4/4 name 2,750 as the deposit, no 5,500-as-deposit.",
+   "currentTask": "GT-310 complete and independently verified",
+   "lastHeartbeat": "2026-12-03T10:33:20.000Z",
+   "observedAt": "2026-12-03T10:33:20.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "gt-310-builder",
+   "name": "gt-310-builder",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-310 Builder",
+   "detail": "Completed (item carried by the GT-310 lead; the builder session could not call invoke_action): deposit-first price block, deposit rule, friendly fallback on upstream failure, tests, deploy, probes.",
+   "currentTask": "Build, ship, and live verification complete",
+   "lastHeartbeat": "2026-12-03T10:33:20.000Z",
+   "observedAt": "2026-12-03T10:33:20.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check done, 0 new leads",
-   "lastHeartbeat": "2026-12-03T10:27:00.000Z",
-   "observedAt": "2026-12-03T10:27:00.000Z",
+   "detail": "Lead alert check OK: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete, no new leads",
+   "lastHeartbeat": "2026-12-03T10:32:00.000Z",
+   "observedAt": "2026-12-03T10:32:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1213",
-   "detail": "Cycle 1213 done: no validation pick available, tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set). No card touched. Next routing check cycle 1215.",
-   "currentTask": "Cycle 1213 done: no validation pick, tracker re-verified 59/14/6",
-   "lastHeartbeat": "2026-12-03T10:26:35.000Z",
-   "observedAt": "2026-12-03T10:26:35.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "gt-309-scout",
@@ -4341,34 +4341,6 @@
    "observedAt": "2026-12-02T11:08:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-crt-s3-generic",
-   "name": "CRT-S3 Generic Solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CRT-S3 generic solver",
-   "detail": "Posted by the cycle parent: CRT-S3 generic record 17,052 bytes, 2,735 words, 188s; sandbox removed, no leftover process.",
-   "currentTask": "CRT-S3 generic drill complete",
-   "lastHeartbeat": "2026-12-02T11:01:31.000Z",
-   "observedAt": "2026-12-02T11:01:31.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
-   "agentId": "team-crt-s3-specialist",
-   "name": "CRT-S3 Specialist Solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CRT-S3 specialist solver",
-   "detail": "Posted by the cycle parent: CRT-S3 specialist record 21,859 bytes, 3,465 words, 203s; sandbox removed, no leftover process.",
-   "currentTask": "CRT-S3 specialist drill complete",
-   "lastHeartbeat": "2026-12-02T11:01:31.000Z",
-   "observedAt": "2026-12-02T11:01:31.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   }
  ]
 }
