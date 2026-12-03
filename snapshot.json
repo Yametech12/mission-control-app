@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T06:28:00.000Z",
- "summary": "Improvement cycle 1190 running: 210th routing check in progress.",
+ "generatedAt": "2026-12-03T06:32:00.000Z",
+ "summary": "CSE comment watch run started Dec 3 14:32 PHT.",
  "agents": [
   {
    "agentId": null,
@@ -983,32 +983,18 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
+   "agentId": "cse-page-comment-watch",
+   "name": "CSE Page Comment Watcher",
+   "role": "monitor",
    "agentStatus": "active",
    "status": "working",
-   "title": "Improvement cycle 1190: routing check",
-   "detail": "Cycle 1190 started: 210th routing check, 5 fresh Dec 3 legs (keepalive 357th, F6 14:10, Shadow Army 14:22, scalping 14:22, feed 14:21); panel voting now.",
-   "currentTask": "Routing check cycle 1190: panel voting on 5 fresh Dec 3 legs",
-   "lastHeartbeat": "2026-12-03T06:28:00.000Z",
-   "observedAt": "2026-12-03T06:28:00.000Z",
+   "title": "CSE Page Comment Watch",
+   "detail": "Comment watch started: checking CSE Page posts Nov 26-Dec 3 for new genuine comments.",
+   "currentTask": "Checking CSE Page posts Nov 26-Dec 3 for new comments",
+   "lastHeartbeat": "2026-12-03T06:32:00.000Z",
+   "observedAt": "2026-12-03T06:32:00.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "bf0ff6fb-946d-4b68-a408-c05b80ea32b6",
-   "name": "Routing check panel (8 leads)",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Routing check panel cycle 1190",
-   "detail": "Panel voting on cycle 1190 tasks (posted by job lead).",
-   "currentTask": "Voting on 5 routing-check tasks from ROSTER_INDEX.md triggers",
-   "lastHeartbeat": "2026-12-03T06:28:00.000Z",
-   "observedAt": "2026-12-03T06:28:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
+   "category": "cse-reviewer"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -3027,16 +3013,44 @@
    "category": "chatsuki"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 1190: routing check",
+   "detail": "Cycle 1190 done: 210th routing check 3 of 5 (F6, scalping, feed matched; keepalive CRT, health EA missed). No rule added. Scoreboard 59/14/6 unchanged.",
+   "currentTask": "Cycle 1190 done: 210th routing check scored 3 of 5",
+   "lastHeartbeat": "2026-12-03T06:32:24.000Z",
+   "observedAt": "2026-12-03T06:32:24.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "bf0ff6fb-946d-4b68-a408-c05b80ea32b6",
+   "name": "Routing check panel (8 leads)",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check panel cycle 1190",
+   "detail": "Panel done for cycle 1190 (posted by job lead).",
+   "currentTask": "Panel voting done: CRT 6-1-1, DIA 6-1-1, EA 5-2-1, Watcher 5-2-1, DE 6-1-1",
+   "lastHeartbeat": "2026-12-03T06:32:24.000Z",
+   "observedAt": "2026-12-03T06:32:24.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "detail": "Check done, 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-03T06:30:00.000Z",
-   "observedAt": "2026-12-03T06:30:00.000Z",
+   "lastHeartbeat": "2026-12-03T06:32:00.000Z",
+   "observedAt": "2026-12-03T06:32:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3193,20 +3207,6 @@
    "observedAt": "2026-12-03T00:55:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "cse-page-comment-watch",
-   "name": "cse-page-comment-watch",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Page comment watch",
-   "detail": "CSE comment watch done: 1 new comment hearted and replied (CuriousCranberry5928, train Quick Check #18), no payment claims or order intent.",
-   "currentTask": "Run complete: 1 comment hearted and replied, no flags",
-   "lastHeartbeat": "2026-12-03T00:52:05.000Z",
-   "observedAt": "2026-12-03T00:52:05.000Z",
-   "needsUser": false,
-   "category": "cse-reviewer"
   },
   {
    "agentId": "cse-quick-check-6h",
@@ -4365,20 +4365,6 @@
    "title": "SA-R1 blind judgement",
    "detail": "SA-R1 judge: A wins 7.50 vs 6.75 (posted by cycle parent; judge snapshot failed once).",
    "currentTask": "SA-R1 judged: A wins 7.50 vs 6.75",
-   "lastHeartbeat": "2026-12-02T10:02:00.000Z",
-   "observedAt": "2026-12-02T10:02:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "sa-r2-judge",
-   "name": "SA-R2 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "SA-R2 blind judgement",
-   "detail": "SA-R2 judge: B wins 8.75 vs 6.50 (posted by cycle parent; judge snapshot failed once).",
-   "currentTask": "SA-R2 judged: B wins 8.75 vs 6.50",
    "lastHeartbeat": "2026-12-02T10:02:00.000Z",
    "observedAt": "2026-12-02T10:02:00.000Z",
    "needsUser": false,
