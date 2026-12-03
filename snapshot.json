@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T10:18:08.000Z",
- "summary": "GT-309 Chatsuki live scout complete: verdict YES with one Major (bot deposit answer), 0 Blocker, 1 Major, 3 Minor, 2 Nit. All legs closed.",
+ "generatedAt": "2026-12-03T10:26:35.000Z",
+ "summary": "Improvement cycle 1213 complete: no validation pick, scoreboard unchanged 59/14/6.",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "gt-310-deposit-fix",
+   "name": "gt-310-deposit-fix",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-310 Deposit Grounding Fix",
+   "detail": "Root cause pinned: STATIC_PRICE_BLOCK in api/chat.ts anchors 5,500 before the deposit figure; handler returns raw 502 upstream JSON. Builder dispatched to fix, test, ship.",
+   "currentTask": "Builder dispatched; bug reproduced live by coordinator pre-fix",
+   "lastHeartbeat": "2026-12-03T10:25:05.000Z",
+   "observedAt": "2026-12-03T10:25:05.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "gt-310-builder",
+   "name": "gt-310-builder",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-310 Builder",
+   "detail": "Dispatched by GT-310 coordinator (item carried by the lead): rewrite price block deposit statement, add deposit rule, friendly fallback on upstream failure, tests, commit, deploy, live probes.",
+   "currentTask": "Implementing deposit grounding fix and friendly 502 fallback",
+   "lastHeartbeat": "2026-12-03T10:25:05.000Z",
+   "observedAt": "2026-12-03T10:25:05.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2943,6 +2971,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 1213",
+   "detail": "Cycle 1213 done: no validation pick available, tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set). No card touched. Next routing check cycle 1215.",
+   "currentTask": "Cycle 1213 done: no validation pick, tracker re-verified 59/14/6",
+   "lastHeartbeat": "2026-12-03T10:26:35.000Z",
+   "observedAt": "2026-12-03T10:26:35.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done 18:21 PHT: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-03T10:22:00.000Z",
+   "observedAt": "2026-12-03T10:22:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt-309-scout",
    "name": "gt-309-scout",
    "role": "coordinator",
@@ -2969,34 +3025,6 @@
    "observedAt": "2026-12-03T10:18:08.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check complete, no new leads",
-   "lastHeartbeat": "2026-12-03T10:17:30.000Z",
-   "observedAt": "2026-12-03T10:17:30.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle 1212",
-   "detail": "Cycle 1212 done: tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set); no validation run, no routing check due; scoreboard unchanged.",
-   "currentTask": "Cycle 1212 complete: no validation pick available",
-   "lastHeartbeat": "2026-12-03T10:16:14.000Z",
-   "observedAt": "2026-12-03T10:16:14.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "gt-309-api",
