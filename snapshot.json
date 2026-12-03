@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T17:18:34.000Z",
- "summary": "Cycle 1246 done: no validation pick, scoreboard unchanged at 59 validated, 14 flagged, 6 unvalidated of 79; deferred set still awaits the owner call; 222nd routing check on cycle 1250.",
+ "generatedAt": "2026-12-03T17:26:23.000Z",
+ "summary": "Cycle 1247 started: tracker re-verification, no validation pick expected.",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team Improvement Cycle 1247",
+   "detail": "Cycle 1247 started: tracker re-verification in progress, no non-deferred pick expected, no routing check due.",
+   "currentTask": "Cycle 1247: re-verify tracker state, no validation pick expected",
+   "lastHeartbeat": "2026-12-03T17:26:23.000Z",
+   "observedAt": "2026-12-03T17:26:23.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2943,18 +2957,18 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki Lead Alert",
+   "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Ghostname Team Improvement Cycle",
-   "detail": "Cycle 1246 done: no validation pick available, tracker verified 59 validated, 14 flagged, 6 unvalidated of 79; scoreboard unchanged; 222nd routing check due cycle 1250.",
-   "currentTask": "Cycle 1246 done: no validation pick, tracker re-verified 59/14/6",
-   "lastHeartbeat": "2026-12-03T17:18:34.000Z",
-   "observedAt": "2026-12-03T17:18:34.000Z",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran clean, exit 0. 0 new leads, 0 alerts sent. Booking and order feeds skipped (404, noted by script).",
+   "currentTask": "Lead alert check complete, no new leads",
+   "lastHeartbeat": "2026-12-03T17:24:00.000Z",
+   "observedAt": "2026-12-03T17:24:00.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
+   "category": "chatsuki"
   },
   {
    "agentId": "team-improvement-cycle-panel",
