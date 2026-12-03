@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T12:26:14.000Z",
- "summary": "Ghostname Team improvement cycle 1223 started: tracker re-verification, no validation pick available.",
+ "generatedAt": "2026-12-03T12:44:00.000Z",
+ "summary": "GT-311 complete: evening v4 captions (28), proof captions (3 verified pool questions), and measurement plan delivered and coordinator-verified.",
  "agents": [
   {
    "agentId": null,
@@ -981,20 +981,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "team-improvement-cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1223",
-   "detail": "Cycle 1223 started 20:26 PHT: re-verifying tracker 59/14/6, no non-deferred pick, no routing check due.",
-   "currentTask": "Re-verifying tracker and filing cycle 1223 records",
-   "lastHeartbeat": "2026-12-03T12:26:14.000Z",
-   "observedAt": "2026-12-03T12:26:14.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2971,18 +2957,74 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt311-coordinator",
+   "name": "gt311-coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CSE v4 Conversion Package (GT-311)",
+   "detail": "Complete: 28 evening captions, 3 proof captions on verified unused pool questions, measurement plan. Six small wording fixes applied in verification. Final report filed.",
+   "currentTask": "Final report written, package verified",
+   "lastHeartbeat": "2026-12-03T12:44:00.000Z",
+   "observedAt": "2026-12-03T12:44:00.000Z",
+   "needsUser": false,
+   "category": "cse"
+  },
+  {
+   "agentId": "gt311-copywriter",
+   "name": "gt311-copywriter",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CSE v4 captions writer (GT-311)",
+   "detail": "Posted by the GT-311 job lead: captions-evening-v4.md (28 captions) and captions-proof-v4.md (3 captions) delivered, coordinator-verified. Specialist session could not post its own snapshot.",
+   "currentTask": "Captions delivered and verified",
+   "lastHeartbeat": "2026-12-03T12:44:00.000Z",
+   "observedAt": "2026-12-03T12:44:00.000Z",
+   "needsUser": false,
+   "category": "cse"
+  },
+  {
+   "agentId": "gt311-checker",
+   "name": "gt311-checker",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CSE v4 checker and analyst (GT-311)",
+   "detail": "Posted by the GT-311 job lead: all 3 pool answers PASS, measurement-plan-v4.md written. Specialist session could not post its own snapshot.",
+   "currentTask": "Verification and measurement plan complete",
+   "lastHeartbeat": "2026-12-03T12:44:00.000Z",
+   "observedAt": "2026-12-03T12:44:00.000Z",
+   "needsUser": false,
+   "category": "cse"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404) by script.",
-   "currentTask": "Lead alert check complete: 0 new leads",
-   "lastHeartbeat": "2026-12-03T12:22:00.000Z",
-   "observedAt": "2026-12-03T12:22:00.000Z",
+   "detail": "Check done, exit 0: 0 new leads, 0 rows fetched. Booking/order feeds skipped (404, non-fatal).",
+   "currentTask": "Lead check complete",
+   "lastHeartbeat": "2026-12-03T12:28:00.000Z",
+   "observedAt": "2026-12-03T12:28:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "team-improvement-cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1223",
+   "detail": "Cycle 1223 done 20:27 PHT: tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set); no run, no routing check; scoreboard unchanged.",
+   "currentTask": "Cycle 1223 filed: VALIDATION.md, IMPROVEMENTS.md, PROGRESS.md, state file",
+   "lastHeartbeat": "2026-12-03T12:26:44.000Z",
+   "observedAt": "2026-12-03T12:26:44.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-improvement-cycle-panel",
@@ -4313,62 +4355,6 @@
    "observedAt": "2026-12-02T11:20:00.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "crt-judge-s2",
-   "name": "CRT S2 judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CRT-S2 blind judge",
-   "detail": "CRT-S2 judged: A wins 8.50 vs 7.25. (carried by cycle lead)",
-   "currentTask": "CRT-S2 blind judging filed",
-   "lastHeartbeat": "2026-12-02T11:20:00.000Z",
-   "observedAt": "2026-12-02T11:20:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "crt-judge-s3",
-   "name": "CRT S3 judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CRT-S3 blind judge",
-   "detail": "CRT-S3 judged: B wins 8.50 vs 8.25. (carried by cycle lead)",
-   "currentTask": "CRT-S3 blind judging filed",
-   "lastHeartbeat": "2026-12-02T11:20:00.000Z",
-   "observedAt": "2026-12-02T11:20:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "chatsuki-scout-cycle",
-   "name": "Chatsuki Scout",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki scout cycle 6",
-   "detail": "Cycle 6 clean: 0 Blockers, 0 Majors, known Minor plus 6 Nits unchanged. Final cycle, scout stopped by owner order.",
-   "currentTask": "Cycle 6 complete, final cycle, scout stopped by owner order",
-   "lastHeartbeat": "2026-12-02T11:08:00.000Z",
-   "observedAt": "2026-12-02T11:08:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-crt-s3-generic",
-   "name": "CRT-S3 Generic Solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CRT-S3 generic solver",
-   "detail": "Posted by the cycle parent: CRT-S3 generic record 17,052 bytes, 2,735 words, 188s; sandbox removed, no leftover process.",
-   "currentTask": "CRT-S3 generic drill complete",
-   "lastHeartbeat": "2026-12-02T11:01:31.000Z",
-   "observedAt": "2026-12-02T11:01:31.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   }
  ]
 }
