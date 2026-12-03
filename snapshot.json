@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T09:07:05.000Z",
- "summary": "Chatsuki lead alert check ran clean: 0 new leads.",
+ "generatedAt": "2026-12-03T09:16:30.000Z",
+ "summary": "Cycle 1206 started: tracker re-verified 59/14/6, no validation pick, no routing check due.",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team Improvement Cycle 1206",
+   "detail": "Cycle 1206 started: tracker re-verified 59 validated, 14 flagged, 6 unvalidated; no non-deferred pick; no routing check due.",
+   "currentTask": "Cycle 1206: re-verify tracker, no validation pick, no routing check due",
+   "lastHeartbeat": "2026-12-03T09:16:30.000Z",
+   "observedAt": "2026-12-03T09:16:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2943,34 +2957,6 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-03T09:07:05.000Z",
-   "observedAt": "2026-12-03T09:07:05.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1205",
-   "detail": "Cycle 1205 done: 213th routing check 4 of 5 (miss: scalping Automation Engineer 4-2-1-1, rule 80 stands). Scoreboard 59/14/6.",
-   "currentTask": "Cycle 1205 done: 213th routing check 4 of 5",
-   "lastHeartbeat": "2026-12-03T09:05:00.000Z",
-   "observedAt": "2026-12-03T09:05:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
    "agentId": "team-improvement-cycle-panel",
    "name": "Routing check panel",
    "role": "coordinator",
@@ -4341,6 +4327,34 @@
    "observedAt": "2026-12-02T10:24:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "ghostname-team-gt286-chatsuki-scout",
+   "name": "chatsuki-scout-gt286",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-286 Chatsuki Scout",
+   "detail": "Scout complete. Report filed: 0 blockers, 0 majors, 1 carried Minor, 5 nits (1 new: dead pulse-ring CSS). GT-280/282/283 all live, no regressions.",
+   "currentTask": "Complete: report at GT-20261202-286-reports/scout-report.md",
+   "lastHeartbeat": "2026-12-02T10:09:00.000Z",
+   "observedAt": "2026-12-02T10:09:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "sa-r1-judge",
+   "name": "SA-R1 Judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SA-R1 blind judgement",
+   "detail": "SA-R1 judge: A wins 7.50 vs 6.75 (posted by cycle parent; judge snapshot failed once).",
+   "currentTask": "SA-R1 judged: A wins 7.50 vs 6.75",
+   "lastHeartbeat": "2026-12-02T10:02:00.000Z",
+   "observedAt": "2026-12-02T10:02:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   }
  ]
 }
