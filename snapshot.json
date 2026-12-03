@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T22:46:08.000Z",
- "summary": "Ghostname Team improvement cycle 1274 started.",
+ "generatedAt": "2026-12-03T22:47:00.000Z",
+ "summary": "Chatsuki lead alert check complete: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -981,20 +981,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1274",
-   "detail": "Cycle 1274 started: tracker re-verified 59/14/6, no non-deferred pick, no routing check due (1274 not divisible by 5).",
-   "currentTask": "Cycle 1274: re-verify tracker, file no-pick record",
-   "lastHeartbeat": "2026-12-03T22:46:08.000Z",
-   "observedAt": "2026-12-03T22:46:08.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2977,12 +2963,26 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Lead check complete, no new leads",
-   "lastHeartbeat": "2026-12-03T22:43:00.000Z",
-   "observedAt": "2026-12-03T22:43:00.000Z",
+   "detail": "Lead alert check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-03T22:47:00.000Z",
+   "observedAt": "2026-12-03T22:47:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1274",
+   "detail": "Cycle 1274 complete: no validation pick available, tracker re-verified 59/14/6, deferred set unchanged, no routing check due; 227th routing check on cycle 1275.",
+   "currentTask": "Cycle 1274 complete: no-pick record filed",
+   "lastHeartbeat": "2026-12-03T22:46:54.000Z",
+   "observedAt": "2026-12-03T22:46:54.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-improvement-cycle-panel",
@@ -4351,20 +4351,6 @@
    "title": "CRT-S2 blind judge",
    "detail": "CRT-S2 judged: A wins 8.50 vs 7.25. (carried by cycle lead)",
    "currentTask": "CRT-S2 blind judging filed",
-   "lastHeartbeat": "2026-12-02T11:20:00.000Z",
-   "observedAt": "2026-12-02T11:20:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "crt-judge-s3",
-   "name": "CRT S3 judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CRT-S3 blind judge",
-   "detail": "CRT-S3 judged: B wins 8.50 vs 8.25. (carried by cycle lead)",
-   "currentTask": "CRT-S3 blind judging filed",
    "lastHeartbeat": "2026-12-02T11:20:00.000Z",
    "observedAt": "2026-12-02T11:20:00.000Z",
    "needsUser": false,
