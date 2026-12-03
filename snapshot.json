@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T10:07:06.000Z",
- "summary": "Chatsuki lead alert check: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-12-03T10:16:14.000Z",
+ "summary": "Cycle 1212: no validation pick available; scoreboard 59 validated, 14 flagged, 6 unvalidated; 215th routing check on cycle 1215.",
  "agents": [
   {
    "agentId": null,
@@ -981,6 +981,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "gt-309-scout",
+   "name": "gt-309-scout",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-309 Chatsuki live scout",
+   "detail": "API leg 7 of 7 PASS live, including desk 404 equivalence for unknown slug and UUID. Crawl desk Major refuted by live API plus source. Awaiting chat probes.",
+   "currentTask": "API leg verified; awaiting chat probes leg",
+   "lastHeartbeat": "2026-12-03T10:16:08.000Z",
+   "observedAt": "2026-12-03T10:16:08.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "gt-309-probes",
+   "name": "gt-309-probes",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-309 chat probes",
+   "detail": "Posted by job lead: running the seven live chat probes (price, deposit, pay, refund, Telegram, calendar, trap).",
+   "currentTask": "Running live chat probe questions",
+   "lastHeartbeat": "2026-12-03T10:14:00.000Z",
+   "observedAt": "2026-12-03T10:14:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2957,32 +2985,60 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team Improvement Cycle 1212",
+   "detail": "Cycle 1212 done: tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set); no validation run, no routing check due; scoreboard unchanged.",
+   "currentTask": "Cycle 1212 complete: no validation pick available",
+   "lastHeartbeat": "2026-12-03T10:16:14.000Z",
+   "observedAt": "2026-12-03T10:16:14.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "gt-309-api",
+   "name": "gt-309-api",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-309 API surface check",
+   "detail": "Posted by job lead (worker session could not post): API surface 7 of 7 PASS. Messenger 404 GET and POST, pilot 401 without token, chat shape correct, desk slug and UUID 404 identical. Report: GT-20261203-309-reports/api-report.md.",
+   "currentTask": "API surface check complete; report filed",
+   "lastHeartbeat": "2026-12-03T10:16:08.000Z",
+   "observedAt": "2026-12-03T10:16:08.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "gt-309-crawl",
+   "name": "gt-309-crawl",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-309 crawl and copy audit",
+   "detail": "Posted by job lead (worker session could not post): crawl complete, baseline content MATCH, 0 Blocker, 1 Major (under re-verification), 3 Minor, 1 Nit. Report: GT-20261203-309-reports/crawl-report.md.",
+   "currentTask": "Crawl and copy audit complete; report filed",
+   "lastHeartbeat": "2026-12-03T10:15:57.000Z",
+   "observedAt": "2026-12-03T10:15:57.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done 18:07 PHT: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-03T10:07:06.000Z",
-   "observedAt": "2026-12-03T10:07:06.000Z",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "currentTask": "Lead check complete",
+   "lastHeartbeat": "2026-12-03T10:12:00.000Z",
+   "observedAt": "2026-12-03T10:12:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle 1211",
-   "detail": "Cycle 1211 done: no validation pick; tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set). Scoreboard unchanged.",
-   "currentTask": "Cycle 1211 complete: tracker verified 59/14/6, no pick available",
-   "lastHeartbeat": "2026-12-03T10:06:30.000Z",
-   "observedAt": "2026-12-03T10:06:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-improvement-cycle-panel",
@@ -4327,34 +4383,6 @@
    "observedAt": "2026-12-02T10:29:46.000Z",
    "needsUser": false,
    "category": "validation"
-  },
-  {
-   "agentId": "crt-retest2-s1-specialist",
-   "name": "CRT-S1 specialist",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CRT-S1 specialist drill",
-   "detail": "CRT-S1 specialist drill complete: 31,171 bytes, 4,725 words, 538s; posted by parent in completion snapshot.",
-   "currentTask": "CRT-S1 drill complete",
-   "lastHeartbeat": "2026-12-02T10:29:04.000Z",
-   "observedAt": "2026-12-02T10:29:46.000Z",
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
-   "agentId": "chatsuki-scout-cycle",
-   "name": "Chatsuki scout cycle",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki scout cycle 1",
-   "detail": "Cycle 1 complete: site healthy, 0 Blockers, 0 Majors, 1 new Nit (stale Tagalog pref). No owner message.",
-   "currentTask": "Cycle 1 complete, report filed",
-   "lastHeartbeat": "2026-12-02T10:24:00.000Z",
-   "observedAt": "2026-12-02T10:24:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   }
  ]
 }
