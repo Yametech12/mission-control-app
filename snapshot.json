@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T06:16:30.000Z",
- "summary": "1 run working, 4 need attention: Manus keep-alive blocked on offline browser, memory backup and Zulti promo failing repeatedly, TikTok post hit creator cap. Recent CSE, trading and feed checks completed. No artifact builds or workflow runs active.",
+ "generatedAt": "2026-12-03T06:35:00.000Z",
+ "summary": "GT-308 in progress: audit evidence mapped to files; implementing migration 017, copy truthfulness, Telegram pending, pilot hardening, desk timezone.",
  "agents": [
   {
    "agentId": null,
@@ -983,30 +983,16 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
+   "agentId": "gt-308-coordinator",
+   "name": "gt-308-coordinator",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Ghostname Team Improvement Cycle 1189",
-   "detail": "Cycle 1189 started: verifying tracker state, no validation pick expected (deferred set only).",
-   "currentTask": "Cycle 1189: verifying tracker, no validation pick expected",
-   "lastHeartbeat": "2026-12-03T06:16:04.000Z",
-   "observedAt": "2026-12-03T06:16:04.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "gt-307-auditor",
-   "name": "gt-307-auditor",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-307 Chatsuki full re-audit",
-   "detail": "GT-307 read-only full re-audit started at production commit 5710e55",
-   "currentTask": "Full re-audit of Chatsuki at 5710e55: migrations, APIs, frontend, copy, tests",
-   "lastHeartbeat": "2026-12-03T06:13:30.000Z",
-   "observedAt": "2026-12-03T06:13:30.000Z",
+   "title": "GT-308 Chatsuki audit fixes",
+   "detail": "Evidence mapped; implementing the nine fixes on baseline 5710e55.",
+   "currentTask": "Writing migration 017 and the code fixes",
+   "lastHeartbeat": "2026-12-03T06:35:00.000Z",
+   "observedAt": "2026-12-03T06:35:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3013,18 +2999,46 @@
    "category": "chatsuki"
   },
   {
+   "agentId": "gt-307-auditor",
+   "name": "gt-307-auditor",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-307 Chatsuki full re-audit",
+   "detail": "GT-307 re-audit done: verdict No (not yet). 1 Blocker, 2 Major, 6 Minor, 4 Nit. Tests 335/335 pass, tsc clean.",
+   "currentTask": "Re-audit complete: report filed at GT-20261203-307-reports/audit-report.md",
+   "lastHeartbeat": "2026-12-03T06:35:00.000Z",
+   "observedAt": "2026-12-03T06:35:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK at 14:11 PHT: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "detail": "Check done, exit 0: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-03T06:12:00.000Z",
-   "observedAt": "2026-12-03T06:12:00.000Z",
+   "lastHeartbeat": "2026-12-03T06:17:30.000Z",
+   "observedAt": "2026-12-03T06:17:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team Improvement Cycle 1189",
+   "detail": "Cycle 1189 done: no validation pick available, tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set); scoreboard unchanged; 210th routing check due cycle 1190.",
+   "currentTask": "Cycle 1189 complete: no validation pick, scoreboard 59/14/6",
+   "lastHeartbeat": "2026-12-03T06:17:30.000Z",
+   "observedAt": "2026-12-03T06:17:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "gt-303-coordinator",
@@ -4355,34 +4369,6 @@
    "observedAt": "2026-12-02T10:02:00.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "sa-r3-judge",
-   "name": "SA-R3 Judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "SA-R3 blind judgement",
-   "detail": "SA-R3 judge: A wins 8.50 vs 6.25 (posted by cycle parent; judge snapshot failed once).",
-   "currentTask": "SA-R3 judged: A wins 8.50 vs 6.25",
-   "lastHeartbeat": "2026-12-02T10:02:00.000Z",
-   "observedAt": "2026-12-02T10:02:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "team-generic-solver",
-   "name": "SA-R3 generic solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "SA-R3 generic solver",
-   "detail": "SA-R3 generic done: 3,569 bytes, 625 words, 48s. Posted by parent in cycle completion snapshot.",
-   "currentTask": "SA-R3 generic deliverable done",
-   "lastHeartbeat": "2026-12-02T09:38:20.000Z",
-   "observedAt": "2026-12-02T09:41:19.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   }
  ]
 }
