@@ -1,7 +1,35 @@
 {
- "generatedAt": "2026-12-03T05:16:40.000Z",
- "summary": "Ghostname Team improvement cycle 1184 complete: no validation pick available, scoreboard unchanged at 59 validated, 14 flagged, 6 unvalidated of 79; 209th routing check due on cycle 1185.",
+ "generatedAt": "2026-12-03T05:24:00.000Z",
+ "summary": "GT-302 exploration done: all seven fix sites mapped. Pilot persistence needs migration 014 (pilot_confirmed_at on businesses); no existing column fits.",
  "agents": [
+  {
+   "agentId": null,
+   "name": "Uplika TikTok MSM watch",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Uplika TikTok MSM watch",
+   "detail": "TikTok target failed with tiktok_creator_cap (cap full); Uplika retries hourly until about 23:42 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-03T05:13:46.000Z",
+   "needsUser": false,
+   "category": "Clipping"
+  },
+  {
+   "agentId": null,
+   "name": "Chatsuki x Manus keep-alive exchange",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Chatsuki x Manus keep-alive exchange",
+   "detail": "Blocked: owner Chrome with the Manus session is unreachable; 355th consecutive blocked run, queue unchanged.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-03T05:08:21.000Z",
+   "needsUser": true,
+   "category": "Chatsuki"
+  },
   {
    "agentId": "gt-300-coordinator",
    "name": "gt-300-coordinator",
@@ -43,20 +71,6 @@
    "observedAt": "2026-12-03T04:16:52.000Z",
    "needsUser": true,
    "category": "Telegram"
-  },
-  {
-   "agentId": null,
-   "name": "Chatsuki x Manus keep-alive exchange",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "350th consecutive blocked run: owner's Chrome with the Manus session is unavailable, so the queue is unchanged (next item: vertical copy drafts).",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-03T04:04:35.000Z",
-   "needsUser": true,
-   "category": "Chatsuki"
   },
   {
    "agentId": null,
@@ -967,6 +981,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "gt-302-coordinator",
+   "name": "gt-302-coordinator",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-302 Chatsuki security fixes",
+   "detail": "Implementing: sheet removal from site widget, orders hardening 013, order-offer gating, booking notes render, desk link, pilot persistence (014), desk cap fix.",
+   "currentTask": "Implementing the seven fixes",
+   "lastHeartbeat": "2026-12-03T05:24:00.000Z",
+   "observedAt": "2026-12-03T05:24:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2943,6 +2971,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "No new leads. 0 alerts sent, 0 rows fetched. Booking/order feeds skipped (404).",
+   "currentTask": "Check complete, no new leads",
+   "lastHeartbeat": "2026-12-03T05:17:00.000Z",
+   "observedAt": "2026-12-03T05:17:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Ghostname Team Improvement Cycle",
    "role": "coordinator",
@@ -2955,20 +2997,6 @@
    "observedAt": "2026-12-03T05:16:40.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Chatsuki lead alert check done",
-   "lastHeartbeat": "2026-12-03T05:12:30.000Z",
-   "observedAt": "2026-12-03T05:12:30.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "gt-301-coordinator",
