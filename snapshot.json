@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T06:22:00.000Z",
- "summary": "Chatsuki lead alert check complete: 0 new leads.",
+ "generatedAt": "2026-12-03T06:28:00.000Z",
+ "summary": "Improvement cycle 1190 running: 210th routing check in progress.",
  "agents": [
   {
    "agentId": null,
@@ -983,18 +983,32 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "gt-308-coordinator",
-   "name": "gt-308-coordinator",
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "GT-308 Chatsuki audit fixes",
-   "detail": "Evidence mapped; implementing the nine fixes on baseline 5710e55.",
-   "currentTask": "Writing migration 017 and the code fixes",
-   "lastHeartbeat": "2026-12-03T06:35:00.000Z",
-   "observedAt": "2026-12-03T06:35:00.000Z",
+   "title": "Improvement cycle 1190: routing check",
+   "detail": "Cycle 1190 started: 210th routing check, 5 fresh Dec 3 legs (keepalive 357th, F6 14:10, Shadow Army 14:22, scalping 14:22, feed 14:21); panel voting now.",
+   "currentTask": "Routing check cycle 1190: panel voting on 5 fresh Dec 3 legs",
+   "lastHeartbeat": "2026-12-03T06:28:00.000Z",
+   "observedAt": "2026-12-03T06:28:00.000Z",
    "needsUser": false,
-   "category": "chatsuki"
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "bf0ff6fb-946d-4b68-a408-c05b80ea32b6",
+   "name": "Routing check panel (8 leads)",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Routing check panel cycle 1190",
+   "detail": "Panel voting on cycle 1190 tasks (posted by job lead).",
+   "currentTask": "Voting on 5 routing-check tasks from ROSTER_INDEX.md triggers",
+   "lastHeartbeat": "2026-12-03T06:28:00.000Z",
+   "observedAt": "2026-12-03T06:28:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -3019,26 +3033,26 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "detail": "Check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-03T06:22:00.000Z",
-   "observedAt": "2026-12-03T06:22:00.000Z",
+   "lastHeartbeat": "2026-12-03T06:30:00.000Z",
+   "observedAt": "2026-12-03T06:30:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
+   "agentId": "gt-308-coordinator",
+   "name": "gt-308-coordinator",
    "role": "coordinator",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Ghostname Team Improvement Cycle 1189",
-   "detail": "Cycle 1189 done: no validation pick available, tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set); scoreboard unchanged; 210th routing check due cycle 1190.",
-   "currentTask": "Cycle 1189 complete: no validation pick, scoreboard 59/14/6",
-   "lastHeartbeat": "2026-12-03T06:17:30.000Z",
-   "observedAt": "2026-12-03T06:17:30.000Z",
+   "title": "GT-308 Chatsuki audit fixes",
+   "detail": "Done and live: 017 orders lockdown, honest integration copy, Telegram pending, pilot hardening, desk Manila time. Commit ef09372, deployment READY, 343/343 tests, live probes pass.",
+   "currentTask": "GT-308 complete: shipped and verified live",
+   "lastHeartbeat": "2026-12-03T06:28:53.000Z",
+   "observedAt": "2026-12-03T06:28:53.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
+   "category": "chatsuki"
   },
   {
    "agentId": "gt-303-coordinator",
