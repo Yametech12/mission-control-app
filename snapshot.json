@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T02:32:00.000Z",
- "summary": "Chatsuki lead alert check: 0 new leads, 0 alerts sent.",
+ "generatedAt": "2026-12-03T02:40:19.000Z",
+ "summary": "Routing check cycle 1170 panel vote complete: Watcher, Data Integrity Auditor, QA Tester, Money Researcher, Data Engineer.",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 1170: routing check 206",
+   "detail": "Cycle 1170 running: 206th routing check on 5 fresh Dec 3 legs, scoreboard 59 validated, 14 flagged, 6 unvalidated.",
+   "currentTask": "206th routing check: panel judging 5 fresh Dec 3 legs",
+   "lastHeartbeat": "2026-12-03T02:38:00.000Z",
+   "observedAt": "2026-12-03T02:38:00.000Z",
+   "needsUser": false,
+   "category": "ghostame-team"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2944,31 +2958,17 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki Lead Alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-03T02:32:00.000Z",
-   "observedAt": "2026-12-03T02:32:00.000Z",
+   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead check complete, no new leads",
+   "lastHeartbeat": "2026-12-03T02:37:00.000Z",
+   "observedAt": "2026-12-03T02:37:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle 1169",
-   "detail": "Cycle 1169 done: no validation pick; tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set rows 57, 59, 61, 63, 64, 65); scoreboard unchanged; 206th routing check on cycle 1170.",
-   "currentTask": "Cycle 1169 complete: no pick, tracker verified 59/14/6",
-   "lastHeartbeat": "2026-12-03T02:27:30.000Z",
-   "observedAt": "2026-12-03T02:27:30.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "gt-299-coordinator",
@@ -3025,20 +3025,6 @@
    "observedAt": "2026-12-03T02:11:00.000Z",
    "needsUser": false,
    "category": "trading"
-  },
-  {
-   "agentId": "team-improvement-cycle-panel",
-   "name": "Routing Check QA Panel",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check 205 QA panel",
-   "detail": "Cycle 1165 QA panel done: picks filed (CRT 5-2-1, DIA 6-2, DIA 5-2-1, DIA 6-1-1, Data Engineer 5-2-1); panel posted its own snapshots.",
-   "currentTask": "Done: panel picks filed, 3 of 5 for the Coordinator",
-   "lastHeartbeat": "2026-12-03T01:48:31.000Z",
-   "observedAt": "2026-12-03T01:48:31.000Z",
-   "needsUser": false,
-   "category": "ghostnames team"
   },
   {
    "agentId": "cse-quick-check-0930",
@@ -4341,6 +4327,34 @@
    "observedAt": "2026-12-02T09:18:05.000Z",
    "needsUser": false,
    "category": "validation"
+  },
+  {
+   "agentId": "sa-r1-generic",
+   "name": "SA-R1 Generic Solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SA-R1 generic solver",
+   "detail": "SA-R1 generic done: 5,429 bytes, 922 words, 68s. Posted by cycle parent.",
+   "currentTask": "SA-R1 generic deliverable done",
+   "lastHeartbeat": "2026-12-02T09:10:18.000Z",
+   "observedAt": "2026-12-02T09:12:00.000Z",
+   "needsUser": false,
+   "category": "validation-loop"
+  },
+  {
+   "agentId": "sa-r1-specialist",
+   "name": "SA-R1 Specialist Solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SA-R1 specialist solver",
+   "detail": "SA-R1 specialist done: 7,176 bytes, 1,216 words, 120s. Posted by cycle parent.",
+   "currentTask": "SA-R1 specialist deliverable done",
+   "lastHeartbeat": "2026-12-02T09:11:10.000Z",
+   "observedAt": "2026-12-02T09:12:00.000Z",
+   "needsUser": false,
+   "category": "validation-loop"
   }
  ]
 }
