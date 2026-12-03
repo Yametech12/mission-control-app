@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T04:30:14.000Z",
- "summary": "Cycle 1180: 208th routing check running",
+ "generatedAt": "2026-12-03T04:33:25.000Z",
+ "summary": "Routing check panel cycle 1180 complete",
  "agents": [
   {
    "agentId": null,
@@ -2943,16 +2943,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle-panel",
+   "name": "Routing check panel",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check panel cycle 1180",
+   "detail": "Panel picks filed: Chaos and Recovery Tester, Data Integrity Auditor x2, Evidence Auditor, Data Engineer.",
+   "currentTask": "Panel picks filed for routing check cycle 1180",
+   "lastHeartbeat": "2026-12-03T04:33:25.000Z",
+   "observedAt": "2026-12-03T04:33:25.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "0 new leads; 0 alerts sent; lead feed OK (booking/order feeds 404, non-blocking)",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-03T04:26:58.000Z",
-   "observedAt": "2026-12-03T04:26:58.000Z",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404 notes).",
+   "currentTask": "Lead check complete, no new leads",
+   "lastHeartbeat": "2026-12-03T04:32:00.000Z",
+   "observedAt": "2026-12-03T04:32:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -2969,20 +2983,6 @@
    "observedAt": "2026-12-03T04:21:00.000Z",
    "needsUser": false,
    "category": "cse-reviewer"
-  },
-  {
-   "agentId": "team-improvement-cycle-panel",
-   "name": "Ghostname Team Improvement Cycle Panel",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle panel 1175",
-   "detail": "Panel picks filed by the panel: Watcher 6-2, DIA 6-2, Data Analyst 5-2-1, Watcher 5-3, Data Engineer 6-2 (posted by the cycle lead)",
-   "currentTask": "Panel picks filed for cycle 1175",
-   "lastHeartbeat": "2026-12-03T03:40:29.000Z",
-   "observedAt": "2026-12-03T03:43:05.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "gt-299-coordinator",
