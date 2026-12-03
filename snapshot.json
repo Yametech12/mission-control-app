@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T06:38:00.000Z",
- "summary": "Improvement cycle 1191 complete: no validation pick available, scoreboard unchanged at 59 validated, 14 flagged, 6 unvalidated.",
+ "generatedAt": "2026-12-03T06:47:00.000Z",
+ "summary": "Ghostname Team improvement cycle 1192 running.",
  "agents": [
   {
    "agentId": null,
@@ -981,6 +981,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team Improvement Cycle 1192",
+   "detail": "Cycle 1192 started: tracker re-verification, no validation pick expected, 211th routing check due cycle 1195.",
+   "currentTask": "Cycle 1192: verify tracker, no non-deferred pick expected",
+   "lastHeartbeat": "2026-12-03T06:47:00.000Z",
+   "observedAt": "2026-12-03T06:47:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "cse-page-comment-watch",
@@ -2971,30 +2985,16 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle 1191",
-   "detail": "Cycle 1191 done: no validation pick, tracker verified 59/14/6, deferred set unchanged, 211th routing check due cycle 1195.",
-   "currentTask": "Cycle 1191 filed: no validation pick, scoreboard 59/14/6",
-   "lastHeartbeat": "2026-12-03T06:38:00.000Z",
-   "observedAt": "2026-12-03T06:38:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Exit 0: 0 new lead alerts, 0 rows fetched. Booking and order feeds skipped (404).",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-03T06:37:00.000Z",
-   "observedAt": "2026-12-03T06:37:00.000Z",
+   "lastHeartbeat": "2026-12-03T06:42:00.000Z",
+   "observedAt": "2026-12-03T06:42:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4365,6 +4365,20 @@
    "title": "SA-R1 blind judgement",
    "detail": "SA-R1 judge: A wins 7.50 vs 6.75 (posted by cycle parent; judge snapshot failed once).",
    "currentTask": "SA-R1 judged: A wins 7.50 vs 6.75",
+   "lastHeartbeat": "2026-12-02T10:02:00.000Z",
+   "observedAt": "2026-12-02T10:02:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "sa-r2-judge",
+   "name": "SA-R2 Judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "SA-R2 blind judgement",
+   "detail": "SA-R2 judge: B wins 8.75 vs 6.50 (posted by cycle parent; judge snapshot failed once).",
+   "currentTask": "SA-R2 judged: B wins 8.75 vs 6.50",
    "lastHeartbeat": "2026-12-02T10:02:00.000Z",
    "observedAt": "2026-12-02T10:02:00.000Z",
    "needsUser": false,
