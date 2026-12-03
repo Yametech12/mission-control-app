@@ -1,32 +1,18 @@
 {
- "generatedAt": "2026-12-03T08:16:30.000Z",
- "summary": "Ghostname Team improvement cycle 1201 complete: no validation pick, scoreboard unchanged at 59/14/6.",
+ "generatedAt": "2026-12-03T08:16:17.000Z",
+ "summary": "2 runs working, CSE 16:00 completed, Shadow Army checks passed, and Manus keep-alive blocked by offline owner browser.",
  "agents": [
   {
    "agentId": null,
-   "name": "Uplika TikTok MSM watch",
+   "name": "Chatsuki x Manus keep-alive",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Uplika TikTok MSM watch",
-   "detail": "Latest check: TikTok post failed with tiktok_creator_cap, not published. Uplika retries continue until the 23:42 PHT window closes.",
+   "title": "Chatsuki x Manus keep-alive",
+   "detail": "Blocked: owner browser unavailable, no windows open; 362nd consecutive blocked run and 4 consecutive failures. Open owner Chrome to unblock.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-03T07:13:40.000Z",
-   "needsUser": false,
-   "category": "Clipping"
-  },
-  {
-   "agentId": null,
-   "name": "Chatsuki x Manus keep-alive exchange",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: owner device browser unavailable, no Manus thread read or pasted; 360th consecutive blocked run. Open Chrome with the Manus session to unblock.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-03T07:12:20.000Z",
+   "observedAt": "2026-12-03T07:58:10.000Z",
    "needsUser": true,
    "category": "Chatsuki"
   },
@@ -135,7 +121,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Google Drive",
-   "detail": "29 consecutive failures; last run Dec 2 failed before finishing with a spawn/binding error. Last success was Nov 4.",
+   "detail": "Attention: 29 consecutive failures; last run failed Dec 2 at 23:26 PHT and last success was Nov 4. Next run 23:30 PHT today.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-02T15:26:47.000Z",
@@ -2957,6 +2943,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done: 0 new lead alerts, 0 rows fetched. Booking and order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-03T08:17:30.000Z",
+   "observedAt": "2026-12-03T08:17:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Team Improvement Cycle",
    "role": "coordinator",
@@ -2983,20 +2983,6 @@
    "observedAt": "2026-12-03T08:12:40.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check done: 0 new leads, 0 alerts sent.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-03T08:11:49.000Z",
-   "observedAt": "2026-12-03T08:11:49.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "cse-quick-check-1600",
