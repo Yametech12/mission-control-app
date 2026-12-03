@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T13:32:00.000Z",
- "summary": "Chatsuki lead alert check: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-12-03T13:38:30.000Z",
+ "summary": "Improvement cycle 1229 done; scoreboard unchanged at 59 validated, 14 flagged, 6 unvalidated.",
  "agents": [
   {
    "agentId": null,
@@ -2949,26 +2949,12 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, 0 new leads, no alerts sent.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-03T13:32:00.000Z",
-   "observedAt": "2026-12-03T13:32:00.000Z",
+   "detail": "Check done, 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-03T13:37:00.000Z",
+   "observedAt": "2026-12-03T13:37:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle 1228",
-   "detail": "Cycle 1228 done: tracker verified 59/14/6, deferred set unchanged, no validation run, no routing check due.",
-   "currentTask": "Cycle 1228 complete: tracker verified 59/14/6, no pick, no routing check",
-   "lastHeartbeat": "2026-12-03T13:29:00.000Z",
-   "observedAt": "2026-12-03T13:29:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "cse-page-comment-watch",
@@ -4337,6 +4323,20 @@
    "title": "CRT-S1 blind judge",
    "detail": "CRT-S1 judged: B wins 8.75 vs 8.25. (carried by cycle lead)",
    "currentTask": "CRT-S1 blind judging filed",
+   "lastHeartbeat": "2026-12-02T11:20:00.000Z",
+   "observedAt": "2026-12-02T11:20:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "crt-judge-s2",
+   "name": "CRT S2 judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CRT-S2 blind judge",
+   "detail": "CRT-S2 judged: A wins 8.50 vs 7.25. (carried by cycle lead)",
+   "currentTask": "CRT-S2 blind judging filed",
    "lastHeartbeat": "2026-12-02T11:20:00.000Z",
    "observedAt": "2026-12-02T11:20:00.000Z",
    "needsUser": false,
