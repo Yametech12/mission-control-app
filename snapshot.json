@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T11:06:29.000Z",
- "summary": "Cycle 1216 improvement cycle running",
+ "generatedAt": "2026-12-03T11:07:05.000Z",
+ "summary": "Chatsuki lead alert check done: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 1216",
-   "detail": "Cycle 1216 started: tracker re-verify, no validation pick expected, 216th routing check due cycle 1220.",
-   "currentTask": "Re-verifying tracker state for cycle 1216",
-   "lastHeartbeat": "2026-12-03T11:06:29.000Z",
-   "observedAt": "2026-12-03T11:06:29.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2963,12 +2949,26 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-03T11:02:00.000Z",
-   "observedAt": "2026-12-03T11:02:00.000Z",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-12-03T11:07:05.000Z",
+   "observedAt": "2026-12-03T11:07:05.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 1216",
+   "detail": "Cycle 1216 done: no validation pick, tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set); no run, no routing check.",
+   "currentTask": "Cycle 1216 complete",
+   "lastHeartbeat": "2026-12-03T11:06:55.000Z",
+   "observedAt": "2026-12-03T11:06:55.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-improvement-cycle-panel",
@@ -4341,20 +4341,6 @@
    "observedAt": "2026-12-02T11:08:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-crt-s3-generic",
-   "name": "CRT-S3 Generic Solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CRT-S3 generic solver",
-   "detail": "Posted by the cycle parent: CRT-S3 generic record 17,052 bytes, 2,735 words, 188s; sandbox removed, no leftover process.",
-   "currentTask": "CRT-S3 generic drill complete",
-   "lastHeartbeat": "2026-12-02T11:01:31.000Z",
-   "observedAt": "2026-12-02T11:01:31.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   }
  ]
 }
