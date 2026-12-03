@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T02:17:00.000Z",
- "summary": "1 run active, 13 scheduled or recently completed checks healthy, and 6 attention items: TG session watch, Whop posts, Manus keep-alive, memory backup, Epimetheus keep-alive, and Zulti promo all failing.",
+ "generatedAt": "2026-12-03T02:26:19.000Z",
+ "summary": "Improvement cycle 1169 running: tracker re-verification.",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team Improvement Cycle 1169",
+   "detail": "Cycle 1169 started: tracker re-verification, scoreboard expected 59 validated, 14 flagged, 6 unvalidated; no non-deferred pick.",
+   "currentTask": "Cycle 1169: verifying tracker, no validation pick expected",
+   "lastHeartbeat": "2026-12-03T02:26:19.000Z",
+   "observedAt": "2026-12-03T02:26:19.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2943,18 +2957,18 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Ghostname Team Improvement Cycle 1168",
-   "detail": "Cycle 1168 done: tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set); no validation run, no routing check; scoreboard unchanged.",
-   "currentTask": "Cycle 1168 complete: no validation pick available",
-   "lastHeartbeat": "2026-12-03T02:18:00.000Z",
-   "observedAt": "2026-12-03T02:18:00.000Z",
+   "title": "Chatsuki lead alert check",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404 notes).",
+   "currentTask": "Check complete, no new leads",
+   "lastHeartbeat": "2026-12-03T02:22:00.000Z",
+   "observedAt": "2026-12-03T02:22:00.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
+   "category": "chatsuki"
   },
   {
    "agentId": "gt-299-coordinator",
