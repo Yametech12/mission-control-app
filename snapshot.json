@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T12:42:00.000Z",
- "summary": "Chatsuki lead alert check done: 0 new leads.",
+ "generatedAt": "2026-12-03T12:47:00.000Z",
+ "summary": "Ghostname Team improvement cycle 1225: 217th routing check in progress, panel voting on 5 fresh Dec 3 legs.",
  "agents": [
   {
    "agentId": null,
@@ -981,6 +981,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1225",
+   "detail": "Cycle 1225 routing check running: 5 fresh Dec 3 legs sealed, Coordinator picks filed, panel voting now.",
+   "currentTask": "217th routing check, cycle 1225: panel voting on 5 fresh Dec 3 legs",
+   "lastHeartbeat": "2026-12-03T12:47:00.000Z",
+   "observedAt": "2026-12-03T12:47:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "team-improvement-cycle-panel",
+   "name": "Routing Check Panel (8 leads)",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Routing check panel, cycle 1225",
+   "detail": "Panel voting on cycle 1225 routing legs (posted by job lead; panel item carried).",
+   "currentTask": "Voting on 5 routing legs from ROSTER_INDEX.md triggers only",
+   "lastHeartbeat": "2026-12-03T12:47:00.000Z",
+   "observedAt": "2026-12-03T12:47:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "cse-page-comment-watch",
@@ -2971,6 +2999,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-12-03T12:47:05.000Z",
+   "observedAt": "2026-12-03T12:47:05.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt311-coordinator",
    "name": "gt311-coordinator",
    "role": "coordinator",
@@ -3011,48 +3053,6 @@
    "observedAt": "2026-12-03T12:44:00.000Z",
    "needsUser": false,
    "category": "cse"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-12-03T12:42:00.000Z",
-   "observedAt": "2026-12-03T12:42:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle 1224",
-   "detail": "Cycle 1224 done: tracker verified 59 validated, 14 flagged, 6 unvalidated; no validation run, no routing check due; scoreboard unchanged.",
-   "currentTask": "Cycle 1224 complete: tracker verified 59/14/6, no pick, no routing check",
-   "lastHeartbeat": "2026-12-03T12:37:03.000Z",
-   "observedAt": "2026-12-03T12:37:03.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-improvement-cycle-panel",
-   "name": "Routing Check Panel",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check panel cycle 1220",
-   "detail": "Panel vote filed for cycle 1220 (posted by job lead).",
-   "currentTask": "Panel vote filed for cycle 1220",
-   "lastHeartbeat": "2026-12-03T11:49:00.000Z",
-   "observedAt": "2026-12-03T11:49:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "cse-qc-evening-1930",
@@ -4369,6 +4369,34 @@
    "observedAt": "2026-12-02T11:20:00.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
+  },
+  {
+   "agentId": "crt-judge-s3",
+   "name": "CRT S3 judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CRT-S3 blind judge",
+   "detail": "CRT-S3 judged: B wins 8.50 vs 8.25. (carried by cycle lead)",
+   "currentTask": "CRT-S3 blind judging filed",
+   "lastHeartbeat": "2026-12-02T11:20:00.000Z",
+   "observedAt": "2026-12-02T11:20:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "chatsuki-scout-cycle",
+   "name": "Chatsuki Scout",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki scout cycle 6",
+   "detail": "Cycle 6 clean: 0 Blockers, 0 Majors, known Minor plus 6 Nits unchanged. Final cycle, scout stopped by owner order.",
+   "currentTask": "Cycle 6 complete, final cycle, scout stopped by owner order",
+   "lastHeartbeat": "2026-12-02T11:08:00.000Z",
+   "observedAt": "2026-12-02T11:08:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   }
  ]
 }
