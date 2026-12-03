@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T05:56:20.000Z",
- "summary": "Improvement cycle 1187 running: tracker re-verification.",
+ "generatedAt": "2026-12-03T06:02:00.000Z",
+ "summary": "GT-306 build in progress: facts modules and migration 016 first.",
  "agents": [
   {
    "agentId": null,
@@ -983,18 +983,18 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
+   "agentId": "gt-306-coordinator",
+   "name": "gt-306-coordinator",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Ghostname Team Improvement Cycle 1187",
-   "detail": "Cycle 1187 started: re-verifying tracker (59/14/6 expected), no non-deferred pick, no routing check due.",
-   "currentTask": "Cycle 1187: tracker re-verification, no validation pick expected",
-   "lastHeartbeat": "2026-12-03T05:56:20.000Z",
-   "observedAt": "2026-12-03T05:56:20.000Z",
+   "title": "GT-306 Chatsuki desk slugs, deposit reference, failure logging, shared facts",
+   "detail": "Repo exploration done. Building: businessFacts modules, migration 016 (slug + payment fields + owner RPC), then desk, dashboard, logging.",
+   "currentTask": "Building businessFacts modules and migration 016",
+   "lastHeartbeat": "2026-12-03T06:02:00.000Z",
+   "observedAt": "2026-12-03T06:02:00.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
+   "category": "chatsuki"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2986,17 +2986,31 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404, expected).",
+   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts sent.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-03T05:52:00.000Z",
-   "observedAt": "2026-12-03T05:52:00.000Z",
+   "lastHeartbeat": "2026-12-03T05:57:30.000Z",
+   "observedAt": "2026-12-03T05:57:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team Improvement Cycle 1187",
+   "detail": "Cycle 1187 complete: no validation pick, tracker verified 59 validated, 14 flagged, 6 unvalidated; scoreboard unchanged.",
+   "currentTask": "Cycle 1187 complete: no validation pick, tracker verified 59/14/6",
+   "lastHeartbeat": "2026-12-03T05:57:10.000Z",
+   "observedAt": "2026-12-03T05:57:10.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "gt-303-coordinator",
@@ -4352,20 +4366,6 @@
    "detail": "SA-R3 generic done: 3,569 bytes, 625 words, 48s. Posted by parent in cycle completion snapshot.",
    "currentTask": "SA-R3 generic deliverable done",
    "lastHeartbeat": "2026-12-02T09:38:20.000Z",
-   "observedAt": "2026-12-02T09:41:19.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
-  },
-  {
-   "agentId": "team-subscriptions-auditor",
-   "name": "SA-R3 specialist solver",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "SA-R3 specialist solver",
-   "detail": "SA-R3 specialist done: 5,496 bytes, 938 words, 89s. Posted by parent in cycle completion snapshot.",
-   "currentTask": "SA-R3 specialist deliverable done",
-   "lastHeartbeat": "2026-12-02T09:38:55.000Z",
    "observedAt": "2026-12-02T09:41:19.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
