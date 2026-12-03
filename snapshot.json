@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T04:21:00.000Z",
- "summary": "CSE Quick Check 12:15 done: Reel C1-A004 live at https://www.facebook.com/reel/1196330489624457/; morning answer C1-N006 dropped on Page post and both live group copies. Video batch 2 is due from Dec 4.",
+ "generatedAt": "2026-12-03T04:22:00.000Z",
+ "summary": "Chatsuki lead alert check completed: 0 new leads, no alerts sent.",
  "agents": [
   {
    "agentId": null,
@@ -2929,6 +2929,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran clean, exit 0: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete, no new leads",
+   "lastHeartbeat": "2026-12-03T04:22:00.000Z",
+   "observedAt": "2026-12-03T04:22:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "cse-qc-reel-1215",
    "name": "CSE Quick Check Reel 12:15",
    "role": "poster",
@@ -2941,20 +2955,6 @@
    "observedAt": "2026-12-03T04:21:00.000Z",
    "needsUser": false,
    "category": "cse-reviewer"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-03T04:17:06.000Z",
-   "observedAt": "2026-12-03T04:17:06.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-improvement-cycle",
