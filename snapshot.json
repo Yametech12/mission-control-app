@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-03T11:16:19.000Z",
- "summary": "Ghostname Team improvement cycle 1217 done: no validation pick available; tracker verified 59 validated, 14 flagged, 6 unvalidated.",
+ "generatedAt": "2026-12-03T11:17:02.000Z",
+ "summary": "Chatsuki lead alert check completed: 0 new leads.",
  "agents": [
+  {
+   "agentId": null,
+   "name": "Uplika TikTok MSM watch",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Uplika TikTok MSM watch",
+   "detail": "TikTok target failed with tiktok_creator_cap (platform cap full). Uplika stays on hourly retry until the 23:42 PHT cutoff.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-03T11:13:36.000Z",
+   "needsUser": false,
+   "category": "Clipping"
+  },
   {
    "agentId": null,
    "name": "Chatsuki x Manus keep-alive exchange",
@@ -9,10 +23,10 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: device_browser offline; 2 consecutive failures, last success 17:38 PHT. Retries automatically once the device is back online.",
+   "detail": "Failed at 19:03 PHT: owner browser unavailable, no windows open. 387th consecutive blocked run; queue unchanged, next item is vertical copy drafts.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-03T09:54:38.000Z",
+   "observedAt": "2026-12-03T11:03:08.000Z",
    "needsUser": true,
    "category": "Chatsuki"
   },
@@ -23,11 +37,11 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Whop Townhall product posts",
-   "detail": "120 consecutive failures; blocked since Nov 3 by account_action_required on the WhatsApp chat it posts to. No successful run since Nov 3.",
+   "detail": "120 consecutive failures; last run failed with spawn error binding_retired and the WhatsApp delivery chat is blocked with account action required.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-03T08:35:21.000Z",
-   "needsUser": true,
+   "needsUser": false,
    "category": "Whop"
   },
   {
@@ -121,7 +135,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Google Drive",
-   "detail": "29 consecutive failures; last run Dec 2 failed with no recorded reason, last success Nov 4. Daily backup is not completing.",
+   "detail": "29 consecutive failures; last run failed with spawn error binding_retired. Last success was Nov 4, 2026.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-02T15:26:47.000Z",
@@ -2943,6 +2957,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404 notes).",
+   "currentTask": "Chatsuki lead alert check done",
+   "lastHeartbeat": "2026-12-03T11:17:02.000Z",
+   "observedAt": "2026-12-03T11:17:02.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Team Improvement Cycle",
    "role": "coordinator",
@@ -4327,20 +4355,6 @@
    "observedAt": "2026-12-02T11:08:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-crt-s3-generic",
-   "name": "CRT-S3 Generic Solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CRT-S3 generic solver",
-   "detail": "Posted by the cycle parent: CRT-S3 generic record 17,052 bytes, 2,735 words, 188s; sandbox removed, no leftover process.",
-   "currentTask": "CRT-S3 generic drill complete",
-   "lastHeartbeat": "2026-12-02T11:01:31.000Z",
-   "observedAt": "2026-12-02T11:01:31.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   }
  ]
 }
