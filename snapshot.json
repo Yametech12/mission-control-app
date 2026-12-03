@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T07:32:00.000Z",
- "summary": "Chatsuki lead alert check done: no new leads.",
+ "generatedAt": "2026-12-03T07:38:00.000Z",
+ "summary": "Ghostname Team improvement cycle 1197 complete: no validation pick available.",
  "agents": [
   {
    "agentId": null,
@@ -2957,32 +2957,32 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "No new leads; 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Lead check complete",
-   "lastHeartbeat": "2026-12-03T07:32:00.000Z",
-   "observedAt": "2026-12-03T07:32:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
    "agentId": "team-improvement-cycle",
    "name": "Ghostname Team Improvement Cycle",
    "role": "coordinator",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Ghostname Team Improvement Cycle 1196",
-   "detail": "Cycle 1196 done: no validation pick, tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set); no routing check due; scoreboard unchanged.",
-   "currentTask": "Cycle 1196 done: no validation pick, tracker verified 59/14/6",
-   "lastHeartbeat": "2026-12-03T07:26:41.000Z",
-   "observedAt": "2026-12-03T07:26:41.000Z",
+   "title": "Improvement cycle 1197",
+   "detail": "Cycle 1197 done: no validation pick, tracker verified 59/14/6, deferred set only, scoreboard unchanged.",
+   "currentTask": "Cycle 1197 done: no pick, tracker verified 59/14/6",
+   "lastHeartbeat": "2026-12-03T07:38:00.000Z",
+   "observedAt": "2026-12-03T07:38:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran OK: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-03T07:37:00.000Z",
+   "observedAt": "2026-12-03T07:37:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "team-improvement-cycle-panel",
