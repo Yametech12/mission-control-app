@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T12:47:00.000Z",
- "summary": "Ghostname Team improvement cycle 1225: 217th routing check in progress, panel voting on 5 fresh Dec 3 legs.",
+ "generatedAt": "2026-12-03T12:56:25.000Z",
+ "summary": "Cycle 1226 in progress: tracker re-verification, no validation pick expected.",
  "agents": [
   {
    "agentId": null,
@@ -988,25 +988,11 @@
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Ghostname Team improvement cycle 1225",
-   "detail": "Cycle 1225 routing check running: 5 fresh Dec 3 legs sealed, Coordinator picks filed, panel voting now.",
-   "currentTask": "217th routing check, cycle 1225: panel voting on 5 fresh Dec 3 legs",
-   "lastHeartbeat": "2026-12-03T12:47:00.000Z",
-   "observedAt": "2026-12-03T12:47:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "team-improvement-cycle-panel",
-   "name": "Routing Check Panel (8 leads)",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Routing check panel, cycle 1225",
-   "detail": "Panel voting on cycle 1225 routing legs (posted by job lead; panel item carried).",
-   "currentTask": "Voting on 5 routing legs from ROSTER_INDEX.md triggers only",
-   "lastHeartbeat": "2026-12-03T12:47:00.000Z",
-   "observedAt": "2026-12-03T12:47:00.000Z",
+   "title": "Ghostname Team Improvement Cycle 1226",
+   "detail": "Cycle 1226 started: tracker re-verification, no validation pick expected, 218th routing check due cycle 1230.",
+   "currentTask": "Cycle 1226: verify tracker, no validation pick expected",
+   "lastHeartbeat": "2026-12-03T12:56:25.000Z",
+   "observedAt": "2026-12-03T12:56:25.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
   },
@@ -2999,16 +2985,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle-panel",
+   "name": "Routing Check Panel (8 leads)",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check panel, cycle 1225",
+   "detail": "Panel done on cycle 1225 routing legs: 5 of 5 matched (posted by job lead; panel item carried).",
+   "currentTask": "Panel voting complete: 5 of 5 matched the Coordinator",
+   "lastHeartbeat": "2026-12-03T12:53:00.000Z",
+   "observedAt": "2026-12-03T12:53:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-03T12:47:05.000Z",
-   "observedAt": "2026-12-03T12:47:05.000Z",
+   "detail": "Check complete, exit 0: 0 new leads, 0 alerts sent. Booking and order feeds skipped (404, expected).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-03T12:52:30.000Z",
+   "observedAt": "2026-12-03T12:52:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4383,20 +4383,6 @@
    "observedAt": "2026-12-02T11:20:00.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "chatsuki-scout-cycle",
-   "name": "Chatsuki Scout",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki scout cycle 6",
-   "detail": "Cycle 6 clean: 0 Blockers, 0 Majors, known Minor plus 6 Nits unchanged. Final cycle, scout stopped by owner order.",
-   "currentTask": "Cycle 6 complete, final cycle, scout stopped by owner order",
-   "lastHeartbeat": "2026-12-02T11:08:00.000Z",
-   "observedAt": "2026-12-02T11:08:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   }
  ]
 }
