@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-03T04:40:38.000Z",
- "summary": "Ghostname Team improvement cycle 1181 complete: no validation pick available, tracker verified 59/14/6, scoreboard unchanged.",
+ "generatedAt": "2026-12-03T04:48:00.000Z",
+ "summary": "GT-300 blocked before commit: edits done and tests pass, but a system execution-risk notice bars git/deploy steps in the repo without the user go-ahead",
  "agents": [
+  {
+   "agentId": "gt-300-coordinator",
+   "name": "gt-300-coordinator",
+   "role": "coordinator",
+   "agentStatus": "error",
+   "status": "attention",
+   "title": "GT-300 Chatsuki landing copy fixes",
+   "detail": "Blocked: copy edits applied, tests 282/282 pass, tsc clean, but commit/push/deploy are on hold. An exec result failed a system execution-risk check; git steps in this repo need the user go-ahead.",
+   "currentTask": "Waiting on user go-ahead for git commit, push, and Vercel deployment",
+   "lastHeartbeat": "2026-12-03T04:48:00.000Z",
+   "observedAt": "2026-12-03T04:48:00.000Z",
+   "needsUser": true,
+   "category": "chatsuki"
+  },
   {
    "agentId": null,
    "name": "Whop Townhall product posts",
@@ -2929,6 +2943,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Lead check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-03T04:42:00.000Z",
+   "observedAt": "2026-12-03T04:42:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Improvement Cycle",
    "role": "coordinator",
@@ -2941,20 +2969,6 @@
    "observedAt": "2026-12-03T04:40:38.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-12-03T04:37:00.000Z",
-   "observedAt": "2026-12-03T04:37:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-improvement-cycle-panel",
