@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T12:17:00.000Z",
- "summary": "Chatsuki lead alert check: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-12-03T12:26:14.000Z",
+ "summary": "Ghostname Team improvement cycle 1223 started: tracker re-verification, no validation pick available.",
  "agents": [
   {
    "agentId": null,
@@ -981,6 +981,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "team-improvement-cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1223",
+   "detail": "Cycle 1223 started 20:26 PHT: re-verifying tracker 59/14/6, no non-deferred pick, no routing check due.",
+   "currentTask": "Re-verifying tracker and filing cycle 1223 records",
+   "lastHeartbeat": "2026-12-03T12:26:14.000Z",
+   "observedAt": "2026-12-03T12:26:14.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2963,26 +2977,12 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check complete, no new leads",
-   "lastHeartbeat": "2026-12-03T12:17:00.000Z",
-   "observedAt": "2026-12-03T12:17:00.000Z",
+   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404) by script.",
+   "currentTask": "Lead alert check complete: 0 new leads",
+   "lastHeartbeat": "2026-12-03T12:22:00.000Z",
+   "observedAt": "2026-12-03T12:22:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1222",
-   "detail": "Cycle 1222 done: no validation pick, tracker re-verified 59/14/6, deferred set unchanged, no routing check due.",
-   "currentTask": "Cycle 1222 complete",
-   "lastHeartbeat": "2026-12-03T12:16:42.000Z",
-   "observedAt": "2026-12-03T12:16:42.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "team-improvement-cycle-panel",
@@ -4355,6 +4355,20 @@
    "observedAt": "2026-12-02T11:08:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-crt-s3-generic",
+   "name": "CRT-S3 Generic Solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CRT-S3 generic solver",
+   "detail": "Posted by the cycle parent: CRT-S3 generic record 17,052 bytes, 2,735 words, 188s; sandbox removed, no leftover process.",
+   "currentTask": "CRT-S3 generic drill complete",
+   "lastHeartbeat": "2026-12-02T11:01:31.000Z",
+   "observedAt": "2026-12-02T11:01:31.000Z",
+   "needsUser": false,
+   "category": "ghostnames-team"
   }
  ]
 }
