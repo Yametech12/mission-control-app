@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T22:36:34.000Z",
- "summary": "CSE Quick Check 06:30 done: Verbal C1-V021 live on the Page, but the 513337446962423 group copy was removed within minutes, so the second group copy was skipped per the stop rule.",
+ "generatedAt": "2026-12-03T22:37:30.000Z",
+ "summary": "Cycle 1273 done: no validation pick; tracker verified 59/14/6; scoreboard unchanged; 227th routing check on cycle 1275.",
  "agents": [
   {
    "agentId": null,
@@ -981,20 +981,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team Improvement Cycle 1273",
-   "detail": "Cycle 1273 starting: tracker re-verification, scoreboard expected 59/14/6, no non-deferred pick.",
-   "currentTask": "Cycle 1273: re-verify tracker state, no validation pick expected",
-   "lastHeartbeat": "2026-12-03T22:36:30.000Z",
-   "observedAt": "2026-12-03T22:36:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2971,16 +2957,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team Improvement Cycle 1273",
+   "detail": "Cycle 1273 done: no validation pick available; tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set); scoreboard unchanged; next routing check cycle 1275.",
+   "currentTask": "Cycle 1273 complete: no validation pick, tracker re-verified 59/14/6",
+   "lastHeartbeat": "2026-12-03T22:37:30.000Z",
+   "observedAt": "2026-12-03T22:37:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-03T22:32:00.000Z",
-   "observedAt": "2026-12-03T22:32:00.000Z",
+   "detail": "06:36 PHT run done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-03T22:37:00.000Z",
+   "observedAt": "2026-12-03T22:37:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4351,20 +4351,6 @@
    "title": "CRT-S2 blind judge",
    "detail": "CRT-S2 judged: A wins 8.50 vs 7.25. (carried by cycle lead)",
    "currentTask": "CRT-S2 blind judging filed",
-   "lastHeartbeat": "2026-12-02T11:20:00.000Z",
-   "observedAt": "2026-12-02T11:20:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "crt-judge-s3",
-   "name": "CRT S3 judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CRT-S3 blind judge",
-   "detail": "CRT-S3 judged: B wins 8.50 vs 8.25. (carried by cycle lead)",
-   "currentTask": "CRT-S3 blind judging filed",
    "lastHeartbeat": "2026-12-02T11:20:00.000Z",
    "observedAt": "2026-12-02T11:20:00.000Z",
    "needsUser": false,
