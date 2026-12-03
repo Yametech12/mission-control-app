@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T00:12:30.000Z",
- "summary": "Chatsuki lead alert check done: no new leads.",
+ "generatedAt": "2026-12-03T00:16:36.000Z",
+ "summary": "Cycle 1158 complete: no validation pick available, scoreboard 59/14/6 unchanged, 204th routing check on cycle 1160.",
  "agents": [
   {
    "agentId": null,
@@ -9,12 +9,26 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: owner Chrome with Manus session unavailable, no windows open. 323rd consecutive blocked run; no Manus read or message pasted.",
+   "detail": "Blocked: owner device browser unavailable, no Manus session reachable. 325th consecutive blocked run; queue item 2 unfinished. Owner must open Chrome with Manus signed in.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-02T23:05:34.000Z",
+   "observedAt": "2026-12-02T23:51:59.000Z",
    "needsUser": true,
    "category": "Chatsuki"
+  },
+  {
+   "agentId": null,
+   "name": "Whop Townhall product posts",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Whop Townhall product posts",
+   "detail": "Blocked: destination chat can no longer receive results; 118 consecutive failures. Last success Nov 3. Delivery must be restored or moved before posts resume.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-02T20:35:21.000Z",
+   "needsUser": true,
+   "category": "Whop"
   },
   {
    "agentId": null,
@@ -29,20 +43,6 @@
    "observedAt": "2026-12-02T18:16:19.000Z",
    "needsUser": true,
    "category": "Telegram"
-  },
-  {
-   "agentId": null,
-   "name": "1-week training sprint daily checkpoint",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "1-week training sprint daily checkpoint",
-   "detail": "Last run failed Dec 2, 08:10:23 PHT after succeeding Dec 1; no reason recorded. Next checkpoint is today at 08:04:31 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-02T18:16:19.000Z",
-   "needsUser": false,
-   "category": "Trading"
   },
   {
    "agentId": null,
@@ -79,7 +79,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Google Drive",
-   "detail": "Failed 29 times in a row. Last failure was a spawn error: message admission authority unavailable, binding retired. Next run is tonight at 23:30 PHT.",
+   "detail": "29 consecutive failures; last run Dec 2 at 23:26 PHT failed with no recorded reason. Last success Nov 4.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-02T15:26:47.000Z",
@@ -88,31 +88,17 @@
   },
   {
    "agentId": null,
-   "name": "Whop Townhall product posts",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Whop Townhall product posts",
-   "detail": "Blocked: delivery chat can no longer receive results (account_action_required). 117 consecutive failures; last success Nov 3.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-02T14:35:21.000Z",
-   "needsUser": true,
-   "category": "whop"
-  },
-  {
-   "agentId": null,
    "name": "Epimetheus Supabase keep-alive",
    "role": null,
    "agentStatus": null,
    "status": "attention",
    "title": "Epimetheus Supabase keep-alive",
-   "detail": "Failed 10 consecutive times; last run failed Dec 2 19:05 PHT and last success was Nov 2. No reason recorded.",
+   "detail": "10 consecutive failures; last run Dec 2 at 19:05 PHT failed with no recorded reason. Last success Nov 2.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-02T11:05:58.000Z",
    "needsUser": false,
-   "category": "epimetheus"
+   "category": "Epimetheus"
   },
   {
    "agentId": "sprint-day5-test-read",
@@ -2949,10 +2935,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done, exit 0: 0 new leads, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Lead check complete",
-   "lastHeartbeat": "2026-12-03T00:12:30.000Z",
-   "observedAt": "2026-12-03T00:12:30.000Z",
+   "detail": "Check complete: 0 new leads, no alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-03T00:17:30.000Z",
+   "observedAt": "2026-12-03T00:17:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -2962,11 +2948,11 @@
    "role": "coordinator",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Ghostname Team Improvement Cycle",
-   "detail": "Cycle 1157 done: no validation pick, tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set). No card touched. Next: 204th routing check on cycle 1160.",
-   "currentTask": "Cycle 1157 complete: no validation pick, tracker verified 59/14/6",
-   "lastHeartbeat": "2026-12-03T00:08:00.000Z",
-   "observedAt": "2026-12-03T00:08:00.000Z",
+   "title": "Ghostname Team Improvement Cycle 1158",
+   "detail": "Cycle 1158 done: no validation pick, tracker verified 59 validated, 14 flagged, 6 unvalidated of 79, deferred set only, scoreboard unchanged.",
+   "currentTask": "Cycle 1158 complete, no validation pick available",
+   "lastHeartbeat": "2026-12-03T00:16:36.000Z",
+   "observedAt": "2026-12-03T00:16:36.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   },
