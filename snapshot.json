@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T16:42:00.000Z",
- "summary": "Chatsuki lead check completed: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-12-03T16:46:49.000Z",
+ "summary": "Chatsuki lead alert check ran 00:46 PHT: 0 new leads, exit 0.",
  "agents": [
   {
    "agentId": null,
@@ -2957,6 +2957,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran 00:46 PHT, exit 0: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete, no new leads",
+   "lastHeartbeat": "2026-12-03T16:46:49.000Z",
+   "observedAt": "2026-12-03T16:46:49.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Team Improvement Cycle",
    "role": "coordinator",
@@ -4337,20 +4351,6 @@
    "title": "CRT-S1 blind judge",
    "detail": "CRT-S1 judged: B wins 8.75 vs 8.25. (carried by cycle lead)",
    "currentTask": "CRT-S1 blind judging filed",
-   "lastHeartbeat": "2026-12-02T11:20:00.000Z",
-   "observedAt": "2026-12-02T11:20:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "crt-judge-s2",
-   "name": "CRT S2 judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CRT-S2 blind judge",
-   "detail": "CRT-S2 judged: A wins 8.50 vs 7.25. (carried by cycle lead)",
-   "currentTask": "CRT-S2 blind judging filed",
    "lastHeartbeat": "2026-12-02T11:20:00.000Z",
    "observedAt": "2026-12-02T11:20:00.000Z",
    "needsUser": false,
