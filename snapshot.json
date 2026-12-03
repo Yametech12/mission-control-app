@@ -1,21 +1,7 @@
 {
- "generatedAt": "2026-12-03T04:16:35.000Z",
- "summary": "Cycle 1179 running: tracker re-verification, no validation pick expected.",
+ "generatedAt": "2026-12-03T04:21:00.000Z",
+ "summary": "CSE Quick Check 12:15 done: Reel C1-A004 live at https://www.facebook.com/reel/1196330489624457/; morning answer C1-N006 dropped on Page post and both live group copies. Video batch 2 is due from Dec 4.",
  "agents": [
-  {
-   "agentId": null,
-   "name": "Chatsuki x Manus keep-alive exchange",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: 340th consecutive blocked run. No owner Chrome device profile or open browser windows found, so Manus thread cannot be read. Queue item 2 unchanged.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-03T03:09:34.000Z",
-   "needsUser": true,
-   "category": "Chatsuki"
-  },
   {
    "agentId": null,
    "name": "Whop Townhall product posts",
@@ -23,12 +9,40 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Whop Townhall product posts",
-   "detail": "Attention: 118 consecutive failures; last success Nov 3. Blocked because the WhatsApp chat it posts to needs account action.",
+   "detail": "119 consecutive failures; blocked because the WhatsApp chat it posts to can no longer receive results. Last success Nov 3.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-03T02:16:31.000Z",
+   "observedAt": "2026-12-03T04:16:52.000Z",
    "needsUser": true,
    "category": "Whop"
+  },
+  {
+   "agentId": null,
+   "name": "TG session watchdog",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "TG session watchdog",
+   "detail": "121 consecutive failures; blocked because the WhatsApp chat it posts to can no longer receive results. Last success Oct 6.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-03T04:16:52.000Z",
+   "needsUser": true,
+   "category": "Telegram"
+  },
+  {
+   "agentId": null,
+   "name": "Chatsuki x Manus keep-alive exchange",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Chatsuki x Manus keep-alive exchange",
+   "detail": "350th consecutive blocked run: owner's Chrome with the Manus session is unavailable, so the queue is unchanged (next item: vertical copy drafts).",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-03T04:04:35.000Z",
+   "needsUser": true,
+   "category": "Chatsuki"
   },
   {
    "agentId": null,
@@ -43,20 +57,6 @@
    "observedAt": "2026-12-03T02:16:31.000Z",
    "needsUser": false,
    "category": "Epimetheus"
-  },
-  {
-   "agentId": null,
-   "name": "TG session watchdog",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "TG session watchdog",
-   "detail": "121 consecutive failures; blocked because the WhatsApp chat it posts to can no longer receive results. Last success Oct 6.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-03T01:46:38.000Z",
-   "needsUser": true,
-   "category": "Automation"
   },
   {
    "agentId": null,
@@ -107,7 +107,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Google Drive",
-   "detail": "29 consecutive failures; last run Dec 2 failed before finishing with a platform spawn error (binding_retired). Last success Nov 4.",
+   "detail": "29 consecutive failures; last run Dec 2 failed with no recorded reason and last success was Nov 4. Next run 23:30 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-02T15:26:47.000Z",
@@ -953,34 +953,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "cse-qc-reel-1215",
-   "name": "CSE Quick Check Reel 12:15",
-   "role": "poster",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "CSE Quick Check 12:15 Reel",
-   "detail": "Reel C1-A004 live; morning answer C1-N006 dropped on Page; group drops in browser session.",
-   "currentTask": "Group answer drops via shared browser session",
-   "lastHeartbeat": "2026-12-03T04:20:00.000Z",
-   "observedAt": "2026-12-03T04:20:00.000Z",
-   "needsUser": false,
-   "category": "cse-reviewer"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1179",
-   "detail": "Cycle 1179 started: tracker re-verify, no non-deferred pick expected, 208th routing check due cycle 1180.",
-   "currentTask": "Cycle 1179: verify tracker state, no validation pick",
-   "lastHeartbeat": "2026-12-03T04:16:35.000Z",
-   "observedAt": "2026-12-03T04:16:35.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2957,18 +2929,46 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "cse-qc-reel-1215",
+   "name": "CSE Quick Check Reel 12:15",
+   "role": "poster",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CSE Quick Check 12:15 Reel",
+   "detail": "Reel C1-A004 live (Public, ready); morning answer C1-N006 dropped on Page + 2 group copies, all verified as CSE Page.",
+   "currentTask": "Done: reel live, morning answer dropped on Page and groups",
+   "lastHeartbeat": "2026-12-03T04:21:00.000Z",
+   "observedAt": "2026-12-03T04:21:00.000Z",
+   "needsUser": false,
+   "category": "cse-reviewer"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-03T04:12:30.000Z",
-   "observedAt": "2026-12-03T04:12:30.000Z",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-03T04:17:06.000Z",
+   "observedAt": "2026-12-03T04:17:06.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1179",
+   "detail": "Cycle 1179 done: no validation pick, tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set); scoreboard unchanged; 208th routing check due cycle 1180.",
+   "currentTask": "Cycle 1179 complete: no validation pick, tracker verified 59/14/6",
+   "lastHeartbeat": "2026-12-03T04:17:00.000Z",
+   "observedAt": "2026-12-03T04:17:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-improvement-cycle-panel",
@@ -4327,34 +4327,6 @@
    "observedAt": "2026-12-02T09:18:05.000Z",
    "needsUser": false,
    "category": "validation"
-  },
-  {
-   "agentId": "team-subscriptions-auditor",
-   "name": "Subscriptions Auditor specialist solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "SA-R2 specialist solver",
-   "detail": "SA-R2 done: 7,033 bytes, 1,252 words, 39s. Posted by the cycle parent.",
-   "currentTask": "SA-R2 complete",
-   "lastHeartbeat": "2026-12-02T09:18:05.000Z",
-   "observedAt": "2026-12-02T09:18:05.000Z",
-   "needsUser": false,
-   "category": "validation"
-  },
-  {
-   "agentId": "sa-r1-generic",
-   "name": "SA-R1 Generic Solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "SA-R1 generic solver",
-   "detail": "SA-R1 generic done: 5,429 bytes, 922 words, 68s. Posted by cycle parent.",
-   "currentTask": "SA-R1 generic deliverable done",
-   "lastHeartbeat": "2026-12-02T09:10:18.000Z",
-   "observedAt": "2026-12-02T09:12:00.000Z",
-   "needsUser": false,
-   "category": "validation-loop"
   }
  ]
 }
