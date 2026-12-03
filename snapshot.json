@@ -1,21 +1,7 @@
 {
- "generatedAt": "2026-12-03T14:58:00.000Z",
- "summary": "Chatsuki lead alert check failed once (read timeout); next run retries, no alert lost.",
+ "generatedAt": "2026-12-03T15:06:02.000Z",
+ "summary": "Cycle 1237 running: tracker re-verification in progress.",
  "agents": [
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "error",
-   "status": "attention",
-   "title": "Chatsuki lead alert check",
-   "detail": "CHECK FAILED (TimeoutError): read operation timed out; failcount=1. Watermark unchanged; next run retries.",
-   "currentTask": "Check failed on read timeout; failcount=1, next run retries",
-   "lastHeartbeat": "2026-12-03T14:58:00.000Z",
-   "observedAt": "2026-12-03T14:58:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
   {
    "agentId": null,
    "name": "TG session watchdog",
@@ -995,6 +981,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team Improvement Cycle",
+   "detail": "Cycle 1237 running: tracker re-verification, scoreboard expected 59 validated, 14 flagged, 6 unvalidated of 79.",
+   "currentTask": "Cycle 1237: re-verify tracker state, no validation pick expected",
+   "lastHeartbeat": "2026-12-03T15:06:02.000Z",
+   "observedAt": "2026-12-03T15:06:02.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2971,18 +2971,18 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team improvement cycle",
-   "role": "coordinator",
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki Lead Alert",
+   "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Ghostname Team improvement cycle 1236",
-   "detail": "Cycle 1236 done: no validation pick available, tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set); no routing check due; scoreboard unchanged.",
-   "currentTask": "Cycle 1236 complete",
-   "lastHeartbeat": "2026-12-03T14:50:42.000Z",
-   "observedAt": "2026-12-03T14:50:42.000Z",
+   "title": "Chatsuki Lead Alert Check",
+   "detail": "Lead alert check complete: 0 new leads, 0 alerts sent. Booking and order feeds skipped (404).",
+   "currentTask": "Lead alert check complete, no new leads",
+   "lastHeartbeat": "2026-12-03T15:02:30.000Z",
+   "observedAt": "2026-12-03T15:02:30.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
+   "category": "chatsuki"
   },
   {
    "agentId": "team-improvement-cycle-panel",
