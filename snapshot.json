@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T00:48:11.000Z",
- "summary": "Daily Plan B shadow gate check healthy: COLLECTING, 37 of 300 pooled closed trades, 5.66 days elapsed, no verdict fired.",
+ "generatedAt": "2026-12-03T00:55:51.000Z",
+ "summary": "Cycle 1161: Ghostname Team validation loop, no validation pick available",
  "agents": [
   {
    "agentId": null,
@@ -941,18 +941,18 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "cse-page-comment-watch",
-   "name": "cse-page-comment-watch",
-   "role": "monitor",
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "CSE Page comment watch",
-   "detail": "CSE comment watch started: checking Page posts Nov 26-Dec 3 for new comments.",
-   "currentTask": "Checking CSE Page posts Nov 26-Dec 3 for new comments",
-   "lastHeartbeat": "2026-12-03T00:32:05.000Z",
-   "observedAt": "2026-12-03T00:32:05.000Z",
+   "title": "Ghostname Team validation loop cycle 1161",
+   "detail": "Cycle 1161 started: tracker re-verification in progress; 59 validated, 14 flagged, 6 unvalidated (deferred set); no routing check due.",
+   "currentTask": "Cycle 1161: re-verify tracker, no validation pick available",
+   "lastHeartbeat": "2026-12-03T00:55:51.000Z",
+   "observedAt": "2026-12-03T00:55:51.000Z",
    "needsUser": false,
-   "category": "cse-reviewer"
+   "category": "ghostname-team"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2943,32 +2943,32 @@
    "category": "chatsuki"
   },
   {
+   "agentId": "cse-page-comment-watch",
+   "name": "cse-page-comment-watch",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CSE Page comment watch",
+   "detail": "CSE comment watch done: 1 new comment hearted and replied (CuriousCranberry5928, train Quick Check #18), no payment claims or order intent.",
+   "currentTask": "Run complete: 1 comment hearted and replied, no flags",
+   "lastHeartbeat": "2026-12-03T00:52:05.000Z",
+   "observedAt": "2026-12-03T00:52:05.000Z",
+   "needsUser": false,
+   "category": "cse-reviewer"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new leads, 0 alerts sent. Booking and order feeds skipped (404).",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404 notes).",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-03T00:47:15.000Z",
-   "observedAt": "2026-12-03T00:47:15.000Z",
+   "lastHeartbeat": "2026-12-03T00:52:00.000Z",
+   "observedAt": "2026-12-03T00:52:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle",
-   "detail": "Cycle 1160 done: 204th routing check 4 of 5. F6 file-vs-file discrepancy reopened (28 vs 37). Scoreboard 59/14/6.",
-   "currentTask": "Cycle 1160 complete: 204th routing check scored 4 of 5",
-   "lastHeartbeat": "2026-12-03T00:43:45.000Z",
-   "observedAt": "2026-12-03T00:43:45.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-improvement-cycle-panel",
