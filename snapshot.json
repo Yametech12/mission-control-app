@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T01:56:10.000Z",
- "summary": "Ghostname Team improvement cycle 1166 running.",
+ "generatedAt": "2026-12-03T01:57:00.000Z",
+ "summary": "Chatsuki lead alert check: 0 new leads, 0 alerts sent.",
  "agents": [
   {
    "agentId": null,
@@ -953,20 +953,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "team-improvement-cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1166",
-   "detail": "Cycle 1166 started: tracker re-verify, no validation pick expected, 206th routing check due cycle 1170.",
-   "currentTask": "Cycle 1166: re-verify tracker 59/14/6, no pick, no routing check",
-   "lastHeartbeat": "2026-12-03T01:56:10.000Z",
-   "observedAt": "2026-12-03T01:56:10.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "gt-299-coordinator",
@@ -2991,12 +2977,26 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new leads, 0 alerts sent. Booking/order feeds skipped (HTTP 404).",
-   "currentTask": "Lead check complete",
-   "lastHeartbeat": "2026-12-03T01:53:00.000Z",
-   "observedAt": "2026-12-03T01:53:00.000Z",
+   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-03T01:57:00.000Z",
+   "observedAt": "2026-12-03T01:57:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "team-improvement-cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1166",
+   "detail": "Cycle 1166 done: tracker verified 59/14/6, no validation pick, no routing check due; scoreboard unchanged; 206th routing check on cycle 1170.",
+   "currentTask": "Cycle 1166 complete",
+   "lastHeartbeat": "2026-12-03T01:56:49.000Z",
+   "observedAt": "2026-12-03T01:56:49.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-systems-builder",
@@ -4369,20 +4369,6 @@
    "observedAt": "2026-12-02T09:03:42.000Z",
    "needsUser": false,
    "category": "Thesis"
-  },
-  {
-   "agentId": "shadow-army-thesis-scout-r7",
-   "name": "shadow-army-thesis-scout-r7",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Thesis Scout Round 7",
-   "detail": "Completed: thesis-scout-r7-20-2026-12-02.md, 77,399 bytes, 20 candidates, all datasets web-verified, 0 title collisions, 0 em or en dashes.",
-   "currentTask": "Round 7 scout report delivered",
-   "lastHeartbeat": "2026-12-02T09:03:32.000Z",
-   "observedAt": "2026-12-02T09:03:32.000Z",
-   "needsUser": false,
-   "category": "shadow-army"
   }
  ]
 }
