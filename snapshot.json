@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T22:29:19.000Z",
- "summary": "CSE Quick Check 06:30 run in progress: Verbal C1-V021 poster built and verified, Page post pending.",
+ "generatedAt": "2026-12-03T22:36:34.000Z",
+ "summary": "CSE Quick Check 06:30 done: Verbal C1-V021 live on the Page, but the 513337446962423 group copy was removed within minutes, so the second group copy was skipped per the stop rule.",
  "agents": [
   {
    "agentId": null,
@@ -29,6 +29,20 @@
    "observedAt": "2026-12-04T06:35:21.000Z",
    "needsUser": true,
    "category": "Operations"
+  },
+  {
+   "agentId": "cse-quick-check-6h",
+   "name": "CSE Quick Check 06:30",
+   "role": "poster",
+   "agentStatus": "offline",
+   "status": "attention",
+   "title": "CSE Quick Check 06:30",
+   "detail": "Dec 4 06:30 done. Verbal C1-V021 live on Page; group 513337446962423 copy removed, 832426539069120 skipped per stop rule.",
+   "currentTask": "Dec 4 Verbal C1-V021 posted; group copy removed, stop rule applied",
+   "lastHeartbeat": "2026-12-03T22:36:34.000Z",
+   "observedAt": "2026-12-03T22:36:34.000Z",
+   "needsUser": false,
+   "category": "cse-reviewer"
   },
   {
    "agentId": null,
@@ -969,18 +983,18 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "cse-quick-check-6h",
-   "name": "CSE Quick Check 06:30",
-   "role": "poster",
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "CSE Quick Check 06:30",
-   "detail": "Dec 4 06:30 run started. Verbal C1-V021 poster built and verified; posting to CSE Page next.",
-   "currentTask": "Posting Dec 4 Verbal C1-V021 Quick Check as CSE Page",
-   "lastHeartbeat": "2026-12-03T22:29:19.000Z",
-   "observedAt": "2026-12-03T22:29:19.000Z",
+   "title": "Ghostname Team Improvement Cycle 1273",
+   "detail": "Cycle 1273 starting: tracker re-verification, scoreboard expected 59/14/6, no non-deferred pick.",
+   "currentTask": "Cycle 1273: re-verify tracker state, no validation pick expected",
+   "lastHeartbeat": "2026-12-03T22:36:30.000Z",
+   "observedAt": "2026-12-03T22:36:30.000Z",
    "needsUser": false,
-   "category": "cse-reviewer"
+   "category": "ghostname-team"
   },
   {
    "agentId": "gt-297-coordinator",
@@ -2963,26 +2977,12 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done 06:26 PHT: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-03T22:28:00.000Z",
-   "observedAt": "2026-12-03T22:28:00.000Z",
+   "detail": "Check complete: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-03T22:32:00.000Z",
+   "observedAt": "2026-12-03T22:32:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1272",
-   "detail": "Cycle 1272 done: no validation pick available, tracker verified 59/14/6, no routing check due, scoreboard unchanged.",
-   "currentTask": "Cycle 1272 complete: no validation pick, scoreboard 59/14/6",
-   "lastHeartbeat": "2026-12-03T22:19:11.000Z",
-   "observedAt": "2026-12-03T22:19:11.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-improvement-cycle-panel",
@@ -4351,6 +4351,20 @@
    "title": "CRT-S2 blind judge",
    "detail": "CRT-S2 judged: A wins 8.50 vs 7.25. (carried by cycle lead)",
    "currentTask": "CRT-S2 blind judging filed",
+   "lastHeartbeat": "2026-12-02T11:20:00.000Z",
+   "observedAt": "2026-12-02T11:20:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "crt-judge-s3",
+   "name": "CRT S3 judge",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CRT-S3 blind judge",
+   "detail": "CRT-S3 judged: B wins 8.50 vs 8.25. (carried by cycle lead)",
+   "currentTask": "CRT-S3 blind judging filed",
    "lastHeartbeat": "2026-12-02T11:20:00.000Z",
    "observedAt": "2026-12-02T11:20:00.000Z",
    "needsUser": false,
