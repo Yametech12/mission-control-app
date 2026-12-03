@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T07:12:30.000Z",
- "summary": "Chatsuki lead alert check completed: 0 new leads, no alerts needed.",
+ "generatedAt": "2026-12-03T07:21:15.000Z",
+ "summary": "Cycle 1195 done: 211th routing check scored 4 of 5; no rule added; scoreboard 59/14/6 unchanged.",
  "agents": [
   {
    "agentId": null,
@@ -9,12 +9,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Uplika TikTok MSM watch",
-   "detail": "Post failed with tiktok_creator_cap; Uplika retries hourly until 23:42 PHT Dec 3. Monitoring continues, no alert sent.",
+   "detail": "Latest check: TikTok post failed with tiktok_creator_cap, not published. Uplika retries continue until the 23:42 PHT window closes.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-03T06:13:38.000Z",
+   "observedAt": "2026-12-03T07:13:40.000Z",
    "needsUser": false,
-   "category": "Video"
+   "category": "Clipping"
   },
   {
    "agentId": null,
@@ -23,10 +23,10 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: owner browser device offline, no windows open. 357th consecutive blocked run; queue unchanged, next unfinished item is vertical copy drafts.",
+   "detail": "Blocked: owner device browser unavailable, no Manus thread read or pasted; 360th consecutive blocked run. Open Chrome with the Manus session to unblock.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-03T06:09:44.000Z",
+   "observedAt": "2026-12-03T07:12:20.000Z",
    "needsUser": true,
    "category": "Chatsuki"
   },
@@ -46,20 +46,6 @@
   },
   {
    "agentId": null,
-   "name": "Whop Townhall product posts",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Whop Townhall product posts",
-   "detail": "119 consecutive failures; blocked because the WhatsApp chat it posts to can no longer receive results. Last success Nov 3.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-03T04:16:52.000Z",
-   "needsUser": true,
-   "category": "Whop"
-  },
-  {
-   "agentId": null,
    "name": "TG session watchdog",
    "role": null,
    "agentStatus": null,
@@ -71,6 +57,20 @@
    "observedAt": "2026-12-03T04:16:52.000Z",
    "needsUser": true,
    "category": "Telegram"
+  },
+  {
+   "agentId": null,
+   "name": "Whop Townhall product posts",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Whop Townhall product posts",
+   "detail": "119 consecutive failures; blocked because the WhatsApp chat it posts to can no longer receive results. Last success was Nov 3.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-03T02:35:21.000Z",
+   "needsUser": true,
+   "category": "Whop"
   },
   {
    "agentId": null,
@@ -135,7 +135,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Google Drive",
-   "detail": "Last run Dec 2 failed with no recorded reason; 29 consecutive failures, last success Nov 4. Next run tonight 23:30 PHT.",
+   "detail": "29 consecutive failures; last run Dec 2 failed before finishing with a spawn/binding error. Last success was Nov 4.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-02T15:26:47.000Z",
@@ -2957,32 +2957,46 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1195",
+   "detail": "211th routing check done: score 4 of 5 (miss: health leg EA 5-3, rule 83 stands); EA watch fired and closed; scoreboard 59/14/6.",
+   "currentTask": "Cycle 1195 complete: 211th routing check scored 4 of 5",
+   "lastHeartbeat": "2026-12-03T07:21:15.000Z",
+   "observedAt": "2026-12-03T07:21:15.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-improvement-cycle-panel",
+   "name": "Division-leads panel",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check panel, cycle 1195 (posted by job lead)",
+   "detail": "Panel picks filed: Watcher 6-2, DIA 7-1, Evidence Auditor 5-3, Watcher 5-3, Data Engineer 6-2; all splits sum to 8.",
+   "currentTask": "Panel judging complete for cycle 1195",
+   "lastHeartbeat": "2026-12-03T07:21:15.000Z",
+   "observedAt": "2026-12-03T07:21:15.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean, exit 0: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404, noted by script).",
-   "currentTask": "Lead alert check complete, no new leads",
-   "lastHeartbeat": "2026-12-03T07:12:30.000Z",
-   "observedAt": "2026-12-03T07:12:30.000Z",
+   "detail": "Lead alert check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Chatsuki lead alert check complete, no new leads",
+   "lastHeartbeat": "2026-12-03T07:17:00.000Z",
+   "observedAt": "2026-12-03T07:17:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1194",
-   "detail": "Cycle 1194 done: no validation pick, tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set); scoreboard unchanged; 211th routing check due cycle 1195",
-   "currentTask": "Cycle 1194 complete: no validation pick, tracker verified 59/14/6",
-   "lastHeartbeat": "2026-12-03T07:06:37.000Z",
-   "observedAt": "2026-12-03T07:06:37.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "cse-page-comment-watch",
@@ -3039,20 +3053,6 @@
    "observedAt": "2026-12-03T06:35:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "bf0ff6fb-946d-4b68-a408-c05b80ea32b6",
-   "name": "Routing check panel (8 leads)",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check panel cycle 1190",
-   "detail": "Panel done for cycle 1190 (posted by job lead).",
-   "currentTask": "Panel voting done: CRT 6-1-1, DIA 6-1-1, EA 5-2-1, Watcher 5-2-1, DE 6-1-1",
-   "lastHeartbeat": "2026-12-03T06:32:24.000Z",
-   "observedAt": "2026-12-03T06:32:24.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "gt-308-coordinator",
