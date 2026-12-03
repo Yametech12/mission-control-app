@@ -1,21 +1,7 @@
 {
- "generatedAt": "2026-12-03T13:12:00.000Z",
- "summary": "Chatsuki lead alert check ran clean: 0 new leads.",
+ "generatedAt": "2026-12-03T13:19:24.000Z",
+ "summary": "1 run active (Shadow Army), 3 items need attention including the blocked Chatsuki-Manus keep-alive, 11 recent completions, and 5 scheduled jobs. No artifact builds or workflow runs were active.",
  "agents": [
-  {
-   "agentId": null,
-   "name": "Uplika TikTok MSM watch",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Uplika TikTok MSM watch",
-   "detail": "TikTok post failed with creator cap error at 20:13 PHT; Uplika continues hourly retries until the 23:42 PHT deadline, so this is not terminal yet.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-03T12:13:42.000Z",
-   "needsUser": false,
-   "category": "Clip publishing"
-  },
   {
    "agentId": null,
    "name": "Chatsuki x Manus keep-alive exchange",
@@ -23,12 +9,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: required device is offline. 2 consecutive failures; last failure 19:52 PHT, last success 19:36 PHT. Retries automatically once the device is back online.",
+   "detail": "Blocked: owner browser/device offline for 394th consecutive run since Nov 29; no Manus thread accessed, queue unchanged.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-03T11:52:51.000Z",
+   "observedAt": "2026-12-03T12:23:18.000Z",
    "needsUser": true,
-   "category": "Chatsuki keep-alive"
+   "category": "Chatsuki"
   },
   {
    "agentId": null,
@@ -121,12 +107,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Google Drive",
-   "detail": "29 consecutive failures with no recorded reason; last run Dec 2, 23:26 PHT failed, last success Nov 4. Next attempt tonight 23:30 PHT.",
+   "detail": "29 consecutive failures; last success Nov 4. Daily backup failed again Dec 2 at 23:26 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-02T15:26:47.000Z",
    "needsUser": false,
-   "category": "Backup"
+   "category": "Operations"
   },
   {
    "agentId": null,
@@ -2963,10 +2949,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check complete: exit 0, 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "detail": "Check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
    "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-03T13:12:00.000Z",
-   "observedAt": "2026-12-03T13:12:00.000Z",
+   "lastHeartbeat": "2026-12-03T13:18:00.000Z",
+   "observedAt": "2026-12-03T13:18:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
