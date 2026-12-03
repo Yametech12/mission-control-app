@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T19:02:00.000Z",
- "summary": "Chatsuki lead alert check ran clean: 0 new lead alerts.",
+ "generatedAt": "2026-12-03T19:10:53.000Z",
+ "summary": "Improvement cycle 1256 started; verifying the 59/14/6 scoreboard with no validation pick expected.",
  "agents": [
   {
    "agentId": null,
@@ -970,15 +970,15 @@
   },
   {
    "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team improvement cycle",
+   "name": "Team Improvement Cycle",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Ghostname Team improvement cycle 1255",
-   "detail": "Cycle 1255 started: 223rd routing check, 5 fresh Dec 4 legs being harvested",
-   "currentTask": "Cycle 1255: 223rd routing check, harvesting 5 fresh legs",
-   "lastHeartbeat": "2026-12-03T19:00:30.000Z",
-   "observedAt": "2026-12-03T19:00:30.000Z",
+   "title": "Ghostname Team Improvement Cycle 1256",
+   "detail": "Cycle 1256 started: tracker re-verify, no validation pick expected, 224th routing check due cycle 1260.",
+   "currentTask": "Cycle 1256: verify tracker, no validation pick expected",
+   "lastHeartbeat": "2026-12-03T19:10:53.000Z",
+   "observedAt": "2026-12-03T19:10:53.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   },
@@ -2901,20 +2901,6 @@
    "category": "validation"
   },
   {
-   "agentId": "team-improvement-cycle-panel",
-   "name": "Division-leads panel",
-   "role": "auditor",
-   "agentStatus": "waiting",
-   "status": "scheduled",
-   "title": "Division-leads panel, cycle 1255",
-   "detail": "Panel item carried by the job lead: 8 leads to score the Coordinator picks (posted by job lead)",
-   "currentTask": "Awaiting tasks.md to name one specialist per task",
-   "lastHeartbeat": "2026-12-03T19:00:30.000Z",
-   "observedAt": "2026-12-03T19:00:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
    "agentId": "gt88-jokoy-posting",
    "name": "clipp-team-poster",
    "role": "poster",
@@ -2972,17 +2958,31 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "Chatsuki lead alert check",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new lead alerts, 0 rows fetched. Booking and order feeds skipped (404).",
+   "detail": "Check ran OK, 0 new leads, 0 rows fetched. No Telegram alert needed.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-03T19:02:00.000Z",
-   "observedAt": "2026-12-03T19:02:00.000Z",
+   "lastHeartbeat": "2026-12-03T19:07:00.000Z",
+   "observedAt": "2026-12-03T19:07:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle-panel",
+   "name": "Division-leads panel",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Division-leads panel, cycle 1255",
+   "detail": "Panel item carried by the job lead: 8 leads filed panel-picks.md for cycle 1255 (posted by job lead)",
+   "currentTask": "Panel picks filed: Watcher, DIA, DIA, QA Tester, Data Engineer",
+   "lastHeartbeat": "2026-12-03T19:06:39.000Z",
+   "observedAt": "2026-12-03T19:06:39.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "cse-page-comment-watch",
@@ -4351,20 +4351,6 @@
    "title": "CRT-S2 blind judge",
    "detail": "CRT-S2 judged: A wins 8.50 vs 7.25. (carried by cycle lead)",
    "currentTask": "CRT-S2 blind judging filed",
-   "lastHeartbeat": "2026-12-02T11:20:00.000Z",
-   "observedAt": "2026-12-02T11:20:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "crt-judge-s3",
-   "name": "CRT S3 judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CRT-S3 blind judge",
-   "detail": "CRT-S3 judged: B wins 8.50 vs 8.25. (carried by cycle lead)",
-   "currentTask": "CRT-S3 blind judging filed",
    "lastHeartbeat": "2026-12-02T11:20:00.000Z",
    "observedAt": "2026-12-02T11:20:00.000Z",
    "needsUser": false,
