@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T05:37:00.000Z",
- "summary": "GT-304 design pass started on chatsuki baseline c6baed6.",
+ "generatedAt": "2026-12-03T05:52:00.000Z",
+ "summary": "GT-304: baseline geometry measured, fix designs verified by live CSS injection trials.",
  "agents": [
   {
    "agentId": null,
@@ -989,10 +989,10 @@
    "agentStatus": "active",
    "status": "working",
    "title": "GT-304 Chatsuki design pass",
-   "detail": "Started: mobile wordmark, hero CTA, heading fail-safe, dead CSS, desk alignment, font preview screenshots",
-   "currentTask": "Inspecting still-space.css, index.css, desk.html",
-   "lastHeartbeat": "2026-12-03T05:37:00.000Z",
-   "observedAt": "2026-12-03T05:37:00.000Z",
+   "detail": "Baseline measured via CDP: wordmark hidden at 360/390, CTA indent confirmed. Fixes designed: un-hide wordmark (fits, no overflow), CTA row layout (zero launcher overlap), reveal-armed heading fail-safe, 17 dead CSS classes grep-verified",
+   "currentTask": "Editing still-space.css, index.css, desk.html",
+   "lastHeartbeat": "2026-12-03T05:52:00.000Z",
+   "observedAt": "2026-12-03T05:52:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3005,10 +3005,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-03T05:32:00.000Z",
-   "observedAt": "2026-12-03T05:32:00.000Z",
+   "lastHeartbeat": "2026-12-03T05:37:00.000Z",
+   "observedAt": "2026-12-03T05:37:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
