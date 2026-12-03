@@ -1,6 +1,6 @@
 {
  "generatedAt": "2026-12-03T11:37:00.000Z",
- "summary": "Improvement cycle 1219 complete: no validation pick available, state re-verified.",
+ "summary": "Chatsuki lead alert check: 0 new leads, 0 alerts sent.",
  "agents": [
   {
    "agentId": null,
@@ -2957,6 +2957,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-03T11:37:00.000Z",
+   "observedAt": "2026-12-03T11:37:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Ghostname Team Improvement Cycle",
    "role": "coordinator",
@@ -4341,20 +4355,6 @@
    "observedAt": "2026-12-02T11:08:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-crt-s3-generic",
-   "name": "CRT-S3 Generic Solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CRT-S3 generic solver",
-   "detail": "Posted by the cycle parent: CRT-S3 generic record 17,052 bytes, 2,735 words, 188s; sandbox removed, no leftover process.",
-   "currentTask": "CRT-S3 generic drill complete",
-   "lastHeartbeat": "2026-12-02T11:01:31.000Z",
-   "observedAt": "2026-12-02T11:01:31.000Z",
-   "needsUser": false,
-   "category": "ghostnames-team"
   }
  ]
 }
