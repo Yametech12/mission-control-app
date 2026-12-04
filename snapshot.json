@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T18:44:00.000Z",
- "summary": "GT-320 complete: junk paths now return a true branded 404 live, tests 410/410, deployment dpl_FRsa2WpcqeAqEi6qEDJAqTQp65ZT READY, dist deleted.",
+ "generatedAt": "2026-12-04T18:36:30.000Z",
+ "summary": "Improvement cycle 1357 running.",
  "agents": [
   {
    "agentId": null,
@@ -939,6 +939,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team Improvement Cycle",
+   "detail": "Cycle 1357 starting: tracker re-verification, no non-deferred pick expected, scoreboard 59/14/6.",
+   "currentTask": "Cycle 1357: verify tracker, no pick expected",
+   "lastHeartbeat": "2026-12-04T18:36:30.000Z",
+   "observedAt": "2026-12-04T18:36:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "cse-page-comment-watch",
+   "name": "CSE Page Comment Watch",
+   "role": "monitor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CSE Page Comment Watch",
+   "detail": "Comment watch run started: checking CSE Page posts from the last 7 days for new comments.",
+   "currentTask": "Checking CSE Page posts Nov 28-Dec 5 for new comments",
+   "lastHeartbeat": "2026-12-04T18:35:00.000Z",
+   "observedAt": "2026-12-04T18:35:00.000Z",
+   "needsUser": false,
+   "category": "cse-reviewer"
   },
   {
    "agentId": "059599d3-e9a3-46d8-9ffb-e7365b5a8948",
@@ -2958,31 +2986,17 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki Lead Alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404, expected).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-04T18:27:00.000Z",
-   "observedAt": "2026-12-04T18:27:00.000Z",
+   "detail": "Done: 0 new lead alert(s), 0 row(s) fetched. Booking/order feeds still 404 (known, SQL pending).",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-12-04T18:32:00.000Z",
+   "observedAt": "2026-12-04T18:32:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle 1356",
-   "detail": "Cycle 1356 done: no validation pick available, tracker re-verified 59 validated, 14 flagged, 6 unvalidated (deferred set). No routing check due; next check cycle 1360.",
-   "currentTask": "Cycle 1356 done: no validation pick, tracker re-verified 59/14/6",
-   "lastHeartbeat": "2026-12-04T18:25:19.000Z",
-   "observedAt": "2026-12-04T18:25:19.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-improvement-cycle-panel",
@@ -3053,20 +3067,6 @@
    "observedAt": "2026-12-04T15:36:00.000Z",
    "needsUser": false,
    "category": "whop"
-  },
-  {
-   "agentId": "cse-page-comment-watch",
-   "name": "CSE Page Comment Watcher",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Page Comment Watch",
-   "detail": "CSE comment watch 20:32 run complete: 3 new comments Loved and replied (Zal Dy Oniluap, Charmie Pangilayan, Kaloi anthropoi), no payment claims or order intent. Flag: 2 group memberships approved during run, not by this job.",
-   "currentTask": "Run complete: 3 comments hearted and replied, no payment claims",
-   "lastHeartbeat": "2026-12-04T14:53:00.000Z",
-   "observedAt": "2026-12-04T14:53:00.000Z",
-   "needsUser": false,
-   "category": "cse-reviewer"
   },
   {
    "agentId": "team-routing-panel-1340",
