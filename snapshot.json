@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T13:14:00.000Z",
- "summary": "Cycle 1335 running: 239th routing check, 5 fresh Dec 4 legs.",
+ "generatedAt": "2026-12-04T13:16:29.000Z",
+ "summary": "2 runs working, 5 items need attention (Manus keep-alive blocked on Chrome, 2 WhatsApp delivery blocks, backup and Zulti failures), 9 recent completions, 4 scheduled watches.",
  "agents": [
   {
    "agentId": null,
@@ -18,31 +18,17 @@
   },
   {
    "agentId": null,
-   "name": "Chatsuki x Manus keep-alive",
+   "name": "Chatsuki x Manus keep-alive exchange",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Chatsuki x Manus keep-alive",
-   "detail": "Latest run failed: owner browser unavailable, no Manus thread read, queue unchanged. 622nd consecutive blocked run; open Chrome with the Manus session.",
+   "title": "Chatsuki x Manus keep-alive exchange",
+   "detail": "628th consecutive blocked run: owner Chrome / Manus session unavailable, so no exchange could run. Open Chrome with the Manus session to unblock.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-04T12:05:47.000Z",
+   "observedAt": "2026-12-04T13:16:29.000Z",
    "needsUser": true,
    "category": "Chatsuki"
-  },
-  {
-   "agentId": null,
-   "name": "Whop Townhall product posts",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Whop Townhall product posts",
-   "detail": "Blocked: destination chat can no longer receive results; 124 consecutive failures, last success Nov 3. Fix the chat or move delivery.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-04T08:35:22.000Z",
-   "needsUser": true,
-   "category": "Whop"
   },
   {
    "agentId": null,
@@ -51,12 +37,54 @@
    "agentStatus": null,
    "status": "attention",
    "title": "TG session watchdog",
-   "detail": "Blocked: account action required on the WhatsApp chat it posts to; 126 consecutive failures, last success Oct 6.",
+   "detail": "Blocked: the WhatsApp chat it posts to can no longer receive results. 126 consecutive failures; last success Oct 6.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-04T07:46:38.000Z",
+   "observedAt": "2026-12-04T13:16:29.000Z",
    "needsUser": true,
-   "category": "Messaging"
+   "category": "Monitoring"
+  },
+  {
+   "agentId": null,
+   "name": "Whop Townhall product posts",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Whop Townhall product posts",
+   "detail": "Blocked: the WhatsApp chat it posts to can no longer receive results. 124 consecutive failures; last success Nov 3.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-04T13:16:29.000Z",
+   "needsUser": true,
+   "category": "Whop"
+  },
+  {
+   "agentId": null,
+   "name": "Memory daily backup to Google Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "Daily backup failed again Dec 3. 30 consecutive failures; last success Nov 4, with no recorded reason.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-04T13:16:29.000Z",
+   "needsUser": false,
+   "category": "Backup"
+  },
+  {
+   "agentId": null,
+   "name": "Zulti Monday promo code check",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Zulti Monday promo code check",
+   "detail": "Monday promo check failed Nov 30. 4 consecutive failures; last success Nov 4, with no recorded reason.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-04T13:16:29.000Z",
+   "needsUser": false,
+   "category": "Zulti"
   },
   {
    "agentId": "cse-quick-check-6h",
@@ -71,20 +99,6 @@
    "observedAt": "2026-12-03T22:36:34.000Z",
    "needsUser": false,
    "category": "cse-reviewer"
-  },
-  {
-   "agentId": null,
-   "name": "Memory daily backup to Google Drive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Memory daily backup to Google Drive",
-   "detail": "30 consecutive failures; last run Dec 3 failed with no recorded reason and last success was Nov 4. Next attempt 23:30 PHT today.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-03T15:26:47.000Z",
-   "needsUser": false,
-   "category": "Backup"
   },
   {
    "agentId": "gt-300-coordinator",
@@ -3047,10 +3061,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead check done, exit 0: 0 new leads, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Lead check done: 0 new leads",
-   "lastHeartbeat": "2026-12-04T13:12:05.000Z",
-   "observedAt": "2026-12-04T13:12:05.000Z",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. Booking/order feeds 404, skipped.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-04T13:17:00.000Z",
+   "observedAt": "2026-12-04T13:17:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
