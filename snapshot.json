@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T15:57:00.000Z",
- "summary": "Chatsuki lead alert check done: 0 new leads.",
+ "generatedAt": "2026-12-04T16:04:00.000Z",
+ "summary": "Ghostname Team improvement cycle 1345 complete: 241st routing check scored 3 of 5, no rule fix.",
  "agents": [
   {
    "agentId": null,
@@ -995,20 +995,6 @@
    "observedAt": "2026-12-04T18:17:00.000Z",
    "needsUser": false,
    "category": "Clipping"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 1345: routing check 241",
-   "detail": "241st routing check started; 5 fresh Dec 4 legs harvested, Coordinator picks being sealed.",
-   "currentTask": "Sealing Coordinator picks for routing check 241",
-   "lastHeartbeat": "2026-12-04T15:48:00.000Z",
-   "observedAt": "2026-12-04T15:48:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "sprint-daily-checkpoint",
@@ -3027,16 +3013,30 @@
    "category": "Clipping"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 1345: routing check 241",
+   "detail": "241st routing check done, score 3 of 5; rule 80 carve-out watch starts, keepalive CRT observation set; no rule fix.",
+   "currentTask": "Cycle 1345 complete: routing check 241 filed",
+   "lastHeartbeat": "2026-12-04T16:04:00.000Z",
+   "observedAt": "2026-12-04T16:04:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Lead check complete",
-   "lastHeartbeat": "2026-12-04T15:57:00.000Z",
-   "observedAt": "2026-12-04T15:57:00.000Z",
+   "detail": "Check complete: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-12-04T16:02:30.000Z",
+   "observedAt": "2026-12-04T16:02:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
