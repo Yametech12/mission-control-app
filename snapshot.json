@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T13:07:00.000Z",
- "summary": "Lead check done: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-12-04T13:14:00.000Z",
+ "summary": "Cycle 1335 running: 239th routing check, 5 fresh Dec 4 legs.",
  "agents": [
   {
    "agentId": null,
@@ -995,6 +995,20 @@
    "observedAt": "2026-12-04T18:17:00.000Z",
    "needsUser": false,
    "category": "Clipping"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1335",
+   "detail": "Cycle 1335 started: 239th routing check on 5 fresh Dec 4 legs; no validation pick (59/14/6, deferred set only).",
+   "currentTask": "Cycle 1335: 239th routing check, 5 fresh Dec 4 legs gathered",
+   "lastHeartbeat": "2026-12-04T13:14:00.000Z",
+   "observedAt": "2026-12-04T13:14:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "cse-page-comment-watch",
@@ -3033,26 +3047,12 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Lead check complete",
-   "lastHeartbeat": "2026-12-04T13:07:00.000Z",
-   "observedAt": "2026-12-04T13:07:00.000Z",
+   "detail": "Lead check done, exit 0: 0 new leads, 0 rows fetched. No Telegram alert needed.",
+   "currentTask": "Lead check done: 0 new leads",
+   "lastHeartbeat": "2026-12-04T13:12:05.000Z",
+   "observedAt": "2026-12-04T13:12:05.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1334",
-   "detail": "Cycle 1334 done: no validation pick; tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set); no run, no routing check; scoreboard unchanged.",
-   "currentTask": "Cycle 1334 complete; next routing check on cycle 1335",
-   "lastHeartbeat": "2026-12-04T12:50:12.000Z",
-   "observedAt": "2026-12-04T12:50:12.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "routing-panel-cycle-1330",
@@ -4271,20 +4271,6 @@
    "observedAt": "2026-12-02T13:18:30.000Z",
    "needsUser": false,
    "category": "ghostnam team"
-  },
-  {
-   "agentId": "gt-289-coordinator",
-   "name": "gt-289-coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-289 Chatsuki all-device pass, Phase 2 (login + remove/improve)",
-   "detail": "DELIVERED: Phase 2 live on fde5293 (dpl_9QR5NcdHrnzEXnREuhUoQS2DAT1S); final report responsive-report.md compiled; job closed",
-   "currentTask": "Job DELIVERED: both phases live and verified (posted by job lead)",
-   "lastHeartbeat": "2026-12-02T13:12:00.000Z",
-   "observedAt": "2026-12-02T13:12:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   }
  ]
 }
