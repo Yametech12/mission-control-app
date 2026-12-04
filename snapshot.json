@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T16:28:05.000Z",
- "summary": "Cycle 1347 done: no validation pick available, scoreboard 59/14/6 unchanged",
+ "generatedAt": "2026-12-04T16:36:40.000Z",
+ "summary": "Ghostname Team improvement cycle 1348 started",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,20 @@
    "observedAt": "2026-12-04T18:17:00.000Z",
    "needsUser": false,
    "category": "Clipping"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle",
+   "detail": "Cycle 1348 started: verifying tracker state, no validation pick expected (deferred set only).",
+   "currentTask": "Cycle 1348: verifying tracker, no validation pick expected",
+   "lastHeartbeat": "2026-12-04T16:36:40.000Z",
+   "observedAt": "2026-12-04T16:36:40.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "sprint-daily-checkpoint",
@@ -2985,30 +2999,16 @@
    "category": "Clipping"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle 1347",
-   "detail": "Cycle 1347 done: no validation pick, tracker 59/14/6 verified, scoreboard unchanged, gap claim corrected.",
-   "currentTask": "Cycle 1347 done: no pick, tracker 59/14/6 verified",
-   "lastHeartbeat": "2026-12-04T16:28:05.000Z",
-   "observedAt": "2026-12-04T16:28:05.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 and were skipped.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-04T16:27:00.000Z",
-   "observedAt": "2026-12-04T16:27:00.000Z",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-12-04T16:32:00.000Z",
+   "observedAt": "2026-12-04T16:32:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3669,20 +3669,6 @@
    "observedAt": "2026-12-02T16:42:00.000Z",
    "needsUser": false,
    "category": "ghostnames-team"
-  },
-  {
-   "agentId": "gt-296-coordinator",
-   "name": "gt-296-coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-296 Test Your Bot dashboard tab",
-   "detail": "Delivered and live: commit 07d04a7, deployment dpl_EKZVd6iq2ZksssGvbUbjQ7YUAQ8C READY, 282/282 tests. Sandbox has one home on its own tab; screenshots in the job reports folder.",
-   "currentTask": "Complete: final report filed, job record closed",
-   "lastHeartbeat": "2026-12-02T16:31:33.000Z",
-   "observedAt": "2026-12-02T16:31:33.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   }
  ]
 }
