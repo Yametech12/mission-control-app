@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T16:48:00.000Z",
- "summary": "Cycle 1349 complete: no validation pick available; tracker re-verified 59/14/6, scoreboard unchanged.",
+ "generatedAt": "2026-12-04T16:52:30.000Z",
+ "summary": "Chatsuki lead alert check complete: no new leads.",
  "agents": [
   {
    "agentId": null,
@@ -99,20 +99,6 @@
    "observedAt": "2026-12-03T01:07:45.000Z",
    "needsUser": true,
    "category": "Trading"
-  },
-  {
-   "agentId": null,
-   "name": "GT-298 Astra consultant test on Chatsuki",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "GT-298 Astra consultant test on Chatsuki",
-   "detail": "Phase 2 not run: Astra pipe blocked from this VM with HTTP 403 on the models endpoint.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-02T16:49:48.000Z",
-   "needsUser": false,
-   "category": "Chatsuki"
   },
   {
    "agentId": "sprint-day5-test-read",
@@ -2983,6 +2969,20 @@
    "observedAt": "2026-12-04T17:40:35.000Z",
    "needsUser": false,
    "category": "Clipping"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404, expected).",
+   "currentTask": "Lead check complete; no new leads.",
+   "lastHeartbeat": "2026-12-04T16:52:30.000Z",
+   "observedAt": "2026-12-04T16:52:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "team-improvement-cycle",
