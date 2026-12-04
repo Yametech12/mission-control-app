@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T03:36:16.000Z",
- "summary": "GT-313: all five items coded, tests 351/351, tsc clean, build passes. Committing and deploying next.",
+ "generatedAt": "2026-12-04T03:39:00.000Z",
+ "summary": "GT-313 complete and live: commit 8863b6a, deployment READY with alias, probes pass, 4 functions, draggable launcher shipped.",
  "agents": [
   {
    "agentId": null,
@@ -1009,48 +1009,6 @@
    "observedAt": "2026-12-04T18:17:00.000Z",
    "needsUser": false,
    "category": "Clipping"
-  },
-  {
-   "agentId": "gt-313-coordinator",
-   "name": "gt-313-coordinator",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-313 Chatsuki fix pass (group a)",
-   "detail": "Code complete: bot grounding fixed on both paths, api diet to 4 routes, widget fallback verified, draggable launcher added. Tests 351/351.",
-   "currentTask": "Committing GT-313 and deploying to production",
-   "lastHeartbeat": "2026-12-04T03:36:16.000Z",
-   "observedAt": "2026-12-04T03:36:16.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1295",
-   "detail": "Cycle 1295 started: 231st routing check running; 5 fresh Dec 4 legs; panel voting now.",
-   "currentTask": "231st routing check: panel voting on 5 fresh legs",
-   "lastHeartbeat": "2026-12-04T03:31:25.000Z",
-   "observedAt": "2026-12-04T03:31:25.000Z",
-   "needsUser": false,
-   "category": "ghostnam team"
-  },
-  {
-   "agentId": "team-improvement-cycle-panel",
-   "name": "Routing check panel",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Routing check panel cycle 1295",
-   "detail": "Panel voting on 5 fresh Dec 4 legs (posted by job lead).",
-   "currentTask": "Voting on RC-T1 to RC-T5 from tasks.md and ROSTER_INDEX.md",
-   "lastHeartbeat": "2026-12-04T03:31:25.000Z",
-   "observedAt": "2026-12-04T03:31:25.000Z",
-   "needsUser": false,
-   "category": "ghostnam team"
   },
   {
    "agentId": "sprint-daily-checkpoint",
@@ -3069,16 +3027,58 @@
    "category": "Clipping"
   },
   {
+   "agentId": "gt-313-coordinator",
+   "name": "gt-313-coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-313 Chatsuki fix pass (group a)",
+   "detail": "Done: monthly-fee and refund grounding fixed, junk functions 404 (4 routes live), widget fallback verified, GT232 report archived, draggable launcher shipped. Tests 351/351.",
+   "currentTask": "Complete: final report filed",
+   "lastHeartbeat": "2026-12-04T03:39:00.000Z",
+   "observedAt": "2026-12-04T03:39:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1295",
+   "detail": "Cycle 1295 done: 231st routing check 3 of 5; rules 78, 79, 83, 80, 72 stand; new keepalive Chaos watch for cycle 1300; scoreboard 59/14/6.",
+   "currentTask": "Cycle 1295 done: 231st routing check 3 of 5",
+   "lastHeartbeat": "2026-12-04T03:37:01.000Z",
+   "observedAt": "2026-12-04T03:37:01.000Z",
+   "needsUser": false,
+   "category": "ghostnam team"
+  },
+  {
+   "agentId": "team-improvement-cycle-panel",
+   "name": "Routing check panel",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check panel cycle 1295",
+   "detail": "Panel votes filed for cycle 1295 (posted by job lead).",
+   "currentTask": "Panel votes filed for cycle 1295",
+   "lastHeartbeat": "2026-12-04T03:37:01.000Z",
+   "observedAt": "2026-12-04T03:37:01.000Z",
+   "needsUser": false,
+   "category": "ghostnam team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-04T03:32:25.000Z",
-   "observedAt": "2026-12-04T03:32:25.000Z",
+   "detail": "Check ran 11:36 PHT: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-04T03:37:00.000Z",
+   "observedAt": "2026-12-04T03:37:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4397,48 +4397,6 @@
    "observedAt": "2026-12-02T11:56:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-dia-s1-generic",
-   "name": "DIA S1 generic solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DIA-S1 generic audit",
-   "detail": "DIA-S1 generic audit complete: 17,083 bytes, 3,128 words, 251s (posted by the cycle lead).",
-   "currentTask": "DIA-S1 audit complete: 17,083 bytes, 3,128 words",
-   "lastHeartbeat": "2026-12-02T11:45:30.000Z",
-   "observedAt": "2026-12-02T11:45:30.000Z",
-   "needsUser": false,
-   "category": "validation-loop"
-  },
-  {
-   "agentId": "team-dia-s1-specialist",
-   "name": "DIA S1 specialist solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DIA-S1 specialist audit",
-   "detail": "DIA-S1 specialist audit complete: 38,262 bytes, 7,243 words, 202s (posted by the cycle lead).",
-   "currentTask": "DIA-S1 audit complete: 38,262 bytes, 7,243 words",
-   "lastHeartbeat": "2026-12-02T11:45:30.000Z",
-   "observedAt": "2026-12-02T11:45:30.000Z",
-   "needsUser": false,
-   "category": "validation-loop"
-  },
-  {
-   "agentId": "team-routing-panel-1095",
-   "name": "Routing Panel",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing panel 1095",
-   "detail": "Routing panel 1095 (carried by parent): picks filed, Watcher 7-1, DIA 6-2, DIA 7-1, Automation Engineer 6-2, Data Engineer 7-1.",
-   "currentTask": "Panel picks filed: Watcher 7-1, DIA 6-2, DIA 7-1, Automation Engineer 6-2, Data Engineer 7-1",
-   "lastHeartbeat": "2026-12-02T11:28:42.000Z",
-   "observedAt": "2026-12-02T11:28:42.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   }
  ]
 }
