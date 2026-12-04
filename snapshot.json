@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T13:32:00.000Z",
- "summary": "Chatsuki lead alert check complete: 0 new leads.",
+ "generatedAt": "2026-12-04T13:49:00.000Z",
+ "summary": "GT-318 complete and pushed",
  "agents": [
   {
    "agentId": null,
@@ -3041,32 +3041,46 @@
    "category": "Clipping"
   },
   {
+   "agentId": "gt-318",
+   "name": "gt-318",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki GT-318 fix pass",
+   "detail": "GT-318 done: commit a007a08 pushed to main. Tests 404/404 (TZ=UTC), tsc clean. Not deployed; parent deploys and runs live smoke.",
+   "currentTask": "GT-318 complete, pushed to main",
+   "lastHeartbeat": "2026-12-04T13:49:00.000Z",
+   "observedAt": "2026-12-04T13:49:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team Improvement Cycle 1337",
+   "detail": "Cycle 1337 done: no validation pick available, tracker re-verified 59 validated, 14 flagged, 6 unvalidated; no routing check due; scoreboard unchanged.",
+   "currentTask": "Cycle 1337 complete: no validation pick, scoreboard 59/14/6",
+   "lastHeartbeat": "2026-12-04T13:37:12.000Z",
+   "observedAt": "2026-12-04T13:37:12.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-04T13:32:00.000Z",
-   "observedAt": "2026-12-04T13:32:00.000Z",
+   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Chatsuki lead alert check done, 0 new leads",
+   "lastHeartbeat": "2026-12-04T13:37:00.000Z",
+   "observedAt": "2026-12-04T13:37:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle",
-   "detail": "Cycle lock tripped: 167s since cycle 1336 start, under 9-min minimum. Ended silently, no validation run.",
-   "currentTask": "Cycle lock tripped, ended silently",
-   "lastHeartbeat": "2026-12-04T13:29:00.000Z",
-   "observedAt": "2026-12-04T13:29:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-improvement-cycle-panel",
