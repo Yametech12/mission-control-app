@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T11:02:30.000Z",
- "summary": "Chatsuki lead alert check: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-12-04T11:24:00.000Z",
+ "summary": "GT-316 delivered: commit 7ef0f5c live on chatsuki.vercel.app, 380 of 380 tests, smoke all pass. Owner SQL still gates 018 (external) and draft 019.",
  "agents": [
   {
    "agentId": null,
@@ -141,20 +141,6 @@
    "observedAt": "2026-12-02T16:08:12.000Z",
    "needsUser": true,
    "category": "Ghostname Team"
-  },
-  {
-   "agentId": null,
-   "name": "Epimetheus Supabase keep-alive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Epimetheus Supabase keep-alive",
-   "detail": "10 consecutive failures; last run Dec 2 failed, last success Nov 2. No recorded failure reason.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-02T11:05:58.000Z",
-   "needsUser": false,
-   "category": "Epimetheus"
   },
   {
    "agentId": "sprint-day5-test-read",
@@ -1011,16 +997,16 @@
    "category": "Clipping"
   },
   {
-   "agentId": "gt-316-coordinator",
-   "name": "GT-316 coordinator",
+   "agentId": "gt-317-coordinator",
+   "name": "GT-317 coordinator",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "GT-316 Chatsuki audit fix pass",
-   "detail": "Items 2, 3, 4 implemented in tree. Item 1 held uncommitted per parent update; item 6 not started. Now on pilot.ts fixes.",
-   "currentTask": "Item 5: pilot.ts reorder, business_id dedupe, error mapping",
-   "lastHeartbeat": "2026-12-04T10:52:00.000Z",
-   "observedAt": "2026-12-04T10:52:00.000Z",
+   "title": "GT-317 Chatsuki frontend perf pass",
+   "detail": "Started: isolated worktree on perf/gt-317 at c469ce5; baseline build next",
+   "currentTask": "Baseline build and code survey",
+   "lastHeartbeat": "2026-12-04T11:10:00.000Z",
+   "observedAt": "2026-12-04T11:10:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3041,16 +3027,30 @@
    "category": "Clipping"
   },
   {
+   "agentId": "gt-316-coordinator",
+   "name": "GT-316 coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-316 Chatsuki audit fix pass",
+   "detail": "Delivered: pilot reorder and error mapping live, Messenger dedupe/throttle/order/timing-safe in code (engine still off), headers live, draft 019 in repo. 380/380 tests, deployment READY.",
+   "currentTask": "Complete: final report filed at GT-20261204-316-reports/final-report.md",
+   "lastHeartbeat": "2026-12-04T11:24:00.000Z",
+   "observedAt": "2026-12-04T11:24:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new leads, 0 alerts sent. Booking and order feeds skipped (404).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-04T11:02:30.000Z",
-   "observedAt": "2026-12-04T11:02:30.000Z",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404 notes only).",
+   "currentTask": "Lead poll complete, no new leads",
+   "lastHeartbeat": "2026-12-04T11:07:00.000Z",
+   "observedAt": "2026-12-04T11:07:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4392,20 +4392,6 @@
    "status": "completed",
    "title": "DIA-S3 generic solver",
    "detail": "DIA-S3 generic done: 35,104 bytes, 6,324 words, 428s (parent-carried item).",
-   "currentTask": "DIA-S3 audit done",
-   "lastHeartbeat": "2026-12-02T12:07:00.000Z",
-   "observedAt": "2026-12-02T12:07:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
-  },
-  {
-   "agentId": "team-dia-s3-specialist",
-   "name": "DIA-S3 specialist solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DIA-S3 specialist solver",
-   "detail": "DIA-S3 specialist done: 32,726 bytes, 6,113 words, 405s (parent-carried item).",
    "currentTask": "DIA-S3 audit done",
    "lastHeartbeat": "2026-12-02T12:07:00.000Z",
    "observedAt": "2026-12-02T12:07:00.000Z",
