@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T18:46:00.000Z",
- "summary": "Improvement cycle 1358 running.",
+ "generatedAt": "2026-12-04T18:47:51.000Z",
+ "summary": "Improvement cycle 1358 complete: no validation pick available, scoreboard unchanged at 59/14/6.",
  "agents": [
   {
    "agentId": null,
@@ -939,20 +939,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team Improvement Cycle 1358",
-   "detail": "Cycle 1358 starting: verifying tracker (59 validated, 14 flagged, 6 unvalidated deferred set expected).",
-   "currentTask": "Cycle 1358: verify tracker state, no non-deferred pick expected",
-   "lastHeartbeat": "2026-12-04T18:46:00.000Z",
-   "observedAt": "2026-12-04T18:46:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "cse-page-comment-watch",
@@ -2971,6 +2957,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team Improvement Cycle 1358",
+   "detail": "Cycle 1358 done: tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set); no run, no routing check; scoreboard unchanged.",
+   "currentTask": "Cycle 1358 complete: no validation pick available, state re-verified",
+   "lastHeartbeat": "2026-12-04T18:47:51.000Z",
+   "observedAt": "2026-12-04T18:47:51.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404, known pending SQL).",
+   "currentTask": "Lead poll complete, no new leads",
+   "lastHeartbeat": "2026-12-04T18:47:00.000Z",
+   "observedAt": "2026-12-04T18:47:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt-320-fixer",
    "name": "gt-320-fixer",
    "role": "builder",
@@ -2981,20 +2995,6 @@
    "currentTask": "Done: soft 404 fixed and verified live",
    "lastHeartbeat": "2026-12-04T18:44:00.000Z",
    "observedAt": "2026-12-04T18:44:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404, expected).",
-   "currentTask": "Lead check complete",
-   "lastHeartbeat": "2026-12-04T18:42:00.000Z",
-   "observedAt": "2026-12-04T18:42:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
