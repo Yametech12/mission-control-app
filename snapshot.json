@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T22:14:00.000Z",
- "summary": "Routing-check panel for cycle 1370 filed all five picks (RC-T1 to RC-T5) with vote splits and quoted trigger lines.",
+ "generatedAt": "2026-12-04T22:21:30.000Z",
+ "summary": "Ghostname Team improvement cycle 1370 complete: 246th routing check, score 3 of 5, no rule fix, scoreboard still 59/14/6.",
  "agents": [
   {
    "agentId": null,
@@ -9,12 +9,26 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki x Manus keep-alive",
-   "detail": "Blocked: owner Chrome device offline, 3 consecutive failures, 667th blocked run. Queue unchanged; next probe 05:27:53 Manila.",
+   "detail": "Blocked: owner device browser offline, 4 consecutive failures. Owner must open Chrome with an active Manus session.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-04T20:57:53.000Z",
+   "observedAt": "2026-12-04T22:16:24.000Z",
    "needsUser": true,
    "category": "Chatsuki"
+  },
+  {
+   "agentId": null,
+   "name": "Zulti Monday promo code check",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Zulti Monday promo code check",
+   "detail": "Last run on Nov 30 failed with no recorded reason; 4 consecutive failures. Next run Mon Dec 7, 09:00 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-04T22:16:24.000Z",
+   "needsUser": false,
+   "category": "Zulti"
   },
   {
    "agentId": null,
@@ -925,6 +939,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": null,
+   "name": "TG session watchdog",
+   "role": null,
+   "agentStatus": null,
+   "status": "working",
+   "title": "TG session watchdog",
+   "detail": "Run started 06:15 PHT is running now, but the last 4 runs failed: Telegram Desktop is logged out and Web approval is pending.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-04T22:16:24.000Z",
+   "needsUser": true,
+   "category": "Telegram"
   },
   {
    "agentId": "059599d3-e9a3-46d8-9ffb-e7365b5a8948",
@@ -2935,10 +2963,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Lead check complete",
-   "lastHeartbeat": "2026-12-04T22:12:00.000Z",
-   "observedAt": "2026-12-04T22:12:00.000Z",
+   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 (noted, not fatal).",
+   "currentTask": "Lead alert check done: 0 new leads",
+   "lastHeartbeat": "2026-12-04T22:17:30.000Z",
+   "observedAt": "2026-12-04T22:17:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
