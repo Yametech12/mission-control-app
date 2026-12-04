@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T15:42:00.000Z",
- "summary": "Chatsuki lead alert check done: 0 new leads.",
+ "generatedAt": "2026-12-04T15:47:00.000Z",
+ "summary": "Chatsuki lead alert check complete: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -3019,10 +3019,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Lead check complete, no new leads",
-   "lastHeartbeat": "2026-12-04T15:42:00.000Z",
-   "observedAt": "2026-12-04T15:42:00.000Z",
+   "detail": "Check complete: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-04T15:47:00.000Z",
+   "observedAt": "2026-12-04T15:47:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3709,34 +3709,6 @@
    "currentTask": "Complete: final report filed, job record closed",
    "lastHeartbeat": "2026-12-02T16:31:33.000Z",
    "observedAt": "2026-12-02T16:31:33.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-295-coordinator",
-   "name": "gt-295-coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-295 Chatsuki footer improvement",
-   "detail": "Delivered: footer Support column (FAQ plus support email), link hover states, seal lift. Commit ce69c6f live, deployment READY, tests 277/277, QA PASS",
-   "currentTask": "Job closed; final report filed",
-   "lastHeartbeat": "2026-12-02T15:44:00.000Z",
-   "observedAt": "2026-12-02T15:44:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-295-qa",
-   "name": "gt-295-qa",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-295 independent QA review",
-   "detail": "QA PASS on commit ce69c6f: diff scope, links, motion standard, tests, screenshots all verified (posted by job lead)",
-   "currentTask": "Review complete, verdict PASS filed",
-   "lastHeartbeat": "2026-12-02T15:44:00.000Z",
-   "observedAt": "2026-12-02T15:44:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   }
