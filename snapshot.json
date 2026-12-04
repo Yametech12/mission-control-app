@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T10:12:00.000Z",
- "summary": "Chatsuki lead alert check done: 0 new leads.",
+ "generatedAt": "2026-12-04T10:16:00.000Z",
+ "summary": "Ghostname Team improvement cycle 1325 running: 237th routing check.",
  "agents": [
   {
    "agentId": null,
@@ -23,10 +23,10 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "613th consecutive blocked run at 17:11 PHT: owner Chrome with signed-in Manus session unavailable, queue item 2 unfinished. Open the owner browser to unblock.",
+   "detail": "Blocked: required device offline since 17:43 PHT; 4 consecutive failures, last success 16:40 PHT. Retries automatically when the device is back.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-04T09:12:46.000Z",
+   "observedAt": "2026-12-04T09:43:18.000Z",
    "needsUser": true,
    "category": "Chatsuki"
   },
@@ -37,7 +37,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Whop Townhall product posts",
-   "detail": "124 consecutive failures; blocked because the WhatsApp chat it posts to can no longer receive results. Last success Nov 3.",
+   "detail": "Blocked: account action required on the chat it posts to; 124 consecutive failures, last success Nov 3. Runs again once that chat can receive results.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-04T08:35:22.000Z",
@@ -46,31 +46,17 @@
   },
   {
    "agentId": null,
-   "name": "Epimetheus Supabase keep-alive failing",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Epimetheus Supabase keep-alive failing",
-   "detail": "Supabase keep-alive failed 10 times in a row; last attempt Dec 2, 19:05 PHT, last success Nov 2. No reason recorded.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-04T04:16:44.000Z",
-   "needsUser": false,
-   "category": "epimetheus"
-  },
-  {
-   "agentId": null,
    "name": "TG session watchdog",
    "role": null,
    "agentStatus": null,
    "status": "attention",
    "title": "TG session watchdog",
-   "detail": "125 consecutive failures; blocked because the WhatsApp chat it posts to can no longer receive results. Last success was 2026-10-06.",
+   "detail": "Blocked: account action required on the chat it posts to; 126 consecutive failures, last success Oct 6. Runs again once that chat can receive results.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-04T01:46:38.000Z",
+   "observedAt": "2026-12-04T07:46:38.000Z",
    "needsUser": true,
-   "category": "Monitoring"
+   "category": "Messaging"
   },
   {
    "agentId": "cse-quick-check-6h",
@@ -93,7 +79,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Google Drive",
-   "detail": "30 consecutive failures; last run Dec 3 failed before starting with a spawn/database error (binding_retired). Last success Nov 4.",
+   "detail": "30 consecutive failures; last run Dec 3 23:26 PHT failed, last success Nov 4. No recorded failure reason.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-03T15:26:47.000Z",
@@ -155,6 +141,20 @@
    "observedAt": "2026-12-02T16:08:12.000Z",
    "needsUser": true,
    "category": "Ghostname Team"
+  },
+  {
+   "agentId": null,
+   "name": "Epimetheus Supabase keep-alive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Epimetheus Supabase keep-alive",
+   "detail": "10 consecutive failures; last run Dec 2 failed, last success Nov 2. No recorded failure reason.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-02T11:05:58.000Z",
+   "needsUser": false,
+   "category": "Epimetheus"
   },
   {
    "agentId": "sprint-day5-test-read",
@@ -1009,6 +1009,34 @@
    "observedAt": "2026-12-04T18:17:00.000Z",
    "needsUser": false,
    "category": "Clipping"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1325",
+   "detail": "Cycle 1325 running: 237th routing check on 5 fresh Dec 4 legs; scoreboard 59 validated, 14 flagged, 6 unvalidated of 79.",
+   "currentTask": "Cycle 1325: 237th routing check, gathering 5 fresh legs",
+   "lastHeartbeat": "2026-12-04T10:16:00.000Z",
+   "observedAt": "2026-12-04T10:16:00.000Z",
+   "needsUser": false,
+   "category": "Ghostname Team"
+  },
+  {
+   "agentId": "team-routing-coordinator",
+   "name": "Routing check Coordinator",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Routing check Coordinator cycle 1325",
+   "detail": "Coordinator for routing check 237 (cycle 1325): writing tasks.md and sealing picks. Item posted by the job lead.",
+   "currentTask": "Writing tasks.md and sealing coordinator picks for cycle 1325",
+   "lastHeartbeat": "2026-12-04T10:16:00.000Z",
+   "observedAt": "2026-12-04T10:16:00.000Z",
+   "needsUser": false,
+   "category": "Ghostname Team"
   },
   {
    "agentId": "sprint-daily-checkpoint",
@@ -2943,6 +2971,20 @@
    "category": "validation"
   },
   {
+   "agentId": "team-routing-panel",
+   "name": "Routing check division-leads panel",
+   "role": "auditor",
+   "agentStatus": "waiting",
+   "status": "scheduled",
+   "title": "Routing check panel cycle 1325",
+   "detail": "Division-leads panel for routing check 237 (cycle 1325): waiting for tasks.md. Item posted by the job lead.",
+   "currentTask": "Waiting for tasks.md to vote on 5 routing tasks",
+   "lastHeartbeat": "2026-12-04T10:16:00.000Z",
+   "observedAt": "2026-12-04T10:16:00.000Z",
+   "needsUser": false,
+   "category": "Ghostname Team"
+  },
+  {
    "agentId": "gt88-jokoy-posting",
    "name": "clipp-team-poster",
    "role": "poster",
@@ -3033,26 +3075,12 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-04T10:12:00.000Z",
-   "observedAt": "2026-12-04T10:12:00.000Z",
+   "detail": "Check done 18:16 PHT: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-04T10:17:00.000Z",
+   "observedAt": "2026-12-04T10:17:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team improvement cycle",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1324",
-   "detail": "Cycle 1324 done: tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set only); no validation run, no routing check; scoreboard unchanged.",
-   "currentTask": "Cycle 1324 complete",
-   "lastHeartbeat": "2026-12-04T10:06:30.000Z",
-   "observedAt": "2026-12-04T10:06:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "cse-group-outreach",
@@ -3179,20 +3207,6 @@
    "observedAt": "2026-12-04T02:16:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-routing-panel",
-   "name": "Division leads panel",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Division leads panel (routing check 229)",
-   "detail": "Panel item posted by the cycle lead: picks filed, 4 of 5 match (RC-T1 Chaos and Recovery Tester 6-2 miss).",
-   "currentTask": "Panel picks filed for routing check 229",
-   "lastHeartbeat": "2026-12-04T01:52:00.000Z",
-   "observedAt": "2026-12-04T01:52:00.000Z",
-   "needsUser": false,
-   "category": "ghostnome-team"
   },
   {
    "agentId": "cse-quick-check-0930",
@@ -3881,20 +3895,6 @@
    "category": "chatsuki"
   },
   {
-   "agentId": "routing-coordinator-1110",
-   "name": "Routing Coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check cycle 1110",
-   "detail": "Cycle 1110 picks sealed: RC-T1 Watcher (78), RC-T2 Data Integrity Auditor (79), RC-T3 Data Integrity Auditor (83), RC-T4 Watcher (80), RC-T5 Data Engineer (72). File 238 bytes.",
-   "currentTask": "Picks sealed and filed for cycle 1110.",
-   "lastHeartbeat": "2026-12-02T14:50:43.000Z",
-   "observedAt": "2026-12-02T14:50:43.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
    "agentId": "gt-292-auth",
    "name": "gt-292-auth",
    "role": "builder",
@@ -4397,6 +4397,48 @@
    "observedAt": "2026-12-02T12:07:00.000Z",
    "needsUser": false,
    "category": "ghostnam-team"
+  },
+  {
+   "agentId": "gt-288-coordinator",
+   "name": "gt-288-coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-288: Chatsuki overflow + dashboard bounce fixes",
+   "detail": "DELIVERED: commit 208275b live (dpl_3YtVAZah READY). Overflow and dashboard bounce fixed; fix-report.md filed. Posted by lead gt-288-coordinator.",
+   "currentTask": "Complete: GT-288 delivered",
+   "lastHeartbeat": "2026-12-02T11:58:00.000Z",
+   "observedAt": "2026-12-02T11:58:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-dia-s2-specialist",
+   "name": "DIA S2 Specialist",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DIA-S2 specialist solver",
+   "detail": "DIA-S2 specialist done: 50,918 bytes, 9,223 words, 389s, 136-row Evidence Table. Posted by the cycle lead.",
+   "currentTask": "DIA-S2 audit filed and verified",
+   "lastHeartbeat": "2026-12-02T11:56:00.000Z",
+   "observedAt": "2026-12-02T11:56:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-dia-s2-generic",
+   "name": "DIA S2 Generic",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DIA-S2 generic solver",
+   "detail": "DIA-S2 generic done: 33,743 bytes, 5,921 words, 259s, 36-row Evidence Table. Posted by the cycle lead.",
+   "currentTask": "DIA-S2 audit filed and verified",
+   "lastHeartbeat": "2026-12-02T11:56:00.000Z",
+   "observedAt": "2026-12-02T11:56:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   }
  ]
 }
