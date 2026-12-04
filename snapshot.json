@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T12:16:30.000Z",
- "summary": "Improvement cycle 1332 running",
+ "generatedAt": "2026-12-04T12:17:30.000Z",
+ "summary": "Improvement cycle 1332 complete: no validation pick, scoreboard unchanged",
  "agents": [
   {
    "agentId": null,
@@ -18,15 +18,15 @@
   },
   {
    "agentId": null,
-   "name": "Chatsuki x Manus keep-alive exchange",
+   "name": "Chatsuki x Manus keep-alive",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: device offline (chrome_device_browser), 5 consecutive failures; last success 16:40 PHT, last failure 18:44 PHT.",
+   "title": "Chatsuki x Manus keep-alive",
+   "detail": "Latest run failed: owner browser unavailable, no Manus thread read, queue unchanged. 622nd consecutive blocked run; open Chrome with the Manus session.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-04T10:44:01.000Z",
+   "observedAt": "2026-12-04T12:05:47.000Z",
    "needsUser": true,
    "category": "Chatsuki"
   },
@@ -37,7 +37,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Whop Townhall product posts",
-   "detail": "Blocked: account action required on the WhatsApp chat it posts to; 124 consecutive failures, last success Nov 3.",
+   "detail": "Blocked: destination chat can no longer receive results; 124 consecutive failures, last success Nov 3. Fix the chat or move delivery.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-04T08:35:22.000Z",
@@ -79,7 +79,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Google Drive",
-   "detail": "30 consecutive failures; last run Dec 3 23:26 PHT failed with no recorded reason, last success Nov 4.",
+   "detail": "30 consecutive failures; last run Dec 3 failed with no recorded reason and last success was Nov 4. Next attempt 23:30 PHT today.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-03T15:26:47.000Z",
@@ -995,20 +995,6 @@
    "observedAt": "2026-12-04T18:17:00.000Z",
    "needsUser": false,
    "category": "Clipping"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team Improvement Cycle 1332",
-   "detail": "Cycle 1332 starting: re-verifying tracker (59/14/6 expected), no validation pick, no routing check due.",
-   "currentTask": "Cycle 1332: re-verify tracker state, no validation pick expected",
-   "lastHeartbeat": "2026-12-04T12:16:30.000Z",
-   "observedAt": "2026-12-04T12:16:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "sprint-daily-checkpoint",
@@ -3027,6 +3013,34 @@
    "category": "Clipping"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-12-04T12:18:00.000Z",
+   "observedAt": "2026-12-04T12:18:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team Improvement Cycle 1332",
+   "detail": "Cycle 1332 done: no validation pick, tracker re-verified 59/14/6, no routing check due, no card touched. Next routing check cycle 1335.",
+   "currentTask": "Cycle 1332 complete: no validation pick, scoreboard unchanged 59/14/6",
+   "lastHeartbeat": "2026-12-04T12:17:30.000Z",
+   "observedAt": "2026-12-04T12:17:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "routing-panel-cycle-1330",
    "name": "Routing check panel cycle 1330",
    "role": "coordinator",
@@ -4369,20 +4383,6 @@
    "observedAt": "2026-12-02T12:48:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-routing-panel-1100",
-   "name": "Routing Panel 1100",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing panel 1100",
-   "detail": "Routing panel 1100 (posted by cycle lead): picks filed, all 5 at 7-1. Panel completion snapshot succeeded; start snapshot failed once on schema.",
-   "currentTask": "Panel picks filed for cycle 1100 routing check",
-   "lastHeartbeat": "2026-12-02T12:28:01.000Z",
-   "observedAt": "2026-12-02T12:29:30.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   }
  ]
 }
