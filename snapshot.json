@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T13:47:15.000Z",
+ "generatedAt": "2026-12-04T13:52:00.000Z",
  "summary": "Chatsuki lead alert check complete: 0 new leads.",
  "agents": [
   {
@@ -3041,6 +3041,20 @@
    "category": "Clipping"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done: 0 new leads, 0 alerts sent. Booking and order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-04T13:52:00.000Z",
+   "observedAt": "2026-12-04T13:52:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt-318",
    "name": "gt-318",
    "role": "builder",
@@ -3051,20 +3065,6 @@
    "currentTask": "GT-318 complete, pushed to main",
    "lastHeartbeat": "2026-12-04T13:49:00.000Z",
    "observedAt": "2026-12-04T13:49:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-04T13:47:15.000Z",
-   "observedAt": "2026-12-04T13:47:15.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4255,20 +4255,6 @@
    "currentTask": "Complete: RLS and Vault verification filed",
    "lastHeartbeat": "2026-12-02T13:52:00.000Z",
    "observedAt": "2026-12-02T13:52:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-290-c5",
-   "name": "gt-290-c5",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-290 C5 bundle measurement",
-   "detail": "Posted by the job lead: entry chunk 497.88 kB raw / 142.58 kB gzip already excludes DashboardPage (41.30 kB lazy) and ChatWidget (21.57 kB lazy). Split already shipped; no change.",
-   "currentTask": "Complete: bundle measurement filed",
-   "lastHeartbeat": "2026-12-02T13:50:28.000Z",
-   "observedAt": "2026-12-02T13:50:28.000Z",
    "needsUser": false,
    "category": "chatsuki"
   }
