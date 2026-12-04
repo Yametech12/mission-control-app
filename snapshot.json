@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T03:07:00.000Z",
- "summary": "Chatsuki lead alert check ran clean: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-12-04T03:16:10.000Z",
+ "summary": "Improvement cycle 1294 running.",
  "agents": [
   {
    "agentId": null,
@@ -1009,6 +1009,20 @@
    "observedAt": "2026-12-04T18:17:00.000Z",
    "needsUser": false,
    "category": "Clipping"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1294",
+   "detail": "Cycle 1294 started: tracker re-verification in progress, no validation pick expected.",
+   "currentTask": "Cycle 1294 tracker re-verification",
+   "lastHeartbeat": "2026-12-04T03:16:10.000Z",
+   "observedAt": "2026-12-04T03:16:10.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "sprint-daily-checkpoint",
@@ -3027,30 +3041,16 @@
    "category": "Clipping"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "team-improvement-cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1293",
-   "detail": "Cycle 1293 done: tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set); no validation run, no routing check due; scoreboard unchanged.",
-   "currentTask": "Cycle 1293 filed: tracker verified 59/14/6, no pick, no routing check",
-   "lastHeartbeat": "2026-12-04T03:07:07.000Z",
-   "observedAt": "2026-12-04T03:07:07.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-04T03:07:00.000Z",
-   "observedAt": "2026-12-04T03:07:00.000Z",
+   "detail": "Check done, exit 0. 0 new leads, 0 alerts sent. Booking and order feeds skipped (404).",
+   "currentTask": "Lead alert check complete, no new leads",
+   "lastHeartbeat": "2026-12-04T03:12:00.000Z",
+   "observedAt": "2026-12-04T03:12:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4393,6 +4393,20 @@
    "title": "DIA-S1 generic audit",
    "detail": "DIA-S1 generic audit complete: 17,083 bytes, 3,128 words, 251s (posted by the cycle lead).",
    "currentTask": "DIA-S1 audit complete: 17,083 bytes, 3,128 words",
+   "lastHeartbeat": "2026-12-02T11:45:30.000Z",
+   "observedAt": "2026-12-02T11:45:30.000Z",
+   "needsUser": false,
+   "category": "validation-loop"
+  },
+  {
+   "agentId": "team-dia-s1-specialist",
+   "name": "DIA S1 specialist solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DIA-S1 specialist audit",
+   "detail": "DIA-S1 specialist audit complete: 38,262 bytes, 7,243 words, 202s (posted by the cycle lead).",
+   "currentTask": "DIA-S1 audit complete: 38,262 bytes, 7,243 words",
    "lastHeartbeat": "2026-12-02T11:45:30.000Z",
    "observedAt": "2026-12-02T11:45:30.000Z",
    "needsUser": false,
