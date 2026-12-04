@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T10:52:00.000Z",
- "summary": "GT-316 scope adjusted by parent: items 1 (raw body) and 6 (migration 018) held for external patch review; items 2, 3, 4 done in tree, item 5 in progress.",
+ "generatedAt": "2026-12-04T10:57:00.000Z",
+ "summary": "Ghostname Team improvement cycle 1328 started: re-verifying the 59/14/6 tracker state, no validation pick expected.",
  "agents": [
   {
    "agentId": null,
@@ -1009,6 +1009,20 @@
    "observedAt": "2026-12-04T18:17:00.000Z",
    "needsUser": false,
    "category": "Clipping"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 1328",
+   "detail": "Cycle 1328 started: tracker re-verification in progress; no validation pick expected (deferred set only).",
+   "currentTask": "Re-verifying tracker state for cycle 1328",
+   "lastHeartbeat": "2026-12-04T10:57:00.000Z",
+   "observedAt": "2026-12-04T10:57:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "gt-316-coordinator",
@@ -3047,26 +3061,12 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new leads, 0 alerts sent. Booking and order feeds skipped (404).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-04T10:48:00.000Z",
-   "observedAt": "2026-12-04T10:48:00.000Z",
+   "detail": "Lead alert check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check done: 0 new leads",
+   "lastHeartbeat": "2026-12-04T10:51:49.000Z",
+   "observedAt": "2026-12-04T10:51:49.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle 1327",
-   "detail": "Cycle 1327 done: no validation pick; tracker verified 59 validated, 14 flagged, 6 unvalidated of 79 (deferred set rows 57, 59, 61, 63, 64, 65); no routing check due; scoreboard unchanged.",
-   "currentTask": "Cycle 1327 filed; no validation pick, no routing check due",
-   "lastHeartbeat": "2026-12-04T10:47:00.000Z",
-   "observedAt": "2026-12-04T10:47:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-routing-coordinator",
@@ -4411,6 +4411,20 @@
    "observedAt": "2026-12-02T12:07:00.000Z",
    "needsUser": false,
    "category": "ghostnam-team"
+  },
+  {
+   "agentId": "gt-288-coordinator",
+   "name": "gt-288-coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-288: Chatsuki overflow + dashboard bounce fixes",
+   "detail": "DELIVERED: commit 208275b live (dpl_3YtVAZah READY). Overflow and dashboard bounce fixed; fix-report.md filed. Posted by lead gt-288-coordinator.",
+   "currentTask": "Complete: GT-288 delivered",
+   "lastHeartbeat": "2026-12-02T11:58:00.000Z",
+   "observedAt": "2026-12-02T11:58:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   }
  ]
 }
