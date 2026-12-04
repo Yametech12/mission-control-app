@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T06:02:18.000Z",
- "summary": "Chatsuki lead alert check completed: 0 new leads, 0 alerts sent.",
+ "generatedAt": "2026-12-04T06:07:00.000Z",
+ "summary": "Chatsuki lead alert check completed: 0 new leads, no alerts sent.",
  "agents": [
   {
    "agentId": null,
@@ -3033,26 +3033,12 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Chatsuki new-lead alert check",
-   "lastHeartbeat": "2026-12-04T06:02:18.000Z",
-   "observedAt": "2026-12-04T06:02:18.000Z",
+   "detail": "Check ran OK: 0 new leads, 0 alerts sent. Booking and order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-04T06:07:00.000Z",
+   "observedAt": "2026-12-04T06:07:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle 1306",
-   "detail": "Cycle 1306 done: tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set rows 57, 59, 61, 63, 64, 65); no validation run, no routing check due; scoreboard unchanged.",
-   "currentTask": "Cycle 1306 complete: no validation pick available",
-   "lastHeartbeat": "2026-12-04T05:50:37.000Z",
-   "observedAt": "2026-12-04T05:50:37.000Z",
-   "needsUser": false,
-   "category": "ghostnome-team"
   },
   {
    "agentId": "19e394a9-3755-47b3-b136-b673ddffd6e0",
@@ -4397,6 +4383,20 @@
    "observedAt": "2026-12-02T11:58:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-dia-s2-specialist",
+   "name": "DIA S2 Specialist",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DIA-S2 specialist solver",
+   "detail": "DIA-S2 specialist done: 50,918 bytes, 9,223 words, 389s, 136-row Evidence Table. Posted by the cycle lead.",
+   "currentTask": "DIA-S2 audit filed and verified",
+   "lastHeartbeat": "2026-12-02T11:56:00.000Z",
+   "observedAt": "2026-12-02T11:56:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   }
  ]
 }
