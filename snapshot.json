@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T07:02:00.000Z",
- "summary": "Chatsuki lead alert check done: 0 new leads.",
+ "generatedAt": "2026-12-04T07:07:00.000Z",
+ "summary": "Chatsuki lead alert check ran 15:06 PHT: 0 new leads, 0 alerts sent.",
  "agents": [
   {
    "agentId": null,
@@ -3028,15 +3028,15 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki Lead Alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-04T07:02:00.000Z",
-   "observedAt": "2026-12-04T07:02:00.000Z",
+   "detail": "Check ran 15:06 PHT, exit 0, 0 new leads, 0 alerts sent. Booking and order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-04T07:07:00.000Z",
+   "observedAt": "2026-12-04T07:07:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3046,11 +3046,11 @@
    "role": "coordinator",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Ghostname Team validation loop, cycle 1311",
-   "detail": "Cycle 1311 done: no validation pick, tracker re-verified 59 validated, 14 flagged, 6 unvalidated; scoreboard unchanged.",
-   "currentTask": "Cycle 1311 complete: no validation pick available",
-   "lastHeartbeat": "2026-12-04T06:52:08.000Z",
-   "observedAt": "2026-12-04T06:52:08.000Z",
+   "title": "Improvement cycle 1312",
+   "detail": "No validation pick available; tracker re-verified 59 validated, 14 flagged, 6 unvalidated (deferred set). Scoreboard unchanged. Next routing check cycle 1315.",
+   "currentTask": "Cycle 1312 complete; no validation run, no routing check due",
+   "lastHeartbeat": "2026-12-04T07:06:45.000Z",
+   "observedAt": "2026-12-04T07:06:45.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   },
