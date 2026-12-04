@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T12:42:00.000Z",
- "summary": "Chatsuki lead alert check complete: 0 new leads.",
+ "generatedAt": "2026-12-04T12:50:12.000Z",
+ "summary": "Ghostname Team improvement cycle 1334 complete: no validation pick available, scoreboard unchanged at 59/14/6.",
  "agents": [
   {
    "agentId": null,
@@ -3027,32 +3027,32 @@
    "category": "Clipping"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 1334",
+   "detail": "Cycle 1334 done: no validation pick; tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set); no run, no routing check; scoreboard unchanged.",
+   "currentTask": "Cycle 1334 complete; next routing check on cycle 1335",
+   "lastHeartbeat": "2026-12-04T12:50:12.000Z",
+   "observedAt": "2026-12-04T12:50:12.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean, exit 0: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-04T12:42:00.000Z",
-   "observedAt": "2026-12-04T12:42:00.000Z",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds 404 skipped.",
+   "currentTask": "Lead check complete",
+   "lastHeartbeat": "2026-12-04T12:47:00.000Z",
+   "observedAt": "2026-12-04T12:47:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle 1333",
-   "detail": "Cycle 1333 done: no validation pick; tracker verified 59/14/6, deferred set rows 57, 59, 61, 63, 64, 65; scoreboard unchanged.",
-   "currentTask": "Cycle 1333 complete: no validation pick, tracker verified 59/14/6",
-   "lastHeartbeat": "2026-12-04T12:27:35.000Z",
-   "observedAt": "2026-12-04T12:27:35.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "routing-panel-cycle-1330",
@@ -4367,20 +4367,6 @@
    "currentTask": "Phase 2 audit delivered",
    "lastHeartbeat": "2026-12-02T12:51:00.000Z",
    "observedAt": "2026-12-02T12:51:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-device-rendering-tester",
-   "name": "Device and Rendering Tester",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Device and Rendering Tester: GT-289 width audit",
-   "detail": "Posted by the job lead. All audit rounds complete: BEFORE, AFTER, and S3b (R1 fixed, hero-sub box-only proven by glyph measurement).",
-   "currentTask": "Audit work done for GT-289",
-   "lastHeartbeat": "2026-12-02T12:48:00.000Z",
-   "observedAt": "2026-12-02T12:48:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   }
