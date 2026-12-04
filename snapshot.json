@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T02:27:00.000Z",
- "summary": "Chatsuki lead alert check ran OK: 0 new leads, 0 alerts sent.",
+ "generatedAt": "2026-12-04T02:32:00.000Z",
+ "summary": "Chatsuki lead alert check ran clean, 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -3027,6 +3027,20 @@
    "category": "Clipping"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran clean, 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-04T02:32:00.000Z",
+   "observedAt": "2026-12-04T02:32:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "team-improvement-cycle",
    "role": "coordinator",
@@ -3039,20 +3053,6 @@
    "observedAt": "2026-12-04T02:27:05.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 (noted, not fatal).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-04T02:27:00.000Z",
-   "observedAt": "2026-12-04T02:27:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "gt-312-scout",
