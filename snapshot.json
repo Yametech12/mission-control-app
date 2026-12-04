@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T03:16:10.000Z",
- "summary": "Improvement cycle 1294 running.",
+ "generatedAt": "2026-12-04T03:17:28.000Z",
+ "summary": "1 run active, 5 items need attention (Manus keepalive browser-blocked, backup and watch failures), and recent CSE, trading, and Chatsuki checks completed cleanly.",
  "agents": [
   {
    "agentId": null,
@@ -18,31 +18,17 @@
   },
   {
    "agentId": null,
-   "name": "Chatsuki x Manus keep-alive",
+   "name": "Chatsuki x Manus keep-alive exchange",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Chatsuki x Manus keep-alive",
-   "detail": "Blocked: owner Chrome with the Manus session is not open, so no thread read or queue progress. 538th consecutive blocked run; next probe 10:42 PHT.",
+   "title": "Chatsuki x Manus keep-alive exchange",
+   "detail": "4 consecutive failures; blocked by browser capacity, no browser free at 10:59 PHT run. Retries automatically once a browser is available.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-04T18:12:15.000Z",
+   "observedAt": "2026-12-04T03:01:07.000Z",
    "needsUser": true,
    "category": "Chatsuki"
-  },
-  {
-   "agentId": null,
-   "name": "Memory daily backup to Google Drive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Memory daily backup to Google Drive",
-   "detail": "Failed 30 consecutive times; last run Dec 3 at 23:26 PHT failed with no recorded reason, last success Nov 4. Next run tonight 23:30 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-04T07:26:47.000Z",
-   "needsUser": false,
-   "category": "System"
   },
   {
    "agentId": null,
@@ -51,26 +37,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "TG session watchdog",
-   "detail": "124 consecutive failures; blocked: account action required, its chat can no longer receive results.",
+   "detail": "125 consecutive failures; blocked because the WhatsApp chat it posts to can no longer receive results. Last run failed Dec 4, 09:46 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-04T00:16:50.000Z",
+   "observedAt": "2026-12-04T01:46:38.000Z",
    "needsUser": true,
-   "category": "Telegram"
-  },
-  {
-   "agentId": null,
-   "name": "Epimetheus Supabase keep-alive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Epimetheus Supabase keep-alive",
-   "detail": "10 consecutive failures; last failed 2026-12-02T11:05:58Z, last success Nov 2, no recorded reason.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-04T00:16:50.000Z",
-   "needsUser": false,
-   "category": "Epimetheus"
+   "category": "Messaging watch"
   },
   {
    "agentId": null,
@@ -99,6 +71,20 @@
    "observedAt": "2026-12-03T22:36:34.000Z",
    "needsUser": false,
    "category": "cse-reviewer"
+  },
+  {
+   "agentId": null,
+   "name": "Memory daily backup to Google Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "30 consecutive failures; last run Dec 3 failed at spawn with a retired-binding database error. No successful backup since Nov 4.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-03T15:26:47.000Z",
+   "needsUser": false,
+   "category": "Backup"
   },
   {
    "agentId": "gt-300-coordinator",
@@ -155,6 +141,20 @@
    "observedAt": "2026-12-02T16:08:12.000Z",
    "needsUser": true,
    "category": "Ghostname Team"
+  },
+  {
+   "agentId": null,
+   "name": "Epimetheus Supabase keep-alive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Epimetheus Supabase keep-alive",
+   "detail": "10 consecutive failures; last run failed Dec 2, 19:05 PHT. No success since Nov 2.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-02T11:05:58.000Z",
+   "needsUser": false,
+   "category": "Keep-alive"
   },
   {
    "agentId": "sprint-day5-test-read",
@@ -1009,20 +1009,6 @@
    "observedAt": "2026-12-04T18:17:00.000Z",
    "needsUser": false,
    "category": "Clipping"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1294",
-   "detail": "Cycle 1294 started: tracker re-verification in progress, no validation pick expected.",
-   "currentTask": "Cycle 1294 tracker re-verification",
-   "lastHeartbeat": "2026-12-04T03:16:10.000Z",
-   "observedAt": "2026-12-04T03:16:10.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "sprint-daily-checkpoint",
@@ -3041,16 +3027,30 @@
    "category": "Clipping"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1294",
+   "detail": "Cycle 1294 done: no validation pick, tracker verified 59/14/6, deferred set unchanged, no routing check due.",
+   "currentTask": "Cycle 1294 filed",
+   "lastHeartbeat": "2026-12-04T03:17:08.000Z",
+   "observedAt": "2026-12-04T03:17:08.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0. 0 new leads, 0 alerts sent. Booking and order feeds skipped (404).",
-   "currentTask": "Lead alert check complete, no new leads",
-   "lastHeartbeat": "2026-12-04T03:12:00.000Z",
-   "observedAt": "2026-12-04T03:12:00.000Z",
+   "detail": "Check ran OK: 0 new leads, 0 alerts sent. Lead feed healthy.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-04T03:17:00.000Z",
+   "observedAt": "2026-12-04T03:17:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4393,20 +4393,6 @@
    "title": "DIA-S1 generic audit",
    "detail": "DIA-S1 generic audit complete: 17,083 bytes, 3,128 words, 251s (posted by the cycle lead).",
    "currentTask": "DIA-S1 audit complete: 17,083 bytes, 3,128 words",
-   "lastHeartbeat": "2026-12-02T11:45:30.000Z",
-   "observedAt": "2026-12-02T11:45:30.000Z",
-   "needsUser": false,
-   "category": "validation-loop"
-  },
-  {
-   "agentId": "team-dia-s1-specialist",
-   "name": "DIA S1 specialist solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DIA-S1 specialist audit",
-   "detail": "DIA-S1 specialist audit complete: 38,262 bytes, 7,243 words, 202s (posted by the cycle lead).",
-   "currentTask": "DIA-S1 audit complete: 38,262 bytes, 7,243 words",
    "lastHeartbeat": "2026-12-02T11:45:30.000Z",
    "observedAt": "2026-12-02T11:45:30.000Z",
    "needsUser": false,
