@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T14:35:00.000Z",
- "summary": "Whop Townhall poster running: rotation 7.",
+ "generatedAt": "2026-12-04T14:39:19.000Z",
+ "summary": "Cycle 1341 running: tracker re-verification, no validation pick expected.",
  "agents": [
   {
    "agentId": null,
@@ -1011,32 +1011,18 @@
    "category": "Clipping"
   },
   {
-   "agentId": "whop-townhall-posts",
-   "name": "whop-townhall-posts",
-   "role": "poster",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Whop Townhall post",
-   "detail": "Posting rotation 7 (intake matcher) to Ghostname Townhall",
-   "currentTask": "Posting rotation 7 (intake matcher) to Ghostname Townhall",
-   "lastHeartbeat": "2026-12-04T14:35:00.000Z",
-   "observedAt": "2026-12-04T14:35:00.000Z",
-   "needsUser": false,
-   "category": "whop"
-  },
-  {
    "agentId": "team-improvement-cycle",
-   "name": "Team improvement cycle",
+   "name": "Ghostname Team Improvement Cycle",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Ghostname Team improvement cycle 1340",
-   "detail": "240th routing check running: 5 fresh Dec 4 legs sealed, Coordinator picks filed, panel voting now.",
-   "currentTask": "Routing check cycle 1340: panel voting on 5 fresh legs",
-   "lastHeartbeat": "2026-12-04T14:20:00.000Z",
-   "observedAt": "2026-12-04T14:20:00.000Z",
+   "title": "Ghostname Team Improvement Cycle",
+   "detail": "Cycle 1341 started: tracker re-verification in progress, scoreboard 59/14/6 expected, no routing check due.",
+   "currentTask": "Cycle 1341: re-verify tracker, no validation pick expected",
+   "lastHeartbeat": "2026-12-04T14:39:19.000Z",
+   "observedAt": "2026-12-04T14:39:19.000Z",
    "needsUser": false,
-   "category": "ghostnameteam"
+   "category": "ghostname-team"
   },
   {
    "agentId": "cse-page-comment-watch",
@@ -3075,12 +3061,40 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 and were skipped.",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-04T14:32:00.000Z",
-   "observedAt": "2026-12-04T14:32:00.000Z",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-04T14:40:00.000Z",
+   "observedAt": "2026-12-04T14:40:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "whop-townhall-posts",
+   "name": "whop-townhall-posts",
+   "role": "poster",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Whop Townhall post",
+   "detail": "Rotation 7 (intake matcher) posted in Townhall, verified 10:38 PM. Next index 0.",
+   "currentTask": "Rotation 7 posted to Townhall; next index 0",
+   "lastHeartbeat": "2026-12-04T14:39:00.000Z",
+   "observedAt": "2026-12-04T14:39:00.000Z",
+   "needsUser": false,
+   "category": "whop"
+  },
+  {
+   "agentId": "team-routing-panel-1340",
+   "name": "Routing panel cycle 1340",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing panel, cycle 1340",
+   "detail": "Panel filed picks (posted by job lead): Watcher 6-1-1, DIA 6-1-1, QA Tester 5-2-1, Data Analyst 5-2-1, DevOps 6-1-1.",
+   "currentTask": "Panel picks filed",
+   "lastHeartbeat": "2026-12-04T14:33:30.000Z",
+   "observedAt": "2026-12-04T14:33:30.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "gt-318",
