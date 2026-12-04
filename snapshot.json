@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T14:53:00.000Z",
- "summary": "CSE comment watch 20:32 run complete: 3 comments Loved and replied, no payment claims. Flag: 2 group memberships approved during run, not by this job.",
+ "generatedAt": "2026-12-04T14:58:30.000Z",
+ "summary": "Ghostname Team improvement cycle 1342 done: no-pick verification, scoreboard still 59/14/6.",
  "agents": [
   {
    "agentId": null,
@@ -3027,6 +3027,34 @@
    "category": "Clipping"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1342",
+   "detail": "Cycle 1342 done: tracker verified 59/14/6, no non-deferred pick, no routing check due; scoreboard unchanged.",
+   "currentTask": "Cycle 1342 complete",
+   "lastHeartbeat": "2026-12-04T14:58:30.000Z",
+   "observedAt": "2026-12-04T14:58:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking/order feeds 404 (noted by script).",
+   "currentTask": "Lead alert check done: 0 new leads",
+   "lastHeartbeat": "2026-12-04T14:57:46.000Z",
+   "observedAt": "2026-12-04T14:57:46.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "cse-page-comment-watch",
    "name": "CSE Page Comment Watcher",
    "role": "monitor",
@@ -3039,34 +3067,6 @@
    "observedAt": "2026-12-04T14:53:00.000Z",
    "needsUser": false,
    "category": "cse-reviewer"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-04T14:52:00.000Z",
-   "observedAt": "2026-12-04T14:52:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle",
-   "detail": "Cycle 1341 done: no validation pick, tracker re-verified 59/14/6, no routing check due, scoreboard unchanged, next check cycle 1345.",
-   "currentTask": "Cycle 1341 filed: no validation pick, scoreboard 59/14/6 unchanged",
-   "lastHeartbeat": "2026-12-04T14:44:05.000Z",
-   "observedAt": "2026-12-04T14:44:05.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "whop-townhall-posts",
@@ -3919,48 +3919,6 @@
    "currentTask": "Palette adoption complete",
    "lastHeartbeat": "2026-12-02T15:02:00.000Z",
    "observedAt": "2026-12-02T15:02:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-292-coordinator",
-   "name": "gt-292-coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-292 Chatsuki elevation Phases A+B",
-   "detail": "DELIVERED: commit ebe5d58, deployment READY, tests 268/268, live verification PASS. Final report filed; owner steps: apply SQL 007 to 012 plus feeds, Phase C verdict, deposit mechanism.",
-   "currentTask": "Complete: GT-292 delivered and closed",
-   "lastHeartbeat": "2026-12-02T14:58:00.000Z",
-   "observedAt": "2026-12-02T14:58:00.000Z",
-   "needsUser": true,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-292-phaseb",
-   "name": "gt-292-phaseb",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-292 Phase B dashboard features",
-   "detail": "Posted by job lead: complete. Test Your Bot sandbox on the real desk engine in Sheet and Bookings views, price sheet placeholders and sample menu, connection pills and walkthrough steps live in ebe5d58.",
-   "currentTask": "Complete: b-phase-b-features.md filed",
-   "lastHeartbeat": "2026-12-02T14:58:00.000Z",
-   "observedAt": "2026-12-02T14:58:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-292-api-validation",
-   "name": "gt-292-api-validation",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-292 API validation and timeouts",
-   "detail": "Posted by job lead: complete. Shared validate-core module, strict chat and desk payload rules, every outbound fetch bounded, party-size booking field in API and desk form.",
-   "currentTask": "Complete: a1-api-validation.md filed",
-   "lastHeartbeat": "2026-12-02T14:54:00.000Z",
-   "observedAt": "2026-12-02T14:54:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   }
