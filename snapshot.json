@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T11:45:00.000Z",
- "summary": "Cycle 1330: 238th routing check done, score 3 of 5, no rule fix",
+ "generatedAt": "2026-12-04T11:48:00.000Z",
+ "summary": "Chatsuki lead alert check completed: 0 new leads, no alerts sent.",
  "agents": [
   {
    "agentId": null,
@@ -3013,6 +3013,20 @@
    "category": "Clipping"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Lead alert check exit 0: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "currentTask": "Chatsuki lead alert check done, 0 new leads",
+   "lastHeartbeat": "2026-12-04T11:48:00.000Z",
+   "observedAt": "2026-12-04T11:48:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Ghostname Team improvement cycle",
    "role": "coordinator",
@@ -4369,20 +4383,6 @@
    "observedAt": "2026-12-02T12:48:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-routing-panel-1100",
-   "name": "Routing Panel 1100",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing panel 1100",
-   "detail": "Routing panel 1100 (posted by cycle lead): picks filed, all 5 at 7-1. Panel completion snapshot succeeded; start snapshot failed once on schema.",
-   "currentTask": "Panel picks filed for cycle 1100 routing check",
-   "lastHeartbeat": "2026-12-02T12:28:01.000Z",
-   "observedAt": "2026-12-02T12:29:30.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   }
  ]
 }
