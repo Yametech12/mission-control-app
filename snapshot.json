@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-04T01:12:00.000Z",
- "summary": "Chatsuki lead alert check done: 0 new leads.",
+ "generatedAt": "2026-12-04T01:18:22.000Z",
+ "summary": "Ghostname Team improvement cycle 1284 complete",
  "agents": [
+  {
+   "agentId": null,
+   "name": "Chatsuki x Manus keep-alive exchange",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Chatsuki x Manus keep-alive exchange",
+   "detail": "514th consecutive blocked run: owner Chrome/Manus device browser offline; queue unchanged, next item vertical copy drafts.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-04T01:02:31.000Z",
+   "needsUser": true,
+   "category": "Chatsuki"
+  },
   {
    "agentId": null,
    "name": "TG session watchdog",
@@ -32,34 +46,6 @@
   },
   {
    "agentId": null,
-   "name": "Chatsuki x Manus keep-alive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki x Manus keep-alive",
-   "detail": "Blocked: device offline since 2026-12-03T23:16:21Z; 3 consecutive failures, last success 2026-12-03T23:15:20Z.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-04T00:16:32.000Z",
-   "needsUser": true,
-   "category": "Chatsuki"
-  },
-  {
-   "agentId": null,
-   "name": "Memory daily backup to Google Drive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Memory daily backup to Google Drive",
-   "detail": "30 consecutive failures; last failed 2026-12-03T15:26:47Z, last success Nov 4, no recorded reason.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-04T00:16:32.000Z",
-   "needsUser": false,
-   "category": "Backup"
-  },
-  {
-   "agentId": null,
    "name": "Whop Townhall product posts",
    "role": null,
    "agentStatus": null,
@@ -71,34 +57,6 @@
    "observedAt": "2026-12-03T23:17:13.000Z",
    "needsUser": true,
    "category": "Whop"
-  },
-  {
-   "agentId": null,
-   "name": "Zulti Monday promo code check",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Zulti Monday promo code check",
-   "detail": "4 consecutive failures; last success Nov 4. Latest failure is a spawn error (binding_retired) before the run could finish. Next run Mon Dec 7, 01:00:00Z.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-03T23:17:13.000Z",
-   "needsUser": false,
-   "category": "Zulti"
-  },
-  {
-   "agentId": null,
-   "name": "CSE Quick Check morning 06:30",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE Quick Check morning 06:30",
-   "detail": "Morning run finished but the Group 1 post was posted then removed, so Group 2 was not posted under the stop rule. Next run Sat Dec 5, 22:30:00Z.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-03T23:17:13.000Z",
-   "needsUser": false,
-   "category": "CSE"
   },
   {
    "agentId": "cse-quick-check-6h",
@@ -113,6 +71,20 @@
    "observedAt": "2026-12-03T22:36:34.000Z",
    "needsUser": false,
    "category": "cse-reviewer"
+  },
+  {
+   "agentId": null,
+   "name": "Memory daily backup to Google Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "30 consecutive failures; last run Dec 3 failed with no recorded reason, last success Nov 4.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-03T15:26:47.000Z",
+   "needsUser": false,
+   "category": "Backup"
   },
   {
    "agentId": "gt-300-coordinator",
@@ -2999,32 +2971,32 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 1284",
+   "detail": "Cycle 1284 done: tracker verified 59/14/6, 6 unvalidated are the deferred set; no validation run, no routing check; scoreboard unchanged.",
+   "currentTask": "Cycle 1284 complete, no validation pick available",
+   "lastHeartbeat": "2026-12-04T01:18:22.000Z",
+   "observedAt": "2026-12-04T01:18:22.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Lead check complete",
-   "lastHeartbeat": "2026-12-04T01:12:00.000Z",
-   "observedAt": "2026-12-04T01:12:00.000Z",
+   "detail": "Check ran OK: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-04T01:17:00.000Z",
+   "observedAt": "2026-12-04T01:17:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1283",
-   "detail": "Cycle 1283 done: no validation pick (59 validated, 14 flagged, 6 unvalidated deferred); no routing check due; scoreboard unchanged.",
-   "currentTask": "Cycle 1283 complete: no validation pick, scoreboard 59/14/6 unchanged",
-   "lastHeartbeat": "2026-12-04T00:58:00.000Z",
-   "observedAt": "2026-12-04T00:58:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "cse-page-comment-watch",
