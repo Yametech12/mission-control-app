@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T17:45:00.000Z",
- "summary": "Chatsuki lead alert check completed: 0 new leads.",
+ "generatedAt": "2026-12-04T17:49:04.000Z",
+ "summary": "Ghostname Team improvement cycle 1354 done, no validation pick available. Scoreboard unchanged at 59 validated, 14 flagged, 6 unvalidated of 79.",
  "agents": [
   {
    "agentId": null,
@@ -2943,16 +2943,30 @@
    "category": "chatsuki"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1354",
+   "detail": "Cycle 1354 done, no validation pick. Tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set). Scoreboard unchanged. Next: 243rd routing check on cycle 1355.",
+   "currentTask": "Cycle 1354 filed, no validation pick available",
+   "lastHeartbeat": "2026-12-04T17:49:04.000Z",
+   "observedAt": "2026-12-04T17:49:04.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking/order feeds 404 (known).",
-   "currentTask": "Chatsuki lead alert check done",
-   "lastHeartbeat": "2026-12-04T17:45:00.000Z",
-   "observedAt": "2026-12-04T17:45:00.000Z",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 and were skipped.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-04T17:47:00.000Z",
+   "observedAt": "2026-12-04T17:47:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -2983,20 +2997,6 @@
    "observedAt": "2026-12-04T17:40:35.000Z",
    "needsUser": false,
    "category": "Clipping"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1353",
-   "detail": "Cycle 1353 done: no validation pick, tracker verified 59/14/6, deferred set only, no routing check, scoreboard unchanged.",
-   "currentTask": "Cycle 1353 complete: no validation pick, tracker re-verified",
-   "lastHeartbeat": "2026-12-04T17:37:47.000Z",
-   "observedAt": "2026-12-04T17:37:47.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-improvement-cycle-panel",
