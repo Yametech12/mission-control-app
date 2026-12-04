@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T09:47:07.000Z",
- "summary": "Chatsuki lead alert check completed: 0 new leads, 0 alerts sent.",
+ "generatedAt": "2026-12-04T09:56:26.000Z",
+ "summary": "Improvement cycle 1323 running.",
  "agents": [
   {
    "agentId": null,
@@ -1009,6 +1009,34 @@
    "observedAt": "2026-12-04T18:17:00.000Z",
    "needsUser": false,
    "category": "Clipping"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team Improvement Cycle",
+   "detail": "Cycle 1323 started: tracker re-verification, scoreboard expected 59/14/6, no routing check due.",
+   "currentTask": "Cycle 1323: re-verify tracker state, no validation pick expected",
+   "lastHeartbeat": "2026-12-04T09:56:26.000Z",
+   "observedAt": "2026-12-04T09:56:26.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "cse-group-outreach",
+   "name": "CSE group outreach",
+   "role": "monitor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CSE group outreach",
+   "detail": "Scanning CSE groups for reviewer seekers; max 1 reply this run.",
+   "currentTask": "Scanning CSE Facebook groups for seekers",
+   "lastHeartbeat": "2026-12-04T09:53:00.000Z",
+   "observedAt": "2026-12-04T09:53:00.000Z",
+   "needsUser": false,
+   "category": "cse-outreach"
   },
   {
    "agentId": "sprint-daily-checkpoint",
@@ -3028,31 +3056,17 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki Lead Alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Chatsuki Lead Alert Check",
-   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check complete, 0 new leads",
-   "lastHeartbeat": "2026-12-04T09:47:07.000Z",
-   "observedAt": "2026-12-04T09:47:07.000Z",
+   "title": "Chatsuki lead alert check",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "currentTask": "Check complete, no new leads",
+   "lastHeartbeat": "2026-12-04T09:52:00.000Z",
+   "observedAt": "2026-12-04T09:52:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1322",
-   "detail": "Cycle 1322 done: no validation pick available; tracker verified 59/14/6, deferred set rows 57, 59, 61, 63, 64, 65; no routing check due; scoreboard unchanged.",
-   "currentTask": "Cycle 1322 logged; next cycle 1323, 237th routing check on cycle 1325",
-   "lastHeartbeat": "2026-12-04T09:46:30.000Z",
-   "observedAt": "2026-12-04T09:46:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-improvement-cycle-panel",
@@ -4397,6 +4411,20 @@
    "observedAt": "2026-12-02T11:58:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-dia-s2-specialist",
+   "name": "DIA S2 Specialist",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DIA-S2 specialist solver",
+   "detail": "DIA-S2 specialist done: 50,918 bytes, 9,223 words, 389s, 136-row Evidence Table. Posted by the cycle lead.",
+   "currentTask": "DIA-S2 audit filed and verified",
+   "lastHeartbeat": "2026-12-02T11:56:00.000Z",
+   "observedAt": "2026-12-02T11:56:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   }
  ]
 }
