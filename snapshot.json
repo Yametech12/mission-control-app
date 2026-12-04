@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T22:26:00.000Z",
- "summary": "Cycle 1371 in progress: tracker re-verification, no validation pick available.",
+ "generatedAt": "2026-12-04T22:30:22.000Z",
+ "summary": "CSE 06:30 Quick Check Dec 5: GI C1-G008 poster verified, Page post in progress.",
  "agents": [
   {
    "agentId": null,
@@ -57,20 +57,6 @@
    "observedAt": "2026-12-04T18:17:00.000Z",
    "needsUser": false,
    "category": "Ghostname Team"
-  },
-  {
-   "agentId": "cse-quick-check-6h",
-   "name": "CSE Quick Check 06:30",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "attention",
-   "title": "CSE Quick Check 06:30",
-   "detail": "Dec 4 06:30 done. Verbal C1-V021 live on Page; group 513337446962423 copy removed, 832426539069120 skipped per stop rule.",
-   "currentTask": "Dec 4 Verbal C1-V021 posted; group copy removed, stop rule applied",
-   "lastHeartbeat": "2026-12-03T22:36:34.000Z",
-   "observedAt": "2026-12-03T22:36:34.000Z",
-   "needsUser": false,
-   "category": "cse-reviewer"
   },
   {
    "agentId": "gt-300-coordinator",
@@ -941,18 +927,18 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
+   "agentId": "cse-quick-check-6h",
+   "name": "CSE Quick Check 06:30",
+   "role": "poster",
    "agentStatus": "active",
    "status": "working",
-   "title": "Ghostname Team Improvement Cycle 1371",
-   "detail": "Cycle 1371 started: tracker re-verification, no validation pick available, scoreboard 59/14/6",
-   "currentTask": "Cycle 1371: verifying tracker state, no validation pick expected",
-   "lastHeartbeat": "2026-12-04T22:26:00.000Z",
-   "observedAt": "2026-12-04T22:26:00.000Z",
+   "title": "CSE Quick Check 06:30",
+   "detail": "06:30 slot running: GI C1-G008 poster built and verified, posting to CSE Page now.",
+   "currentTask": "Posting Dec 5 GI C1-G008 to CSE Page",
+   "lastHeartbeat": "2026-12-04T22:30:22.000Z",
+   "observedAt": "2026-12-04T22:30:22.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
+   "category": "cse"
   },
   {
    "agentId": null,
@@ -2971,16 +2957,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team Improvement Cycle 1371",
+   "detail": "Cycle 1371 done: no validation pick, tracker 59/14/6 re-verified, 1338/1339 records found in archive",
+   "currentTask": "Cycle 1371 complete: no pick, state re-verified, 1338/1339 gap claim corrected",
+   "lastHeartbeat": "2026-12-04T22:28:30.000Z",
+   "observedAt": "2026-12-04T22:28:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404, expected).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-04T22:22:00.000Z",
-   "observedAt": "2026-12-04T22:22:00.000Z",
+   "detail": "Lead alert check done: exit 0, 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Chatsuki lead alert check done",
+   "lastHeartbeat": "2026-12-04T22:27:00.000Z",
+   "observedAt": "2026-12-04T22:27:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
