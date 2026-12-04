@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T03:52:00.000Z",
- "summary": "Chatsuki lead alert check complete: 0 new leads.",
+ "generatedAt": "2026-12-04T04:06:00.000Z",
+ "summary": "GT-315 milestone: anchoring implemented, tests 363/363 and tsc clean; proceeding to build, commit, and deploy.",
  "agents": [
   {
    "agentId": null,
@@ -1009,6 +1009,20 @@
    "observedAt": "2026-12-04T18:17:00.000Z",
    "needsUser": false,
    "category": "Clipping"
+  },
+  {
+   "agentId": "gt-315",
+   "name": "gt-315-coordinator",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-315: Chatsuki panel anchoring to dragged cat",
+   "detail": "Panel anchor helper plus ChatWidget wiring done. Tests 363/363 (7 new GT-315 pins), tsc clean. Next: production build, commit, Vercel deploy.",
+   "currentTask": "Tests pass 363/363, tsc clean; building production bundle, then commit and deploy",
+   "lastHeartbeat": "2026-12-04T04:06:00.000Z",
+   "observedAt": "2026-12-04T04:06:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "sprint-daily-checkpoint",
@@ -3041,32 +3055,32 @@
    "category": "chatsuki"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team Improvement Cycle",
+   "detail": "Cycle 1297 done: tracker verified 59 validated, 14 flagged, 6 unvalidated; no validation run; 232nd routing check due cycle 1300",
+   "currentTask": "Cycle 1297 complete: no validation pick, scoreboard 59/14/6",
+   "lastHeartbeat": "2026-12-04T03:58:00.000Z",
+   "observedAt": "2026-12-04T03:58:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-04T03:52:00.000Z",
-   "observedAt": "2026-12-04T03:52:00.000Z",
+   "detail": "Check ran OK: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-04T03:57:00.000Z",
+   "observedAt": "2026-12-04T03:57:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle 1296",
-   "detail": "Cycle 1296 done: no validation pick, tracker verified 59 validated, 14 flagged, 6 unvalidated; watch stands for cycle 1300.",
-   "currentTask": "Cycle 1296 filed: no validation pick, scoreboard 59/14/6",
-   "lastHeartbeat": "2026-12-04T03:47:08.000Z",
-   "observedAt": "2026-12-04T03:47:08.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "gt-313-coordinator",
