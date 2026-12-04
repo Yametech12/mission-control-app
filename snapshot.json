@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T18:15:00.000Z",
- "summary": "Improvement cycle 1355 running the 243rd routing check.",
+ "generatedAt": "2026-12-04T18:20:00.000Z",
+ "summary": "Improvement cycle 1355 complete: 243rd routing check scored 4 of 5, no rule fix.",
  "agents": [
   {
    "agentId": null,
@@ -18,31 +18,45 @@
   },
   {
    "agentId": null,
-   "name": "Chatsuki x Manus keep-alive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki x Manus keep-alive",
-   "detail": "Blocked: owner Chrome device offline, no owner browser profile available. 644th consecutive blocked run; queue unchanged, next item is vertical copy drafts.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-04T17:03:44.000Z",
-   "needsUser": true,
-   "category": "Chatsuki"
-  },
-  {
-   "agentId": null,
    "name": "TG session watchdog",
    "role": null,
    "agentStatus": null,
    "status": "attention",
    "title": "TG session watchdog",
-   "detail": "Blocked: account action required, the WhatsApp chat it posts to can no longer receive results; 127 consecutive failures since Oct 6.",
+   "detail": "Blocked: 127 consecutive failures. The WhatsApp chat it posts to can no longer receive results; last success was Oct 6. Auto re-login cannot proceed.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-04T15:18:08.000Z",
+   "observedAt": "2026-12-04T18:16:53.000Z",
    "needsUser": true,
    "category": "Messaging"
+  },
+  {
+   "agentId": null,
+   "name": "Chatsuki x Manus keep-alive exchange",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Chatsuki x Manus keep-alive exchange",
+   "detail": "Blocked: 648th consecutive blocked run at 02:07 PHT. Device browser unavailable, no owner Chrome session; queue unchanged, next unfinished item 2, vertical copy drafts.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-04T18:16:21.000Z",
+   "needsUser": true,
+   "category": "Chatsuki"
+  },
+  {
+   "agentId": null,
+   "name": "Zulti Monday promo code check",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Zulti Monday promo code check",
+   "detail": "Attention: 4 consecutive failures, last run failed Nov 30 with no recorded reason; last success Nov 4. Next run Mon Dec 7, 09:00 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-04T18:16:21.000Z",
+   "needsUser": false,
+   "category": "Zulti"
   },
   {
    "agentId": "cse-quick-check-6h",
@@ -939,20 +953,6 @@
    "observedAt": "2026-12-04T18:17:00.000Z",
    "needsUser": false,
    "category": "Clipping"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1355",
-   "detail": "Cycle 1355 started: 243rd routing check on 5 fresh Dec 5 legs, coordinator picks sealed, panel judging next.",
-   "currentTask": "Running 243rd routing check (cycle 1355), 5 fresh Dec 5 legs",
-   "lastHeartbeat": "2026-12-04T18:15:00.000Z",
-   "observedAt": "2026-12-04T18:15:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "sprint-daily-checkpoint",
@@ -2943,16 +2943,44 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1355",
+   "detail": "Cycle 1355 done: 243rd routing check scored 4 of 5, no rule fix, rules 78, 79, 85, 80, 72 stand; scalping DIA and Money Researcher watches re-fired on the ENAUSDT close.",
+   "currentTask": "Cycle 1355 complete: 243rd routing check scored 4 of 5",
+   "lastHeartbeat": "2026-12-04T18:20:00.000Z",
+   "observedAt": "2026-12-04T18:20:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "team-improvement-cycle-panel",
+   "name": "Routing check panel (8 leads)",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check panel cycle 1355",
+   "detail": "Panel item posted by job lead: 8 leads voted on 5 fresh legs, picks filed in panel-picks.md, score 4 of 5.",
+   "currentTask": "Panel picks filed for cycle 1355 routing check",
+   "lastHeartbeat": "2026-12-04T18:20:00.000Z",
+   "observedAt": "2026-12-04T18:20:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404, known).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-04T18:13:00.000Z",
-   "observedAt": "2026-12-04T18:13:00.000Z",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404, expected).",
+   "currentTask": "Check complete, no new leads",
+   "lastHeartbeat": "2026-12-04T18:18:00.000Z",
+   "observedAt": "2026-12-04T18:18:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -2997,20 +3025,6 @@
    "observedAt": "2026-12-04T17:40:35.000Z",
    "needsUser": false,
    "category": "Clipping"
-  },
-  {
-   "agentId": "team-improvement-cycle-panel",
-   "name": "Ghostname Team routing panel",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team routing panel 1350",
-   "detail": "Panel filed cycle 1350 picks (posted by job lead): Watcher, DIA, DIA, DIA, Data Engineer.",
-   "currentTask": "Cycle 1350 panel votes filed",
-   "lastHeartbeat": "2026-12-04T17:11:30.000Z",
-   "observedAt": "2026-12-04T17:11:30.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "whop-townhall-posts",
