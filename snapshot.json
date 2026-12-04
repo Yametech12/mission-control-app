@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T16:17:30.000Z",
- "summary": "Chatsuki lead alert check completed: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-12-04T16:25:34.000Z",
+ "summary": "Cycle 1347 start: improvement cycle verifying no-pick state",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,20 @@
    "observedAt": "2026-12-04T18:17:00.000Z",
    "needsUser": false,
    "category": "Clipping"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team Improvement Cycle 1347",
+   "detail": "Cycle 1347 start: re-verifying tracker 59/14/6, no non-deferred pick, no routing check due.",
+   "currentTask": "Cycle 1347: re-verify tracker state, no non-deferred pick",
+   "lastHeartbeat": "2026-12-04T16:25:34.000Z",
+   "observedAt": "2026-12-04T16:25:34.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "sprint-daily-checkpoint",
@@ -2991,26 +3005,12 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404, expected).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-04T16:17:30.000Z",
-   "observedAt": "2026-12-04T16:17:30.000Z",
+   "detail": "No new leads. 0 alerts sent. Booking/order feeds still 404 (known, SQL steps pending).",
+   "currentTask": "Lead check complete",
+   "lastHeartbeat": "2026-12-04T16:22:00.000Z",
+   "observedAt": "2026-12-04T16:22:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1346",
-   "detail": "Cycle 1346 done: tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set); no run, no routing check; scoreboard unchanged.",
-   "currentTask": "Cycle 1346 complete",
-   "lastHeartbeat": "2026-12-04T16:12:00.000Z",
-   "observedAt": "2026-12-04T16:12:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "whop-townhall-posts",
