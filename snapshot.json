@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T17:16:41.000Z",
- "summary": "Improvement cycle 1351 done: no validation pick, tracker 59 validated, 14 flagged, 6 unvalidated, scoreboard unchanged.",
+ "generatedAt": "2026-12-04T17:18:00.000Z",
+ "summary": "Chatsuki lead alert check completed: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -18,29 +18,15 @@
   },
   {
    "agentId": null,
-   "name": "Zulti Monday promo code check",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Zulti Monday promo code check",
-   "detail": "Last run Nov 30 failed with no recorded reason; 4 consecutive failures, last success Nov 4. Next run Mon Dec 7, 09:00 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-04T16:16:05.000Z",
-   "needsUser": false,
-   "category": "Zulti"
-  },
-  {
-   "agentId": null,
    "name": "Chatsuki x Manus keep-alive",
    "role": null,
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki x Manus keep-alive",
-   "detail": "Blocked: owner device browser unavailable, no Manus thread read and no message pasted; 638th consecutive blocked run, queue unchanged.",
+   "detail": "Blocked: owner Chrome device offline, no owner browser profile available. 644th consecutive blocked run; queue unchanged, next item is vertical copy drafts.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-04T16:12:09.000Z",
+   "observedAt": "2026-12-04T17:03:44.000Z",
    "needsUser": true,
    "category": "Chatsuki"
   },
@@ -2971,6 +2957,20 @@
    "category": "Clipping"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Lead check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404, expected).",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-04T17:18:00.000Z",
+   "observedAt": "2026-12-04T17:18:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Ghostname Team Improvement Cycle",
    "role": "auditor",
@@ -2983,20 +2983,6 @@
    "observedAt": "2026-12-04T17:16:41.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404, expected).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-04T17:13:00.000Z",
-   "observedAt": "2026-12-04T17:13:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-improvement-cycle-panel",
