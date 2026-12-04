@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T01:58:02.000Z",
- "summary": "Cycle 1286 complete: no validation pick available, tracker verified 59/14/6, scoreboard unchanged.",
+ "generatedAt": "2026-12-04T02:16:00.000Z",
+ "summary": "GT-312 Chatsuki full audit complete. Sellable, 0 Blocker, 2 Major, 3 Minor, 3 Nit. Final report filed.",
  "agents": [
   {
    "agentId": null,
@@ -981,20 +981,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "gt-312-scout",
-   "name": "gt-312-scout",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-312 Chatsuki full audit scout",
-   "detail": "GT-312 full audit and live exploration of chatsuki.vercel.app started. Audit only, no fixes.",
-   "currentTask": "Starting Chatsuki full audit: live exploration, chat probes, API surface, design and code checks",
-   "lastHeartbeat": "2026-12-04T01:57:00.000Z",
-   "observedAt": "2026-12-04T01:57:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "sprint-daily-checkpoint",
@@ -2985,6 +2971,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt-312-scout",
+   "name": "gt-312-scout",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-312 Chatsuki full audit scout",
+   "detail": "GT-312 complete: sellable, 0 Blocker, 2 Major, 3 Minor, 3 Nit. Majors: bot evades zero monthly fee fact; 11 of 12 function slots used, 7 junk endpoints 500 live. Report at ghostname-team/jobs/GT-20261204-312-reports/final-report.md.",
+   "currentTask": "GT-312 complete. Final report filed.",
+   "lastHeartbeat": "2026-12-04T02:16:00.000Z",
+   "observedAt": "2026-12-04T02:16:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead check complete: 0 new leads, 0 alerts sent",
+   "lastHeartbeat": "2026-12-04T02:02:00.000Z",
+   "observedAt": "2026-12-04T02:02:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Ghostname Team improvement cycle",
    "role": "coordinator",
@@ -2997,20 +3011,6 @@
    "observedAt": "2026-12-04T01:58:02.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-04T01:57:00.000Z",
-   "observedAt": "2026-12-04T01:57:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-routing-panel",
@@ -4367,20 +4367,6 @@
    "currentTask": "Panel picks filed: Watcher 7-1, DIA 6-2, DIA 7-1, Automation Engineer 6-2, Data Engineer 7-1",
    "lastHeartbeat": "2026-12-02T11:28:42.000Z",
    "observedAt": "2026-12-02T11:28:42.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "crt-judge-s1",
-   "name": "CRT S1 judge",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CRT-S1 blind judge",
-   "detail": "CRT-S1 judged: B wins 8.75 vs 8.25. (carried by cycle lead)",
-   "currentTask": "CRT-S1 blind judging filed",
-   "lastHeartbeat": "2026-12-02T11:20:00.000Z",
-   "observedAt": "2026-12-02T11:20:00.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
   }
