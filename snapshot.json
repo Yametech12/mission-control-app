@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T16:12:00.000Z",
- "summary": "Ghostname Team improvement cycle 1346 done: no validation pick available, tracker verified 59/14/6, scoreboard unchanged.",
+ "generatedAt": "2026-12-04T16:17:30.000Z",
+ "summary": "Chatsuki lead alert check completed: 0 new leads, no alerts sent.",
  "agents": [
   {
    "agentId": null,
@@ -18,17 +18,31 @@
   },
   {
    "agentId": null,
-   "name": "Memory daily backup to Drive",
+   "name": "Zulti Monday promo code check",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Memory daily backup to Drive",
-   "detail": "Failed: 30 consecutive failures, last run Dec 3 failed with no recorded reason; last success was Nov 4.",
+   "title": "Zulti Monday promo code check",
+   "detail": "Last run Nov 30 failed with no recorded reason; 4 consecutive failures, last success Nov 4. Next run Mon Dec 7, 09:00 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-04T15:18:08.000Z",
+   "observedAt": "2026-12-04T16:16:05.000Z",
    "needsUser": false,
-   "category": "Backup"
+   "category": "Zulti"
+  },
+  {
+   "agentId": null,
+   "name": "Chatsuki x Manus keep-alive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Chatsuki x Manus keep-alive",
+   "detail": "Blocked: owner device browser unavailable, no Manus thread read and no message pasted; 638th consecutive blocked run, queue unchanged.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-04T16:12:09.000Z",
+   "needsUser": true,
+   "category": "Chatsuki"
   },
   {
    "agentId": null,
@@ -43,34 +57,6 @@
    "observedAt": "2026-12-04T15:18:08.000Z",
    "needsUser": true,
    "category": "Messaging"
-  },
-  {
-   "agentId": null,
-   "name": "Zulti Monday promo code check",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Zulti Monday promo code check",
-   "detail": "Failed: 4 consecutive failures, last run Nov 30 failed with no recorded reason; last success was Nov 4. Next run Monday 09:00.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-04T15:18:08.000Z",
-   "needsUser": false,
-   "category": "Zulti"
-  },
-  {
-   "agentId": null,
-   "name": "Chatsuki x Manus keep-alive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki x Manus keep-alive",
-   "detail": "Blocked: 633rd consecutive blocked run, device browser offline. Owner must open Chrome with the Manus session before it can proceed.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-04T15:17:23.000Z",
-   "needsUser": true,
-   "category": "Chatsuki"
   },
   {
    "agentId": "cse-quick-check-6h",
@@ -3005,10 +2991,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-04T16:12:00.000Z",
-   "observedAt": "2026-12-04T16:12:00.000Z",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404, expected).",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-04T16:17:30.000Z",
+   "observedAt": "2026-12-04T16:17:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
