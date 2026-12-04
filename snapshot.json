@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T10:24:09.000Z",
- "summary": "Routing panel completed cycle 1325 picks: 5 tasks voted, panel-picks.md filed (2154 bytes).",
+ "generatedAt": "2026-12-04T10:30:00.000Z",
+ "summary": "Cycle 1326 done: no validation pick available, tracker re-verified 59/14/6, scoreboard unchanged.",
  "agents": [
   {
    "agentId": null,
@@ -1009,20 +1009,6 @@
    "observedAt": "2026-12-04T18:17:00.000Z",
    "needsUser": false,
    "category": "Clipping"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1325",
-   "detail": "Cycle 1325 running: 237th routing check on 5 fresh Dec 4 legs; scoreboard 59 validated, 14 flagged, 6 unvalidated of 79.",
-   "currentTask": "Cycle 1325: 237th routing check, gathering 5 fresh legs",
-   "lastHeartbeat": "2026-12-04T10:16:00.000Z",
-   "observedAt": "2026-12-04T10:16:00.000Z",
-   "needsUser": false,
-   "category": "Ghostname Team"
   },
   {
    "agentId": "sprint-daily-checkpoint",
@@ -3047,12 +3033,40 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead check exit 0: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check done: 0 new leads",
-   "lastHeartbeat": "2026-12-04T10:22:30.000Z",
-   "observedAt": "2026-12-04T10:22:30.000Z",
+   "detail": "Lead alert check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Chatsuki new-lead alert check",
+   "lastHeartbeat": "2026-12-04T10:28:00.000Z",
+   "observedAt": "2026-12-04T10:28:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-routing-coordinator",
+   "name": "Routing check Coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check Coordinator cycle 1325",
+   "detail": "Coordinator for routing check 237 (cycle 1325) complete: picks sealed, tasks.md filed. Item posted by the job lead.",
+   "currentTask": "Cycle 1325 picks sealed and filed",
+   "lastHeartbeat": "2026-12-04T10:26:00.000Z",
+   "observedAt": "2026-12-04T10:26:00.000Z",
+   "needsUser": false,
+   "category": "Ghostname Team"
+  },
+  {
+   "agentId": "team-routing-panel",
+   "name": "Routing check division-leads panel",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check panel cycle 1325",
+   "detail": "Division-leads panel for routing check 237 (cycle 1325) complete: panel-picks.md filed, 2 of 5. Item posted by the job lead.",
+   "currentTask": "Cycle 1325 votes filed",
+   "lastHeartbeat": "2026-12-04T10:26:00.000Z",
+   "observedAt": "2026-12-04T10:26:00.000Z",
+   "needsUser": false,
+   "category": "Ghostname Team"
   },
   {
    "agentId": "cse-group-outreach",
@@ -4383,34 +4397,6 @@
    "observedAt": "2026-12-02T11:58:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-dia-s2-specialist",
-   "name": "DIA S2 Specialist",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DIA-S2 specialist solver",
-   "detail": "DIA-S2 specialist done: 50,918 bytes, 9,223 words, 389s, 136-row Evidence Table. Posted by the cycle lead.",
-   "currentTask": "DIA-S2 audit filed and verified",
-   "lastHeartbeat": "2026-12-02T11:56:00.000Z",
-   "observedAt": "2026-12-02T11:56:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-dia-s2-generic",
-   "name": "DIA S2 Generic",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DIA-S2 generic solver",
-   "detail": "DIA-S2 generic done: 33,743 bytes, 5,921 words, 259s, 36-row Evidence Table. Posted by the cycle lead.",
-   "currentTask": "DIA-S2 audit filed and verified",
-   "lastHeartbeat": "2026-12-02T11:56:00.000Z",
-   "observedAt": "2026-12-02T11:56:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
