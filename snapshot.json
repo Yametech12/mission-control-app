@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T13:52:00.000Z",
- "summary": "Chatsuki lead alert check complete: 0 new leads.",
+ "generatedAt": "2026-12-04T13:58:44.000Z",
+ "summary": "Improvement cycle 1338 complete: no validation pick, scoreboard unchanged 59/14/6.",
  "agents": [
   {
    "agentId": null,
@@ -3041,16 +3041,30 @@
    "category": "Clipping"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 1338",
+   "detail": "Cycle 1338 done: no validation pick, tracker re-verified 59 validated, 14 flagged, 6 unvalidated (deferred set), no routing check due.",
+   "currentTask": "Cycle 1338 filed: no validation pick, scoreboard 59/14/6 unchanged",
+   "lastHeartbeat": "2026-12-04T13:58:44.000Z",
+   "observedAt": "2026-12-04T13:58:44.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new leads, 0 alerts sent. Booking and order feeds skipped (404).",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-04T13:52:00.000Z",
-   "observedAt": "2026-12-04T13:52:00.000Z",
+   "lastHeartbeat": "2026-12-04T13:57:30.000Z",
+   "observedAt": "2026-12-04T13:57:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3067,20 +3081,6 @@
    "observedAt": "2026-12-04T13:49:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle 1337",
-   "detail": "Cycle 1337 done: no validation pick available, tracker re-verified 59 validated, 14 flagged, 6 unvalidated; no routing check due; scoreboard unchanged.",
-   "currentTask": "Cycle 1337 complete: no validation pick, scoreboard 59/14/6",
-   "lastHeartbeat": "2026-12-04T13:37:12.000Z",
-   "observedAt": "2026-12-04T13:37:12.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-improvement-cycle-panel",
@@ -4187,76 +4187,6 @@
    "observedAt": "2026-12-02T14:08:30.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "gt-290-coordinator",
-   "name": "gt-290-coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-290 Chatsuki hardening (coordinator)",
-   "detail": "GT-290 delivered: commit 29325c6, deployment READY, alias serving new build, chat grounded, desk and messenger 404s correct, tests 193/193. Final report filed; job record closed.",
-   "currentTask": "Complete: GT-290 delivered and closed",
-   "lastHeartbeat": "2026-12-02T13:58:13.000Z",
-   "observedAt": "2026-12-02T13:58:13.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-290-c4",
-   "name": "gt-290-c4",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-290 C4 dashboard save-path audit",
-   "detail": "Posted by the job lead: DashboardPage has no write handlers; all 7 RealDashboard save handlers are guarded with rendered error states. Zero changes, per fix-only-if-confirmed.",
-   "currentTask": "Complete: dashboard audit filed, no confirmed issues",
-   "lastHeartbeat": "2026-12-02T13:58:13.000Z",
-   "observedAt": "2026-12-02T13:58:13.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-290-b2",
-   "name": "gt-290-b2",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-290 B2 dead Tagalog strings removal",
-   "detail": "Posted by the job lead: TL_COPY removed (copy.ts 36,417 to 21,200 bytes), landing tl block removed, English byte-identical, zero re-pins, bot Tagalog mode untouched.",
-   "currentTask": "Complete: copy cleanup filed",
-   "lastHeartbeat": "2026-12-02T13:55:00.000Z",
-   "observedAt": "2026-12-02T13:55:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-290-b1",
-   "name": "gt-290-b1",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-290 B1 API rate limits and caps",
-   "detail": "Posted by the job lead: throttle Map pruning fixed in both handlers, desk GET throttled on its own budget, chat test parity added. 49 api tests pass, tsc clean, caps and shapes unchanged.",
-   "currentTask": "Complete: API hardening filed",
-   "lastHeartbeat": "2026-12-02T13:53:00.000Z",
-   "observedAt": "2026-12-02T13:53:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-290-b3",
-   "name": "gt-290-b3",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-290 B3 RLS and Vault verification",
-   "detail": "Posted by the job lead: migrations sound as written; anon probes 401 on leads, connections, businesses, price sheets; Vault RPC denies anon; 006 not applied live (owner step). No 007 needed.",
-   "currentTask": "Complete: RLS and Vault verification filed",
-   "lastHeartbeat": "2026-12-02T13:52:00.000Z",
-   "observedAt": "2026-12-02T13:52:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   }
  ]
 }
