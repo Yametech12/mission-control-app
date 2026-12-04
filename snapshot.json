@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T14:47:00.000Z",
- "summary": "Chatsuki lead alert check done: no new leads.",
+ "generatedAt": "2026-12-04T14:53:00.000Z",
+ "summary": "CSE comment watch 20:32 run complete: 3 comments Loved and replied, no payment claims. Flag: 2 group memberships approved during run, not by this job.",
  "agents": [
   {
    "agentId": null,
@@ -1009,20 +1009,6 @@
    "observedAt": "2026-12-04T18:17:00.000Z",
    "needsUser": false,
    "category": "Clipping"
-  },
-  {
-   "agentId": "cse-page-comment-watch",
-   "name": "CSE Page Comment Watcher",
-   "role": "monitor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "CSE Page Comment Watch",
-   "detail": "CSE comment watch 20:32 run started: checking Page posts Nov 27-Dec 4 for new comments",
-   "currentTask": "Checking CSE Page posts Nov 27-Dec 4 for new comments",
-   "lastHeartbeat": "2026-12-04T12:32:05.000Z",
-   "observedAt": "2026-12-04T12:32:05.000Z",
-   "needsUser": false,
-   "category": "cse-reviewer"
   },
   {
    "agentId": "sprint-daily-checkpoint",
@@ -3041,16 +3027,30 @@
    "category": "Clipping"
   },
   {
+   "agentId": "cse-page-comment-watch",
+   "name": "CSE Page Comment Watcher",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CSE Page Comment Watch",
+   "detail": "CSE comment watch 20:32 run complete: 3 new comments Loved and replied (Zal Dy Oniluap, Charmie Pangilayan, Kaloi anthropoi), no payment claims or order intent. Flag: 2 group memberships approved during run, not by this job.",
+   "currentTask": "Run complete: 3 comments hearted and replied, no payment claims",
+   "lastHeartbeat": "2026-12-04T14:53:00.000Z",
+   "observedAt": "2026-12-04T14:53:00.000Z",
+   "needsUser": false,
+   "category": "cse-reviewer"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Lead check complete, no new leads",
-   "lastHeartbeat": "2026-12-04T14:47:00.000Z",
-   "observedAt": "2026-12-04T14:47:00.000Z",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-04T14:52:00.000Z",
+   "observedAt": "2026-12-04T14:52:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3961,48 +3961,6 @@
    "currentTask": "Complete: a1-api-validation.md filed",
    "lastHeartbeat": "2026-12-02T14:54:00.000Z",
    "observedAt": "2026-12-02T14:54:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-292-dashboard-loading",
-   "name": "gt-292-dashboard-loading",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-292 dashboard loading, errors, PST",
-   "detail": "Posted by job lead: complete. Skeletons per section, generation guards and 10s timeouts on all loads and mutations, unified error banners, Manila boundary test passing.",
-   "currentTask": "Complete: a4-dashboard-loading.md filed",
-   "lastHeartbeat": "2026-12-02T14:52:00.000Z",
-   "observedAt": "2026-12-02T14:52:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-292-auth",
-   "name": "gt-292-auth",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-292 auth race and OAuth locking",
-   "detail": "Posted by job lead: complete. Real session race and landing flash fixed with epoch guard and view hold; OAuth double-click lock added; sign-out deterministic.",
-   "currentTask": "Complete: a3-auth-races.md filed",
-   "lastHeartbeat": "2026-12-02T14:50:00.000Z",
-   "observedAt": "2026-12-02T14:50:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-292-rls",
-   "name": "gt-292-rls",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-292 RLS migration files",
-   "detail": "Posted by job lead: complete. database/012_owner_scoped_rls.sql written with fail-loud guards; activates only when the owner applies 007 to 012 in order.",
-   "currentTask": "Complete: 012 migration and a2 report filed",
-   "lastHeartbeat": "2026-12-02T14:48:00.000Z",
-   "observedAt": "2026-12-02T14:48:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   }
