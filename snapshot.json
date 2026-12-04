@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T17:18:00.000Z",
- "summary": "Chatsuki lead alert check completed: 0 new leads.",
+ "generatedAt": "2026-12-04T17:26:40.000Z",
+ "summary": "Improvement cycle 1352 running: tracker re-verification.",
  "agents": [
   {
    "agentId": null,
@@ -939,6 +939,20 @@
    "observedAt": "2026-12-04T18:17:00.000Z",
    "needsUser": false,
    "category": "Clipping"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team Improvement Cycle 1352",
+   "detail": "Cycle 1352 start: tracker re-verification, scoreboard expected 59 validated, 14 flagged, 6 unvalidated.",
+   "currentTask": "Cycle 1352: re-verify tracker state, no validation pick expected",
+   "lastHeartbeat": "2026-12-04T17:26:40.000Z",
+   "observedAt": "2026-12-04T17:26:40.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "sprint-daily-checkpoint",
@@ -2963,26 +2977,12 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404, expected).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-04T17:18:00.000Z",
-   "observedAt": "2026-12-04T17:18:00.000Z",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 (known, skipped).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-04T17:21:49.000Z",
+   "observedAt": "2026-12-04T17:21:49.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle 1351",
-   "detail": "Cycle 1351 done: no pick, tracker 59/14/6 verified, scoreboard unchanged",
-   "currentTask": "Cycle 1351 complete: tracker re-verified, no pick",
-   "lastHeartbeat": "2026-12-04T17:16:41.000Z",
-   "observedAt": "2026-12-04T17:16:41.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-improvement-cycle-panel",
