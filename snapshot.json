@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T03:46:21.000Z",
- "summary": "Cycle 1296 in progress: no validation pick available, tracker re-verification.",
+ "generatedAt": "2026-12-04T04:08:00.000Z",
+ "summary": "GT-314 complete: launcher drag fix shipped to production (commit ec791b3, deployment READY, served bundle confirmed). Live interactive verification is the parent's browser step.",
  "agents": [
   {
    "agentId": null,
@@ -1009,34 +1009,6 @@
    "observedAt": "2026-12-04T18:17:00.000Z",
    "needsUser": false,
    "category": "Clipping"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team Improvement Cycle 1296",
-   "detail": "Cycle 1296 started: tracker re-verification, no validation pick, no routing check due.",
-   "currentTask": "Cycle 1296: re-verify tracker, no validation pick",
-   "lastHeartbeat": "2026-12-04T03:46:21.000Z",
-   "observedAt": "2026-12-04T03:46:21.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "gt-314",
-   "name": "gt-314-coordinator",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-314 Chatsuki launcher drag fix",
-   "detail": "Started: reading the GT-313 drag code and reproducing the failure locally.",
-   "currentTask": "Root-cause hunt on the launcher drag handlers",
-   "lastHeartbeat": "2026-12-04T03:45:00.000Z",
-   "observedAt": "2026-12-04T03:45:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "sprint-daily-checkpoint",
@@ -3055,16 +3027,44 @@
    "category": "Clipping"
   },
   {
+   "agentId": "gt-314",
+   "name": "gt-314-coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-314 Chatsuki launcher drag fix",
+   "detail": "Shipped: draggable=false on the cat images, dragstart guard, cancel no longer swallows the next click. Tests 356/356, deploy READY with alias.",
+   "currentTask": "Done: final report filed",
+   "lastHeartbeat": "2026-12-04T04:08:00.000Z",
+   "observedAt": "2026-12-04T04:08:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team Improvement Cycle 1296",
+   "detail": "Cycle 1296 done: no validation pick, tracker verified 59 validated, 14 flagged, 6 unvalidated; watch stands for cycle 1300.",
+   "currentTask": "Cycle 1296 filed: no validation pick, scoreboard 59/14/6",
+   "lastHeartbeat": "2026-12-04T03:47:08.000Z",
+   "observedAt": "2026-12-04T03:47:08.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Lead poll complete, no new leads",
-   "lastHeartbeat": "2026-12-04T03:42:00.000Z",
-   "observedAt": "2026-12-04T03:42:00.000Z",
+   "detail": "No new leads. 0 alerts sent. Booking/order feeds returned 404 and were skipped.",
+   "currentTask": "Lead check complete, no new leads",
+   "lastHeartbeat": "2026-12-04T03:47:00.000Z",
+   "observedAt": "2026-12-04T03:47:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4397,34 +4397,6 @@
    "observedAt": "2026-12-02T11:56:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-dia-s2-generic",
-   "name": "DIA S2 Generic",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DIA-S2 generic solver",
-   "detail": "DIA-S2 generic done: 33,743 bytes, 5,921 words, 259s, 36-row Evidence Table. Posted by the cycle lead.",
-   "currentTask": "DIA-S2 audit filed and verified",
-   "lastHeartbeat": "2026-12-02T11:56:00.000Z",
-   "observedAt": "2026-12-02T11:56:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-dia-s1-generic",
-   "name": "DIA S1 generic solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DIA-S1 generic audit",
-   "detail": "DIA-S1 generic audit complete: 17,083 bytes, 3,128 words, 251s (posted by the cycle lead).",
-   "currentTask": "DIA-S1 audit complete: 17,083 bytes, 3,128 words",
-   "lastHeartbeat": "2026-12-02T11:45:30.000Z",
-   "observedAt": "2026-12-02T11:45:30.000Z",
-   "needsUser": false,
-   "category": "validation-loop"
   }
  ]
 }
