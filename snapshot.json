@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T17:27:46.000Z",
- "summary": "Improvement cycle 1352 complete: no validation pick, scoreboard unchanged 59/14/6.",
+ "generatedAt": "2026-12-04T17:36:34.000Z",
+ "summary": "Improvement cycle 1353 running: tracker re-verification, no validation pick expected.",
  "agents": [
   {
    "agentId": null,
@@ -939,6 +939,34 @@
    "observedAt": "2026-12-04T18:17:00.000Z",
    "needsUser": false,
    "category": "Clipping"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1353",
+   "detail": "Cycle 1353 started: re-verifying tracker 59/14/6, no non-deferred pick expected, routing check due cycle 1355.",
+   "currentTask": "Cycle 1353: re-verify tracker, no validation pick expected",
+   "lastHeartbeat": "2026-12-04T17:36:34.000Z",
+   "observedAt": "2026-12-04T17:36:34.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "gt-319-auditor",
+   "name": "gt-319-auditor",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-319 Chatsuki full audit",
+   "detail": "GT-319 full audit started, HEAD a007a08 verified, tree clean",
+   "currentTask": "Full audit of Chatsuki repo at a007a08: code, tests, live site, bot probes",
+   "lastHeartbeat": "2026-12-04T17:36:00.000Z",
+   "observedAt": "2026-12-04T17:36:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "sprint-daily-checkpoint",
@@ -2957,30 +2985,16 @@
    "category": "Clipping"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle 1352",
-   "detail": "Cycle 1352 done: no validation pick, tracker verified 59 validated, 14 flagged, 6 unvalidated; no routing check due; scoreboard unchanged.",
-   "currentTask": "Cycle 1352 complete: no validation pick, scoreboard unchanged 59/14/6",
-   "lastHeartbeat": "2026-12-04T17:27:46.000Z",
-   "observedAt": "2026-12-04T17:27:46.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Exit 0.",
-   "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-12-04T17:27:00.000Z",
-   "observedAt": "2026-12-04T17:27:00.000Z",
+   "detail": "Lead alert check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404, known).",
+   "currentTask": "Chatsuki lead alert check done",
+   "lastHeartbeat": "2026-12-04T17:32:00.000Z",
+   "observedAt": "2026-12-04T17:32:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
