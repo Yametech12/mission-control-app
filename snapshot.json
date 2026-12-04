@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T14:02:00.000Z",
- "summary": "Chatsuki lead alert check complete: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-12-04T14:09:40.000Z",
+ "summary": "Improvement cycle 1339 complete: no validation pick available, scoreboard still 59 validated, 14 flagged, 6 unvalidated of 79; 240th routing check falls on cycle 1340.",
  "agents": [
   {
    "agentId": null,
@@ -3041,32 +3041,32 @@
    "category": "Clipping"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team Improvement Cycle 1339",
+   "detail": "Cycle 1339 done: no validation pick, tracker re-verified 59 validated, 14 flagged, 6 unvalidated; no routing check; scoreboard unchanged.",
+   "currentTask": "Cycle 1339 complete: no validation pick, scoreboard unchanged",
+   "lastHeartbeat": "2026-12-04T14:09:40.000Z",
+   "observedAt": "2026-12-04T14:09:40.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead check complete: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-04T14:02:00.000Z",
-   "observedAt": "2026-12-04T14:02:00.000Z",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Chatsuki new-lead alert check",
+   "lastHeartbeat": "2026-12-04T14:07:00.000Z",
+   "observedAt": "2026-12-04T14:07:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1338",
-   "detail": "Cycle 1338 done: no validation pick, tracker re-verified 59 validated, 14 flagged, 6 unvalidated (deferred set), no routing check due.",
-   "currentTask": "Cycle 1338 filed: no validation pick, scoreboard 59/14/6 unchanged",
-   "lastHeartbeat": "2026-12-04T13:58:44.000Z",
-   "observedAt": "2026-12-04T13:58:44.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "gt-318",
@@ -4159,34 +4159,6 @@
    "observedAt": "2026-12-02T14:32:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-scheduler-sch-s3-generic",
-   "name": "SCH-S3 Generic",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "SCH-S3 generic solver",
-   "detail": "Generic sheet filed: 8,537 bytes, 1,815 words, 422s. Parent-verified. (Posted by cycle lead.)",
-   "currentTask": "SCH-S3 generic sheet complete",
-   "lastHeartbeat": "2026-12-02T14:05:33.000Z",
-   "observedAt": "2026-12-02T14:08:30.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "team-scheduler-sch-s3-specialist",
-   "name": "SCH-S3 Specialist",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "SCH-S3 specialist solver",
-   "detail": "Specialist sheet filed: 8,164 bytes, 1,613 words, 334s. Parent-verified. (Posted by cycle lead.)",
-   "currentTask": "SCH-S3 specialist sheet complete",
-   "lastHeartbeat": "2026-12-02T14:04:10.000Z",
-   "observedAt": "2026-12-02T14:08:30.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   }
  ]
 }
