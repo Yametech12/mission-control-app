@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T05:50:37.000Z",
- "summary": "Improvement cycle 1306 complete: no validation pick available, scoreboard unchanged at 59/14/6.",
+ "generatedAt": "2026-12-04T05:52:06.000Z",
+ "summary": "Chatsuki lead alert check ran 13:51 PHT: 0 new leads, no alerts sent.",
  "agents": [
   {
    "agentId": null,
@@ -3027,6 +3027,20 @@
    "category": "Clipping"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran 13:51 PHT, exit 0: 0 new lead alerts, 0 rows fetched. Booking and order feeds skipped (404).",
+   "currentTask": "Chatsuki new-lead alert check complete",
+   "lastHeartbeat": "2026-12-04T05:52:06.000Z",
+   "observedAt": "2026-12-04T05:52:06.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Team Improvement Cycle",
    "role": "coordinator",
@@ -3039,20 +3053,6 @@
    "observedAt": "2026-12-04T05:50:37.000Z",
    "needsUser": false,
    "category": "ghostnome-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK, 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-04T05:47:00.000Z",
-   "observedAt": "2026-12-04T05:47:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "19e394a9-3755-47b3-b136-b673ddffd6e0",
