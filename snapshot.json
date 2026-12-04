@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T02:37:00.000Z",
- "summary": "Chatsuki lead alert check done: 0 new leads",
+ "generatedAt": "2026-12-04T02:46:41.000Z",
+ "summary": "Ghostname Team improvement cycle 1291 running.",
  "agents": [
   {
    "agentId": null,
@@ -1012,17 +1012,17 @@
   },
   {
    "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
+   "name": "Team Improvement Cycle",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Ghostname Team improvement cycle 1290",
-   "detail": "Cycle 1290 started: 230th routing check, 5 fresh Dec 4 legs being gathered",
-   "currentTask": "Cycle 1290: 230th routing check, gathering 5 fresh Dec 4 legs",
-   "lastHeartbeat": "2026-12-04T02:35:47.000Z",
-   "observedAt": "2026-12-04T02:35:47.000Z",
+   "title": "Improvement cycle 1291",
+   "detail": "Cycle 1291 started: verifying tracker, no validation pick expected, 231st routing check due cycle 1295.",
+   "currentTask": "Cycle 1291: tracker verification, no validation pick",
+   "lastHeartbeat": "2026-12-04T02:46:41.000Z",
+   "observedAt": "2026-12-04T02:46:41.000Z",
    "needsUser": false,
-   "category": "ghosteam"
+   "category": "ghostname-team"
   },
   {
    "agentId": "sprint-daily-checkpoint",
@@ -3041,16 +3041,30 @@
    "category": "Clipping"
   },
   {
+   "agentId": "team-improvement-cycle-panel",
+   "name": "Ghostname Team division-leads panel",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check 1290 panel picks",
+   "detail": "Panel picks filed for cycle 1290 (posted by cycle lead): Watcher 6-2, DIA 7-1, Evidence Auditor 5-3, DIA 6-2, Data Engineer 7-1",
+   "currentTask": "Cycle 1290 panel picks filed",
+   "lastHeartbeat": "2026-12-04T02:41:09.000Z",
+   "observedAt": "2026-12-04T02:44:18.000Z",
+   "needsUser": false,
+   "category": "ghosteam"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-04T02:37:00.000Z",
-   "observedAt": "2026-12-04T02:37:00.000Z",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Exit 0. Booking/order feeds skipped (404 notes only).",
+   "currentTask": "Lead check complete, no new leads",
+   "lastHeartbeat": "2026-12-04T02:42:00.000Z",
+   "observedAt": "2026-12-04T02:42:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3109,20 +3123,6 @@
    "observedAt": "2026-12-04T00:51:29.000Z",
    "needsUser": false,
    "category": "cse-reviewer"
-  },
-  {
-   "agentId": "team-improvement-cycle-panel",
-   "name": "Routing check panel (8 division leads)",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check panel cycle 1280",
-   "detail": "Cycle 1280 routing panel done: picks filed, score 3 of 5 (posted by cycle lead)",
-   "currentTask": "Panel picks filed: Watcher 6-2, DIA 7-1, QA Tester 5-3, DIA 6-2, Data Engineer 6-2",
-   "lastHeartbeat": "2026-12-04T00:24:50.000Z",
-   "observedAt": "2026-12-04T00:24:50.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "sprint-daily-checkpoint",
