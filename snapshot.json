@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T16:36:40.000Z",
- "summary": "Ghostname Team improvement cycle 1348 started",
+ "generatedAt": "2026-12-04T16:38:19.000Z",
+ "summary": "Ghostname Team improvement cycle 1348 complete: no validation pick available, scoreboard unchanged 59/14/6",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": "2026-12-04T18:17:00.000Z",
    "needsUser": false,
    "category": "Clipping"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle",
-   "detail": "Cycle 1348 started: verifying tracker state, no validation pick expected (deferred set only).",
-   "currentTask": "Cycle 1348: verifying tracker, no validation pick expected",
-   "lastHeartbeat": "2026-12-04T16:36:40.000Z",
-   "observedAt": "2026-12-04T16:36:40.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "sprint-daily-checkpoint",
@@ -2999,16 +2985,30 @@
    "category": "Clipping"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle",
+   "detail": "Cycle 1348 done: no validation pick available; tracker verified 59 validated, 14 flagged, 6 unvalidated; no card touched, no solver dispatched, no judge spawned.",
+   "currentTask": "Cycle 1348 done: no validation pick available, scoreboard unchanged 59/14/6",
+   "lastHeartbeat": "2026-12-04T16:38:19.000Z",
+   "observedAt": "2026-12-04T16:38:19.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-04T16:32:00.000Z",
-   "observedAt": "2026-12-04T16:32:00.000Z",
+   "detail": "Check complete: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 (known, skipped).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-04T16:37:00.000Z",
+   "observedAt": "2026-12-04T16:37:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
