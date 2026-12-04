@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T17:52:00.000Z",
- "summary": "GT-319 full audit complete: Chatsuki sellable, verdict and graded findings in the final report",
+ "generatedAt": "2026-12-04T17:45:00.000Z",
+ "summary": "Chatsuki lead alert check completed: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2943,6 +2943,20 @@
    "category": "chatsuki"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking/order feeds 404 (known).",
+   "currentTask": "Chatsuki lead alert check done",
+   "lastHeartbeat": "2026-12-04T17:45:00.000Z",
+   "observedAt": "2026-12-04T17:45:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "a3588538-549a-4097-ae67-ca48141cbb1b",
    "name": "GT-312 Chatsuki auditor",
    "role": "auditor",
@@ -2969,20 +2983,6 @@
    "observedAt": "2026-12-04T17:40:35.000Z",
    "needsUser": false,
    "category": "Clipping"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "0 new leads; 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-04T17:38:00.000Z",
-   "observedAt": "2026-12-04T17:38:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-improvement-cycle",
