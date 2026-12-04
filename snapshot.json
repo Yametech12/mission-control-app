@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T16:25:34.000Z",
- "summary": "Cycle 1347 start: improvement cycle verifying no-pick state",
+ "generatedAt": "2026-12-04T16:28:05.000Z",
+ "summary": "Cycle 1347 done: no validation pick available, scoreboard 59/14/6 unchanged",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": "2026-12-04T18:17:00.000Z",
    "needsUser": false,
    "category": "Clipping"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team Improvement Cycle 1347",
-   "detail": "Cycle 1347 start: re-verifying tracker 59/14/6, no non-deferred pick, no routing check due.",
-   "currentTask": "Cycle 1347: re-verify tracker state, no non-deferred pick",
-   "lastHeartbeat": "2026-12-04T16:25:34.000Z",
-   "observedAt": "2026-12-04T16:25:34.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "sprint-daily-checkpoint",
@@ -2999,16 +2985,30 @@
    "category": "Clipping"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team Improvement Cycle 1347",
+   "detail": "Cycle 1347 done: no validation pick, tracker 59/14/6 verified, scoreboard unchanged, gap claim corrected.",
+   "currentTask": "Cycle 1347 done: no pick, tracker 59/14/6 verified",
+   "lastHeartbeat": "2026-12-04T16:28:05.000Z",
+   "observedAt": "2026-12-04T16:28:05.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "No new leads. 0 alerts sent. Booking/order feeds still 404 (known, SQL steps pending).",
-   "currentTask": "Lead check complete",
-   "lastHeartbeat": "2026-12-04T16:22:00.000Z",
-   "observedAt": "2026-12-04T16:22:00.000Z",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 and were skipped.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-04T16:27:00.000Z",
+   "observedAt": "2026-12-04T16:27:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
