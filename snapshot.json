@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T21:26:00.000Z",
- "summary": "Improvement cycle 1368 running.",
+ "generatedAt": "2026-12-04T21:27:30.000Z",
+ "summary": "Chatsuki lead alert check done: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -925,20 +925,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team Improvement Cycle 1368",
-   "detail": "Cycle 1368 starting: re-verifying 59/14/6 tracker state, no non-deferred pick expected.",
-   "currentTask": "Cycle 1368: verify tracker state, no validation pick expected",
-   "lastHeartbeat": "2026-12-04T21:26:00.000Z",
-   "observedAt": "2026-12-04T21:26:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "059599d3-e9a3-46d8-9ffb-e7365b5a8948",
@@ -2944,17 +2930,31 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts sent.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-04T21:22:30.000Z",
-   "observedAt": "2026-12-04T21:22:30.000Z",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete, no new leads.",
+   "lastHeartbeat": "2026-12-04T21:27:30.000Z",
+   "observedAt": "2026-12-04T21:27:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team Improvement Cycle 1368",
+   "detail": "Cycle 1368 done: no validation pick available, tracker re-verified 59/14/6, no routing check due, scoreboard unchanged.",
+   "currentTask": "Cycle 1368 done: no validation pick, scoreboard 59/14/6 unchanged",
+   "lastHeartbeat": "2026-12-04T21:27:30.000Z",
+   "observedAt": "2026-12-04T21:27:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "31fdd9f1-aab1-450a-b21c-74ae950c5136",
