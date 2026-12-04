@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T09:12:30.000Z",
- "summary": "Chatsuki lead alert check completed: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-12-04T09:22:00.000Z",
+ "summary": "Ghostname Team improvement cycle 1320: 236th routing check running.",
  "agents": [
   {
    "agentId": null,
@@ -23,52 +23,24 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Run started 16:15 PHT is still running, but the 16:10 run failed: owner Chrome/Manus session unavailable. 596th consecutive blocked run; queue unchanged.",
+   "detail": "613th consecutive blocked run at 17:11 PHT: owner Chrome with signed-in Manus session unavailable, queue item 2 unfinished. Open the owner browser to unblock.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-04T08:16:27.000Z",
+   "observedAt": "2026-12-04T09:12:46.000Z",
    "needsUser": true,
    "category": "Chatsuki"
   },
   {
    "agentId": null,
-   "name": "Memory daily backup to Google Drive",
+   "name": "Whop Townhall product posts",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Memory daily backup to Google Drive",
-   "detail": "Attention: 30 consecutive failures. Last run Dec 3, 23:26 PHT failed at spawn with a retired-binding error; no backup has succeeded since Nov 4.",
+   "title": "Whop Townhall product posts",
+   "detail": "124 consecutive failures; blocked because the WhatsApp chat it posts to can no longer receive results. Last success Nov 3.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-04T08:16:27.000Z",
-   "needsUser": false,
-   "category": "Backup"
-  },
-  {
-   "agentId": null,
-   "name": "Zulti Monday promo code check",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Zulti Monday promo code check",
-   "detail": "Attention: 4 consecutive failures. Last run Nov 30, 08:56 PHT failed at spawn with a retired-binding error. Next run Mon Dec 7, 09:00 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-04T08:16:27.000Z",
-   "needsUser": false,
-   "category": "Zulti"
-  },
-  {
-   "agentId": null,
-   "name": "Whop Townhall posts failing",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Whop Townhall posts failing",
-   "detail": "123 consecutive failures; blocked since Nov 4 because the WhatsApp chat it posts to can no longer receive results. Last run failed 10:35 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-04T07:16:19.000Z",
+   "observedAt": "2026-12-04T08:35:22.000Z",
    "needsUser": true,
    "category": "Whop"
   },
@@ -113,6 +85,20 @@
    "observedAt": "2026-12-03T22:36:34.000Z",
    "needsUser": false,
    "category": "cse-reviewer"
+  },
+  {
+   "agentId": null,
+   "name": "Memory daily backup to Google Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "30 consecutive failures; last run Dec 3 failed before starting with a spawn/database error (binding_retired). Last success Nov 4.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-03T15:26:47.000Z",
+   "needsUser": false,
+   "category": "Backup"
   },
   {
    "agentId": "gt-300-coordinator",
@@ -1023,6 +1009,34 @@
    "observedAt": "2026-12-04T18:17:00.000Z",
    "needsUser": false,
    "category": "Clipping"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1320",
+   "detail": "Cycle 1320 (236th routing check) running: 5 fresh Dec 4 legs filed, Coordinator picks sealed, division-leads panel judging.",
+   "currentTask": "Cycle 1320 routing check: 5 fresh Dec 4 legs sealed, panel judging",
+   "lastHeartbeat": "2026-12-04T09:22:00.000Z",
+   "observedAt": "2026-12-04T09:22:00.000Z",
+   "needsUser": false,
+   "category": "ghostnam team"
+  },
+  {
+   "agentId": "team-improvement-cycle-panel",
+   "name": "Division-leads panel",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Routing check 236 panel",
+   "detail": "Routing check 236 panel: 8 division leads jointly naming one specialist per task from ROSTER_INDEX.md triggers only. Posted by the cycle lead.",
+   "currentTask": "Naming one specialist per routing task from ROSTER_INDEX.md triggers",
+   "lastHeartbeat": "2026-12-04T09:22:00.000Z",
+   "observedAt": "2026-12-04T09:22:00.000Z",
+   "needsUser": false,
+   "category": "ghostnam team"
   },
   {
    "agentId": "sprint-daily-checkpoint",
@@ -3047,26 +3061,12 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking and order feeds skipped (404).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-04T09:12:30.000Z",
-   "observedAt": "2026-12-04T09:12:30.000Z",
+   "detail": "No new leads. 0 alerts sent, exit 0.",
+   "currentTask": "Lead check complete",
+   "lastHeartbeat": "2026-12-04T09:17:00.000Z",
+   "observedAt": "2026-12-04T09:17:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1319",
-   "detail": "Cycle 1319 done: no validation pick available, tracker re-verified 59 validated, 14 flagged, 6 unvalidated; no routing check due; 236th routing check on cycle 1320.",
-   "currentTask": "Cycle 1319 complete, records filed",
-   "lastHeartbeat": "2026-12-04T08:57:15.000Z",
-   "observedAt": "2026-12-04T08:57:15.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "cse-quick-check-1600",
@@ -3081,20 +3081,6 @@
    "observedAt": "2026-12-04T08:05:00.000Z",
    "needsUser": false,
    "category": "cse"
-  },
-  {
-   "agentId": "team-improvement-cycle-panel",
-   "name": "Routing check panel (8 division leads)",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check 235 panel",
-   "detail": "Panel filed picks for check 235 (posted by job lead): 3 matches, 2 misses, score 3 of 5.",
-   "currentTask": "Panel picks filed: Watcher, DIA, QA Tester, Automation Engineer, Data Engineer",
-   "lastHeartbeat": "2026-12-04T07:56:00.000Z",
-   "observedAt": "2026-12-04T07:56:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "cse-page-comment-watch",
@@ -4411,6 +4397,34 @@
    "observedAt": "2026-12-02T11:58:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-dia-s2-specialist",
+   "name": "DIA S2 Specialist",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DIA-S2 specialist solver",
+   "detail": "DIA-S2 specialist done: 50,918 bytes, 9,223 words, 389s, 136-row Evidence Table. Posted by the cycle lead.",
+   "currentTask": "DIA-S2 audit filed and verified",
+   "lastHeartbeat": "2026-12-02T11:56:00.000Z",
+   "observedAt": "2026-12-02T11:56:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-dia-s2-generic",
+   "name": "DIA S2 Generic",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DIA-S2 generic solver",
+   "detail": "DIA-S2 generic done: 33,743 bytes, 5,921 words, 259s, 36-row Evidence Table. Posted by the cycle lead.",
+   "currentTask": "DIA-S2 audit filed and verified",
+   "lastHeartbeat": "2026-12-02T11:56:00.000Z",
+   "observedAt": "2026-12-02T11:56:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   }
  ]
 }
