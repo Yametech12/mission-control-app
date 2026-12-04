@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T20:37:00.000Z",
- "summary": "Chatsuki lead alert check done: 0 new leads.",
+ "generatedAt": "2026-12-04T20:44:00.000Z",
+ "summary": "Cycle 1365 done: 245th routing check 3 of 5; rule 78 re-examination watch starts; no rule fix; scoreboard 59 validated, 14 flagged, 6 unvalidated.",
  "agents": [
   {
    "agentId": null,
@@ -925,20 +925,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team cycle 1365: routing check running",
-   "detail": "Cycle 1365 routing check started: 5 fresh Dec 5 legs sealed, Coordinator picks filed, division-leads panel voting.",
-   "currentTask": "Cycle 1365 routing check (245th): 5 fresh Dec 5 legs, panel voting",
-   "lastHeartbeat": "2026-12-04T20:35:00.000Z",
-   "observedAt": "2026-12-04T20:35:00.000Z",
-   "needsUser": false,
-   "category": "Ghostname Team"
   },
   {
    "agentId": "059599d3-e9a3-46d8-9ffb-e7365b5a8948",
@@ -2943,16 +2929,44 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team cycle 1365: routing check 3 of 5",
+   "detail": "Cycle 1365 routing check complete: 3 of 5. Rule 78 re-examination watch starts; no rule fix. Scoreboard still 59/14/6.",
+   "currentTask": "Cycle 1365 routing check complete: 3 of 5",
+   "lastHeartbeat": "2026-12-04T20:44:00.000Z",
+   "observedAt": "2026-12-04T20:44:00.000Z",
+   "needsUser": false,
+   "category": "Ghostname Team"
+  },
+  {
+   "agentId": "31fdd9f1-aab1-450a-b21c-74ae950c5136",
+   "name": "Routing check panel (8 leads)",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check 1365 panel picks",
+   "detail": "Panel picks filed by job lead (panel snapshot attempt failed on schema): CRT 5-2-1, DIA 5-2-1, DIA 4-2-2, Money Researcher 4-2-1-1, Data Engineer 4-2-1-1.",
+   "currentTask": "Cycle 1365 panel picks filed: 3 of 5",
+   "lastHeartbeat": "2026-12-04T20:38:52.000Z",
+   "observedAt": "2026-12-04T20:44:00.000Z",
+   "needsUser": false,
+   "category": "Ghostname Team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-12-04T20:37:00.000Z",
-   "observedAt": "2026-12-04T20:37:00.000Z",
+   "detail": "Check done, exit 0: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-04T20:43:00.000Z",
+   "observedAt": "2026-12-04T20:43:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
