@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T03:17:28.000Z",
- "summary": "1 run active, 5 items need attention (Manus keepalive browser-blocked, backup and watch failures), and recent CSE, trading, and Chatsuki checks completed cleanly.",
+ "generatedAt": "2026-12-04T03:22:00.000Z",
+ "summary": "Chatsuki lead alert check complete: no new leads.",
  "agents": [
   {
    "agentId": null,
@@ -3027,6 +3027,20 @@
    "category": "Clipping"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "currentTask": "Lead check complete, no new leads",
+   "lastHeartbeat": "2026-12-04T03:22:00.000Z",
+   "observedAt": "2026-12-04T03:22:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Team Improvement Cycle",
    "role": "auditor",
@@ -3039,20 +3053,6 @@
    "observedAt": "2026-12-04T03:17:08.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK: 0 new leads, 0 alerts sent. Lead feed healthy.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-04T03:17:00.000Z",
-   "observedAt": "2026-12-04T03:17:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-improvement-cycle-panel",
