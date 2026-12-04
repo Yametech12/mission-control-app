@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T11:27:00.000Z",
- "summary": "Chatsuki lead alert check complete: no new leads.",
+ "generatedAt": "2026-12-04T11:35:00.000Z",
+ "summary": "CSE evening slot Dec 4, 2026 19:30 PHT completed: both answer drops done and verified, evening Inside the Reviewer Day 1 post live, tally A0 B not exposed C0 D 1 removed 1 pending E1.",
  "agents": [
   {
    "agentId": null,
@@ -3013,16 +3013,30 @@
    "category": "Clipping"
   },
   {
+   "agentId": "cse-qc-evening-1930",
+   "name": "CSE Evening Poster",
+   "role": "poster",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CSE Evening 19:30",
+   "detail": "Dec 4 19:30 done: Reel + 16:00 answers dropped, group copy answered, Inside the Reviewer Day 1 post live. Tally A0 B not exposed C0 D 1 removed/1 pending E1.",
+   "currentTask": "19:30 evening slot done",
+   "lastHeartbeat": "2026-12-04T11:35:00.000Z",
+   "observedAt": "2026-12-04T11:35:00.000Z",
+   "needsUser": false,
+   "category": "cse"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alert(s), 0 row(s) fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Lead check complete",
-   "lastHeartbeat": "2026-12-04T11:27:00.000Z",
-   "observedAt": "2026-12-04T11:27:00.000Z",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking and order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-04T11:32:00.000Z",
+   "observedAt": "2026-12-04T11:32:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3289,20 +3303,6 @@
    "currentTask": "Verification and measurement plan complete",
    "lastHeartbeat": "2026-12-03T12:44:00.000Z",
    "observedAt": "2026-12-03T12:44:00.000Z",
-   "needsUser": false,
-   "category": "cse"
-  },
-  {
-   "agentId": "cse-qc-evening-1930",
-   "name": "CSE Evening Poster",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Evening 19:30 - Dec 3",
-   "detail": "Reel + 16:00 Page answer drops verified; free-sample Day 4 post live; group copies: 3 still pending, 1 declined (2021269658072088).",
-   "currentTask": "Done: evening free-sample post live; answer drops done on Page, group copies pending/declined",
-   "lastHeartbeat": "2026-12-03T11:33:00.000Z",
-   "observedAt": "2026-12-03T11:33:00.000Z",
    "needsUser": false,
    "category": "cse"
   },
