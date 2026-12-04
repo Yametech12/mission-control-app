@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T11:24:00.000Z",
- "summary": "GT-316 delivered: commit 7ef0f5c live on chatsuki.vercel.app, 380 of 380 tests, smoke all pass. Owner SQL still gates 018 (external) and draft 019.",
+ "generatedAt": "2026-12-04T11:17:00.000Z",
+ "summary": "Cycle 1329 starting",
  "agents": [
   {
    "agentId": null,
@@ -997,18 +997,18 @@
    "category": "Clipping"
   },
   {
-   "agentId": "gt-317-coordinator",
-   "name": "GT-317 coordinator",
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "GT-317 Chatsuki frontend perf pass",
-   "detail": "Started: isolated worktree on perf/gt-317 at c469ce5; baseline build next",
-   "currentTask": "Baseline build and code survey",
-   "lastHeartbeat": "2026-12-04T11:10:00.000Z",
-   "observedAt": "2026-12-04T11:10:00.000Z",
+   "title": "Ghostname Team Improvement Cycle 1329",
+   "detail": "Cycle 1329 starting: re-verifying tracker (59/14/6 expected), no validation pick, no routing check due.",
+   "currentTask": "Cycle 1329: re-verify tracker state, no validation pick expected",
+   "lastHeartbeat": "2026-12-04T11:17:00.000Z",
+   "observedAt": "2026-12-04T11:17:00.000Z",
    "needsUser": false,
-   "category": "chatsuki"
+   "category": "ghostnameteam"
   },
   {
    "agentId": "sprint-daily-checkpoint",
@@ -3041,32 +3041,32 @@
    "category": "chatsuki"
   },
   {
+   "agentId": "gt-317-coordinator",
+   "name": "GT-317 coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-317 Chatsuki frontend perf pass",
+   "detail": "Done: branch perf/gt-317 pushed; entry JS gz 138,347 to 83,015 B, first load 365,845 to 88,819 B; parent integrates after GT-316",
+   "currentTask": "Completed; final report filed",
+   "lastHeartbeat": "2026-12-04T11:20:00.000Z",
+   "observedAt": "2026-12-04T11:20:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404 notes only).",
-   "currentTask": "Lead poll complete, no new leads",
-   "lastHeartbeat": "2026-12-04T11:07:00.000Z",
-   "observedAt": "2026-12-04T11:07:00.000Z",
+   "detail": "Lead alert check complete: 0 new leads, 0 alerts sent. Booking and order feeds skipped (404).",
+   "currentTask": "Lead alert check complete, 0 new leads",
+   "lastHeartbeat": "2026-12-04T11:13:00.000Z",
+   "observedAt": "2026-12-04T11:13:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1328",
-   "detail": "Cycle 1328 done: no validation pick; tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set); no routing check; scoreboard unchanged.",
-   "currentTask": "Cycle 1328 complete: no validation pick, state re-verified",
-   "lastHeartbeat": "2026-12-04T10:57:30.000Z",
-   "observedAt": "2026-12-04T10:57:30.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "team-routing-coordinator",
