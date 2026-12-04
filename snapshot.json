@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T16:57:00.000Z",
- "summary": "Chatsuki lead alert check complete: 0 new leads.",
+ "generatedAt": "2026-12-04T17:03:00.000Z",
+ "summary": "Improvement cycle 1350 running: 242nd routing check.",
  "agents": [
   {
    "agentId": null,
@@ -953,6 +953,20 @@
    "observedAt": "2026-12-04T18:17:00.000Z",
    "needsUser": false,
    "category": "Clipping"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1350",
+   "detail": "Cycle 1350 started: 242nd routing check on 5 fresh Dec 5 legs, no validation pick (59/14/6).",
+   "currentTask": "Cycle 1350: 242nd routing check, gathering 5 fresh legs",
+   "lastHeartbeat": "2026-12-04T17:03:00.000Z",
+   "observedAt": "2026-12-04T17:03:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "sprint-daily-checkpoint",
@@ -2972,31 +2986,17 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, 0 new leads, 0 alerts sent. Booking/order feeds returned 404 (known, skipped).",
+   "detail": "Check ran OK at 01:01 PHT: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-04T16:57:00.000Z",
-   "observedAt": "2026-12-04T16:57:00.000Z",
+   "lastHeartbeat": "2026-12-04T17:02:00.000Z",
+   "observedAt": "2026-12-04T17:02:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle",
-   "detail": "Cycle 1349 done: no validation pick; tracker re-verified 59 validated, 14 flagged, 6 unvalidated (deferred set). Scoreboard unchanged.",
-   "currentTask": "Cycle 1349 complete: no pick, state re-verified",
-   "lastHeartbeat": "2026-12-04T16:48:00.000Z",
-   "observedAt": "2026-12-04T16:48:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "whop-townhall-posts",
