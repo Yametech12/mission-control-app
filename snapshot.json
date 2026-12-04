@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T05:12:00.000Z",
- "summary": "Chatsuki lead alert check done: no new leads.",
+ "generatedAt": "2026-12-04T05:17:00.000Z",
+ "summary": "1 run active (Ghostname improvement cycle), 4 items need attention (Manus keep-alive blocked, Whop delivery blocked, Drive backup and Zulti failing), 10 recent completions, 5 scheduled. No artifact builds running.",
  "agents": [
   {
    "agentId": null,
@@ -18,31 +18,17 @@
   },
   {
    "agentId": null,
-   "name": "Whop Townhall posts blocked",
+   "name": "Chatsuki x Manus keep-alive exchange",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Whop Townhall posts blocked",
-   "detail": "Blocked: WhatsApp chat it posts to needs account action, 123 consecutive failures; last failed 10:35 PHT, last success Nov 3. Delivery must be fixed or moved.",
+   "title": "Chatsuki x Manus keep-alive exchange",
+   "detail": "Blocked: no owner Chrome browser with the Manus session available; 567th consecutive blocked run, queue unchanged (item 2, vertical copy drafts).",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-04T04:16:44.000Z",
+   "observedAt": "2026-12-04T05:11:50.000Z",
    "needsUser": true,
-   "category": "whop"
-  },
-  {
-   "agentId": null,
-   "name": "Memory Drive backup failing",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Memory Drive backup failing",
-   "detail": "Daily memory backup to Google Drive failed 30 times in a row; last attempt Dec 3, 23:26 PHT, last success Nov 4. No reason recorded.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-04T04:16:44.000Z",
-   "needsUser": false,
-   "category": "backup"
+   "category": "Chatsuki"
   },
   {
    "agentId": null,
@@ -60,31 +46,17 @@
   },
   {
    "agentId": null,
-   "name": "Zulti Monday promo check failing",
+   "name": "Whop Townhall product posts",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Zulti Monday promo check failing",
-   "detail": "Monday promo code check failed 4 times in a row; last attempt Nov 30, 08:56 PHT, last success Nov 4. No reason recorded.",
+   "title": "Whop Townhall product posts",
+   "detail": "123 consecutive failures; the chat it posts to can no longer receive results, blocked since Nov 3. Delivery must be moved or the chat restored.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-04T04:16:44.000Z",
-   "needsUser": false,
-   "category": "zulti"
-  },
-  {
-   "agentId": null,
-   "name": "Chatsuki x Manus keep-alive blocked",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki x Manus keep-alive blocked",
-   "detail": "Blocked: device_browser offline since 11:32 PHT, 6 consecutive failures; last success 10:42 PHT. Retries automatically once the device is back online.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-04T04:16:16.000Z",
+   "observedAt": "2026-12-04T02:35:21.000Z",
    "needsUser": true,
-   "category": "chatsuki"
+   "category": "Whop"
   },
   {
    "agentId": null,
@@ -113,6 +85,20 @@
    "observedAt": "2026-12-03T22:36:34.000Z",
    "needsUser": false,
    "category": "cse-reviewer"
+  },
+  {
+   "agentId": null,
+   "name": "Memory daily backup to Google Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "30 consecutive failures; last run Dec 3 23:26 PHT failed with no recorded reason, last success Nov 4.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-03T15:26:47.000Z",
+   "needsUser": true,
+   "category": "Backup"
   },
   {
    "agentId": "gt-300-coordinator",
@@ -3041,32 +3027,32 @@
    "category": "Clipping"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 1303",
+   "detail": "Cycle 1303 done 13:17 PHT. Tracker verified 59/14/6, deferred set unchanged, no validation run, no routing check due. Scoreboard unchanged.",
+   "currentTask": "Cycle 1303 complete; next cycle 1304 same state, 233rd routing check on cycle 1305",
+   "lastHeartbeat": "2026-12-04T05:17:50.000Z",
+   "observedAt": "2026-12-04T05:17:50.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "Chatsuki Lead Alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alert(s), 0 row(s) fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-12-04T05:12:00.000Z",
-   "observedAt": "2026-12-04T05:12:00.000Z",
+   "detail": "Lead alert check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check done: 0 new leads",
+   "lastHeartbeat": "2026-12-04T05:17:30.000Z",
+   "observedAt": "2026-12-04T05:17:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1302",
-   "detail": "Cycle 1302 done: tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set rows 57, 59, 61, 63, 64, 65). No validation run, no routing check. Scoreboard unchanged.",
-   "currentTask": "Cycle 1302 complete: tracker re-verified, no pick, no routing check",
-   "lastHeartbeat": "2026-12-04T04:58:51.000Z",
-   "observedAt": "2026-12-04T04:58:51.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-improvement-cycle-panel",
