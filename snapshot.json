@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T09:03:00.000Z",
- "summary": "Chatsuki lead alert check ran clean: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-12-04T09:07:00.000Z",
+ "summary": "Chatsuki lead alert check done: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -3041,6 +3041,20 @@
    "category": "Clipping"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Exit 0: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "currentTask": "Check complete: 0 new leads",
+   "lastHeartbeat": "2026-12-04T09:07:00.000Z",
+   "observedAt": "2026-12-04T09:07:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Team Improvement Cycle",
    "role": "coordinator",
@@ -4397,20 +4411,6 @@
    "observedAt": "2026-12-02T11:58:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-dia-s2-specialist",
-   "name": "DIA S2 Specialist",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DIA-S2 specialist solver",
-   "detail": "DIA-S2 specialist done: 50,918 bytes, 9,223 words, 389s, 136-row Evidence Table. Posted by the cycle lead.",
-   "currentTask": "DIA-S2 audit filed and verified",
-   "lastHeartbeat": "2026-12-02T11:56:00.000Z",
-   "observedAt": "2026-12-02T11:56:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
