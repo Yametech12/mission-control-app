@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T11:17:00.000Z",
- "summary": "Cycle 1329 starting",
+ "generatedAt": "2026-12-04T11:18:00.000Z",
+ "summary": "Cycle 1329 complete: no validation pick, scoreboard 59/14/6 unchanged",
  "agents": [
   {
    "agentId": null,
@@ -23,10 +23,10 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: required device offline since 17:43 PHT; 4 consecutive failures, last success 16:40 PHT. Retries automatically when the device is back.",
+   "detail": "Blocked: device offline (chrome_device_browser), 5 consecutive failures; last success 16:40 PHT, last failure 18:44 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-04T09:43:18.000Z",
+   "observedAt": "2026-12-04T10:44:01.000Z",
    "needsUser": true,
    "category": "Chatsuki"
   },
@@ -37,7 +37,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Whop Townhall product posts",
-   "detail": "Blocked: account action required on the chat it posts to; 124 consecutive failures, last success Nov 3. Runs again once that chat can receive results.",
+   "detail": "Blocked: account action required on the WhatsApp chat it posts to; 124 consecutive failures, last success Nov 3.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-04T08:35:22.000Z",
@@ -51,7 +51,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "TG session watchdog",
-   "detail": "Blocked: account action required on the chat it posts to; 126 consecutive failures, last success Oct 6. Runs again once that chat can receive results.",
+   "detail": "Blocked: account action required on the WhatsApp chat it posts to; 126 consecutive failures, last success Oct 6.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-04T07:46:38.000Z",
@@ -79,7 +79,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Google Drive",
-   "detail": "30 consecutive failures; last run Dec 3 23:26 PHT failed, last success Nov 4. No recorded failure reason.",
+   "detail": "30 consecutive failures; last run Dec 3 23:26 PHT failed with no recorded reason, last success Nov 4.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-03T15:26:47.000Z",
@@ -995,20 +995,6 @@
    "observedAt": "2026-12-04T18:17:00.000Z",
    "needsUser": false,
    "category": "Clipping"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team Improvement Cycle 1329",
-   "detail": "Cycle 1329 starting: re-verifying tracker (59/14/6 expected), no validation pick, no routing check due.",
-   "currentTask": "Cycle 1329: re-verify tracker state, no validation pick expected",
-   "lastHeartbeat": "2026-12-04T11:17:00.000Z",
-   "observedAt": "2026-12-04T11:17:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "sprint-daily-checkpoint",
@@ -3055,16 +3041,30 @@
    "category": "chatsuki"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team Improvement Cycle 1329",
+   "detail": "Cycle 1329 done: no validation pick, tracker re-verified 59 validated, 14 flagged, 6 unvalidated (deferred set). No routing check due. Scoreboard unchanged.",
+   "currentTask": "Cycle 1329 complete: no validation pick, scoreboard unchanged 59/14/6",
+   "lastHeartbeat": "2026-12-04T11:18:00.000Z",
+   "observedAt": "2026-12-04T11:18:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check complete: 0 new leads, 0 alerts sent. Booking and order feeds skipped (404).",
-   "currentTask": "Lead alert check complete, 0 new leads",
-   "lastHeartbeat": "2026-12-04T11:13:00.000Z",
-   "observedAt": "2026-12-04T11:13:00.000Z",
+   "detail": "No new leads. 0 alerts sent. Booking/order feeds returned 404 and were skipped.",
+   "currentTask": "Check complete, no new leads",
+   "lastHeartbeat": "2026-12-04T11:17:00.000Z",
+   "observedAt": "2026-12-04T11:17:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4383,20 +4383,6 @@
    "observedAt": "2026-12-02T12:29:30.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "team-dia-s3-generic",
-   "name": "DIA-S3 generic solver",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DIA-S3 generic solver",
-   "detail": "DIA-S3 generic done: 35,104 bytes, 6,324 words, 428s (parent-carried item).",
-   "currentTask": "DIA-S3 audit done",
-   "lastHeartbeat": "2026-12-02T12:07:00.000Z",
-   "observedAt": "2026-12-02T12:07:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam-team"
   }
  ]
 }
