@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T07:48:00.000Z",
- "summary": "Cycle 1315: 235th routing check running; panel judging 5 fresh Dec 4 legs.",
+ "generatedAt": "2026-12-04T07:56:00.000Z",
+ "summary": "Cycle 1315 done: routing check 235 scored 3 of 5; no rule fix; scoreboard 59/14/6 unchanged.",
  "agents": [
   {
    "agentId": null,
@@ -1025,32 +1025,18 @@
    "category": "Clipping"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
+   "agentId": "cse-quick-check-1600",
+   "name": "cse-quick-check-1600",
+   "role": "poster",
    "agentStatus": "active",
    "status": "working",
-   "title": "Ghostname Team improvement cycle 1315",
-   "detail": "Cycle 1315 started: 235th routing check on 5 fresh Dec 4 legs; coordinator picks sealed.",
-   "currentTask": "Cycle 1315: 235th routing check, panel judging 5 fresh Dec 4 legs",
-   "lastHeartbeat": "2026-12-04T07:48:00.000Z",
-   "observedAt": "2026-12-04T07:48:00.000Z",
+   "title": "CSE Quick Check 16:00",
+   "detail": "16:00 CSE Quick Check running: 09:30 answer drop posted and verified, Analytical C1-A007 Page post live, group copies in progress via browser.",
+   "currentTask": "16:00 CSE Quick Check: C1-N007 answer drop done, C1-A007 poster live, group copies in browser",
+   "lastHeartbeat": "2026-12-04T08:00:00.000Z",
+   "observedAt": "2026-12-04T08:00:00.000Z",
    "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "team-improvement-cycle-panel",
-   "name": "Routing check panel (8 division leads)",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Routing check 235 panel",
-   "detail": "Panel judging 5 fresh Dec 4 routing legs (posted by job lead).",
-   "currentTask": "Judging 5 routing tasks blind from tasks.md and ROSTER_INDEX.md",
-   "lastHeartbeat": "2026-12-04T07:48:00.000Z",
-   "observedAt": "2026-12-04T07:48:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
+   "category": "cse"
   },
   {
    "agentId": "sprint-daily-checkpoint",
@@ -3075,12 +3061,40 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "detail": "Check ran clean: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-04T07:52:00.000Z",
-   "observedAt": "2026-12-04T07:52:00.000Z",
+   "lastHeartbeat": "2026-12-04T07:57:00.000Z",
+   "observedAt": "2026-12-04T07:57:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1315",
+   "detail": "Cycle 1315 done: routing check 235 scored 3 of 5; no rule fix; scoreboard 59/14/6 unchanged.",
+   "currentTask": "Cycle 1315 complete: 235th routing check scored 3 of 5",
+   "lastHeartbeat": "2026-12-04T07:56:00.000Z",
+   "observedAt": "2026-12-04T07:56:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "team-improvement-cycle-panel",
+   "name": "Routing check panel (8 division leads)",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check 235 panel",
+   "detail": "Panel filed picks for check 235 (posted by job lead): 3 matches, 2 misses, score 3 of 5.",
+   "currentTask": "Panel picks filed: Watcher, DIA, QA Tester, Automation Engineer, Data Engineer",
+   "lastHeartbeat": "2026-12-04T07:56:00.000Z",
+   "observedAt": "2026-12-04T07:56:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "cse-page-comment-watch",
@@ -3347,20 +3361,6 @@
    "observedAt": "2026-12-03T10:15:57.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "cse-quick-check-1600",
-   "name": "CSE Quick Check 16:00",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Quick Check 16:00",
-   "detail": "CSE Quick Check 16:00 done. 09:30 answer dropped on Page post (verified); group copies still pending approval, no drops. New General Information C1-G007 poster live on Page; both group copies posted-pending.",
-   "currentTask": "Done. Page post live, both group copies posted-pending.",
-   "lastHeartbeat": "2026-12-03T08:05:00.000Z",
-   "observedAt": "2026-12-03T08:05:00.000Z",
-   "needsUser": false,
-   "category": "cse"
   },
   {
    "agentId": "gt-304-coordinator",
@@ -4420,20 +4420,6 @@
    "status": "completed",
    "title": "DIA-S2 specialist solver",
    "detail": "DIA-S2 specialist done: 50,918 bytes, 9,223 words, 389s, 136-row Evidence Table. Posted by the cycle lead.",
-   "currentTask": "DIA-S2 audit filed and verified",
-   "lastHeartbeat": "2026-12-02T11:56:00.000Z",
-   "observedAt": "2026-12-02T11:56:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-dia-s2-generic",
-   "name": "DIA S2 Generic",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "DIA-S2 generic solver",
-   "detail": "DIA-S2 generic done: 33,743 bytes, 5,921 words, 259s, 36-row Evidence Table. Posted by the cycle lead.",
    "currentTask": "DIA-S2 audit filed and verified",
    "lastHeartbeat": "2026-12-02T11:56:00.000Z",
    "observedAt": "2026-12-02T11:56:00.000Z",
