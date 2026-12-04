@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T06:32:05.000Z",
- "summary": "CSE comment watch run started Dec 4 14:32 PHT",
+ "generatedAt": "2026-12-04T06:41:00.000Z",
+ "summary": "Cycle 1310: 234th routing check running on 5 fresh Dec 4 legs.",
  "agents": [
   {
    "agentId": null,
@@ -1009,6 +1009,34 @@
    "observedAt": "2026-12-04T18:17:00.000Z",
    "needsUser": false,
    "category": "Clipping"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1310",
+   "detail": "Cycle 1310 routing check started: 5 fresh Dec 4 legs sealed, Coordinator picks filed, panel judging now.",
+   "currentTask": "Cycle 1310: 234th routing check, 5 fresh legs, panel judging",
+   "lastHeartbeat": "2026-12-04T06:41:00.000Z",
+   "observedAt": "2026-12-04T06:41:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-improvement-cycle-panel",
+   "name": "Division-leads routing panel",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Routing check panel cycle 1310",
+   "detail": "Routing panel judging 5 tasks (posted by cycle lead); reads only tasks.md and ROSTER_INDEX.md.",
+   "currentTask": "Name one specialist per routing task from ROSTER_INDEX.md triggers",
+   "lastHeartbeat": "2026-12-04T06:41:00.000Z",
+   "observedAt": "2026-12-04T06:41:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "cse-page-comment-watch",
@@ -3042,45 +3070,17 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki Lead Alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Chatsuki Lead Alert Check",
-   "detail": "Lead alert check complete: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check complete, no new leads",
-   "lastHeartbeat": "2026-12-04T06:32:00.000Z",
-   "observedAt": "2026-12-04T06:32:00.000Z",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts sent.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-04T06:37:00.000Z",
+   "observedAt": "2026-12-04T06:37:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle 1309",
-   "detail": "Cycle 1309 done: no validation pick, tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set); no routing check due; scoreboard unchanged.",
-   "currentTask": "Cycle 1309 done: no pick, tracker re-verified 59/14/6",
-   "lastHeartbeat": "2026-12-04T06:28:30.000Z",
-   "observedAt": "2026-12-04T06:28:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "19e394a9-3755-47b3-b136-b673ddffd6e0",
-   "name": "Routing Check Panel",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check panel cycle 1305",
-   "detail": "Panel item posted by job lead: blind vote filed, all splits sum to 8, 7 trigger lines verified verbatim.",
-   "currentTask": "Panel vote filed: CRT 6-2, DIA 7-1, DIA 6-2, DIA 5-3, Data Engineer 7-1",
-   "lastHeartbeat": "2026-12-04T05:46:40.000Z",
-   "observedAt": "2026-12-04T05:46:40.000Z",
-   "needsUser": false,
-   "category": "ghostnam team"
   },
   {
    "agentId": "cse-qc-reel-1215",
@@ -4411,6 +4411,34 @@
    "observedAt": "2026-12-02T11:56:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-dia-s2-generic",
+   "name": "DIA S2 Generic",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DIA-S2 generic solver",
+   "detail": "DIA-S2 generic done: 33,743 bytes, 5,921 words, 259s, 36-row Evidence Table. Posted by the cycle lead.",
+   "currentTask": "DIA-S2 audit filed and verified",
+   "lastHeartbeat": "2026-12-02T11:56:00.000Z",
+   "observedAt": "2026-12-02T11:56:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-dia-s1-generic",
+   "name": "DIA S1 generic solver",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "DIA-S1 generic audit",
+   "detail": "DIA-S1 generic audit complete: 17,083 bytes, 3,128 words, 251s (posted by the cycle lead).",
+   "currentTask": "DIA-S1 audit complete: 17,083 bytes, 3,128 words",
+   "lastHeartbeat": "2026-12-02T11:45:30.000Z",
+   "observedAt": "2026-12-02T11:45:30.000Z",
+   "needsUser": false,
+   "category": "validation-loop"
   }
  ]
 }
