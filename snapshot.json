@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T03:31:25.000Z",
- "summary": "Ghostname Team improvement cycle 1295 running: 231st routing check.",
+ "generatedAt": "2026-12-04T03:36:16.000Z",
+ "summary": "GT-313: all five items coded, tests 351/351, tsc clean, build passes. Committing and deploying next.",
  "agents": [
   {
    "agentId": null,
@@ -1011,6 +1011,20 @@
    "category": "Clipping"
   },
   {
+   "agentId": "gt-313-coordinator",
+   "name": "gt-313-coordinator",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-313 Chatsuki fix pass (group a)",
+   "detail": "Code complete: bot grounding fixed on both paths, api diet to 4 routes, widget fallback verified, draggable launcher added. Tests 351/351.",
+   "currentTask": "Committing GT-313 and deploying to production",
+   "lastHeartbeat": "2026-12-04T03:36:16.000Z",
+   "observedAt": "2026-12-04T03:36:16.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Team improvement cycle",
    "role": "coordinator",
@@ -1037,20 +1051,6 @@
    "observedAt": "2026-12-04T03:31:25.000Z",
    "needsUser": false,
    "category": "ghostnam team"
-  },
-  {
-   "agentId": "gt-313-coordinator",
-   "name": "gt-313-coordinator",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-313 Chatsuki fix pass (group a)",
-   "detail": "Started: reading GT-312 findings, mapping chat grounding, api layout, widget error handling.",
-   "currentTask": "Scoping fixes against GT-312 report",
-   "lastHeartbeat": "2026-12-04T03:30:30.000Z",
-   "observedAt": "2026-12-04T03:30:30.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "sprint-daily-checkpoint",
@@ -3075,10 +3075,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-04T03:27:30.000Z",
-   "observedAt": "2026-12-04T03:27:30.000Z",
+   "detail": "Lead alert check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-04T03:32:25.000Z",
+   "observedAt": "2026-12-04T03:32:25.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
