@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T13:16:29.000Z",
- "summary": "2 runs working, 5 items need attention (Manus keep-alive blocked on Chrome, 2 WhatsApp delivery blocks, backup and Zulti failures), 9 recent completions, 4 scheduled watches.",
+ "generatedAt": "2026-12-04T13:25:41.000Z",
+ "summary": "Cycle 1336 running: tracker re-verification, no validation pick expected.",
  "agents": [
   {
    "agentId": null,
@@ -1016,13 +1016,13 @@
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Ghostname Team improvement cycle 1335",
-   "detail": "Cycle 1335 started: 239th routing check on 5 fresh Dec 4 legs; no validation pick (59/14/6, deferred set only).",
-   "currentTask": "Cycle 1335: 239th routing check, 5 fresh Dec 4 legs gathered",
-   "lastHeartbeat": "2026-12-04T13:14:00.000Z",
-   "observedAt": "2026-12-04T13:14:00.000Z",
+   "title": "Ghostname Team Improvement Cycle 1336",
+   "detail": "Cycle 1336 started: tracker re-verification, no non-deferred pick expected, 240th routing check falls on cycle 1340.",
+   "currentTask": "Cycle 1336: verify tracker, no validation pick expected",
+   "lastHeartbeat": "2026-12-04T13:25:41.000Z",
+   "observedAt": "2026-12-04T13:25:41.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
+   "category": "ghostnameteam"
   },
   {
    "agentId": "cse-page-comment-watch",
@@ -3055,18 +3055,18 @@
    "category": "Clipping"
   },
   {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
+   "agentId": "team-improvement-cycle-panel",
+   "name": "Routing Check Panel",
+   "role": "auditor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. Booking/order feeds 404, skipped.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-04T13:17:00.000Z",
-   "observedAt": "2026-12-04T13:17:00.000Z",
+   "title": "Routing check 239 panel picks",
+   "detail": "Panel picks filed by job lead: Watcher 6-2, DIA 7-1, DIA 6-1-1, Watcher 5-2-1, Data Engineer 6-2.",
+   "currentTask": "Cycle 1335 panel picks filed",
+   "lastHeartbeat": "2026-12-04T13:16:29.000Z",
+   "observedAt": "2026-12-04T13:16:29.000Z",
    "needsUser": false,
-   "category": "chatsuki"
+   "category": "ghostname-team"
   },
   {
    "agentId": "routing-panel-cycle-1330",
@@ -3165,20 +3165,6 @@
    "observedAt": "2026-12-04T10:00:00.000Z",
    "needsUser": false,
    "category": "cse-outreach"
-  },
-  {
-   "agentId": "team-improvement-cycle-panel",
-   "name": "Division-leads panel",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check 236 panel",
-   "detail": "Routing check 236 panel done: picks filed (Watcher 6-2, DIA 6-2, QA Tester 6-2, DIA 6-2, Data Engineer 6-2). Posted by the cycle lead.",
-   "currentTask": "Panel picks filed: Watcher, DIA, QA Tester, DIA, Data Engineer",
-   "lastHeartbeat": "2026-12-04T09:27:30.000Z",
-   "observedAt": "2026-12-04T09:27:30.000Z",
-   "needsUser": false,
-   "category": "ghostnam team"
   },
   {
    "agentId": "cse-quick-check-1600",
@@ -4257,34 +4243,6 @@
    "observedAt": "2026-12-02T13:50:28.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "sch-s1-specialist",
-   "name": "SCH-S1 Specialist",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "SCH-S1 specialist solver",
-   "detail": "SCH-S1 specialist timeline filed: 6,651 bytes, 1,248 words, 198s. Posted by cycle lead.",
-   "currentTask": "SCH-S1 timeline filed (posted by cycle lead)",
-   "lastHeartbeat": "2026-12-02T13:18:30.000Z",
-   "observedAt": "2026-12-02T13:18:30.000Z",
-   "needsUser": false,
-   "category": "ghostnam team"
-  },
-  {
-   "agentId": "sch-s1-generic",
-   "name": "SCH-S1 Generic",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "SCH-S1 generic solver",
-   "detail": "SCH-S1 generic timeline filed: 4,144 bytes, 788 words, 99s. Posted by cycle lead.",
-   "currentTask": "SCH-S1 timeline filed (posted by cycle lead)",
-   "lastHeartbeat": "2026-12-02T13:18:30.000Z",
-   "observedAt": "2026-12-02T13:18:30.000Z",
-   "needsUser": false,
-   "category": "ghostnam team"
   }
  ]
 }
