@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-04T20:16:31.000Z",
- "summary": "Ghostname Team improvement cycle 1364 running.",
+ "generatedAt": "2026-12-04T20:18:03.000Z",
+ "summary": "Ghostname Team improvement cycle 1364 complete: no validation pick available, state re-verified.",
  "agents": [
+  {
+   "agentId": null,
+   "name": "Chatsuki x Manus keep-alive exchange",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Chatsuki x Manus keep-alive exchange",
+   "detail": "Blocked: owner's device browser offline, no owner Chrome profile found; 661st consecutive blocked run. Last success 19:34:47Z; next probe 20:21:37Z.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-04T19:51:37.000Z",
+   "needsUser": true,
+   "category": "Chatsuki"
+  },
   {
    "agentId": null,
    "name": "Epimetheus Supabase keep-alive",
@@ -18,34 +32,6 @@
   },
   {
    "agentId": null,
-   "name": "Zulti Monday promo code check",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Zulti Monday promo code check",
-   "detail": "4 consecutive failures; last run failed Nov 30 at 08:56 PST with no recorded reason. Next run Mon Dec 7 at 09:00 PST.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-04T19:16:17.000Z",
-   "needsUser": false,
-   "category": "Zulti"
-  },
-  {
-   "agentId": null,
-   "name": "Chatsuki x Manus keep-alive exchange",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki x Manus keep-alive exchange",
-   "detail": "Blocked: owner browser unavailable, no Manus thread read. 655th consecutive blocked run; a retry is also running.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-04T19:15:03.000Z",
-   "needsUser": true,
-   "category": "Chatsuki"
-  },
-  {
-   "agentId": null,
    "name": "Stale agents pending init",
    "role": null,
    "agentStatus": null,
@@ -57,20 +43,6 @@
    "observedAt": "2026-12-04T18:17:00.000Z",
    "needsUser": false,
    "category": "Ghostname Team"
-  },
-  {
-   "agentId": null,
-   "name": "TG session watchdog",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "TG session watchdog",
-   "detail": "Blocked: 127 consecutive failures. The WhatsApp chat it posts to can no longer receive results; last success was Oct 6. Auto re-login cannot proceed.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-04T18:16:53.000Z",
-   "needsUser": true,
-   "category": "Messaging"
   },
   {
    "agentId": "cse-quick-check-6h",
@@ -953,20 +925,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1364",
-   "detail": "Cycle 1364 started: verifying tracker state, no validation pick expected (deferred set only).",
-   "currentTask": "Cycle 1364: verify tracker, file no-pick record",
-   "lastHeartbeat": "2026-12-04T20:16:31.000Z",
-   "observedAt": "2026-12-04T20:16:31.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "059599d3-e9a3-46d8-9ffb-e7365b5a8948",
@@ -2971,18 +2929,18 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
+   "agentId": "team-improvement-cycle",
+   "name": "Team improvement cycle",
+   "role": "coordinator",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Lead check done: 0 new lead alerts, 0 rows fetched. Booking/order feeds 404 (skipped).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-04T20:12:05.000Z",
-   "observedAt": "2026-12-04T20:12:05.000Z",
+   "title": "Ghostname Team improvement cycle 1364",
+   "detail": "Cycle 1364 done: no validation pick; tracker re-verified 59 validated, 14 flagged, 6 unvalidated (deferred set). Scoreboard unchanged.",
+   "currentTask": "Cycle 1364 complete",
+   "lastHeartbeat": "2026-12-04T20:18:03.000Z",
+   "observedAt": "2026-12-04T20:18:03.000Z",
    "needsUser": false,
-   "category": "chatsuki"
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-improvement-cycle-panel",
