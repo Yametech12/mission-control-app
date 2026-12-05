@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T11:35:00.000Z",
- "summary": "Whop Townhall post done: rotation-4 posted and verified.",
+ "generatedAt": "2026-12-05T11:39:30.000Z",
+ "summary": "Routing panel cycle 1425 complete: panel picks filed for all 5 legs.",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1425",
+   "detail": "Cycle 1425 running: 257th routing check, 5 fresh Dec 5 legs (2 feed publishes, lead alert, bridge watcher, CSE evening slot).",
+   "currentTask": "Cycle 1425: 257th routing check, 5 fresh Dec 5 legs",
+   "lastHeartbeat": "2026-12-05T11:37:03.000Z",
+   "observedAt": "2026-12-05T11:37:03.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -2985,6 +2999,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-routing-panel-1425",
+   "name": "routing-panel-1425",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing panel cycle 1425",
+   "detail": "Panel picks filed: RC-T1 Data Engineer 5, RC-T2 Data Engineer 5, RC-T3 Watcher 3, RC-T4 Watcher 3, RC-T5 Page Operator 2.",
+   "currentTask": "Routing panel cycle 1425 complete",
+   "lastHeartbeat": "2026-12-05T11:39:30.000Z",
+   "observedAt": "2026-12-05T11:39:30.000Z",
+   "needsUser": false,
+   "category": "ghostnam team"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "No new leads. 0 alerts sent. Booking/order feeds returned 404 and were skipped.",
+   "currentTask": "Check complete, no new leads",
+   "lastHeartbeat": "2026-12-05T11:37:00.000Z",
+   "observedAt": "2026-12-05T11:37:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "whop-townhall-posts",
    "name": "whop-townhall-posts",
    "role": "poster",
@@ -3011,34 +3053,6 @@
    "observedAt": "2026-12-05T11:32:45.000Z",
    "needsUser": false,
    "category": "cse"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check complete: 0 new leads, 0 alerts sent",
-   "currentTask": "Lead alert check complete: no new leads",
-   "lastHeartbeat": "2026-12-05T11:32:00.000Z",
-   "observedAt": "2026-12-05T11:32:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle",
-   "detail": "Cycle 1424 done: tracker 59/14/6 verified, no pick, no routing check, scoreboard unchanged",
-   "currentTask": "Cycle 1424 complete: no validation pick, state re-verified",
-   "lastHeartbeat": "2026-12-05T11:27:30.000Z",
-   "observedAt": "2026-12-05T11:27:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-routing-panel-1420",
