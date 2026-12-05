@@ -1,20 +1,34 @@
 {
- "generatedAt": "2026-12-05T18:16:34.000Z",
- "summary": "Cycle 1451: no validation pick available; scoreboard 59/14/6 unchanged.",
+ "generatedAt": "2026-12-05T18:16:23.000Z",
+ "summary": "1 Ghostname cycle running now; TG session watchdog blocked on user approval and Zulti promo failing; CSE, Chatsuki, Mission Control and other scheduled checks otherwise succeeding.",
  "agents": [
   {
    "agentId": null,
-   "name": "Telegram session watchdog",
+   "name": "TG session watchdog",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Telegram session watchdog",
-   "detail": "Failed 00:45 PHT Dec 6, 8 consecutive failures. Telegram Desktop found logged out; web check needs user approval on web.telegram.org before re-login can proceed.",
+   "title": "TG session watchdog",
+   "detail": "Blocked: Telegram Desktop confirmed logged out and web.telegram.org needs user approval; 8 consecutive failures, last success Dec 5 06:19 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-05T16:52:36.000Z",
+   "observedAt": "2026-12-05T18:16:23.000Z",
    "needsUser": true,
-   "category": "Messaging"
+   "category": "Telegram session"
+  },
+  {
+   "agentId": null,
+   "name": "Zulti Monday promo code check",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Zulti Monday promo code check",
+   "detail": "Failed Nov 30 with a spawn error (binding retired); 4 consecutive failures and no success since Nov 4.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-05T18:16:23.000Z",
+   "needsUser": false,
+   "category": "Zulti"
   },
   {
    "agentId": null,
@@ -2971,6 +2985,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "No new leads. 0 alerts sent. Booking/order feeds returned 404 and were skipped.",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-12-05T18:17:00.000Z",
+   "observedAt": "2026-12-05T18:17:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Team Improvement Cycle",
    "role": "auditor",
@@ -2983,20 +3011,6 @@
    "observedAt": "2026-12-05T18:16:34.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Lead check done: 0 new leads, 0 alerts sent.",
-   "currentTask": "Lead check complete: 0 new leads.",
-   "lastHeartbeat": "2026-12-05T18:12:00.000Z",
-   "observedAt": "2026-12-05T18:12:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-routing-panel-1450",
