@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T02:36:17.000Z",
- "summary": "Ghostname Team improvement cycle 1381 running: tracker re-verify, no validation pick expected.",
+ "generatedAt": "2026-12-05T02:37:23.000Z",
+ "summary": "Ghostname Team improvement cycle 1381 done: no validation pick available, tracker re-verified 59/14/6.",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1381",
-   "detail": "Cycle 1381 started 10:36 PHT. Re-verifying tracker 59/14/6; no non-deferred pick expected, no routing check due.",
-   "currentTask": "Re-verifying tracker and filing cycle 1381 record",
-   "lastHeartbeat": "2026-12-05T02:36:17.000Z",
-   "observedAt": "2026-12-05T02:36:17.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "059599d3-e9a3-46d8-9ffb-e7365b5a8948",
@@ -2986,17 +2972,31 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki Lead Alert",
+   "name": "Chatsuki lead alert check",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Chatsuki Lead Alert Check",
-   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404, expected).",
-   "currentTask": "Lead alert check complete, no new leads",
-   "lastHeartbeat": "2026-12-05T02:32:00.000Z",
-   "observedAt": "2026-12-05T02:32:00.000Z",
+   "title": "Chatsuki lead alert check",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404, expected).",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-12-05T02:38:00.000Z",
+   "observedAt": "2026-12-05T02:38:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1381",
+   "detail": "Cycle 1381 done 10:37 PHT. No validation pick available; tracker verified 59/14/6, the 6 unvalidated are the deferred set. No card touched, no routing check due.",
+   "currentTask": "Cycle 1381 filed and closed",
+   "lastHeartbeat": "2026-12-05T02:37:23.000Z",
+   "observedAt": "2026-12-05T02:37:23.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "cse-quick-check-0930",
