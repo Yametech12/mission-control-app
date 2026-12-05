@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T20:38:00.000Z",
- "summary": "Improvement cycle 1463 complete: no validation pick available, scoreboard 59/14/6 unchanged.",
+ "generatedAt": "2026-12-05T20:47:00.000Z",
+ "summary": "Ghostname Team improvement cycle 1464 running: re-verifying validation state, no non-deferred pick expected.",
  "agents": [
   {
    "agentId": null,
@@ -953,6 +953,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 1464",
+   "detail": "Cycle 1464 started 04:47 PHT: tracker re-verification in progress, scoreboard 59 validated, 14 flagged, 6 unvalidated.",
+   "currentTask": "Re-verifying tracker and standing observations for cycle 1464",
+   "lastHeartbeat": "2026-12-05T20:47:00.000Z",
+   "observedAt": "2026-12-05T20:47:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -2972,31 +2986,17 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 rows fetched. Booking/order feeds skipped (404).",
+   "detail": "Check done, 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-05T20:38:00.000Z",
-   "observedAt": "2026-12-05T20:38:00.000Z",
+   "lastHeartbeat": "2026-12-05T20:42:30.000Z",
+   "observedAt": "2026-12-05T20:42:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1463",
-   "detail": "No validation pick: tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set); no validation run, no routing check due; VERITY still CLOSED; scoreboard unchanged.",
-   "currentTask": "Cycle 1463 filed",
-   "lastHeartbeat": "2026-12-05T20:38:00.000Z",
-   "observedAt": "2026-12-05T20:38:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-routing-panel-1460",
