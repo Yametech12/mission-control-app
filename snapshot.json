@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T15:37:00.000Z",
- "summary": "Chatsuki lead alert check completed: 0 new leads, 0 alerts sent.",
+ "generatedAt": "2026-12-05T15:45:30.000Z",
+ "summary": "Routing panel cycle 1440 complete: picks filed for all five legs.",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1440",
+   "detail": "Cycle 1440 routing check running: 5 fresh Dec 5 legs, panel voting now.",
+   "currentTask": "Cycle 1440: 260th routing check, panel voting",
+   "lastHeartbeat": "2026-12-05T15:40:00.000Z",
+   "observedAt": "2026-12-05T15:40:00.000Z",
+   "needsUser": false,
+   "category": "ghostnam team"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -2985,32 +2999,32 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "routing-panel-1440",
+   "name": "Routing panel 1440",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing panel cycle 1440",
+   "detail": "Panel filed: Data Engineer wins RC-T1 and RC-T2, Watcher wins RC-T3 and RC-T4, Knowledge Manager wins RC-T5. All legs 8 votes.",
+   "currentTask": "Panel picks filed",
+   "lastHeartbeat": "2026-12-05T15:45:30.000Z",
+   "observedAt": "2026-12-05T15:45:30.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-05T15:37:00.000Z",
-   "observedAt": "2026-12-05T15:37:00.000Z",
+   "detail": "Done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead check complete",
+   "lastHeartbeat": "2026-12-05T15:42:00.000Z",
+   "observedAt": "2026-12-05T15:42:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1439",
-   "detail": "Cycle 1439 done: no validation pick; tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set); scoreboard unchanged; next routing check cycle 1440.",
-   "currentTask": "Cycle 1439 filed; no validation pick available",
-   "lastHeartbeat": "2026-12-05T15:23:00.000Z",
-   "observedAt": "2026-12-05T15:23:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "routing-panel-1435",
