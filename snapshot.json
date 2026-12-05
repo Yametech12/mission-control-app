@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T23:41:40.000Z",
- "summary": "Routing check cycle 1475 complete: 5 fresh legs filed, picks sealed.",
+ "generatedAt": "2026-12-05T23:46:30.000Z",
+ "summary": "Ghostname Team improvement cycle 1475 done: 267th routing check 5 of 5, CLEAN SWEEP, clean sweeps 62 in 267; tracker 59/14/6.",
  "agents": [
   {
    "agentId": null,
@@ -981,20 +981,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1475",
-   "detail": "Cycle 1475 started 07:36 PHT: 267th routing check. Tracker verified 59 validated, 14 flagged, 6 unvalidated. Gathering 5 fresh legs.",
-   "currentTask": "267th routing check: gathering 5 fresh legs",
-   "lastHeartbeat": "2026-12-05T23:38:00.000Z",
-   "observedAt": "2026-12-05T23:38:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam team"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -3013,6 +2999,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki Lead Alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Lead check done: 0 new leads, 0 rows fetched. Booking/order feeds 404, skipped.",
+   "currentTask": "Lead alert check done: 0 new leads",
+   "lastHeartbeat": "2026-12-06T15:42:00.000Z",
+   "observedAt": "2026-12-06T15:42:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1475",
+   "detail": "Cycle 1475 done 07:43 PHT: 267th routing check 5 of 5, CLEAN SWEEP (62 in 267). Tracker 59 validated, 14 flagged, 6 unvalidated. No new rule.",
+   "currentTask": "Cycle 1475 filed: routing check 5 of 5",
+   "lastHeartbeat": "2026-12-05T23:46:30.000Z",
+   "observedAt": "2026-12-05T23:46:30.000Z",
+   "needsUser": false,
+   "category": "ghostnam team"
+  },
+  {
    "agentId": "team-routing-coordinator-1475",
    "name": "Routing Coordinator 1475",
    "role": "coordinator",
@@ -3025,20 +3039,6 @@
    "observedAt": "2026-12-05T23:41:40.000Z",
    "needsUser": false,
    "category": "ghostnam team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-05T23:37:00.000Z",
-   "observedAt": "2026-12-05T23:37:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "cse-quick-check-6h",
