@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-05T14:12:00.000Z",
- "summary": "Chatsuki lead alert check done: 0 new leads.",
+ "generatedAt": "2026-12-05T14:19:28.000Z",
+ "summary": "Cycle 1435 complete: 259th routing check, 4 of 5",
  "agents": [
   {
    "agentId": null,
-   "name": "Telegram session watchdog",
+   "name": "TG session watchdog",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Telegram session watchdog",
-   "detail": "Telegram Desktop confirmed logged out repeatedly; Web check blocked awaiting user approval. 7 consecutive failures; re-login needs the user.",
+   "title": "TG session watchdog",
+   "detail": "Blocked: web.telegram.org needs an action only the user can take; 7 consecutive failures, last success Dec 4 at 06:19.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-05T13:17:12.000Z",
+   "observedAt": "2026-12-05T14:17:18.000Z",
    "needsUser": true,
    "category": "Telegram"
   },
@@ -23,12 +23,26 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Zulti Monday promo code check",
-   "detail": "Monday promo check failed Nov 30 with a platform spawn error (binding retired); 4 consecutive failures. Next run Mon Dec 7, 09:00 PHT.",
+   "detail": "Failed Nov 30 with no recorded reason; 4 consecutive failures, last success Nov 4.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-05T13:17:12.000Z",
+   "observedAt": "2026-12-05T14:17:18.000Z",
    "needsUser": false,
    "category": "Zulti"
+  },
+  {
+   "agentId": null,
+   "name": "Chatsuki SQL activation gate",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Chatsuki SQL activation gate",
+   "detail": "Booking and order feeds still return 404 in lead-alert checks; SQL steps 000, 007-017, 018, 019 and 021 remain pending.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-05T14:13:50.000Z",
+   "needsUser": false,
+   "category": "Chatsuki"
   },
   {
    "agentId": "epimetheus-keepalive",
@@ -953,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team Improvement Cycle 1435",
-   "detail": "Cycle 1435 started: 259th routing check, 5 fresh Dec 5 legs",
-   "currentTask": "Cycle 1435 routing check (259th): harvesting 5 fresh Dec 5 legs",
-   "lastHeartbeat": "2026-12-05T14:06:04.000Z",
-   "observedAt": "2026-12-05T14:06:04.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -2985,6 +2985,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404, known SQL gate).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-06T06:17:30.000Z",
+   "observedAt": "2026-12-06T06:17:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team Improvement Cycle 1435",
+   "detail": "Cycle 1435 done: routing check 4 of 5, rule 74 watch set, scoreboard 59/14/6",
+   "currentTask": "Cycle 1435 complete: routing check 4 of 5",
+   "lastHeartbeat": "2026-12-05T14:19:28.000Z",
+   "observedAt": "2026-12-05T14:19:28.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "routing-panel-1435",
    "name": "Routing Check Panel 1435",
    "role": "coordinator",
@@ -2997,20 +3025,6 @@
    "observedAt": "2026-12-05T14:12:04.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404, known SQL gate).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-05T14:12:00.000Z",
-   "observedAt": "2026-12-05T14:12:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "cse-page-comment-watch",
