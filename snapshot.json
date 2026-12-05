@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T05:47:00.000Z",
- "summary": "Chatsuki lead alert check: 0 new leads, 0 alerts sent.",
+ "generatedAt": "2026-12-05T05:52:00.000Z",
+ "summary": "Chatsuki lead alert check done, 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2972,15 +2972,15 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Chatsuki lead alert check done",
-   "lastHeartbeat": "2026-12-05T05:47:00.000Z",
-   "observedAt": "2026-12-05T05:47:00.000Z",
+   "detail": "Check done, 0 new leads, 0 alerts sent. Booking/order feeds skipped (404 notes).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-05T05:52:00.000Z",
+   "observedAt": "2026-12-05T05:52:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3625,20 +3625,6 @@
    "currentTask": "GT-308 complete: shipped and verified live",
    "lastHeartbeat": "2026-12-03T06:28:53.000Z",
    "observedAt": "2026-12-03T06:28:53.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-303-coordinator",
-   "name": "gt-303-coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-303 Chatsuki production hardening",
-   "detail": "Completed and deployed: commit c6baed6, deployment READY, 307/307 tests, /api/messenger 404 and /api/pilot 401 verified live. Owner SQL steps now start with 000 and end with 015 plus partd_alert_feeds.sql.",
-   "currentTask": "GT-303 complete; final report written",
-   "lastHeartbeat": "2026-12-03T05:48:00.000Z",
-   "observedAt": "2026-12-03T05:48:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   }
