@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T03:56:00.000Z",
- "summary": "Improvement cycle 1389 starting.",
+ "generatedAt": "2026-12-05T03:57:00.000Z",
+ "summary": "Chatsuki lead alert check ran clean: 0 new leads, 0 alerts sent.",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Improvement cycle 1389",
-   "detail": "Cycle 1389 starting: re-verifying tracker 59/14/6, no non-deferred pick, no routing check due.",
-   "currentTask": "Cycle 1389 tracker re-verification",
-   "lastHeartbeat": "2026-12-05T03:56:00.000Z",
-   "observedAt": "2026-12-05T03:56:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "059599d3-e9a3-46d8-9ffb-e7365b5a8948",
@@ -2991,12 +2977,26 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "0 new leads, 0 alerts sent. Booking/order feeds returned 404 (known, skipped).",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-05T03:52:00.000Z",
-   "observedAt": "2026-12-05T03:52:00.000Z",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds still 404 (Supabase SQL pending).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-05T03:57:00.000Z",
+   "observedAt": "2026-12-05T03:57:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 1389",
+   "detail": "Cycle 1389 done: tracker verified 59/14/6, no non-deferred pick, no routing check due; scoreboard unchanged.",
+   "currentTask": "Cycle 1389 filed",
+   "lastHeartbeat": "2026-12-05T03:57:00.000Z",
+   "observedAt": "2026-12-05T03:57:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-routing-panel",
