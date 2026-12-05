@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T07:42:00.000Z",
- "summary": "Chatsuki lead alert check done: 0 new leads.",
+ "generatedAt": "2026-12-05T07:48:04.000Z",
+ "summary": "Ghostname Team improvement cycle 1408 complete: no validation pick, scoreboard unchanged 59/14/6.",
  "agents": [
   {
    "agentId": null,
@@ -2991,12 +2991,26 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds still 404 (known, SQL steps pending).",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-05T07:42:00.000Z",
-   "observedAt": "2026-12-05T07:42:00.000Z",
+   "detail": "Check complete: 0 new leads, 0 alerts sent. Booking/order feeds still 404 (SQL steps pending).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-05T07:52:00.000Z",
+   "observedAt": "2026-12-05T07:52:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1408",
+   "detail": "Cycle 1408 done: no validation pick available, tracker re-verified 59/14/6, deferred set only, no routing check due.",
+   "currentTask": "Cycle 1408 complete: no validation pick, scoreboard 59/14/6 unchanged",
+   "lastHeartbeat": "2026-12-05T07:48:04.000Z",
+   "observedAt": "2026-12-05T07:48:04.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "cse-page-comment-watch",
@@ -3011,20 +3025,6 @@
    "observedAt": "2026-12-05T07:37:00.000Z",
    "needsUser": false,
    "category": "cse-reviewer"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1407",
-   "detail": "Cycle 1407 done: tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set rows 57, 59, 61, 63, 64, 65); no validation run, no routing check; scoreboard unchanged.",
-   "currentTask": "Cycle 1407 filed; no validation pick, no routing check",
-   "lastHeartbeat": "2026-12-05T07:28:04.000Z",
-   "observedAt": "2026-12-05T07:28:04.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "whop-townhall-posts",
