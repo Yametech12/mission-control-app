@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T12:32:05.000Z",
- "summary": "CSE comment watch run started at 20:32 PHT, checking Page posts Nov 28-Dec 5.",
+ "generatedAt": "2026-12-05T12:41:30.000Z",
+ "summary": "Routing panel cycle 1430 completed",
  "agents": [
   {
    "agentId": null,
@@ -953,6 +953,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle",
+   "detail": "Cycle 1430 started: 258th routing check, 5 fresh Dec 5 legs",
+   "currentTask": "Cycle 1430: 258th routing check, gathering 5 fresh legs",
+   "lastHeartbeat": "2026-12-05T12:37:24.000Z",
+   "observedAt": "2026-12-05T12:37:24.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "cse-page-comment-watch",
@@ -2986,31 +3000,17 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Exit 0.",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-05T12:32:00.000Z",
-   "observedAt": "2026-12-05T12:32:00.000Z",
+   "detail": "20:36 PHT run: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 (expected, leads feed OK).",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-05T12:37:00.000Z",
+   "observedAt": "2026-12-05T12:37:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle 1429",
-   "detail": "Cycle 1429 done: no validation pick available; tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set); no routing check due; VERITY still CLOSED.",
-   "currentTask": "Cycle 1429 filed; no validation pick, scoreboard 59/14/6 unchanged",
-   "lastHeartbeat": "2026-12-05T12:27:30.000Z",
-   "observedAt": "2026-12-05T12:27:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-routing-panel-1425",
