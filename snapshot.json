@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T05:52:00.000Z",
- "summary": "Chatsuki lead alert check done, 0 new leads.",
+ "generatedAt": "2026-12-05T06:01:38.000Z",
+ "summary": "GT-327 Chatsuki final fix pass complete and live: commit c322170, deployment READY, 440/440 tests, full live battery passed.",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1400",
+   "detail": "Cycle 1400 routing check running: 5 fresh Dec 5 legs (2 feed, 1 lead alert, 2 bridge), panel voting",
+   "currentTask": "Cycle 1400: 252nd routing check, 5 fresh Dec 5 legs, panel voting",
+   "lastHeartbeat": "2026-12-05T06:01:30.000Z",
+   "observedAt": "2026-12-05T06:01:30.000Z",
+   "needsUser": false,
+   "category": "ghostiname-team"
   },
   {
    "agentId": "059599d3-e9a3-46d8-9ffb-e7365b5a8948",
@@ -2971,32 +2985,32 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt-327",
+   "name": "gt-327-builder",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-327 Chatsuki final fix pass",
+   "detail": "Complete and live: CSP and Permissions-Policy on chatsuki.vercel.app, agent API key docs require CSPRNG keys, spec marked built. Commit c322170, tests 440/440, all live probes passed.",
+   "currentTask": "Done: final fix pass shipped and verified live",
+   "lastHeartbeat": "2026-12-05T06:01:38.000Z",
+   "observedAt": "2026-12-05T06:01:38.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, 0 new leads, 0 alerts sent. Booking/order feeds skipped (404 notes).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-05T05:52:00.000Z",
-   "observedAt": "2026-12-05T05:52:00.000Z",
+   "detail": "Done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404, known).",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-12-05T05:57:00.000Z",
+   "observedAt": "2026-12-05T05:57:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle 1399",
-   "detail": "Cycle 1399 done: no validation pick available, tracker re-verified 59 validated, 14 flagged, 6 unvalidated (deferred set). Scoreboard unchanged; 252nd routing check falls on cycle 1400.",
-   "currentTask": "Cycle 1399 done: no validation pick, tracker re-verified 59/14/6",
-   "lastHeartbeat": "2026-12-05T05:46:50.000Z",
-   "observedAt": "2026-12-05T05:46:50.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-routing-panel-1395",
