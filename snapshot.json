@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T08:02:15.000Z",
- "summary": "Chatsuki lead alert check complete, 0 new leads.",
+ "generatedAt": "2026-12-05T08:08:34.000Z",
+ "summary": "Ghostname Team improvement cycle 1409 done: no validation pick available, tracker re-verified 59/14/6.",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "cse-quick-check-1600",
-   "name": "CSE Quick Check 16:00",
-   "role": "poster",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "CSE Quick Check 16:00",
-   "detail": "16:00 slot started. C1-V022 answer dropped on Page (verified). C1-N008 poster built, Page post live. Group work running in browser.",
-   "currentTask": "Group copies in browser: C1-V022 answer drops + C1-N008 group posts",
-   "lastHeartbeat": "2026-12-05T08:01:46.000Z",
-   "observedAt": "2026-12-05T08:01:46.000Z",
-   "needsUser": false,
-   "category": "cse"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -2999,6 +2985,48 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "cse-quick-check-1600",
+   "name": "CSE Quick Check 16:00",
+   "role": "poster",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CSE Quick Check 16:00",
+   "detail": "16:00 slot done. C1-V022 answer dropped on Page + both group copies. C1-N008 Numerical (C, 36) live on Page; both group copies posted-pending. No removal/flag.",
+   "currentTask": "Done: C1-N008 live on Page, both group copies pending approval",
+   "lastHeartbeat": "2026-12-05T08:08:35.000Z",
+   "observedAt": "2026-12-05T08:08:35.000Z",
+   "needsUser": false,
+   "category": "cse"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1409",
+   "detail": "Cycle 1409 done 16:08 PHT. No validation pick; tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set). No routing check due. Scoreboard unchanged.",
+   "currentTask": "Cycle 1409 complete: no-pick record filed",
+   "lastHeartbeat": "2026-12-05T08:08:34.000Z",
+   "observedAt": "2026-12-05T08:08:34.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 (known, skipped).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-05T08:07:00.000Z",
+   "observedAt": "2026-12-05T08:07:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "Chatsuki lead alert",
    "role": "monitor",
@@ -3011,34 +3039,6 @@
    "observedAt": "2026-12-05T08:02:15.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "No new leads. 0 alerts sent, 0 rows fetched. Booking/order feeds skipped (404, expected until SQL steps run).",
-   "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-12-05T07:57:00.000Z",
-   "observedAt": "2026-12-05T07:57:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1408",
-   "detail": "Cycle 1408 done: no validation pick available, tracker re-verified 59/14/6, deferred set only, no routing check due.",
-   "currentTask": "Cycle 1408 complete: no validation pick, scoreboard 59/14/6 unchanged",
-   "lastHeartbeat": "2026-12-05T07:48:04.000Z",
-   "observedAt": "2026-12-05T07:48:04.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "cse-page-comment-watch",
