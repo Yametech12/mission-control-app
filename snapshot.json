@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T02:56:30.000Z",
- "summary": "Ghostname Team improvement cycle 1383 running: tracker re-verification.",
+ "generatedAt": "2026-12-05T02:57:30.000Z",
+ "summary": "GT-323 Chatsuki improve pass 1 started: chat fallback single-retry hardening in api/chat.ts.",
  "agents": [
   {
    "agentId": null,
@@ -969,18 +969,18 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
+   "agentId": "gt-323-improve",
+   "name": "gt-323-improve",
+   "role": "builder",
    "agentStatus": "active",
    "status": "working",
-   "title": "Ghostname Team Improvement Cycle 1383",
-   "detail": "Cycle 1383 running: tracker re-verification, no non-deferred pick expected, scoreboard 59/14/6.",
-   "currentTask": "Cycle 1383: verify tracker state, no validation pick expected",
-   "lastHeartbeat": "2026-12-05T02:56:30.000Z",
-   "observedAt": "2026-12-05T02:56:30.000Z",
+   "title": "GT-323 Chatsuki improve pass 1: chat retry hardening",
+   "detail": "Started: reading plan and code, tests first, then one bounded retry in the chat handler.",
+   "currentTask": "Writing retry tests for api/chat.ts",
+   "lastHeartbeat": "2026-12-05T02:57:30.000Z",
+   "observedAt": "2026-12-05T02:57:30.000Z",
    "needsUser": false,
-   "category": "ghostnam team"
+   "category": "chatsuki"
   },
   {
    "agentId": "059599d3-e9a3-46d8-9ffb-e7365b5a8948",
@@ -2999,6 +2999,34 @@
    "category": "chatsuki"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team Improvement Cycle 1383",
+   "detail": "Cycle 1383 done: no validation pick available, tracker verified 59/14/6, deferred set unchanged, no routing check due.",
+   "currentTask": "Cycle 1383 complete: no validation pick, scoreboard 59/14/6 unchanged",
+   "lastHeartbeat": "2026-12-05T02:57:30.000Z",
+   "observedAt": "2026-12-05T02:57:30.000Z",
+   "needsUser": false,
+   "category": "ghostnam team"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Done: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 and were skipped.",
+   "currentTask": "Check complete, no new leads",
+   "lastHeartbeat": "2026-12-05T02:57:05.000Z",
+   "observedAt": "2026-12-05T02:57:05.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt-322-plan",
    "name": "gt-322-plan",
    "role": "auditor",
@@ -3009,20 +3037,6 @@
    "currentTask": "Plan delivered",
    "lastHeartbeat": "2026-12-05T02:55:39.000Z",
    "observedAt": "2026-12-05T02:55:39.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Lead check complete",
-   "lastHeartbeat": "2026-12-05T02:52:05.000Z",
-   "observedAt": "2026-12-05T02:52:05.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
