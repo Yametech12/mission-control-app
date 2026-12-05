@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T14:28:12.000Z",
- "summary": "Ghostname Team improvement cycle 1436 started: tracker re-verification, no validation pick expected (deferred set only).",
+ "generatedAt": "2026-12-05T14:33:00.000Z",
+ "summary": "Chatsuki lead alert check: 0 new leads, no alerts sent.",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1436",
-   "detail": "Cycle 1436 started 22:28 PHT. Re-verifying tracker 59/14/6; no non-deferred pick expected, no routing check due.",
-   "currentTask": "Re-verifying tracker and standing observations for cycle 1436",
-   "lastHeartbeat": "2026-12-05T14:28:12.000Z",
-   "observedAt": "2026-12-05T14:28:12.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -3005,12 +2991,26 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, 0 new leads, 0 alerts sent. Booking/order feeds 404 (expected, SQL gate pending).",
+   "detail": "Check done, exit 0: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 (known, skipped).",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-05T14:27:00.000Z",
-   "observedAt": "2026-12-05T14:27:00.000Z",
+   "lastHeartbeat": "2026-12-05T14:33:00.000Z",
+   "observedAt": "2026-12-05T14:33:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1436",
+   "detail": "Cycle 1436 done 22:32 PHT. No validation pick (deferred set only), no routing check due. Tracker 59/14/6 re-verified; watches carried forward; next routing check cycle 1440.",
+   "currentTask": "Cycle 1436 filed: VALIDATION.md, IMPROVEMENTS.md, PROGRESS.md, state file",
+   "lastHeartbeat": "2026-12-05T14:32:22.000Z",
+   "observedAt": "2026-12-05T14:32:22.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "routing-panel-1435",
