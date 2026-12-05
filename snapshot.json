@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T02:52:00.000Z",
- "summary": "GT-321 Chatsuki scout started: read-only verification of repo state, production, and live smoke.",
+ "generatedAt": "2026-12-05T02:56:30.000Z",
+ "summary": "Ghostname Team improvement cycle 1383 running: tracker re-verification.",
  "agents": [
   {
    "agentId": null,
@@ -969,18 +969,18 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "gt-321-scout",
-   "name": "gt-321-scout",
-   "role": "auditor",
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "GT-321 Chatsuki scout",
-   "detail": "Scout started: verifying repo HEAD, tests, production parity, live smoke, and open gates.",
-   "currentTask": "Repo state and test verification",
-   "lastHeartbeat": "2026-12-05T02:52:00.000Z",
-   "observedAt": "2026-12-05T02:52:00.000Z",
+   "title": "Ghostname Team Improvement Cycle 1383",
+   "detail": "Cycle 1383 running: tracker re-verification, no non-deferred pick expected, scoreboard 59/14/6.",
+   "currentTask": "Cycle 1383: verify tracker state, no validation pick expected",
+   "lastHeartbeat": "2026-12-05T02:56:30.000Z",
+   "observedAt": "2026-12-05T02:56:30.000Z",
    "needsUser": false,
-   "category": "chatsuki"
+   "category": "ghostnam team"
   },
   {
    "agentId": "059599d3-e9a3-46d8-9ffb-e7365b5a8948",
@@ -2985,18 +2985,32 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
+   "agentId": "gt-321-scout",
+   "name": "gt-321-scout",
+   "role": "auditor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Improvement cycle 1382",
-   "detail": "Cycle 1382 done: no validation pick available, tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set); scoreboard unchanged; 249th routing check falls on cycle 1385.",
-   "currentTask": "Cycle 1382 filed, no validation pick available",
-   "lastHeartbeat": "2026-12-05T02:47:30.000Z",
-   "observedAt": "2026-12-05T02:47:30.000Z",
+   "title": "GT-321 Chatsuki scout",
+   "detail": "Complete: sellable YES. HEAD dfabbbd, 410/410 tests, tsc clean, 6/6 chat probes grounded, branded 404 live. 0 Blocker, 1 carried Major (SQL gate), 3 Minor, 1 Nit.",
+   "currentTask": "Scout complete, report filed",
+   "lastHeartbeat": "2026-12-05T03:00:00.000Z",
+   "observedAt": "2026-12-05T03:00:00.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "gt-322-plan",
+   "name": "gt-322-plan",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-322 Chatsuki plan scout",
+   "detail": "Plan written to GT-20261205-322-reports/plan.md: Pass 1 chat retry hardening, then owner-gated SQL close-out",
+   "currentTask": "Plan delivered",
+   "lastHeartbeat": "2026-12-05T02:55:39.000Z",
+   "observedAt": "2026-12-05T02:55:39.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "chatsuki-lead-alert",
@@ -3005,10 +3019,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "No new leads. 0 alerts sent. Booking/order feeds skipped (404, expected).",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-05T02:47:05.000Z",
-   "observedAt": "2026-12-05T02:47:05.000Z",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "currentTask": "Lead check complete",
+   "lastHeartbeat": "2026-12-05T02:52:05.000Z",
+   "observedAt": "2026-12-05T02:52:05.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
