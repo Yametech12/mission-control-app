@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T11:47:00.000Z",
- "summary": "Chatsuki lead alert check done: no new leads.",
+ "generatedAt": "2026-12-05T11:56:30.000Z",
+ "summary": "Cycle 1426 running: tracker re-verification.",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1426",
+   "detail": "Cycle 1426 started: tracker re-verification, scoreboard 59/14/6 expected, no pick, no routing check due.",
+   "currentTask": "Cycle 1426: verifying tracker state, no validation pick expected",
+   "lastHeartbeat": "2026-12-05T11:56:30.000Z",
+   "observedAt": "2026-12-05T11:56:30.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -2986,31 +3000,17 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki Lead Alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404, known).",
-   "currentTask": "Lead alert check complete.",
-   "lastHeartbeat": "2026-12-05T11:47:00.000Z",
-   "observedAt": "2026-12-05T11:47:00.000Z",
+   "detail": "Check complete: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 (known, SQL not yet applied).",
+   "currentTask": "Lead poll complete, 0 new leads",
+   "lastHeartbeat": "2026-12-05T11:52:00.000Z",
+   "observedAt": "2026-12-05T11:52:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1425",
-   "detail": "Cycle 1425 done: 257th routing check 4 of 5. Data Engineer regains feed majority; RC-T5 misses (Page Operator over Social Media Manager). Scoreboard 59/14/6.",
-   "currentTask": "Cycle 1425 complete: 257th routing check, score 4 of 5",
-   "lastHeartbeat": "2026-12-05T11:41:54.000Z",
-   "observedAt": "2026-12-05T11:41:54.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "team-routing-panel-1425",
