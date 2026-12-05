@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T07:17:30.000Z",
- "summary": "19 items verified Dec 5, 15:16 PHT: 2 runs in flight, 3 attention items (Gmail and Telegram blocks, repeated keep-alive and Zulti failures), CSE slots on schedule. No artifact builds or workflow runs active.",
+ "generatedAt": "2026-12-05T07:23:00.000Z",
+ "summary": "Chatsuki lead alert check: 0 new leads, no alerts sent.",
  "agents": [
   {
    "agentId": null,
@@ -2999,6 +2999,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Lead alert check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404, known).",
+   "currentTask": "Chatsuki new-lead alert check complete",
+   "lastHeartbeat": "2026-12-05T07:23:00.000Z",
+   "observedAt": "2026-12-05T07:23:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Ghostname Team Improvement Cycle",
    "role": "coordinator",
@@ -3011,20 +3025,6 @@
    "observedAt": "2026-12-05T07:18:04.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-05T07:17:00.000Z",
-   "observedAt": "2026-12-05T07:17:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "whop-townhall-posts",
