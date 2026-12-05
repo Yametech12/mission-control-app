@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T05:10:00.000Z",
- "summary": "Cycle 1395: 251st routing check 5 of 5, clean sweep.",
+ "generatedAt": "2026-12-05T05:16:33.000Z",
+ "summary": "Improvement cycle 1396 done: no validation pick, tracker 59/14/6 re-verified, scoreboard unchanged.",
  "agents": [
   {
    "agentId": null,
@@ -2972,17 +2972,31 @@
   },
   {
    "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team improvement cycle",
+   "name": "Team Improvement Cycle",
    "role": "coordinator",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Ghostname Team improvement cycle 1395",
-   "detail": "Cycle 1395 done: routing check 5 of 5, clean sweep, sweeps 51 in 251. Scoreboard 59/14/6 unchanged.",
-   "currentTask": "Cycle 1395 complete: 251st routing check 5 of 5",
-   "lastHeartbeat": "2026-12-05T05:10:00.000Z",
-   "observedAt": "2026-12-05T05:10:00.000Z",
+   "title": "Ghostname Team Improvement Cycle 1396",
+   "detail": "Cycle 1396 done: no validation pick available, tracker re-verified 59/14/6, no routing check due, scoreboard unchanged.",
+   "currentTask": "Cycle 1396 done: no validation pick, state re-verified",
+   "lastHeartbeat": "2026-12-05T05:16:33.000Z",
+   "observedAt": "2026-12-05T05:16:33.000Z",
    "needsUser": false,
-   "category": "ghostnameteam"
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki Lead Alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki Lead Alert Check",
+   "detail": "Lead check done: 0 new leads, 0 rows fetched. Booking/order feeds still 404 (known).",
+   "currentTask": "Lead alert check done: 0 new leads",
+   "lastHeartbeat": "2026-12-05T05:12:00.000Z",
+   "observedAt": "2026-12-05T05:12:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "team-routing-panel-1395",
@@ -2997,20 +3011,6 @@
    "observedAt": "2026-12-05T05:08:54.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new lead alerts, 0 rows fetched. Booking/order feeds still 404 (known, SQL steps pending).",
-   "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-12-05T05:07:00.000Z",
-   "observedAt": "2026-12-05T05:07:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "gt-325-security",
