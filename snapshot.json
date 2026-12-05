@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T14:56:00.000Z",
- "summary": "Chatsuki lead alert check ran clean: 0 new leads.",
+ "generatedAt": "2026-12-05T15:04:30.000Z",
+ "summary": "Ghostname Team improvement cycle 1438 done: no validation pick available, scoreboard unchanged 59 validated, 14 flagged, 6 unvalidated (deferred set). Next routing check cycle 1440.",
  "agents": [
   {
    "agentId": null,
@@ -2985,32 +2985,32 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team improvement cycle",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1438",
+   "detail": "No validation pick available; tracker verified 59/14/6, the 6 are the deferred set (rows 57, 59, 61, 63, 64, 65); no routing check due; scoreboard unchanged.",
+   "currentTask": "Cycle 1438 filed; next routing check cycle 1440",
+   "lastHeartbeat": "2026-12-05T15:04:30.000Z",
+   "observedAt": "2026-12-05T15:04:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds still 404 (SQL gate pending).",
+   "detail": "Check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404, known SQL gate).",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-05T14:56:00.000Z",
-   "observedAt": "2026-12-05T14:56:00.000Z",
+   "lastHeartbeat": "2026-12-05T15:02:41.000Z",
+   "observedAt": "2026-12-05T15:02:41.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1437",
-   "detail": "Cycle 1437 done: no validation pick; tracker verified 59/14/6, the 6 are the deferred set; no routing check due; VERITY still CLOSED; next routing check cycle 1440.",
-   "currentTask": "Cycle 1437 filed: VALIDATION.md, IMPROVEMENTS.md, PROGRESS.md, state file",
-   "lastHeartbeat": "2026-12-05T14:55:03.000Z",
-   "observedAt": "2026-12-05T14:55:03.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "routing-panel-1435",
