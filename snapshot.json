@@ -1,20 +1,34 @@
 {
- "generatedAt": "2026-12-05T12:07:30.000Z",
- "summary": "Chatsuki lead alert check ran clean: 0 new leads, 0 alerts sent.",
+ "generatedAt": "2026-12-05T12:16:09.000Z",
+ "summary": "1 run active (Ghostname improvement cycle), 2 items need attention (Telegram session logged out; Zulti promo failing), CSE slots and Chatsuki lead checks completed today.",
  "agents": [
   {
    "agentId": null,
-   "name": "Epimetheus Supabase keep-alive",
+   "name": "TG session watchdog",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Epimetheus Supabase keep-alive",
-   "detail": "DOWN at 19:07 PHT: auth and REST returned HTTP 000 on both attempts; project host not serving, likely paused again. Restore the project in Supabase.",
+   "title": "TG session watchdog",
+   "detail": "7 consecutive failures; Telegram Desktop confirmed logged out and Web check needs user approval. Last failed run 18:48 PHT; last success 06:19 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-05T11:07:47.000Z",
+   "observedAt": "2026-12-05T12:16:09.000Z",
    "needsUser": true,
-   "category": "Epimetheus"
+   "category": "Session monitoring"
+  },
+  {
+   "agentId": null,
+   "name": "Zulti Monday promo code check",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Zulti Monday promo code check",
+   "detail": "Last run Nov 30 failed at spawn with a platform binding error; 4 consecutive failures and no success since Nov 4. Next run Mon Dec 7, 09:00 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-05T12:16:09.000Z",
+   "needsUser": false,
+   "category": "Zulti"
   },
   {
    "agentId": "epimetheus-keepalive",
@@ -29,20 +43,6 @@
    "observedAt": "2026-12-05T11:07:33.000Z",
    "needsUser": true,
    "category": "epimetheus"
-  },
-  {
-   "agentId": null,
-   "name": "Telegram session watchdog",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Telegram session watchdog",
-   "detail": "Blocked: web.telegram.org needs an action only the user can take. 7 consecutive failures; last success 06:19 PHT today.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-05T10:48:03.000Z",
-   "needsUser": true,
-   "category": "Telegram"
   },
   {
    "agentId": null,
@@ -85,20 +85,6 @@
    "observedAt": "2026-12-05T00:31:51.000Z",
    "needsUser": false,
    "category": "Trading"
-  },
-  {
-   "agentId": null,
-   "name": "PAGCOR NDRP reply watch",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "PAGCOR NDRP reply watch",
-   "detail": "Failed at 08:17 PHT: Gmail account is not connected, so the reply check is paused until Gmail is reconnected.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-05T00:17:29.000Z",
-   "needsUser": true,
-   "category": "PAGCOR"
   },
   {
    "agentId": null,
@@ -2985,32 +2971,32 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team Improvement Cycle 1428",
+   "detail": "Cycle 1428 done: no validation pick; tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set); scoreboard unchanged; next routing check cycle 1430.",
+   "currentTask": "Cycle 1428 filed, no validation pick available",
+   "lastHeartbeat": "2026-12-05T12:17:00.000Z",
+   "observedAt": "2026-12-05T12:17:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 (known, skipped).",
+   "detail": "Check done, exit 0: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404, known).",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-05T12:07:30.000Z",
-   "observedAt": "2026-12-05T12:07:30.000Z",
+   "lastHeartbeat": "2026-12-05T12:13:00.000Z",
+   "observedAt": "2026-12-05T12:13:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1427",
-   "detail": "Cycle 1427 done: no validation pick, tracker 59/14/6 verified, deferred set only, no routing check due, scoreboard unchanged.",
-   "currentTask": "Cycle 1427 filed: no validation pick, scoreboard 59/14/6 unchanged",
-   "lastHeartbeat": "2026-12-05T12:07:00.000Z",
-   "observedAt": "2026-12-05T12:07:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "team-routing-panel-1425",
