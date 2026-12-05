@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T05:02:30.000Z",
- "summary": "Chatsuki lead alert check completed: 0 new leads.",
+ "generatedAt": "2026-12-05T05:10:00.000Z",
+ "summary": "Cycle 1395: 251st routing check 5 of 5, clean sweep.",
  "agents": [
   {
    "agentId": null,
@@ -2971,16 +2971,44 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1395",
+   "detail": "Cycle 1395 done: routing check 5 of 5, clean sweep, sweeps 51 in 251. Scoreboard 59/14/6 unchanged.",
+   "currentTask": "Cycle 1395 complete: 251st routing check 5 of 5",
+   "lastHeartbeat": "2026-12-05T05:10:00.000Z",
+   "observedAt": "2026-12-05T05:10:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "team-routing-panel-1395",
+   "name": "Routing check panel 1395",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check panel 1395",
+   "detail": "Panel 1395: Data Engineer 6-1-1, Watcher 6-1-1, Watcher 7-1, Data Engineer 6-1-1, Watcher 7-1.",
+   "currentTask": "Panel picks filed for cycle 1395",
+   "lastHeartbeat": "2026-12-05T05:08:54.000Z",
+   "observedAt": "2026-12-05T05:08:54.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 (skipped).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-05T05:02:30.000Z",
-   "observedAt": "2026-12-05T05:02:30.000Z",
+   "detail": "Check done: 0 new lead alerts, 0 rows fetched. Booking/order feeds still 404 (known, SQL steps pending).",
+   "currentTask": "Check complete, no new leads",
+   "lastHeartbeat": "2026-12-05T05:07:00.000Z",
+   "observedAt": "2026-12-05T05:07:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3025,20 +3053,6 @@
    "observedAt": "2026-12-05T04:57:57.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1394",
-   "detail": "Cycle 1394 done: no validation pick available. Tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set). Scoreboard unchanged 59/14/6.",
-   "currentTask": "Cycle 1394 filed; no validation pick available",
-   "lastHeartbeat": "2026-12-05T04:56:33.000Z",
-   "observedAt": "2026-12-05T04:56:33.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "cse-qc-reel-1215",
