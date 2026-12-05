@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T15:04:30.000Z",
- "summary": "Ghostname Team improvement cycle 1438 done: no validation pick available, scoreboard unchanged 59 validated, 14 flagged, 6 unvalidated (deferred set). Next routing check cycle 1440.",
+ "generatedAt": "2026-12-05T15:06:00.000Z",
+ "summary": "Chatsuki lead alert check complete: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2985,6 +2985,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check complete: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 (skipped, expected).",
+   "currentTask": "Lead check complete; no new leads.",
+   "lastHeartbeat": "2026-12-05T15:06:00.000Z",
+   "observedAt": "2026-12-05T15:06:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Team improvement cycle",
    "role": "auditor",
@@ -2997,20 +3011,6 @@
    "observedAt": "2026-12-05T15:04:30.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404, known SQL gate).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-05T15:02:41.000Z",
-   "observedAt": "2026-12-05T15:02:41.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "routing-panel-1435",
