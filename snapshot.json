@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T04:47:00.000Z",
- "summary": "Chatsuki lead alert check complete: 0 new leads.",
+ "generatedAt": "2026-12-05T05:02:00.000Z",
+ "summary": "GT-325 Chatsuki security sweep complete: 0 Blocker, 0 Major, 4 Minor, 3 Nit. Verdict: safe to keep selling today.",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "gt-324-agent-api",
+   "name": "gt-324-agent-api",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-324 Chatsuki Agent API + MCP",
+   "detail": "Built: migration 021 draft, auth core, one catch-all function (REST + MCP), 25 new tests. Suite 440/440 under TZ=UTC, tsc clean. Committing and deploying.",
+   "currentTask": "Commit, push, deploy to Vercel",
+   "lastHeartbeat": "2026-12-05T04:56:21.000Z",
+   "observedAt": "2026-12-05T04:56:21.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "059599d3-e9a3-46d8-9ffb-e7365b5a8948",
@@ -2977,24 +2991,38 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new leads, 0 alerts sent.",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
    "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-05T04:47:00.000Z",
-   "observedAt": "2026-12-05T04:47:00.000Z",
+   "lastHeartbeat": "2026-12-05T20:52:00.000Z",
+   "observedAt": "2026-12-05T20:52:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "gt-325-security",
+   "name": "gt-325-security",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-325 Chatsuki security sweep",
+   "detail": "Complete. HEAD f9c2f93. 0 Blocker, 0 Major, 4 Minor, 3 Nit. Verdict: safe to keep selling today. GT-324 agent API flagged for re-sweep once it lands.",
+   "currentTask": "Sweep complete, report filed",
+   "lastHeartbeat": "2026-12-05T05:02:00.000Z",
+   "observedAt": "2026-12-05T05:02:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
   {
    "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
+   "name": "Ghostname Team Improvement Cycle",
    "role": "auditor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Ghostname Team improvement cycle 1393",
-   "detail": "Cycle 1393 done: no validation pick available, tracker verified 59/14/6, no routing check due, scoreboard unchanged.",
-   "currentTask": "Cycle 1393 complete",
-   "lastHeartbeat": "2026-12-05T04:36:43.000Z",
-   "observedAt": "2026-12-05T04:36:43.000Z",
+   "title": "Improvement cycle 1394",
+   "detail": "Cycle 1394 done: no validation pick available. Tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set). Scoreboard unchanged 59/14/6.",
+   "currentTask": "Cycle 1394 filed; no validation pick available",
+   "lastHeartbeat": "2026-12-05T04:56:33.000Z",
+   "observedAt": "2026-12-05T04:56:33.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   },
@@ -3597,20 +3625,6 @@
    "currentTask": "Complete: final report filed",
    "lastHeartbeat": "2026-12-03T05:44:00.000Z",
    "observedAt": "2026-12-03T05:44:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-301-coordinator",
-   "name": "gt-301-coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-301 Chatsuki offer clarity pass",
-   "detail": "Completed: all four changes live on production. Commit f56480a, deployment dpl_Dq5JzqE9wAnnq7fnkVu5dCXFMJJg READY, alias verified, tests 282/282. Stale Legal privacy paragraph flagged in the report for owner review.",
-   "currentTask": "Job complete; final report filed",
-   "lastHeartbeat": "2026-12-03T04:53:44.000Z",
-   "observedAt": "2026-12-03T04:53:44.000Z",
    "needsUser": false,
    "category": "chatsuki"
   }
