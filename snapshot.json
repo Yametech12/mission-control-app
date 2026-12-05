@@ -1,21 +1,7 @@
 {
- "generatedAt": "2026-12-05T01:06:00.000Z",
- "summary": "Chatsuki lead alert check failed 21 times in a row (connection timeout); leads safe in Supabase, Telegram alerts down.",
+ "generatedAt": "2026-12-05T01:09:00.000Z",
+ "summary": "Chatsuki lead alert check done: no new leads.",
  "agents": [
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "error",
-   "status": "attention",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check failed: URLError timed out; failcount 21. Leads safe in Supabase, alerts not sending.",
-   "currentTask": "Lead alert check failed 21 times in a row",
-   "lastHeartbeat": "2026-12-05T01:06:00.000Z",
-   "observedAt": "2026-12-05T01:06:00.000Z",
-   "needsUser": true,
-   "category": "chatsuki"
-  },
   {
    "agentId": "cse-page-comment-watch",
    "name": "CSE comment watcher",
@@ -155,20 +141,6 @@
    "observedAt": "2026-12-03T04:48:00.000Z",
    "needsUser": true,
    "category": "chatsuki"
-  },
-  {
-   "agentId": null,
-   "name": "Phantom PEPEUSDT candidate-b position",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Phantom PEPEUSDT candidate-b position",
-   "detail": "09:08 cycle booked a degenerate entry at 0.00 with stop 0.00, +5,422.49 phantom equity. Owner decision needed on price precision and the live position.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-03T01:07:45.000Z",
-   "needsUser": true,
-   "category": "Trading"
   },
   {
    "agentId": "sprint-day5-test-read",
@@ -3025,6 +2997,20 @@
    "observedAt": "2026-10-13T02:42:00.000Z",
    "needsUser": false,
    "category": "sase-exam"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "No new leads; 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-12-05T01:09:00.000Z",
+   "observedAt": "2026-12-05T01:09:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "cse-quick-check-6h",
