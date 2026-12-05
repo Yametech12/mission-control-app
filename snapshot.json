@@ -1,20 +1,34 @@
 {
- "generatedAt": "2026-12-04T23:08:59.000Z",
- "summary": "Improvement cycle 1374 done: no validation pick available, tracker re-verified 59/14/6, scoreboard unchanged.",
+ "generatedAt": "2026-12-05T01:06:00.000Z",
+ "summary": "Chatsuki lead alert check failed 21 times in a row (connection timeout); leads safe in Supabase, Telegram alerts down.",
  "agents": [
   {
-   "agentId": null,
-   "name": "Chatsuki x Manus keep-alive",
-   "role": null,
-   "agentStatus": null,
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "error",
    "status": "attention",
-   "title": "Chatsuki x Manus keep-alive",
-   "detail": "Blocked: owner device browser offline, 4 consecutive failures. Owner must open Chrome with an active Manus session.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-04T22:16:24.000Z",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check failed: URLError timed out; failcount 21. Leads safe in Supabase, alerts not sending.",
+   "currentTask": "Lead alert check failed 21 times in a row",
+   "lastHeartbeat": "2026-12-05T01:06:00.000Z",
+   "observedAt": "2026-12-05T01:06:00.000Z",
    "needsUser": true,
-   "category": "Chatsuki"
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "cse-page-comment-watch",
+   "name": "CSE comment watcher",
+   "role": "monitor",
+   "agentStatus": "error",
+   "status": "attention",
+   "title": "CSE Page comment watch",
+   "detail": "UNVERIFIED: browser pool timed out 3x, no window opened; connector also unlinked. No posts checked, 0 hearts, 0 replies.",
+   "currentTask": "Blocked: browser pool timed out, no check performed",
+   "lastHeartbeat": "2026-12-05T00:47:00.000Z",
+   "observedAt": "2026-12-05T00:47:00.000Z",
+   "needsUser": false,
+   "category": "cse-reviewer"
   },
   {
    "agentId": null,
@@ -23,12 +37,82 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Zulti Monday promo code check",
-   "detail": "Last run on Nov 30 failed with no recorded reason; 4 consecutive failures. Next run Mon Dec 7, 09:00 PHT.",
+   "detail": "Last run Mon Nov 30 failed; 4 consecutive failures, last success Nov 4. Next run Mon Dec 7, 09:00 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-04T22:16:24.000Z",
+   "observedAt": "2026-12-05T00:16:22.000Z",
    "needsUser": false,
    "category": "Zulti"
+  },
+  {
+   "agentId": null,
+   "name": "Chatsuki lead alert check",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Chatsuki lead alert check",
+   "detail": "Failed 11 times in a row, latest 08:11 PHT, URL timeout. Leads stay safe in Supabase; only Telegram alerting is down.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-05T00:14:35.000Z",
+   "needsUser": false,
+   "category": "Chatsuki"
+  },
+  {
+   "agentId": null,
+   "name": "Scalping simulation cycle",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Scalping simulation cycle",
+   "detail": "08:11 PHT cycle failed: MEXC server time fetch timed out. Ledger intact at 2,439 rows; balance unchanged at $9,395.71.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-05T00:14:34.000Z",
+   "needsUser": false,
+   "category": "Trading"
+  },
+  {
+   "agentId": null,
+   "name": "Shadow Fleet F6 hourly cycle",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Shadow Fleet F6 hourly cycle",
+   "detail": "08:10 PHT hourly cycle failed: MEXC server time fetch timed out. No paper state change; last good state 07:11 PHT, 48 of 300 trades.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-05T00:14:07.000Z",
+   "needsUser": false,
+   "category": "Trading"
+  },
+  {
+   "agentId": null,
+   "name": "Chatsuki x Manus keep-alive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Chatsuki x Manus keep-alive",
+   "detail": "Blocked, 683rd consecutive run: owner Chrome with the Manus session is not open, so the queue (next item 2) cannot advance.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-05T00:10:22.000Z",
+   "needsUser": true,
+   "category": "Chatsuki"
+  },
+  {
+   "agentId": null,
+   "name": "Shadow cycle candidate B (1h)",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Shadow cycle candidate B (1h)",
+   "detail": "08:07 PHT hourly cycle failed: MEXC server time fetch timed out. No candles processed.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-05T00:10:03.000Z",
+   "needsUser": false,
+   "category": "Trading"
   },
   {
    "agentId": null,
@@ -927,18 +1011,18 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": null,
-   "name": "TG session watchdog",
-   "role": null,
-   "agentStatus": null,
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
    "status": "working",
-   "title": "TG session watchdog",
-   "detail": "Run started 06:15 PHT is running now, but the last 4 runs failed: Telegram Desktop is logged out and Web approval is pending.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-04T22:16:24.000Z",
-   "needsUser": true,
-   "category": "Telegram"
+   "title": "Improvement cycle 1380: 248th routing check",
+   "detail": "Cycle 1380 started; coordinator gathering 5 fresh Dec 5 legs for the routing check.",
+   "currentTask": "Gathering 5 fresh Dec 5 legs for routing check 248",
+   "lastHeartbeat": "2026-12-05T00:36:29.000Z",
+   "observedAt": "2026-12-05T00:36:29.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "059599d3-e9a3-46d8-9ffb-e7365b5a8948",
@@ -2943,34 +3027,6 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1374",
-   "detail": "Cycle 1374 done: tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set); no validation run, no routing check due; 247th routing check falls on cycle 1375.",
-   "currentTask": "Cycle 1374 complete: no pick, scoreboard unchanged 59/14/6",
-   "lastHeartbeat": "2026-12-04T23:08:59.000Z",
-   "observedAt": "2026-12-04T23:08:59.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Exit 0: 0 new leads, 0 rows fetched. Booking/order feeds skipped (404, known pending SQL). No alert needed.",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-04T23:07:30.000Z",
-   "observedAt": "2026-12-04T23:07:30.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
    "agentId": "cse-quick-check-6h",
    "name": "CSE Quick Check 06:30",
    "role": "poster",
@@ -3025,20 +3081,6 @@
    "observedAt": "2026-12-04T19:20:00.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "cse-page-comment-watch",
-   "name": "CSE Page Comment Watch",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Page Comment Watch",
-   "detail": "Comment watch done: 1 new comment hearted and replied (Donna Sabilala Mellomida, Q09 share). No payment claims or order intent. No Dec 5 post yet.",
-   "currentTask": "Run complete: 1 comment hearted and replied (Donna Sabilala Mellomida)",
-   "lastHeartbeat": "2026-12-04T18:55:00.000Z",
-   "observedAt": "2026-12-04T18:55:00.000Z",
-   "needsUser": false,
-   "category": "cse-reviewer"
   },
   {
    "agentId": "gt-320-fixer",
@@ -3613,20 +3655,6 @@
    "observedAt": "2026-12-03T02:11:00.000Z",
    "needsUser": false,
    "category": "trading"
-  },
-  {
-   "agentId": "gt-298-coordinator",
-   "name": "gt-298-coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-298 Astra consultant test on Chatsuki",
-   "detail": "Completed. Phase 0 pipe BLOCKED (HTTP 403 both calls). Phase 1 filed: digest from 07d04a7 (69 files) plus Astra audit prompt. Phase 2 not run; Astra unmeasured. Production untouched.",
-   "currentTask": "Job closed: Phase 0 blocked, Phase 1 package filed, Phase 2 not run",
-   "lastHeartbeat": "2026-12-03T00:55:00.000Z",
-   "observedAt": "2026-12-03T00:55:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   }
  ]
 }
