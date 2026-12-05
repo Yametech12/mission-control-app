@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T18:16:23.000Z",
- "summary": "1 Ghostname cycle running now; TG session watchdog blocked on user approval and Zulti promo failing; CSE, Chatsuki, Mission Control and other scheduled checks otherwise succeeding.",
+ "generatedAt": "2026-12-05T18:22:00.000Z",
+ "summary": "Chatsuki lead alert check: 0 new leads, 0 alerts sent.",
  "agents": [
   {
    "agentId": null,
@@ -2986,15 +2986,15 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "Chatsuki Lead Alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "No new leads. 0 alerts sent. Booking/order feeds returned 404 and were skipped.",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-05T18:17:00.000Z",
-   "observedAt": "2026-12-05T18:17:00.000Z",
+   "title": "Chatsuki Lead Alert Check",
+   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check done: 0 new leads",
+   "lastHeartbeat": "2026-12-05T18:22:00.000Z",
+   "observedAt": "2026-12-05T18:22:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
