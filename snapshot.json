@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T05:16:33.000Z",
- "summary": "Improvement cycle 1396 done: no validation pick, tracker 59/14/6 re-verified, scoreboard unchanged.",
+ "generatedAt": "2026-12-05T05:16:32.000Z",
+ "summary": "15 items verified Dec 5, 13:16 PHT: 1 Ghostname cycle running, 6 recent completions, 4 scheduled, 4 attention items led by Telegram logout and the Gmail/PAGCOR block.",
  "agents": [
   {
    "agentId": null,
@@ -9,10 +9,10 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Telegram session watchdog",
-   "detail": "Telegram Desktop confirmed logged out; Telegram Web check still awaits user approval. 5 consecutive failures, last at 10:18 PHT Dec 5. Swap re-login has no code source.",
+   "detail": "Failed at 12:45 PHT, 6 consecutive failures: Telegram Desktop confirmed logged out; web.telegram.org needs an action only the user can take.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-05T02:18:31.000Z",
+   "observedAt": "2026-12-05T05:07:14.000Z",
    "needsUser": true,
    "category": "Telegram"
   },
@@ -65,7 +65,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "CSE Page comment watch",
-   "detail": "08:32 PHT run unverified: browser pool timed out 3 times and the Facebook connector was unavailable. No comments checked; new comments since 02:32 PHT remain unhandled.",
+   "detail": "Failed at 08:32 PHT and unverified: browser pool timed out and the Facebook connector was unavailable; comments since 02:32 remain unhandled.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-05T00:46:04.000Z",
@@ -93,12 +93,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "PAGCOR NDRP reply watch",
-   "detail": "Latest check failed: Gmail queries failed with a connector grant error, so no reply absence was verified. Last success Dec 4, 20:07 PHT. Retries when the connection is fixed.",
+   "detail": "Failed at 08:17 PHT: Gmail queries failed with a connector grant error, so no reply absence was verified.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-05T00:17:29.000Z",
    "needsUser": true,
-   "category": "PAGCOR"
+   "category": "PAGCOR NDRP"
   },
   {
    "agentId": null,
@@ -2971,6 +2971,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki Lead Alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-05T05:17:30.000Z",
+   "observedAt": "2026-12-05T05:17:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Team Improvement Cycle",
    "role": "coordinator",
@@ -2983,20 +2997,6 @@
    "observedAt": "2026-12-05T05:16:33.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki Lead Alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki Lead Alert Check",
-   "detail": "Lead check done: 0 new leads, 0 rows fetched. Booking/order feeds still 404 (known).",
-   "currentTask": "Lead alert check done: 0 new leads",
-   "lastHeartbeat": "2026-12-05T05:12:00.000Z",
-   "observedAt": "2026-12-05T05:12:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-routing-panel-1395",
