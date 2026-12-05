@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T14:22:30.000Z",
- "summary": "Chatsuki lead alert check ran clean: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-12-05T14:28:12.000Z",
+ "summary": "Ghostname Team improvement cycle 1436 started: tracker re-verification, no validation pick expected (deferred set only).",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1436",
+   "detail": "Cycle 1436 started 22:28 PHT. Re-verifying tracker 59/14/6; no non-deferred pick expected, no routing check due.",
+   "currentTask": "Re-verifying tracker and standing observations for cycle 1436",
+   "lastHeartbeat": "2026-12-05T14:28:12.000Z",
+   "observedAt": "2026-12-05T14:28:12.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -2986,31 +3000,17 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean at 22:21 PHT: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 (known, skipped).",
+   "detail": "Check done, 0 new leads, 0 alerts sent. Booking/order feeds 404 (expected, SQL gate pending).",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-05T14:22:30.000Z",
-   "observedAt": "2026-12-05T14:22:30.000Z",
+   "lastHeartbeat": "2026-12-05T14:27:00.000Z",
+   "observedAt": "2026-12-05T14:27:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle 1435",
-   "detail": "Cycle 1435 done: routing check 4 of 5, rule 74 watch set, scoreboard 59/14/6",
-   "currentTask": "Cycle 1435 complete: routing check 4 of 5",
-   "lastHeartbeat": "2026-12-05T14:19:28.000Z",
-   "observedAt": "2026-12-05T14:19:28.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "routing-panel-1435",
