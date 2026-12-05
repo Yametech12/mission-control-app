@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T06:07:30.000Z",
- "summary": "Chatsuki lead alert check completed: 0 new leads.",
+ "generatedAt": "2026-12-05T06:15:00.000Z",
+ "summary": "GT-328 started: making the Chatsuki Agent API and MCP connector visible on the website (Developers page, landing link, dashboard card).",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "gt-328",
+   "name": "gt-328-builder",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-328 Chatsuki Developers page",
+   "detail": "Building the public Developers page for the Agent API and MCP connector, plus landing footer link and dashboard card.",
+   "currentTask": "Writing public/developers.html and wiring the route",
+   "lastHeartbeat": "2026-12-05T06:15:00.000Z",
+   "observedAt": "2026-12-05T06:15:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "059599d3-e9a3-46d8-9ffb-e7365b5a8948",
@@ -2972,15 +2986,15 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki Lead Alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK at 14:06 PHT: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404, known).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-05T06:07:30.000Z",
-   "observedAt": "2026-12-05T06:07:30.000Z",
+   "detail": "Lead check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds 404 (known, not lead alerts).",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-05T06:12:04.000Z",
+   "observedAt": "2026-12-05T06:12:04.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
