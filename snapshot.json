@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T05:01:27.000Z",
- "summary": "GT-326 complete: agent API and MCP re-sweep found 0 Blockers and 0 Majors. Safe to issue the first key once 021 is applied, with generated keys only.",
+ "generatedAt": "2026-12-05T05:02:30.000Z",
+ "summary": "Chatsuki lead alert check completed: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2971,6 +2971,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done, exit 0: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 (skipped).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-05T05:02:30.000Z",
+   "observedAt": "2026-12-05T05:02:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt-325-security",
    "name": "gt-325-security",
    "role": "auditor",
@@ -2995,20 +3009,6 @@
    "currentTask": "Re-sweep complete, report filed",
    "lastHeartbeat": "2026-12-05T05:01:27.000Z",
    "observedAt": "2026-12-05T05:01:27.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-05T04:58:00.000Z",
-   "observedAt": "2026-12-05T04:58:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
