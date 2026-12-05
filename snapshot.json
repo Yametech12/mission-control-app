@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T13:37:00.000Z",
- "summary": "Chatsuki lead alert check done: no new leads.",
+ "generatedAt": "2026-12-05T13:46:47.000Z",
+ "summary": "Ghostname Team improvement cycle 1434 in progress.",
  "agents": [
   {
    "agentId": null,
@@ -953,6 +953,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1434",
+   "detail": "Cycle 1434 started 21:46 PHT: re-verifying tracker state, no validation pick expected (deferred set only).",
+   "currentTask": "Verifying tracker and standing watches for cycle 1434",
+   "lastHeartbeat": "2026-12-05T13:46:47.000Z",
+   "observedAt": "2026-12-05T13:46:47.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -2977,10 +2991,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Exit 0: 0 new leads, 0 rows fetched, no alerts sent. Booking/order feeds still 404 (SQL gate pending).",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-05T13:37:00.000Z",
-   "observedAt": "2026-12-05T13:37:00.000Z",
+   "detail": "Check done, exit 0: 0 new leads, 0 rows fetched. Booking/order feeds still 404 (SQL gate pending).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-05T13:42:00.000Z",
+   "observedAt": "2026-12-05T13:42:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -2997,20 +3011,6 @@
    "observedAt": "2026-12-05T13:31:55.000Z",
    "needsUser": false,
    "category": "cse-reviewer"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team improvement cycle",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1433",
-   "detail": "Cycle 1433 done: no validation pick available, tracker verified 59/14/6, deferred set unchanged, no routing check due; next routing check cycle 1435.",
-   "currentTask": "Cycle 1433 filed",
-   "lastHeartbeat": "2026-12-05T13:28:30.000Z",
-   "observedAt": "2026-12-05T13:28:30.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "team-routing-panel-1425",
