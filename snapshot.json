@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T01:23:00.000Z",
- "summary": "Chatsuki lead alert check done: no new leads.",
+ "generatedAt": "2026-12-05T01:30:00.000Z",
+ "summary": "CSE Quick Check 09:30 run started: Verbal C1-V022 poster build in progress.",
  "agents": [
   {
    "agentId": null,
@@ -953,6 +953,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "cse-quick-check-0930",
+   "name": "cse-quick-check-0930",
+   "role": "poster",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CSE Quick Check 09:30",
+   "detail": "09:30 Quick Check started: Verbal C1-V022, building poster set numeral 25",
+   "currentTask": "Building 09:30 poster, Verbal C1-V022 (obscure)",
+   "lastHeartbeat": "2026-12-05T01:30:00.000Z",
+   "observedAt": "2026-12-05T01:30:00.000Z",
+   "needsUser": false,
+   "category": "cse"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2977,10 +2991,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new leads, 0 alerts sent. Booking/order feeds 404 (expected, Messenger engine off).",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-05T01:23:00.000Z",
-   "observedAt": "2026-12-05T01:23:00.000Z",
+   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking/order feeds still 404 (Supabase SQL pending).",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-05T01:28:27.000Z",
+   "observedAt": "2026-12-05T01:28:27.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3305,20 +3319,6 @@
    "observedAt": "2026-12-04T02:16:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "cse-quick-check-0930",
-   "name": "CSE Quick Check 09:30",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Quick Check 09:30",
-   "detail": "CSE Quick Check 09:30 done: Numerical C1-N007, answer B ₱2,800. Page post live, hook comment 28 verified, both group copies live. Answer drop due 16:00.",
-   "currentTask": "Done: C1-N007 posted to Page and 2 groups",
-   "lastHeartbeat": "2026-12-04T01:35:00.000Z",
-   "observedAt": "2026-12-04T01:35:00.000Z",
-   "needsUser": false,
-   "category": "cse"
   },
   {
    "agentId": "sprint-daily-checkpoint",
