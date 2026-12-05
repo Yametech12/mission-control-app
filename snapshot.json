@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T19:11:27.000Z",
- "summary": "Routing panel cycle 1455 started: voting on 5 legs.",
+ "generatedAt": "2026-12-05T19:13:52.000Z",
+ "summary": "Cycle 1455 done: routing check 263, score 4 of 5; scoreboard 59/14/6 unchanged.",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1455",
-   "detail": "Cycle 1455 started: 263rd routing check (1455 divisible by 5); no validation pick, scoreboard 59/14/6.",
-   "currentTask": "Cycle 1455: 263rd routing check, gathering 5 fresh legs",
-   "lastHeartbeat": "2026-12-05T19:08:00.000Z",
-   "observedAt": "2026-12-05T19:08:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -2999,16 +2985,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1455",
+   "detail": "Cycle 1455 done: routing check 263, score 4 of 5 (RC-T5 Page Operator miss); scoreboard 59/14/6 unchanged.",
+   "currentTask": "Done",
+   "lastHeartbeat": "2026-12-05T19:13:52.000Z",
+   "observedAt": "2026-12-05T19:13:52.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-05T19:07:00.000Z",
-   "observedAt": "2026-12-05T19:07:00.000Z",
+   "detail": "Check ran OK: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-05T19:12:00.000Z",
+   "observedAt": "2026-12-05T19:12:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
