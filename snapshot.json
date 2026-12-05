@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T10:53:00.000Z",
- "summary": "Cycle 1420: 256th routing check done, 3 of 5, feed legs tie",
+ "generatedAt": "2026-12-05T10:57:05.000Z",
+ "summary": "Cycle 1421: no validation pick available; tracker verified 59/14/6, scoreboard unchanged.",
  "agents": [
   {
    "agentId": null,
@@ -2986,17 +2986,31 @@
   },
   {
    "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team improvement cycle",
+   "name": "Team Improvement Cycle",
    "role": "coordinator",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Ghostname Team improvement cycle 1420",
-   "detail": "Cycle 1420 done: 256th routing check 3 of 5, not a clean sweep; both feed legs tie 2-2-2-1-1, rule 72 fails to match; scoreboard 59/14/6",
-   "currentTask": "Cycle 1420 complete: 256th routing check scored 3 of 5",
-   "lastHeartbeat": "2026-12-05T10:53:00.000Z",
-   "observedAt": "2026-12-05T10:53:00.000Z",
+   "title": "Improvement cycle 1421",
+   "detail": "No validation pick available; tracker verified 59 validated, 14 flagged, 6 unvalidated (deferred set); scoreboard unchanged.",
+   "currentTask": "Cycle 1421 filed; next routing check cycle 1425",
+   "lastHeartbeat": "2026-12-05T10:57:05.000Z",
+   "observedAt": "2026-12-05T10:57:05.000Z",
    "needsUser": false,
    "category": "ghostname-team"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "18:56 PHT run: exit 0, 0 new leads, 0 alerts sent. Booking/order feeds still 404 (SQL steps pending).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-05T10:57:00.000Z",
+   "observedAt": "2026-12-05T10:57:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "team-routing-panel-1420",
@@ -3011,20 +3025,6 @@
    "observedAt": "2026-12-05T10:53:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "18:51 PHT run: exit 0, 0 new leads, 0 alerts sent. Booking/order feeds skipped (404, known).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-05T10:52:00.000Z",
-   "observedAt": "2026-12-05T10:52:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "routing-panel-1415",
