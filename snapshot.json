@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T10:16:19.000Z",
- "summary": "1 run active, 11 recent completions, 3 scheduled, 4 attention items. TG session and PAGCOR watches are blocked on user-only actions; Zulti and Epimetheus keep-alive have repeated failures.",
+ "generatedAt": "2026-12-05T10:22:08.000Z",
+ "summary": "Chatsuki lead alert check complete: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2991,10 +2991,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 and were skipped.",
+   "detail": "Check done, 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-05T10:17:30.000Z",
-   "observedAt": "2026-12-05T10:17:30.000Z",
+   "lastHeartbeat": "2026-12-05T10:22:08.000Z",
+   "observedAt": "2026-12-05T10:22:08.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3597,34 +3597,6 @@
    "currentTask": "Build, ship, and live verification complete",
    "lastHeartbeat": "2026-12-03T10:33:20.000Z",
    "observedAt": "2026-12-03T10:33:20.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-309-scout",
-   "name": "gt-309-scout",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-309 Chatsuki live scout",
-   "detail": "GT-309 complete: baseline ef09372 confirmed live. Verdict YES safe to sell, one Major (bot deposit answer). 0 Blocker, 1 Major, 3 Minor, 2 Nit. Report: GT-20261203-309-reports/scout-report.md.",
-   "currentTask": "Scout complete; final report filed",
-   "lastHeartbeat": "2026-12-03T10:18:08.000Z",
-   "observedAt": "2026-12-03T10:18:08.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-309-probes",
-   "name": "gt-309-probes",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-309 chat probes",
-   "detail": "Posted by job lead (worker session could not post): 7 probes run. Probe 2 FAIL (deposit stated as 5,500 uncorrected), probe 6 first attempt 502 then PASS, other 5 PASS. Report filed.",
-   "currentTask": "Chat probes complete; report filed",
-   "lastHeartbeat": "2026-12-03T10:18:08.000Z",
-   "observedAt": "2026-12-03T10:18:08.000Z",
    "needsUser": false,
    "category": "chatsuki"
   }
