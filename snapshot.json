@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T01:30:00.000Z",
- "summary": "CSE Quick Check 09:30 run started: Verbal C1-V022 poster build in progress.",
+ "generatedAt": "2026-12-05T01:35:00.000Z",
+ "summary": "Whop Townhall poster running: rotation-2 post in progress.",
  "agents": [
   {
    "agentId": null,
@@ -953,6 +953,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "whop-townhall-posts",
+   "name": "whop-townhall-posts",
+   "role": "poster",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Whop Townhall post (rotation 2)",
+   "detail": "Posting Hook & Caption Agent $9 rotation to Ghostname Townhall; browser task running.",
+   "currentTask": "Browser posting rotation-2 text to Townhall",
+   "lastHeartbeat": "2026-12-05T01:35:00.000Z",
+   "observedAt": "2026-12-05T01:35:00.000Z",
+   "needsUser": false,
+   "category": "whop"
   },
   {
    "agentId": "cse-quick-check-0930",
@@ -2991,10 +3005,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking/order feeds still 404 (Supabase SQL pending).",
+   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
    "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-05T01:28:27.000Z",
-   "observedAt": "2026-12-05T01:28:27.000Z",
+   "lastHeartbeat": "2026-12-05T01:33:00.000Z",
+   "observedAt": "2026-12-05T01:33:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3025,20 +3039,6 @@
    "observedAt": "2026-12-04T20:44:00.000Z",
    "needsUser": false,
    "category": "Ghostname Team"
-  },
-  {
-   "agentId": "whop-townhall-posts",
-   "name": "whop-townhall-posts",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Whop Townhall post",
-   "detail": "Posted rotation index 1 (Whop Listing Writer $9) in Ghostname Townhall, verified visible at 4:35 AM PHT. Next index: 2.",
-   "currentTask": "Done: posted rotation index 1 to Townhall",
-   "lastHeartbeat": "2026-12-04T20:35:00.000Z",
-   "observedAt": "2026-12-04T20:35:00.000Z",
-   "needsUser": false,
-   "category": "whop"
   },
   {
    "agentId": "team-improvement-cycle-panel",
