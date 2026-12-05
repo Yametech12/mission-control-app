@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T09:40:23.000Z",
- "summary": "Routing panel cycle 1415 complete.",
+ "generatedAt": "2026-12-05T09:42:00.000Z",
+ "summary": "Chatsuki lead alert check done: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2971,6 +2971,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404, known pending SQL).",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-12-05T09:42:00.000Z",
+   "observedAt": "2026-12-05T09:42:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "routing-panel-1415",
    "name": "Routing panel 1415",
    "role": "auditor",
@@ -2983,20 +2997,6 @@
    "observedAt": "2026-12-05T09:40:23.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki Lead Alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 (known, skipped).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-05T09:37:30.000Z",
-   "observedAt": "2026-12-05T09:37:30.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "cse-quick-check-1600",
