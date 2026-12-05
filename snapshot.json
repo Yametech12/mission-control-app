@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T06:26:21.000Z",
- "summary": "Ghostname Team improvement cycle 1402 in progress.",
+ "generatedAt": "2026-12-05T06:27:00.000Z",
+ "summary": "Chatsuki lead alert check complete: no new leads.",
  "agents": [
   {
    "agentId": null,
@@ -995,20 +995,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team Improvement Cycle",
-   "detail": "Cycle 1402 running: re-verifying 59/14/6 scoreboard, no validation pick expected.",
-   "currentTask": "Cycle 1402: re-verify validation state, no pick expected",
-   "lastHeartbeat": "2026-12-05T06:26:21.000Z",
-   "observedAt": "2026-12-05T06:26:21.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -3027,16 +3013,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team Improvement Cycle",
+   "detail": "Cycle 1402 done: tracker re-verified 59/14/6, no validation pick, no routing check due. Scoreboard unchanged.",
+   "currentTask": "Cycle 1402 complete: state re-verified, no pick available",
+   "lastHeartbeat": "2026-12-05T06:27:08.000Z",
+   "observedAt": "2026-12-05T06:27:08.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404, expected).",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Exit 0.",
    "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-12-05T06:22:00.000Z",
-   "observedAt": "2026-12-05T06:22:00.000Z",
+   "lastHeartbeat": "2026-12-05T06:27:00.000Z",
+   "observedAt": "2026-12-05T06:27:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
