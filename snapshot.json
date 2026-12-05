@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T03:13:00.000Z",
- "summary": "Chatsuki lead alert check: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-12-05T03:21:00.000Z",
+ "summary": "Improvement cycle 1385 (249th routing check) complete: 3 of 5.",
  "agents": [
   {
    "agentId": null,
@@ -9,12 +9,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "TG session watchdog",
-   "detail": "Blocked: web.telegram.org needs an action only the user can take. 4 consecutive failures; last success 06:19 PHT. Probe run started 10:11 PHT.",
+   "detail": "Telegram Desktop confirmed logged out; Web session unverified awaiting user approval in browser. 5 consecutive failures; re-login needs a code source.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-05T02:11:55.000Z",
+   "observedAt": "2026-12-05T02:18:31.000Z",
    "needsUser": true,
-   "category": "Automation"
+   "category": "Telegram"
   },
   {
    "agentId": null,
@@ -65,7 +65,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "CSE Page comment watch",
-   "detail": "Last run failed 08:46 PHT and was unverified: browser pool timed out and no posts were checked. Last success 02:54 PHT.",
+   "detail": "08:32 PHT run failed unverified: browser pool timed out and Facebook connector unavailable; no posts checked, comments since 02:32 unhandled.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-05T00:46:04.000Z",
@@ -88,17 +88,17 @@
   },
   {
    "agentId": null,
-   "name": "PAGCOR NDRP reply watch",
+   "name": "PAGCOR NDRP and NUSTAR reply watch",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "PAGCOR NDRP reply watch",
-   "detail": "Blocked: Gmail connector not connected. Last run failed 08:17 PHT; last success Dec 4, 20:07 PHT. Retries when Gmail is reconnected.",
+   "title": "PAGCOR NDRP and NUSTAR reply watch",
+   "detail": "08:17 PHT run failed: Gmail queries failed with connector grant, so no reply absence was verified. Reconnect Gmail to resume.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-05T00:17:29.000Z",
    "needsUser": true,
-   "category": "Monitoring"
+   "category": "PAGCOR NDRP"
   },
   {
    "agentId": null,
@@ -2971,32 +2971,46 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1385",
+   "detail": "Cycle 1385 routing check done: score 3 of 5, no clean sweep. Feed DevOps watch closed; new improve-pass Systems Builder watch set. Scoreboard 59/14/6.",
+   "currentTask": "Cycle 1385 complete: 249th routing check scored 3 of 5",
+   "lastHeartbeat": "2026-12-05T03:21:00.000Z",
+   "observedAt": "2026-12-05T03:21:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-routing-panel",
+   "name": "Routing check panel (8 division leads)",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check panel cycle 1385",
+   "detail": "Panel item posted by job lead. Panel votes: Watcher 6-1-1, Data Engineer 5-2-1, Systems Builder 5-2-1, Watcher 6-2, Watcher 7-1.",
+   "currentTask": "Cycle 1385 panel voting complete",
+   "lastHeartbeat": "2026-12-05T03:18:56.000Z",
+   "observedAt": "2026-12-05T03:21:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-05T03:13:00.000Z",
-   "observedAt": "2026-12-05T03:13:00.000Z",
+   "detail": "Lead check done: 0 new leads, 0 alerts sent",
+   "currentTask": "Lead alert check done: 0 new leads",
+   "lastHeartbeat": "2026-12-05T03:17:00.000Z",
+   "observedAt": "2026-12-05T03:17:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1384",
-   "detail": "Cycle 1384 done: tracker verified 59/14/6, deferred set only, no validation run, no routing check due; scoreboard unchanged.",
-   "currentTask": "Cycle 1384 complete",
-   "lastHeartbeat": "2026-12-05T03:08:02.000Z",
-   "observedAt": "2026-12-05T03:08:02.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "gt-323-improve",
@@ -3095,20 +3109,6 @@
    "observedAt": "2026-12-04T20:44:00.000Z",
    "needsUser": false,
    "category": "Ghostname Team"
-  },
-  {
-   "agentId": "team-improvement-cycle-panel",
-   "name": "Routing check panel (8 leads)",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check panel, cycle 1360",
-   "detail": "Panel item posted by job lead: 8 leads voted on 5 fresh legs, CRT 7-1, DIA 8-0, tie 2-2-2-1-1, DIA 4-3-1, Data Engineer 8-0.",
-   "currentTask": "Cycle 1360 panel votes tallied: 2 of 5",
-   "lastHeartbeat": "2026-12-04T19:20:00.000Z",
-   "observedAt": "2026-12-04T19:20:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "gt-320-fixer",
