@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-05T13:12:00.000Z",
- "summary": "Chatsuki lead alert check done: 0 new leads.",
+ "generatedAt": "2026-12-05T13:17:24.000Z",
+ "summary": "19 items verified Dec 5, 21:17 PHT: 4 runs working, 9 completed today, 2 need attention (Telegram session logged out; Zulti promo spawn failure), 4 scheduled. No artifact builds or workflow runs active.",
  "agents": [
   {
    "agentId": null,
-   "name": "TG session watchdog",
+   "name": "Telegram session watchdog",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "TG session watchdog",
-   "detail": "7 consecutive failures; Telegram Desktop confirmed logged out and Web check needs user approval. Last failed run 18:48 PHT; last success 06:19 PHT.",
+   "title": "Telegram session watchdog",
+   "detail": "Telegram Desktop confirmed logged out repeatedly; Web check blocked awaiting user approval. 7 consecutive failures; re-login needs the user.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-05T12:16:09.000Z",
+   "observedAt": "2026-12-05T13:17:12.000Z",
    "needsUser": true,
-   "category": "Session monitoring"
+   "category": "Telegram"
   },
   {
    "agentId": null,
@@ -23,10 +23,10 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Zulti Monday promo code check",
-   "detail": "Last run Nov 30 failed at spawn with a platform binding error; 4 consecutive failures and no success since Nov 4. Next run Mon Dec 7, 09:00 PHT.",
+   "detail": "Monday promo check failed Nov 30 with a platform spawn error (binding retired); 4 consecutive failures. Next run Mon Dec 7, 09:00 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-05T12:16:09.000Z",
+   "observedAt": "2026-12-05T13:17:12.000Z",
    "needsUser": false,
    "category": "Zulti"
   },
@@ -2986,15 +2986,15 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404, known).",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-05T13:12:00.000Z",
-   "observedAt": "2026-12-05T13:12:00.000Z",
+   "detail": "Check ran clean, exit 0. 0 new leads, 0 alerts sent. Booking/order feeds returned 404 and were skipped.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-05T13:17:30.000Z",
+   "observedAt": "2026-12-05T13:17:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
