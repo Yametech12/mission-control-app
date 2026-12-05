@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-05T11:06:10.000Z",
- "summary": "Improvement cycle 1422 starting: state re-verification, no validation pick expected.",
+ "generatedAt": "2026-12-05T11:07:33.000Z",
+ "summary": "Epimetheus Supabase keep-alive: DOWN, owner restore needed.",
  "agents": [
+  {
+   "agentId": "epimetheus-keepalive",
+   "name": "epimetheus-keepalive",
+   "role": "monitor",
+   "agentStatus": "error",
+   "status": "attention",
+   "title": "Epimetheus Supabase keep-alive",
+   "detail": "DOWN at 19:07 PST: auth and REST both HTTP 000 (empty reply after TLS handshake), retry also failed. Project likely paused again; owner restore needed.",
+   "currentTask": "Keep-alive check complete: DOWN, restore needed",
+   "lastHeartbeat": "2026-12-05T11:07:33.000Z",
+   "observedAt": "2026-12-05T11:07:33.000Z",
+   "needsUser": true,
+   "category": "epimetheus"
+  },
   {
    "agentId": null,
    "name": "TG session watchdog",
@@ -2887,20 +2901,6 @@
    "category": "MEXC Team"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1422",
-   "detail": "Cycle 1422 starting: re-verifying tracker 59/14/6, no validation pick expected, no routing check due.",
-   "currentTask": "Cycle 1422 state re-verification",
-   "lastHeartbeat": "2026-12-05T11:06:10.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "Ghostname Team"
-  },
-  {
    "agentId": "sase-landing-portal-audit",
    "name": "Audit Coordinator",
    "role": "coordinator",
@@ -3000,15 +3000,15 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-05T11:02:00.000Z",
-   "observedAt": "2026-12-05T11:02:00.000Z",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404, known).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-05T11:07:00.000Z",
+   "observedAt": "2026-12-05T11:07:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
