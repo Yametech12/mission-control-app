@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T02:26:30.000Z",
- "summary": "Ghostname Team improvement cycle 1380 complete: 248th routing check scored 2 of 5, no clean sweep, clean sweeps stay 49 in 248.",
+ "generatedAt": "2026-12-05T02:36:17.000Z",
+ "summary": "Ghostname Team improvement cycle 1381 running: tracker re-verify, no validation pick expected.",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1381",
+   "detail": "Cycle 1381 started 10:36 PHT. Re-verifying tracker 59/14/6; no non-deferred pick expected, no routing check due.",
+   "currentTask": "Re-verifying tracker and filing cycle 1381 record",
+   "lastHeartbeat": "2026-12-05T02:36:17.000Z",
+   "observedAt": "2026-12-05T02:36:17.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "059599d3-e9a3-46d8-9ffb-e7365b5a8948",
@@ -2972,31 +2986,17 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "Chatsuki Lead Alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-05T02:27:00.000Z",
-   "observedAt": "2026-12-05T02:27:00.000Z",
+   "title": "Chatsuki Lead Alert Check",
+   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404, expected).",
+   "currentTask": "Lead alert check complete, no new leads",
+   "lastHeartbeat": "2026-12-05T02:32:00.000Z",
+   "observedAt": "2026-12-05T02:32:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1380: 248th routing check (complete)",
-   "detail": "Score 2 of 5. Matches RC-T1 Watcher, RC-T2 DIA; misses RC-T3 IC, RC-T4 DIA, RC-T5 DevOps. New feed-leg DevOps watch for cycle 1385.",
-   "currentTask": "Cycle 1380 filed: run record, VALIDATION, ROUTING, IMPROVEMENTS, PROGRESS, state",
-   "lastHeartbeat": "2026-12-05T02:26:30.000Z",
-   "observedAt": "2026-12-05T02:26:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "cse-quick-check-0930",
