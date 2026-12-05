@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T06:01:38.000Z",
- "summary": "GT-327 Chatsuki final fix pass complete and live: commit c322170, deployment READY, 440/440 tests, full live battery passed.",
+ "generatedAt": "2026-12-05T06:06:51.000Z",
+ "summary": "Ghostname Team improvement cycle 1400 complete: 252nd routing check 5 of 5, clean sweep 52 in 252.",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1400",
-   "detail": "Cycle 1400 routing check running: 5 fresh Dec 5 legs (2 feed, 1 lead alert, 2 bridge), panel voting",
-   "currentTask": "Cycle 1400: 252nd routing check, 5 fresh Dec 5 legs, panel voting",
-   "lastHeartbeat": "2026-12-05T06:01:30.000Z",
-   "observedAt": "2026-12-05T06:01:30.000Z",
-   "needsUser": false,
-   "category": "ghostiname-team"
   },
   {
    "agentId": "059599d3-e9a3-46d8-9ffb-e7365b5a8948",
@@ -2985,6 +2971,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1400",
+   "detail": "Cycle 1400 done: routing check 5 of 5, clean sweep 52 in 252, no rule fix; scoreboard 59/14/6",
+   "currentTask": "Cycle 1400 complete: routing check 5 of 5, clean sweep 52 in 252",
+   "lastHeartbeat": "2026-12-05T06:06:51.000Z",
+   "observedAt": "2026-12-05T06:06:51.000Z",
+   "needsUser": false,
+   "category": "ghostiname-team"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking/order feeds still 404 (known SQL gate).",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-05T06:02:30.000Z",
+   "observedAt": "2026-12-05T06:02:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt-327",
    "name": "gt-327-builder",
    "role": "builder",
@@ -2995,20 +3009,6 @@
    "currentTask": "Done: final fix pass shipped and verified live",
    "lastHeartbeat": "2026-12-05T06:01:38.000Z",
    "observedAt": "2026-12-05T06:01:38.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404, known).",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-05T05:57:00.000Z",
-   "observedAt": "2026-12-05T05:57:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
