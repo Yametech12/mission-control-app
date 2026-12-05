@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T07:52:00.000Z",
- "summary": "Chatsuki lead alert check: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-12-05T08:01:46.000Z",
+ "summary": "CSE Quick Check 16:00 running: C1-V022 Page answer drop done, C1-N008 Numerical poster live on Page, group copies in progress via browser.",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "cse-quick-check-1600",
+   "name": "CSE Quick Check 16:00",
+   "role": "poster",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CSE Quick Check 16:00",
+   "detail": "16:00 slot started. C1-V022 answer dropped on Page (verified). C1-N008 poster built, Page post live. Group work running in browser.",
+   "currentTask": "Group copies in browser: C1-V022 answer drops + C1-N008 group posts",
+   "lastHeartbeat": "2026-12-05T08:01:46.000Z",
+   "observedAt": "2026-12-05T08:01:46.000Z",
+   "needsUser": false,
+   "category": "cse"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -2986,15 +3000,15 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 (known, not yet live).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-05T07:52:00.000Z",
-   "observedAt": "2026-12-05T07:52:00.000Z",
+   "detail": "No new leads. 0 alerts sent, 0 rows fetched. Booking/order feeds skipped (404, expected until SQL steps run).",
+   "currentTask": "Check complete, no new leads",
+   "lastHeartbeat": "2026-12-05T07:57:00.000Z",
+   "observedAt": "2026-12-05T07:57:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3417,20 +3431,6 @@
    "observedAt": "2026-12-04T10:00:00.000Z",
    "needsUser": false,
    "category": "cse-outreach"
-  },
-  {
-   "agentId": "cse-quick-check-1600",
-   "name": "cse-quick-check-1600",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Quick Check 16:00",
-   "detail": "16:00 CSE Quick Check done: C1-N007 answer dropped on Page + 2 live group copies; C1-A007 Analytical Page post live, 1 group live, 1 pending approval.",
-   "currentTask": "16:00 CSE Quick Check complete",
-   "lastHeartbeat": "2026-12-04T08:05:00.000Z",
-   "observedAt": "2026-12-04T08:05:00.000Z",
-   "needsUser": false,
-   "category": "cse"
   },
   {
    "agentId": "gt-315",
