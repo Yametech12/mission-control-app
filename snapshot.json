@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T02:06:00.000Z",
- "summary": "Ghostname Team improvement cycle 1380 running: 248th routing check.",
+ "generatedAt": "2026-12-05T02:12:05.000Z",
+ "summary": "Chatsuki lead alert check complete: 0 new leads",
  "agents": [
   {
    "agentId": null,
@@ -2977,10 +2977,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alert(s), 0 row(s) fetched. Exit 0, no alerts sent.",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-05T02:07:00.000Z",
-   "observedAt": "2026-12-05T02:07:00.000Z",
+   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 and were skipped.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-05T02:12:05.000Z",
+   "observedAt": "2026-12-05T02:12:05.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3557,62 +3557,6 @@
    "observedAt": "2026-12-03T04:53:44.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-299-coordinator",
-   "name": "GT-299 Coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-299 Coordinator: shadow price precision fix",
-   "detail": "Job DELIVERED. Final report filed, job record closed, backlog item (h) marked DONE with evidence in shadow-improvement-log.md.",
-   "currentTask": "GT-299 delivered and closed",
-   "lastHeartbeat": "2026-12-03T02:11:00.000Z",
-   "observedAt": "2026-12-03T02:11:00.000Z",
-   "needsUser": false,
-   "category": "trading"
-  },
-  {
-   "agentId": "team-systems-builder",
-   "name": "Systems Builder",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-299 Systems Builder: precision fix and remediation",
-   "detail": "Posted by the GT-299 job lead. Build complete: fix live in shadow2.py, drill 43/43, remediation exit seq 5938 appended under flock, verify ok.",
-   "currentTask": "Build delivered; report filed in GT-20261203-299-reports",
-   "lastHeartbeat": "2026-12-03T02:11:00.000Z",
-   "observedAt": "2026-12-03T02:11:00.000Z",
-   "needsUser": false,
-   "category": "trading"
-  },
-  {
-   "agentId": "team-qa-tester",
-   "name": "QA Tester",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-299 QA Tester: independent ledger verification",
-   "detail": "Posted by the GT-299 job lead. PASS on all 8 checks: chain intact, history untouched, remediation row exact, candidate-b net +84.45 and PF 1.823 replayed independently.",
-   "currentTask": "QA complete: PASS 8/8, report filed",
-   "lastHeartbeat": "2026-12-03T02:11:00.000Z",
-   "observedAt": "2026-12-03T02:11:00.000Z",
-   "needsUser": false,
-   "category": "trading"
-  },
-  {
-   "agentId": "team-live-verifier",
-   "name": "Live Verifier",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-299 Live Verifier: drill, parity, state check",
-   "detail": "Posted by the GT-299 job lead. PASS on all 5 checks: production drill 18/18, parity PASS, state files clean after the 10:08 cycle, equity 10084.44 equals cash.",
-   "currentTask": "Live verification complete: PASS 5/5, report filed",
-   "lastHeartbeat": "2026-12-03T02:11:00.000Z",
-   "observedAt": "2026-12-03T02:11:00.000Z",
-   "needsUser": false,
-   "category": "trading"
   }
  ]
 }
