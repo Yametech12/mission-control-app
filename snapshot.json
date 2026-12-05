@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-05T02:12:05.000Z",
- "summary": "Chatsuki lead alert check complete: 0 new leads",
+ "generatedAt": "2026-12-05T02:17:00.000Z",
+ "summary": "Chatsuki lead alert check done: 0 new leads.",
  "agents": [
+  {
+   "agentId": null,
+   "name": "TG session watchdog",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "TG session watchdog",
+   "detail": "Blocked: web.telegram.org needs an action only the user can take. 4 consecutive failures; last success 06:19 PHT. Probe run started 10:11 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-05T02:11:55.000Z",
+   "needsUser": true,
+   "category": "Automation"
+  },
   {
    "agentId": null,
    "name": "Shadow cycle candidate-b hourly",
@@ -51,12 +65,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "CSE Page comment watch",
-   "detail": "Failed at 08:32 PHT and unverified: browser pool timed out and no posts were checked, so new comments since 02:32 remain unhandled.",
+   "detail": "Last run failed 08:46 PHT and was unverified: browser pool timed out and no posts were checked. Last success 02:54 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-05T00:46:04.000Z",
    "needsUser": false,
-   "category": "CSE reviewer"
+   "category": "CSE Reviewer"
   },
   {
    "agentId": null,
@@ -74,17 +88,17 @@
   },
   {
    "agentId": null,
-   "name": "Epimetheus Supabase keep-alive",
+   "name": "PAGCOR NDRP reply watch",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Epimetheus Supabase keep-alive",
-   "detail": "10 consecutive failures; last run failed Dec 2 at 19:05 PST with no recorded reason. Last success was Nov 2.",
+   "title": "PAGCOR NDRP reply watch",
+   "detail": "Blocked: Gmail connector not connected. Last run failed 08:17 PHT; last success Dec 4, 20:07 PHT. Retries when Gmail is reconnected.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-04T19:16:33.000Z",
-   "needsUser": false,
-   "category": "Epimetheus"
+   "observedAt": "2026-12-05T00:17:29.000Z",
+   "needsUser": true,
+   "category": "Monitoring"
   },
   {
    "agentId": null,
@@ -2977,10 +2991,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 and were skipped.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-05T02:12:05.000Z",
-   "observedAt": "2026-12-05T02:12:05.000Z",
+   "detail": "Done: 0 new leads, 0 alerts sent. Booking/order feeds 404 (noted, not lead alerts).",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-12-05T02:17:00.000Z",
+   "observedAt": "2026-12-05T02:17:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
