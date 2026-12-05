@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T01:35:00.000Z",
- "summary": "Whop Townhall poster running: rotation-2 post in progress.",
+ "generatedAt": "2026-12-05T01:37:00.000Z",
+ "summary": "Chatsuki lead alert check complete: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -953,20 +953,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "whop-townhall-posts",
-   "name": "whop-townhall-posts",
-   "role": "poster",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Whop Townhall post (rotation 2)",
-   "detail": "Posting Hook & Caption Agent $9 rotation to Ghostname Townhall; browser task running.",
-   "currentTask": "Browser posting rotation-2 text to Townhall",
-   "lastHeartbeat": "2026-12-05T01:35:00.000Z",
-   "observedAt": "2026-12-05T01:35:00.000Z",
-   "needsUser": false,
-   "category": "whop"
   },
   {
    "agentId": "cse-quick-check-0930",
@@ -3000,17 +2986,31 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-05T01:33:00.000Z",
-   "observedAt": "2026-12-05T01:33:00.000Z",
+   "detail": "Check done, 0 new leads, no alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-05T01:37:00.000Z",
+   "observedAt": "2026-12-05T01:37:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "whop-townhall-posts",
+   "name": "whop-townhall-posts",
+   "role": "poster",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Whop Townhall post (rotation 2)",
+   "detail": "Posted Hook & Caption Agent $9 rotation to Ghostname Townhall, verified visible 9:37 AM PHT. Next index 3.",
+   "currentTask": "Done: rotation-2 posted and verified",
+   "lastHeartbeat": "2026-12-05T01:37:00.000Z",
+   "observedAt": "2026-12-05T01:37:00.000Z",
+   "needsUser": false,
+   "category": "whop"
   },
   {
    "agentId": "cse-quick-check-6h",
