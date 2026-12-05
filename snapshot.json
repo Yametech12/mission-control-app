@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-05T17:12:00.000Z",
- "summary": "Chatsuki lead alert check: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-12-05T17:18:00.000Z",
+ "summary": "Cycle 1447: no validation pick available; scoreboard 59 validated, 14 flagged, 6 unvalidated; no card touched, no solver dispatched, no judge spawned; next routing check cycle 1450.",
  "agents": [
+  {
+   "agentId": null,
+   "name": "Telegram session watchdog",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Telegram session watchdog",
+   "detail": "Failed 00:45 PHT Dec 6, 8 consecutive failures. Telegram Desktop found logged out; web check needs user approval on web.telegram.org before re-login can proceed.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-05T16:52:36.000Z",
+   "needsUser": true,
+   "category": "Messaging"
+  },
   {
    "agentId": null,
    "name": "Chatsuki SQL activation gate",
@@ -29,20 +43,6 @@
    "observedAt": "2026-12-05T11:07:33.000Z",
    "needsUser": true,
    "category": "epimetheus"
-  },
-  {
-   "agentId": null,
-   "name": "TG session watchdog",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "TG session watchdog",
-   "detail": "Blocked: web.telegram.org needs an action only the user can take. 7 consecutive failures; last success Dec 5, 06:19 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-05T10:48:03.000Z",
-   "needsUser": true,
-   "category": "Monitoring"
   },
   {
    "agentId": null,
@@ -2971,32 +2971,32 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team Improvement Cycle 1447",
+   "detail": "Cycle 1447 done: no validation pick available; tracker verified 59/14/6, the 6 unvalidated are the deferred set; no validation run, no routing check; scoreboard unchanged.",
+   "currentTask": "Cycle 1447 filed: no validation pick available, scoreboard 59/14/6 unchanged",
+   "lastHeartbeat": "2026-12-05T17:18:00.000Z",
+   "observedAt": "2026-12-05T17:18:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done 01:11 PHT: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Chatsuki lead alert check done",
-   "lastHeartbeat": "2026-12-05T17:12:00.000Z",
-   "observedAt": "2026-12-05T17:12:00.000Z",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-05T17:17:30.000Z",
+   "observedAt": "2026-12-05T17:17:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle",
-   "detail": "Cycle 1446 done: no validation pick, tracker 59/14/6 verified, VERITY still CLOSED, no routing check due",
-   "currentTask": "Cycle 1446 filed: no validation pick, scoreboard 59/14/6 unchanged",
-   "lastHeartbeat": "2026-12-05T17:11:00.000Z",
-   "observedAt": "2026-12-05T17:11:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-routing-panel-1445",
