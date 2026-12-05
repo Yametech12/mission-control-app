@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T05:32:00.000Z",
- "summary": "Chatsuki lead alert check complete, 0 new leads.",
+ "generatedAt": "2026-12-05T05:37:30.000Z",
+ "summary": "Improvement cycle 1398 done: no validation pick available, scoreboard 59 validated, 14 flagged, 6 unvalidated re-verified.",
  "agents": [
   {
    "agentId": null,
@@ -2971,32 +2971,32 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 1398",
+   "detail": "Cycle 1398 done: no validation pick, scoreboard 59/14/6 re-verified, no routing check due, next check cycle 1400.",
+   "currentTask": "Cycle 1398 done, no validation pick available",
+   "lastHeartbeat": "2026-12-05T05:37:30.000Z",
+   "observedAt": "2026-12-05T05:37:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new leads, 0 rows fetched. Booking/order feeds still 404 (SQL gate open).",
+   "detail": "Check complete: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-05T05:32:00.000Z",
-   "observedAt": "2026-12-05T05:32:00.000Z",
+   "lastHeartbeat": "2026-12-05T05:37:00.000Z",
+   "observedAt": "2026-12-05T05:37:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle",
-   "detail": "Cycle 1397 done: no validation pick available, tracker verified 59/14/6, no routing check due, scoreboard unchanged.",
-   "currentTask": "Cycle 1397 complete: no pick available, state re-verified",
-   "lastHeartbeat": "2026-12-05T05:26:24.000Z",
-   "observedAt": "2026-12-05T05:26:24.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-routing-panel-1395",
