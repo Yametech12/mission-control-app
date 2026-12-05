@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T11:56:30.000Z",
- "summary": "Cycle 1426 running: tracker re-verification.",
+ "generatedAt": "2026-12-05T11:57:04.000Z",
+ "summary": "Chatsuki lead alert check done, 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1426",
-   "detail": "Cycle 1426 started: tracker re-verification, scoreboard 59/14/6 expected, no pick, no routing check due.",
-   "currentTask": "Cycle 1426: verifying tracker state, no validation pick expected",
-   "lastHeartbeat": "2026-12-05T11:56:30.000Z",
-   "observedAt": "2026-12-05T11:56:30.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -2999,16 +2985,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1426",
+   "detail": "Cycle 1426 done: no validation pick, no routing check due; tracker verified 59/14/6, deferred set waits on owner call.",
+   "currentTask": "Cycle 1426 done: no pick, scoreboard 59/14/6 unchanged",
+   "lastHeartbeat": "2026-12-05T11:57:30.000Z",
+   "observedAt": "2026-12-05T11:57:30.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki Lead Alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 (known, SQL not yet applied).",
-   "currentTask": "Lead poll complete, 0 new leads",
-   "lastHeartbeat": "2026-12-05T11:52:00.000Z",
-   "observedAt": "2026-12-05T11:52:00.000Z",
+   "detail": "Check done, 0 new leads, 0 alerts sent. Booking/order feeds still 404.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-05T11:57:04.000Z",
+   "observedAt": "2026-12-05T11:57:04.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
