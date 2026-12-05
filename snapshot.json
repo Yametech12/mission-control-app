@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T05:02:00.000Z",
- "summary": "GT-325 Chatsuki security sweep complete: 0 Blocker, 0 Major, 4 Minor, 3 Nit. Verdict: safe to keep selling today.",
+ "generatedAt": "2026-12-05T05:01:27.000Z",
+ "summary": "GT-326 complete: agent API and MCP re-sweep found 0 Blockers and 0 Majors. Safe to issue the first key once 021 is applied, with generated keys only.",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "gt-324-agent-api",
-   "name": "gt-324-agent-api",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-324 Chatsuki Agent API + MCP",
-   "detail": "Built: migration 021 draft, auth core, one catch-all function (REST + MCP), 25 new tests. Suite 440/440 under TZ=UTC, tsc clean. Committing and deploying.",
-   "currentTask": "Commit, push, deploy to Vercel",
-   "lastHeartbeat": "2026-12-05T04:56:21.000Z",
-   "observedAt": "2026-12-05T04:56:21.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "059599d3-e9a3-46d8-9ffb-e7365b5a8948",
@@ -2985,20 +2971,6 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-05T20:52:00.000Z",
-   "observedAt": "2026-12-05T20:52:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
    "agentId": "gt-325-security",
    "name": "gt-325-security",
    "role": "auditor",
@@ -3009,6 +2981,48 @@
    "currentTask": "Sweep complete, report filed",
    "lastHeartbeat": "2026-12-05T05:02:00.000Z",
    "observedAt": "2026-12-05T05:02:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "gt-326-agent-security",
+   "name": "cyber-security",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-326 Chatsuki agent API security re-sweep",
+   "detail": "Completed: 0 Blocker, 0 Major, 2 Minor, 4 Nit. 021 safe after 019; first key safe after 021 if keys are generated, not chosen.",
+   "currentTask": "Re-sweep complete, report filed",
+   "lastHeartbeat": "2026-12-05T05:01:27.000Z",
+   "observedAt": "2026-12-05T05:01:27.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-05T04:58:00.000Z",
+   "observedAt": "2026-12-05T04:58:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "gt-324-agent-api",
+   "name": "gt-324-agent-api",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-324 Chatsuki Agent API + MCP",
+   "detail": "Done: API and MCP deployed (dpl_EaAQs1BrpjsUPVDFCQaNCbMHFLnv READY), tests 440/440, live smoke green. Activates with a real key after the owner applies SQL 021.",
+   "currentTask": "Complete",
+   "lastHeartbeat": "2026-12-05T04:57:57.000Z",
+   "observedAt": "2026-12-05T04:57:57.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
