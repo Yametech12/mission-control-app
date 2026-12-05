@@ -1,21 +1,7 @@
 {
- "generatedAt": "2026-12-05T07:16:42.000Z",
- "summary": "Ghostname Team improvement cycle 1406 running: tracker re-verification, no validation pick expected",
+ "generatedAt": "2026-12-05T07:17:30.000Z",
+ "summary": "19 items verified Dec 5, 15:16 PHT: 2 runs in flight, 3 attention items (Gmail and Telegram blocks, repeated keep-alive and Zulti failures), CSE slots on schedule. No artifact builds or workflow runs active.",
  "agents": [
-  {
-   "agentId": null,
-   "name": "Epimetheus Supabase keep-alive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Epimetheus Supabase keep-alive",
-   "detail": "10 consecutive failures with no recorded reason; last success Nov 2. Next retry today at 19:05 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-05T06:16:30.000Z",
-   "needsUser": false,
-   "category": "Monitoring"
-  },
   {
    "agentId": null,
    "name": "PAGCOR NDRP reply watch",
@@ -23,40 +9,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "PAGCOR NDRP reply watch",
-   "detail": "Paused: Gmail is reported not connected, so the watch cannot check replies. Last run today 08:17 failed; last success Dec 4.",
+   "detail": "Blocked: Gmail is not connected; last run failed 08:17 PHT, last success Dec 4 20:07.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-05T06:16:21.000Z",
+   "observedAt": "2026-12-05T07:16:56.000Z",
    "needsUser": true,
-   "category": "Monitoring"
-  },
-  {
-   "agentId": null,
-   "name": "CSE Page comment watch",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE Page comment watch",
-   "detail": "Last run today 08:46 failed with no recorded reason; 1 consecutive failure. Last success today 02:54. Retries at 14:32 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-05T06:16:21.000Z",
-   "needsUser": false,
-   "category": "CSE reviewer"
-  },
-  {
-   "agentId": null,
-   "name": "Zulti Monday promo code check",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Zulti Monday promo code check",
-   "detail": "4 consecutive failures with no recorded reason; last success Nov 4. Next run Monday Dec 7 at 09:00 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-05T06:16:21.000Z",
-   "needsUser": false,
-   "category": "Zulti"
+   "category": "PAGCOR NDRP"
   },
   {
    "agentId": null,
@@ -65,12 +23,40 @@
    "agentStatus": null,
    "status": "attention",
    "title": "TG session watchdog",
-   "detail": "Blocked: 6 consecutive failures; Telegram Web needs an action only the user can take. Last success today 06:19 PHT.",
+   "detail": "Blocked: web.telegram.org needs an action only the user can take; 6 consecutive failures, last success 06:19 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-05T06:16:11.000Z",
+   "observedAt": "2026-12-05T07:16:56.000Z",
    "needsUser": true,
-   "category": "Monitoring"
+   "category": "Telegram"
+  },
+  {
+   "agentId": null,
+   "name": "Epimetheus Supabase keep-alive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Epimetheus Supabase keep-alive",
+   "detail": "10 consecutive failures; last success Nov 2, last run failed Dec 2 with no recorded reason.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-05T07:16:56.000Z",
+   "needsUser": false,
+   "category": "Epimetheus"
+  },
+  {
+   "agentId": null,
+   "name": "Zulti Monday promo code check",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Zulti Monday promo code check",
+   "detail": "4 consecutive failures; last run failed Nov 30, last success Nov 4.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-05T07:16:56.000Z",
+   "needsUser": false,
+   "category": "Zulti"
   },
   {
    "agentId": null,
@@ -981,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1406",
-   "detail": "Cycle 1406 started: tracker re-verification, no validation pick expected, scoreboard 59/14/6",
-   "currentTask": "Cycle 1406: re-verify tracker state, no validation pick expected",
-   "lastHeartbeat": "2026-12-05T07:16:42.000Z",
-   "observedAt": "2026-12-05T07:16:42.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "cse-page-comment-watch",
@@ -3027,16 +2999,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1406",
+   "detail": "Cycle 1406 done: no validation pick, tracker re-verified 59/14/6, deferred set rows 57/59/61/63/64/65, no routing check due",
+   "currentTask": "Cycle 1406 complete: no validation pick, scoreboard unchanged 59/14/6",
+   "lastHeartbeat": "2026-12-05T07:18:04.000Z",
+   "observedAt": "2026-12-05T07:18:04.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404, expected).",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-05T07:12:00.000Z",
-   "observedAt": "2026-12-05T07:12:00.000Z",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-05T07:17:00.000Z",
+   "observedAt": "2026-12-05T07:17:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
