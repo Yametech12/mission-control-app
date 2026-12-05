@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T09:32:00.000Z",
- "summary": "Chatsuki lead alert check complete: 0 new leads.",
+ "generatedAt": "2026-12-05T09:40:23.000Z",
+ "summary": "Routing panel cycle 1415 complete.",
  "agents": [
   {
    "agentId": null,
@@ -939,6 +939,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team Improvement Cycle 1415",
+   "detail": "Cycle 1415 started: 255th routing check, 5 fresh Dec 5 legs (2 feed publishes, lead alert, bridge watcher, Agent API Go)",
+   "currentTask": "Cycle 1415: 255th routing check, panel voting on 5 fresh Dec 5 legs",
+   "lastHeartbeat": "2026-12-05T09:39:30.000Z",
+   "observedAt": "2026-12-05T09:39:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -2957,32 +2971,32 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "routing-panel-1415",
+   "name": "Routing panel 1415",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing panel cycle 1415",
+   "detail": "Panel picks filed: Data Engineer, Data Engineer, Watcher, Watcher, API Integration Engineer. 0 em dashes.",
+   "currentTask": "Panel picks filed for RC-T1 to RC-T5",
+   "lastHeartbeat": "2026-12-05T09:40:23.000Z",
+   "observedAt": "2026-12-05T09:40:23.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "Chatsuki Lead Alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, 0 new leads, 0 alerts sent. Booking/order feeds still 404 (SQL steps pending).",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 (known, skipped).",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-05T09:32:00.000Z",
-   "observedAt": "2026-12-05T09:32:00.000Z",
+   "lastHeartbeat": "2026-12-05T09:37:30.000Z",
+   "observedAt": "2026-12-05T09:37:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1414",
-   "detail": "Cycle 1414 done 17:19 PHT: no validation pick, tracker verified 59/14/6 (deferred set), no routing check due; VERITY CLOSED re-confirmed.",
-   "currentTask": "Cycle 1414 complete, no validation pick available",
-   "lastHeartbeat": "2026-12-05T09:19:00.000Z",
-   "observedAt": "2026-12-05T09:19:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "cse-quick-check-1600",
