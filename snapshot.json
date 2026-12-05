@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T19:38:01.000Z",
- "summary": "Cycle 1458: no validation pick available, scoreboard unchanged at 59 validated, 14 flagged, 6 unvalidated; next routing check cycle 1460.",
+ "generatedAt": "2026-12-05T19:47:00.000Z",
+ "summary": "Cycle 1459 starting.",
  "agents": [
   {
    "agentId": null,
@@ -953,6 +953,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team Improvement Cycle 1459",
+   "detail": "Cycle 1459 starting: tracker re-check, 59 validated, 14 flagged, 6 unvalidated deferred set.",
+   "currentTask": "Cycle 1459: re-verifying tracker state, no validation pick expected",
+   "lastHeartbeat": "2026-12-05T19:47:00.000Z",
+   "observedAt": "2026-12-05T19:47:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -2977,26 +2991,12 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK, 0 new leads, 0 alerts sent. Booking/order feeds returned 404 and were skipped.",
+   "detail": "Lead alert check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
    "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-06T03:37:00.000Z",
-   "observedAt": "2026-12-06T03:37:00.000Z",
+   "lastHeartbeat": "2026-12-05T19:42:00.000Z",
+   "observedAt": "2026-12-05T19:42:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1458",
-   "detail": "Cycle 1458 done: no validation pick, tracker 59/14/6, deferred set only, no routing check (1458 not divisible by 5), VERITY still CLOSED.",
-   "currentTask": "Cycle 1458 filed; no validation pick, no routing check",
-   "lastHeartbeat": "2026-12-05T19:38:01.000Z",
-   "observedAt": "2026-12-05T19:38:01.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "cse-page-comment-watch",
