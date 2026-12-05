@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T10:32:00.000Z",
- "summary": "Chatsuki lead alert check complete: 0 new leads.",
+ "generatedAt": "2026-12-05T10:37:00.000Z",
+ "summary": "Chatsuki lead alert check done: 0 new leads",
  "agents": [
   {
    "agentId": null,
@@ -2991,10 +2991,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-05T10:32:00.000Z",
-   "observedAt": "2026-12-05T10:32:00.000Z",
+   "detail": "Lead check done: 0 new leads, 0 alerts sent",
+   "currentTask": "Lead check done: 0 new leads",
+   "lastHeartbeat": "2026-12-05T10:37:00.000Z",
+   "observedAt": "2026-12-05T10:37:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3571,34 +3571,6 @@
    "observedAt": "2026-12-03T12:44:00.000Z",
    "needsUser": false,
    "category": "cse"
-  },
-  {
-   "agentId": "gt-310-deposit-fix",
-   "name": "gt-310-deposit-fix",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-310 Deposit Grounding Fix",
-   "detail": "GT-310 delivered: commit 49e4742, deployment dpl_2YsdZxNroTprvSP3sPVrSFNG3yRX READY with alias, tests 346/346. Coordinator live probes 4/4 name 2,750 as the deposit, no 5,500-as-deposit.",
-   "currentTask": "GT-310 complete and independently verified",
-   "lastHeartbeat": "2026-12-03T10:33:20.000Z",
-   "observedAt": "2026-12-03T10:33:20.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-310-builder",
-   "name": "gt-310-builder",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-310 Builder",
-   "detail": "Completed (item carried by the GT-310 lead; the builder session could not call invoke_action): deposit-first price block, deposit rule, friendly fallback on upstream failure, tests, deploy, probes.",
-   "currentTask": "Build, ship, and live verification complete",
-   "lastHeartbeat": "2026-12-03T10:33:20.000Z",
-   "observedAt": "2026-12-03T10:33:20.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   }
  ]
 }
