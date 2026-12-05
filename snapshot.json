@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T01:37:00.000Z",
- "summary": "Chatsuki lead alert check complete: 0 new leads.",
+ "generatedAt": "2026-12-05T01:43:23.000Z",
+ "summary": "Chatsuki lead alert check: 0 new leads, 0 alerts sent.",
  "agents": [
   {
    "agentId": null,
@@ -955,32 +955,18 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "cse-quick-check-0930",
-   "name": "cse-quick-check-0930",
-   "role": "poster",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "CSE Quick Check 09:30",
-   "detail": "09:30 Quick Check started: Verbal C1-V022, building poster set numeral 25",
-   "currentTask": "Building 09:30 poster, Verbal C1-V022 (obscure)",
-   "lastHeartbeat": "2026-12-05T01:30:00.000Z",
-   "observedAt": "2026-12-05T01:30:00.000Z",
-   "needsUser": false,
-   "category": "cse"
-  },
-  {
    "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
+   "name": "Ghostname Team Improvement Cycle",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Improvement cycle 1380: 248th routing check",
-   "detail": "Cycle 1380 started; coordinator gathering 5 fresh Dec 5 legs for the routing check.",
-   "currentTask": "Gathering 5 fresh Dec 5 legs for routing check 248",
-   "lastHeartbeat": "2026-12-05T00:36:29.000Z",
-   "observedAt": "2026-12-05T00:36:29.000Z",
+   "title": "Ghostname Team improvement cycle 1380",
+   "detail": "Cycle 1380 running: 248th routing check, 5 fresh Dec 5 legs being gathered.",
+   "currentTask": "Cycle 1380: 248th routing check, gathering 5 fresh Dec 5 legs",
+   "lastHeartbeat": "2026-12-05T01:41:30.000Z",
+   "observedAt": "2026-12-05T01:41:30.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
+   "category": "ghostnameteam"
   },
   {
    "agentId": "059599d3-e9a3-46d8-9ffb-e7365b5a8948",
@@ -2991,12 +2977,26 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, 0 new leads, no alerts sent. Booking/order feeds skipped (404).",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds still 404 (known, SQL gate pending).",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-05T01:37:00.000Z",
-   "observedAt": "2026-12-05T01:37:00.000Z",
+   "lastHeartbeat": "2026-12-05T01:43:23.000Z",
+   "observedAt": "2026-12-05T01:43:23.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "cse-quick-check-0930",
+   "name": "cse-quick-check-0930",
+   "role": "poster",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CSE Quick Check 09:30",
+   "detail": "09:30 Quick Check done: Verbal C1-V022 live on Page, 1 group live, 1 pending approval. Answer C, vague. Drop due 16:00.",
+   "currentTask": "Done: Verbal C1-V022 posted, answer C vague",
+   "lastHeartbeat": "2026-12-05T01:42:00.000Z",
+   "observedAt": "2026-12-05T01:42:00.000Z",
+   "needsUser": false,
+   "category": "cse"
   },
   {
    "agentId": "whop-townhall-posts",
