@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T03:02:00.000Z",
- "summary": "Chatsuki lead alert check done: 0 new leads.",
+ "generatedAt": "2026-12-05T03:08:02.000Z",
+ "summary": "Ghostname Team improvement cycle 1384 done: no validation pick available, scoreboard unchanged at 59/14/6.",
  "agents": [
   {
    "agentId": null,
@@ -2971,6 +2971,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 1384",
+   "detail": "Cycle 1384 done: tracker verified 59/14/6, deferred set only, no validation run, no routing check due; scoreboard unchanged.",
+   "currentTask": "Cycle 1384 complete",
+   "lastHeartbeat": "2026-12-05T03:08:02.000Z",
+   "observedAt": "2026-12-05T03:08:02.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check complete: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404, expected).",
+   "currentTask": "Lead alert check done, no new leads",
+   "lastHeartbeat": "2026-12-05T03:08:00.000Z",
+   "observedAt": "2026-12-05T03:08:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt-323-improve",
    "name": "gt-323-improve",
    "role": "builder",
@@ -2981,20 +3009,6 @@
    "currentTask": "Done: retry shipped and live-verified",
    "lastHeartbeat": "2026-12-05T03:04:00.000Z",
    "observedAt": "2026-12-05T03:04:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new leads, 0 alerts sent. Booking/order feeds still 404 (Supabase SQL pending).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-05T03:02:00.000Z",
-   "observedAt": "2026-12-05T03:02:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3011,20 +3025,6 @@
    "observedAt": "2026-12-05T03:00:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle 1383",
-   "detail": "Cycle 1383 done: no validation pick available, tracker verified 59/14/6, deferred set unchanged, no routing check due.",
-   "currentTask": "Cycle 1383 complete: no validation pick, scoreboard 59/14/6 unchanged",
-   "lastHeartbeat": "2026-12-05T02:57:30.000Z",
-   "observedAt": "2026-12-05T02:57:30.000Z",
-   "needsUser": false,
-   "category": "ghostnam team"
   },
   {
    "agentId": "gt-322-plan",
