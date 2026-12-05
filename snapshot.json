@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T11:27:00.000Z",
- "summary": "Cycle 1424 running: re-verifying validation state",
+ "generatedAt": "2026-12-05T11:29:40.000Z",
+ "summary": "CSE evening 19:30 slot running: Step 0 answer drops then Day 2 How to Order conversion post.",
  "agents": [
   {
    "agentId": null,
@@ -969,18 +969,18 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
+   "agentId": "cse-qc-evening-1930",
+   "name": "cse-qc-evening-1930",
+   "role": "poster",
    "agentStatus": "active",
    "status": "working",
-   "title": "Ghostname Team Improvement Cycle",
-   "detail": "Cycle 1424 started: tracker re-verification, no validation pick expected",
-   "currentTask": "Cycle 1424: re-verify tracker state, no non-deferred pick",
-   "lastHeartbeat": "2026-12-05T11:27:00.000Z",
-   "observedAt": "2026-12-05T11:27:00.000Z",
+   "title": "CSE evening 19:30 slot",
+   "detail": "Evening 19:30 slot started: token verified as CSE Practice Hub PH; dropping Reel and 16:00 answers, then Day 2 How to Order post.",
+   "currentTask": "Step 0 answer drops for Reel C1-V018 and image3 C1-N008, then evening post",
+   "lastHeartbeat": "2026-12-05T11:29:40.000Z",
+   "observedAt": "2026-12-05T11:29:40.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
+   "category": "cse"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -2999,16 +2999,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team Improvement Cycle",
+   "detail": "Cycle 1424 done: tracker 59/14/6 verified, no pick, no routing check, scoreboard unchanged",
+   "currentTask": "Cycle 1424 complete: no validation pick, state re-verified",
+   "lastHeartbeat": "2026-12-05T11:27:30.000Z",
+   "observedAt": "2026-12-05T11:27:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 (known, skipped).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-05T11:22:00.000Z",
-   "observedAt": "2026-12-05T11:22:00.000Z",
+   "detail": "Lead alert check done: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 (known, not yet live).",
+   "currentTask": "Chatsuki lead alert check complete, 0 new leads",
+   "lastHeartbeat": "2026-12-05T11:27:10.000Z",
+   "observedAt": "2026-12-05T11:27:10.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3389,20 +3403,6 @@
    "observedAt": "2026-12-04T11:45:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "cse-qc-evening-1930",
-   "name": "CSE Evening Poster",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Evening 19:30",
-   "detail": "Dec 4 19:30 done: Reel + 16:00 answers dropped, group copy answered, Inside the Reviewer Day 1 post live. Tally A0 B not exposed C0 D 1 removed/1 pending E1.",
-   "currentTask": "19:30 evening slot done",
-   "lastHeartbeat": "2026-12-04T11:35:00.000Z",
-   "observedAt": "2026-12-04T11:35:00.000Z",
-   "needsUser": false,
-   "category": "cse"
   },
   {
    "agentId": "gt-316-coordinator",
