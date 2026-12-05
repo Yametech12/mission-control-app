@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T14:10:39.000Z",
- "summary": "Routing Check Panel 1435 started: 8 division leads voting on 5 tasks.",
+ "generatedAt": "2026-12-05T14:12:00.000Z",
+ "summary": "Chatsuki lead alert check done: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -953,20 +953,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "routing-panel-1435",
-   "name": "Routing Check Panel 1435",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Routing Check Panel 1435",
-   "detail": "Routing Check Panel 1435 started: 8 division leads voting on RC-T1 to RC-T5.",
-   "currentTask": "Voting on 5 routing check tasks RC-T1 to RC-T5",
-   "lastHeartbeat": "2026-12-05T14:10:39.000Z",
-   "observedAt": "2026-12-05T14:10:39.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-improvement-cycle",
@@ -2999,16 +2985,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "routing-panel-1435",
+   "name": "Routing Check Panel 1435",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing Check Panel 1435",
+   "detail": "Routing Check Panel 1435 complete: panel-picks.md filed. Picks: Data Engineer, Data Engineer, Watcher, Watcher, Community Manager.",
+   "currentTask": "Panel picks filed for RC-T1 to RC-T5",
+   "lastHeartbeat": "2026-12-05T14:12:04.000Z",
+   "observedAt": "2026-12-05T14:12:04.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new leads, 0 alerts sent.",
-   "currentTask": "Lead check complete",
-   "lastHeartbeat": "2026-12-05T14:07:00.000Z",
-   "observedAt": "2026-12-05T14:07:00.000Z",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404, known SQL gate).",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-05T14:12:00.000Z",
+   "observedAt": "2026-12-05T14:12:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
