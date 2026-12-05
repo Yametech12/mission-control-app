@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T12:07:00.000Z",
- "summary": "Cycle 1427 running: re-verifying validation state.",
+ "generatedAt": "2026-12-05T12:07:30.000Z",
+ "summary": "Chatsuki lead alert check ran clean: 0 new leads, 0 alerts sent.",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1427",
-   "detail": "Cycle 1427 started: tracker re-verification, scoreboard 59/14/6 expected, deferred set only.",
-   "currentTask": "Cycle 1427: re-verify tracker state, no validation pick expected",
-   "lastHeartbeat": "2026-12-05T12:07:00.000Z",
-   "observedAt": "2026-12-05T12:07:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -3005,12 +2991,26 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404, known).",
-   "currentTask": "Lead check complete, no new leads",
-   "lastHeartbeat": "2026-12-05T12:02:30.000Z",
-   "observedAt": "2026-12-05T12:02:30.000Z",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 (known, skipped).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-05T12:07:30.000Z",
+   "observedAt": "2026-12-05T12:07:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1427",
+   "detail": "Cycle 1427 done: no validation pick, tracker 59/14/6 verified, deferred set only, no routing check due, scoreboard unchanged.",
+   "currentTask": "Cycle 1427 filed: no validation pick, scoreboard 59/14/6 unchanged",
+   "lastHeartbeat": "2026-12-05T12:07:00.000Z",
+   "observedAt": "2026-12-05T12:07:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "team-routing-panel-1425",
