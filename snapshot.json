@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-05T04:15:13.000Z",
- "summary": "CSE Quick Check 12:15 slot done: reel C1-V018 live, morning answer C1-G008 dropped on Page and CSExamReview group copy.",
+ "generatedAt": "2026-12-05T04:16:44.000Z",
+ "summary": "1 cycle running, 6 checks completed today, 5 items need attention including Telegram logout and the PAGCOR Gmail block; no artifact builds or workflow runs are active.",
  "agents": [
   {
    "agentId": null,
-   "name": "TG session watchdog",
+   "name": "Telegram session watchdog",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "TG session watchdog",
-   "detail": "Telegram Desktop confirmed logged out; Web session unverified awaiting user approval in browser. 5 consecutive failures; re-login needs a code source.",
+   "title": "Telegram session watchdog",
+   "detail": "Telegram Desktop confirmed logged out; Telegram Web check still awaits user approval. 5 consecutive failures, last at 10:18 PHT Dec 5. Swap re-login has no code source.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-05T02:18:31.000Z",
@@ -65,7 +65,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "CSE Page comment watch",
-   "detail": "08:32 PHT run failed unverified: browser pool timed out and Facebook connector unavailable; no posts checked, comments since 02:32 unhandled.",
+   "detail": "08:32 PHT run unverified: browser pool timed out 3 times and the Facebook connector was unavailable. No comments checked; new comments since 02:32 PHT remain unhandled.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-05T00:46:04.000Z",
@@ -88,17 +88,17 @@
   },
   {
    "agentId": null,
-   "name": "PAGCOR NDRP and NUSTAR reply watch",
+   "name": "PAGCOR NDRP reply watch",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "PAGCOR NDRP and NUSTAR reply watch",
-   "detail": "08:17 PHT run failed: Gmail queries failed with connector grant, so no reply absence was verified. Reconnect Gmail to resume.",
+   "title": "PAGCOR NDRP reply watch",
+   "detail": "Latest check failed: Gmail queries failed with a connector grant error, so no reply absence was verified. Last success Dec 4, 20:07 PHT. Retries when the connection is fixed.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-05T00:17:29.000Z",
    "needsUser": true,
-   "category": "PAGCOR NDRP"
+   "category": "PAGCOR"
   },
   {
    "agentId": null,
@@ -2971,6 +2971,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran clean, exit 0. 0 new leads, 0 rows fetched. Booking/order feeds returned 404 notes only.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-05T04:17:30.000Z",
+   "observedAt": "2026-12-05T04:17:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle",
+   "detail": "Cycle 1391 done: no validation pick available; tracker verified 59/14/6, deferred set only; no routing check due; scoreboard unchanged; watches carried forward.",
+   "currentTask": "Cycle 1391 complete; next cycle 1392 has no non-deferred pick",
+   "lastHeartbeat": "2026-12-05T04:16:41.000Z",
+   "observedAt": "2026-12-05T04:16:41.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "cse-qc-reel-1215",
    "name": "CSE QC Reel 12:15",
    "role": "poster",
@@ -2983,34 +3011,6 @@
    "observedAt": "2026-12-05T04:15:13.000Z",
    "needsUser": false,
    "category": "cse-reviewer"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1390",
-   "detail": "Cycle 1390 done: 250th routing check 5 of 5, clean sweep, sweeps 50 in 250; no rule fix; scoreboard 59/14/6",
-   "currentTask": "Cycle 1390 done: 250th routing check, 5 of 5, clean sweep",
-   "lastHeartbeat": "2026-12-05T04:12:30.000Z",
-   "observedAt": "2026-12-05T04:12:30.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done 12:12 PHT: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 (expected, not wired yet).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-05T04:12:00.000Z",
-   "observedAt": "2026-12-05T04:12:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-routing-panel",
