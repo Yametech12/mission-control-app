@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T08:16:24.000Z",
- "summary": "1 run active (Ghostname improvement), 2 items need attention (Telegram session blocked, Zulti promo failing), CSE 16:00 post live, lead and feed checks clean. No artifact builds or workflow runs active.",
+ "generatedAt": "2026-12-06T08:21:00.000Z",
+ "summary": "Routing check cycle 1515 panel complete: 5 picks filed in panel-picks.md.",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle",
+   "detail": "Cycle 1515 started: routing check due (275th); gathering 5 fresh legs.",
+   "currentTask": "Cycle 1515 routing check: gathering fresh legs",
+   "lastHeartbeat": "2026-12-06T08:15:56.000Z",
+   "observedAt": "2026-12-06T08:15:56.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -2985,16 +2999,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-routing-panel-1515",
+   "name": "Routing Panel 1515",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check cycle 1515 panel picks",
+   "detail": "Done. Page Operator, Watcher, Poster Designer, Data Engineer, Affiliate Program Manager. Filed panel-picks.md (3169 bytes).",
+   "currentTask": "Panel picks filed",
+   "lastHeartbeat": "2026-12-06T08:21:00.000Z",
+   "observedAt": "2026-12-06T08:21:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Chatsuki lead alert check done",
-   "lastHeartbeat": "2026-12-06T08:12:30.000Z",
-   "observedAt": "2026-12-06T08:12:30.000Z",
+   "detail": "Check ran OK, 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-06T08:17:30.000Z",
+   "observedAt": "2026-12-06T08:17:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3011,20 +3039,6 @@
    "observedAt": "2026-12-06T08:07:00.000Z",
    "needsUser": false,
    "category": "cse"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1514",
-   "detail": "Cycle 1514 done: no validation pick available, tracker re-verified 59/14/6, no routing check due, scoreboard unchanged.",
-   "currentTask": "Cycle 1514 complete: no validation pick, scoreboard unchanged",
-   "lastHeartbeat": "2026-12-06T08:00:30.000Z",
-   "observedAt": "2026-12-06T08:00:30.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "whop-townhall-posts",
