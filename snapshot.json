@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T18:42:10.000Z",
- "summary": "Chatsuki lead alert check done: 0 new leads.",
+ "generatedAt": "2026-12-06T18:47:00.000Z",
+ "summary": "Chatsuki lead alert check complete, 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2986,15 +2986,15 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking feed skipped (HTTP 400 note).",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-06T18:42:10.000Z",
-   "observedAt": "2026-12-06T18:42:10.000Z",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. Booking feed skipped (HTTP 400).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-06T18:47:00.000Z",
+   "observedAt": "2026-12-06T18:47:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3599,20 +3599,6 @@
    "observedAt": "2026-12-04T20:44:00.000Z",
    "needsUser": false,
    "category": "Ghostname Team"
-  },
-  {
-   "agentId": "gt-320-fixer",
-   "name": "gt-320-fixer",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-320 Chatsuki fix pass",
-   "detail": "Completed: commit dfabbbd live, junk path 404 verified, real routes 200, tests 410/410, dist removed.",
-   "currentTask": "Done: soft 404 fixed and verified live",
-   "lastHeartbeat": "2026-12-04T18:44:00.000Z",
-   "observedAt": "2026-12-04T18:44:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   }
  ]
 }
