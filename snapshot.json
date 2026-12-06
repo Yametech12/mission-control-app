@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T16:13:00.000Z",
- "summary": "Routing panel, cycle 1550 started: 8 division leads voting on 5 fresh legs.",
+ "generatedAt": "2026-12-06T16:16:35.000Z",
+ "summary": "1 cycle running, 2 items need attention (Telegram session blocked; Zulti promo failing), recent Chatsuki, Mission Control, Yame and dashboard runs succeeded, and CSE slots are scheduled.",
  "agents": [
   {
    "agentId": null,
@@ -9,12 +9,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "TG session watchdog",
-   "detail": "Blocked: 11 consecutive failures. Telegram Desktop confirmed logged out; Telegram Web check needs a user approval on web.telegram.org. Last success was Dec 5.",
+   "detail": "Blocked: web.telegram.org needs an action only the user can take. 11 consecutive failures; last success Dec 5.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-06T11:09:49.000Z",
    "needsUser": true,
-   "category": "Telegram"
+   "category": "Automation"
   },
   {
    "agentId": null,
@@ -3019,10 +3019,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check done: 0 new leads, 0 alerts sent. Booking feed skipped (HTTP 400).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-06T16:12:00.000Z",
-   "observedAt": "2026-12-06T16:12:00.000Z",
+   "detail": "No new leads; 0 alerts sent. Booking feed skipped (HTTP 400), leads feed OK.",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-12-06T16:18:00.000Z",
+   "observedAt": "2026-12-06T16:18:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
