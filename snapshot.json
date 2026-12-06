@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T12:27:00.000Z",
- "summary": "Chatsuki lead alert check done: 0 new leads.",
+ "generatedAt": "2026-12-06T12:35:19.000Z",
+ "summary": "Whop Townhall rotation-1 post done; next index 2.",
  "agents": [
   {
    "agentId": null,
@@ -981,6 +981,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "cse-page-comment-watch",
+   "name": "CSE Page Comment Watcher",
+   "role": "monitor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CSE Page Comment Watch",
+   "detail": "CSE comment watch 20:32 run started: checking Page posts and group shares for new comments.",
+   "currentTask": "Checking CSE Page posts Nov 29-Dec 6 for new comments",
+   "lastHeartbeat": "2026-12-06T12:32:20.000Z",
+   "observedAt": "2026-12-06T12:32:20.000Z",
+   "needsUser": false,
+   "category": "cse-reviewer"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -2999,16 +3013,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "whop-townhall-posts",
+   "name": "whop-townhall-posts",
+   "role": "poster",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Whop Townhall post (rotation 1)",
+   "detail": "Posted Whop Listing Writer $9 text to Ghostname Townhall, verified visible 8:35 PM PHT. Next index 2.",
+   "currentTask": "Done: rotation-1 posted and verified in Townhall",
+   "lastHeartbeat": "2026-12-06T12:35:19.000Z",
+   "observedAt": "2026-12-06T12:35:19.000Z",
+   "needsUser": false,
+   "category": "whop"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Lead check complete",
-   "lastHeartbeat": "2026-12-06T12:27:00.000Z",
-   "observedAt": "2026-12-06T12:27:00.000Z",
+   "detail": "Exit 0: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-06T12:32:00.000Z",
+   "observedAt": "2026-12-06T12:32:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3125,20 +3153,6 @@
    "category": "cse"
   },
   {
-   "agentId": "whop-townhall-posts",
-   "name": "whop-townhall-posts",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Whop Townhall post (rotation 0)",
-   "detail": "Rotation 0 (Free Sample Pack) posted in Townhall at 3:35 PM PHT, verified visible with link preview. Next index 1.",
-   "currentTask": "Done: rotation 0 posted in Townhall",
-   "lastHeartbeat": "2026-12-06T07:36:00.000Z",
-   "observedAt": "2026-12-06T07:36:00.000Z",
-   "needsUser": false,
-   "category": "whop"
-  },
-  {
    "agentId": "team-routing-panel-1510",
    "name": "Routing Panel 1510",
    "role": "auditor",
@@ -3151,20 +3165,6 @@
    "observedAt": "2026-12-06T07:03:36.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "cse-page-comment-watch",
-   "name": "CSE Page Comment Watcher",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Page Comment Watch (14:32)",
-   "detail": "14:32 run complete: 1 new comment (Tra Cy Ann, Quick Check #28) hearted and replied; 25 posts checked, no payment claims or order intent",
-   "currentTask": "Run complete: 1 new comment hearted and replied, no flags",
-   "lastHeartbeat": "2026-12-06T06:50:04.000Z",
-   "observedAt": "2026-12-06T06:50:04.000Z",
-   "needsUser": false,
-   "category": "cse-reviewer"
   },
   {
    "agentId": "team-routing-panel-1505",
