@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-06T00:13:00.000Z",
- "summary": "Chatsuki lead alert check: 0 new leads.",
+ "generatedAt": "2026-12-06T00:17:00.000Z",
+ "summary": "Chatsuki lead alert check done: 0 new leads.",
  "agents": [
   {
    "agentId": null,
-   "name": "Telegram session watchdog",
+   "name": "TG session watchdog",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Telegram session watchdog",
-   "detail": "Failed 9 times in a row and is blocked: Telegram Web needs an action only the user can take. Last success Dec 5, 06:19 PHT. Retries automatically once fixed.",
+   "title": "TG session watchdog",
+   "detail": "Blocked: web.telegram.org needs an action only the user can take. 9 consecutive failures; last success Dec 5, 06:19 PHT. Retries automatically once fixed.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-05T23:16:10.000Z",
+   "observedAt": "2026-12-06T00:23:09.000Z",
    "needsUser": true,
-   "category": "Telegram"
+   "category": "Automation"
   },
   {
    "agentId": null,
@@ -23,10 +23,10 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Zulti Monday promo code check",
-   "detail": "Last run Nov 30 failed with no recorded reason; 4 consecutive failures. Last success Nov 4. Next run Mon Dec 7, 09:00 PHT.",
+   "detail": "4 consecutive failures; last run failed Nov 30 and last success was Nov 4. No reason recorded. Next run Mon Dec 7, 09:00 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-05T23:16:10.000Z",
+   "observedAt": "2026-12-06T00:23:09.000Z",
    "needsUser": false,
    "category": "Zulti"
   },
@@ -3000,15 +3000,15 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404, expected).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-06T00:13:00.000Z",
-   "observedAt": "2026-12-06T00:13:00.000Z",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "currentTask": "Check complete, no new leads",
+   "lastHeartbeat": "2026-12-06T00:17:00.000Z",
+   "observedAt": "2026-12-06T00:17:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
