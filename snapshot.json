@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T07:47:10.000Z",
- "summary": "Chatsuki lead alert check done: no new leads.",
+ "generatedAt": "2026-12-06T07:52:00.000Z",
+ "summary": "Chatsuki lead alert check ran clean: 0 new leads, 0 alerts sent.",
  "agents": [
   {
    "agentId": null,
@@ -2986,15 +2986,15 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "Chatsuki Lead Alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "No new leads. 0 alerts sent, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-06T07:47:10.000Z",
-   "observedAt": "2026-12-06T07:47:10.000Z",
+   "detail": "Check ran clean, exit 0: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 and were skipped.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-06T07:52:00.000Z",
+   "observedAt": "2026-12-06T07:52:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
