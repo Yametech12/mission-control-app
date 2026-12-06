@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T03:11:45.000Z",
- "summary": "Routing panel cycle 1490 complete: picks filed. RC-T1 Data Engineer, RC-T2 Watcher, RC-T3 Automation Engineer, RC-T4 Data Engineer, RC-T5 Automation Engineer.",
+ "generatedAt": "2026-12-06T03:15:09.000Z",
+ "summary": "Cycle 1490 complete: 270th routing check 3 of 5, lead-alert publish watch at 1 of 3.",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1490",
-   "detail": "Cycle 1490 running: 270th routing check, 5 fresh Dec 6 legs harvested.",
-   "currentTask": "Cycle 1490 running: 270th routing check, 5 fresh legs",
-   "lastHeartbeat": "2026-12-06T03:09:04.000Z",
-   "observedAt": "2026-12-06T03:09:04.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -2999,16 +2985,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1490",
+   "detail": "Cycle 1490 complete: 270th routing check 3 of 5, new lead-alert publish watch at 1 of 3, scoreboard 59/14/6.",
+   "currentTask": "Cycle 1490 complete: routing check 3 of 5",
+   "lastHeartbeat": "2026-12-06T03:15:09.000Z",
+   "observedAt": "2026-12-06T03:15:09.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki Lead Alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 and were skipped.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-06T03:08:00.000Z",
-   "observedAt": "2026-12-06T03:08:00.000Z",
+   "detail": "Check complete: 0 new leads, 0 rows fetched. Booking/order feeds skipped (404).",
+   "currentTask": "Lead check complete: 0 new leads",
+   "lastHeartbeat": "2026-12-06T03:13:00.000Z",
+   "observedAt": "2026-12-06T03:13:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
