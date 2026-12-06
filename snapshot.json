@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T01:16:27.000Z",
- "summary": "No runs queued or building. 9 recent completions, 6 schedules waiting, and 2 attention items: Telegram session watch blocked on user action, and Zulti promo check has failed 4 times.",
+ "generatedAt": "2026-12-06T01:26:00.000Z",
+ "summary": "Improvement cycle 1482 running: tracker re-verification, no validation pick available.",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team Improvement Cycle",
+   "detail": "Cycle 1482 started: re-verifying tracker 59/14/6, no non-deferred pick, no routing check due.",
+   "currentTask": "Cycle 1482: re-verify tracker state, no validation pick",
+   "lastHeartbeat": "2026-12-06T01:26:00.000Z",
+   "observedAt": "2026-12-06T01:26:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -2991,10 +3005,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-06T01:17:30.000Z",
-   "observedAt": "2026-12-06T01:17:30.000Z",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-12-06T17:22:00.000Z",
+   "observedAt": "2026-12-06T17:22:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
