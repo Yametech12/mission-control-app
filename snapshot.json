@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-06T22:12:30.000Z",
- "summary": "Chatsuki lead alert check done: no new leads.",
+ "generatedAt": "2026-12-06T22:16:38.000Z",
+ "summary": "No runs active; frequent monitors succeeded this morning, CSE slots are queued for today, and 2 jobs need attention: Telegram session watch is blocked and Zulti Monday promo has failed 4 times.",
  "agents": [
   {
    "agentId": null,
-   "name": "TG session watchdog",
+   "name": "Telegram session watchdog",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "TG session watchdog",
-   "detail": "Telegram Desktop logged out and Web check blocked by pending user approval; 12 consecutive failures since Dec 5. User action required to re-login.",
+   "title": "Telegram session watchdog",
+   "detail": "Blocked: web.telegram.org needs an action only the user can take. 12 consecutive failures; last success Dec 5, 06:19 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-06T17:12:58.000Z",
    "needsUser": true,
-   "category": "Monitoring"
+   "category": "Telegram"
   },
   {
    "agentId": null,
@@ -2991,10 +2991,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "No new leads, 0 alerts sent. Booking feed skipped (HTTP 400).",
-   "currentTask": "Lead check complete, no new leads.",
-   "lastHeartbeat": "2026-12-06T22:12:30.000Z",
-   "observedAt": "2026-12-06T22:12:30.000Z",
+   "detail": "Check done, exit 0: 0 new leads, 0 alerts sent. Booking feed skipped (HTTP 400).",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-06T22:17:00.000Z",
+   "observedAt": "2026-12-06T22:17:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
