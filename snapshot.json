@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T18:47:00.000Z",
- "summary": "Chatsuki lead alert check complete, 0 new leads.",
+ "generatedAt": "2026-12-06T18:53:28.000Z",
+ "summary": "CSE comment watch complete: 1 new comment handled, no payment claims or order intent.",
  "agents": [
   {
    "agentId": null,
@@ -953,20 +953,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "cse-page-comment-watch",
-   "name": "CSE Page Comment Watcher",
-   "role": "monitor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "CSE Page Comment Watch",
-   "detail": "Comment watch run started: checking CSE Page posts from the last 7 days for new comments.",
-   "currentTask": "Checking CSE Page posts (Nov 30-Dec 7) for new comments",
-   "lastHeartbeat": "2026-12-06T18:32:05.000Z",
-   "observedAt": "2026-12-06T18:32:05.000Z",
-   "needsUser": false,
-   "category": "civil-service-reviewer"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -2985,16 +2971,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "cse-page-comment-watch",
+   "name": "CSE Page Comment Watcher",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CSE Page Comment Watch",
+   "detail": "Comment watch done: 1 new comment (Junbalz Jqbj) hearted and replied; no payment claims or order intent.",
+   "currentTask": "Run complete: 1 new comment handled, no flags",
+   "lastHeartbeat": "2026-12-06T18:53:28.000Z",
+   "observedAt": "2026-12-06T18:53:28.000Z",
+   "needsUser": false,
+   "category": "civil-service-reviewer"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. Booking feed skipped (HTTP 400).",
+   "detail": "Check complete: 0 new leads, 0 alerts sent. Booking feed skipped (HTTP 400).",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-06T18:47:00.000Z",
-   "observedAt": "2026-12-06T18:47:00.000Z",
+   "lastHeartbeat": "2026-12-06T18:52:30.000Z",
+   "observedAt": "2026-12-06T18:52:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
