@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T00:49:40.000Z",
- "summary": "CSE comment watch 08:32 run done: 3 new comments loved and replied, no flags.",
+ "generatedAt": "2026-12-06T00:52:00.000Z",
+ "summary": "Chatsuki lead alert check done: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2999,6 +2999,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done, exit 0: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-06T00:52:00.000Z",
+   "observedAt": "2026-12-06T00:52:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "cse-page-comment-watch",
    "name": "CSE comment watcher",
    "role": "monitor",
@@ -3025,20 +3039,6 @@
    "observedAt": "2026-12-06T00:49:40.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-06T00:47:00.000Z",
-   "observedAt": "2026-12-06T00:47:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-routing-coordinator-1475",
