@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T01:32:00.000Z",
- "summary": "CSE Quick Check 09:30 slot in progress: C1-G009 poster built, Page post next.",
+ "generatedAt": "2026-12-06T01:33:00.000Z",
+ "summary": "CSE Quick Check 09:30 complete: C1-G009 live on Page and 2 groups; answer drop due 16:00.",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "cse-quick-check-0930",
-   "name": "CSE Quick Check 09:30",
-   "role": "poster",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "CSE Quick Check 09:30",
-   "detail": "09:30 slot started. Poster C1-G009 (General Information, Bill of Rights) built and verified, token identity confirmed as CSE Practice Hub PH.",
-   "currentTask": "Posting General Information C1-G009 to CSE Page, then group copies",
-   "lastHeartbeat": "2026-12-06T01:32:00.000Z",
-   "observedAt": "2026-12-06T01:32:00.000Z",
-   "needsUser": false,
-   "category": "cse-reviewer"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -2999,6 +2985,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "cse-quick-check-0930",
+   "name": "CSE Quick Check 09:30",
+   "role": "poster",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CSE Quick Check 09:30",
+   "detail": "09:30 slot complete. General Information C1-G009, answer B Article III. Page post live, hook comment 14 verified, both group copies live, no removal or flag.",
+   "currentTask": "Done: C1-G009 posted to Page and 2 groups live",
+   "lastHeartbeat": "2026-12-06T01:33:00.000Z",
+   "observedAt": "2026-12-06T01:33:00.000Z",
+   "needsUser": false,
+   "category": "cse-reviewer"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "currentTask": "Check complete, no new leads",
+   "lastHeartbeat": "2026-12-06T01:32:00.000Z",
+   "observedAt": "2026-12-06T01:32:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Team Improvement Cycle",
    "role": "coordinator",
@@ -3011,20 +3025,6 @@
    "observedAt": "2026-12-06T01:28:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki Lead Alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 and were skipped.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-06T01:27:00.000Z",
-   "observedAt": "2026-12-06T01:27:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "cse-page-comment-watch",
