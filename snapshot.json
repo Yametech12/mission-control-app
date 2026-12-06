@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-06T21:12:00.000Z",
- "summary": "Chatsuki lead alert check done: no new leads.",
+ "generatedAt": "2026-12-06T21:19:30.000Z",
+ "summary": "Cycle 1569 complete, no validation pick",
  "agents": [
   {
    "agentId": null,
-   "name": "Telegram session watchdog",
+   "name": "TG session watchdog",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Telegram session watchdog",
-   "detail": "12 consecutive failures; Telegram Desktop logged out and Telegram Web needs user approval. No code source for auto re-login.",
+   "title": "TG session watchdog",
+   "detail": "Telegram Desktop logged out and Web check blocked by pending user approval; 12 consecutive failures since Dec 5. User action required to re-login.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-06T17:12:58.000Z",
    "needsUser": true,
-   "category": "Telegram"
+   "category": "Monitoring"
   },
   {
    "agentId": null,
@@ -2985,32 +2985,32 @@
    "category": "routing"
   },
   {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new leads, 0 rows fetched. Booking feed skipped (HTTP 400).",
-   "currentTask": "Lead check complete",
-   "lastHeartbeat": "2026-12-06T21:12:00.000Z",
-   "observedAt": "2026-12-06T21:12:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
    "agentId": "team-improvement-cycle",
    "name": "Team Improvement Cycle",
    "role": "coordinator",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Ghostname Team improvement cycle 1568",
-   "detail": "Cycle 1568 complete: no validation pick available; tracker re-verified 59 validated, 14 flagged, 6 unvalidated (deferred set rows 57, 59, 61, 63, 64, 65); scoreboard unchanged.",
-   "currentTask": "Cycle 1568 complete",
-   "lastHeartbeat": "2026-12-06T21:08:36.000Z",
-   "observedAt": "2026-12-06T21:08:36.000Z",
+   "title": "Ghostname Team Improvement Cycle 1569",
+   "detail": "Cycle 1569 done: no pick, deferred set still blocks validation, scoreboard 59 validated, 14 flagged, 6 unvalidated",
+   "currentTask": "Cycle 1569 complete: no validation pick, scoreboard 59/14/6",
+   "lastHeartbeat": "2026-12-06T21:19:30.000Z",
+   "observedAt": "2026-12-06T21:19:30.000Z",
    "needsUser": false,
    "category": "ghostname-team"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. Booking feed skipped (HTTP 400).",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-06T21:17:00.000Z",
+   "observedAt": "2026-12-06T21:17:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "team-routing-panel-1560",
