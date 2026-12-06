@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T22:02:15.000Z",
- "summary": "Chatsuki lead alert check: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-12-06T22:08:21.000Z",
+ "summary": "Ghostname Team improvement cycle 1572 complete: no validation pick available, scoreboard unchanged at 59/14/6.",
  "agents": [
   {
    "agentId": null,
@@ -2985,32 +2985,32 @@
    "category": "routing"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1572",
+   "detail": "Cycle 1572 complete: no validation pick (59/14/6, deferred set); tracker re-verified, scoreboard unchanged; next routing check cycle 1575.",
+   "currentTask": "Cycle 1572 complete",
+   "lastHeartbeat": "2026-12-06T22:08:21.000Z",
+   "observedAt": "2026-12-06T22:08:21.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK: 0 new lead alerts, 0 rows fetched. Booking feed skipped (HTTP 400 note).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-06T22:02:15.000Z",
-   "observedAt": "2026-12-06T22:02:15.000Z",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. Booking feed skipped (HTTP 400).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-06T22:07:30.000Z",
+   "observedAt": "2026-12-06T22:07:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1571",
-   "detail": "Cycle 1571 done: tracker re-verified 59 validated, 14 flagged, 6 deferred; no pick, no routing check due; scoreboard unchanged.",
-   "currentTask": "Cycle 1571 complete: no validation pick available",
-   "lastHeartbeat": "2026-12-06T21:47:52.000Z",
-   "observedAt": "2026-12-06T21:47:52.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "routing-panel-cycle-1570",
