@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T11:38:00.000Z",
- "summary": "Chatsuki lead alert check completed: 0 new leads.",
+ "generatedAt": "2026-12-06T11:46:49.000Z",
+ "summary": "Improvement cycle 1533 in progress.",
  "agents": [
   {
    "agentId": null,
@@ -981,6 +981,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1533",
+   "detail": "Cycle 1533 running: tracker re-verification, no validation pick (deferred set only)",
+   "currentTask": "Cycle 1533: tracker re-verification, no validation pick",
+   "lastHeartbeat": "2026-12-06T11:46:49.000Z",
+   "observedAt": "2026-12-06T11:46:49.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -3000,31 +3014,17 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Chatsuki lead alert check done",
-   "lastHeartbeat": "2026-12-06T11:38:00.000Z",
-   "observedAt": "2026-12-06T11:38:00.000Z",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-06T11:42:00.000Z",
+   "observedAt": "2026-12-06T11:42:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle 1532",
-   "detail": "Cycle 1532 done: tracker re-verified 59 validated, 14 flagged, 6 unvalidated (deferred set); no validation run, no routing check due; scoreboard unchanged.",
-   "currentTask": "Cycle 1532 complete: no validation pick available",
-   "lastHeartbeat": "2026-12-06T11:36:48.000Z",
-   "observedAt": "2026-12-06T11:36:48.000Z",
-   "needsUser": false,
-   "category": "ghost name team"
   },
   {
    "agentId": "cse-qc-evening-1930",
@@ -3627,20 +3627,6 @@
    "observedAt": "2026-12-04T13:49:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "routing-panel-cycle-1330",
-   "name": "Routing check panel cycle 1330",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check panel cycle 1330",
-   "detail": "Panel item posted by job lead: panel picks filed for cycle 1330 routing check (own snapshot failed on schema)",
-   "currentTask": "Panel picks filed: Watcher, Data Integrity Auditor, Data Integrity Auditor, Data Integrity Auditor, Data Engineer",
-   "lastHeartbeat": "2026-12-04T11:45:00.000Z",
-   "observedAt": "2026-12-04T11:45:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
