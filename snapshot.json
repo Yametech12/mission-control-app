@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T08:03:00.000Z",
- "summary": "Chatsuki lead alert check: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-12-06T08:07:00.000Z",
+ "summary": "CSE Quick Check 16:00 complete: 09:30 answer drop (C1-G009, B Article III) done on Page and both live group copies; Verbal C1-V023 (C, contract) posted live on Page and in 2 groups; answer drop due 19:30.",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "cse-quick-check-1600",
-   "name": "CSE Quick Check 16:00",
-   "role": "poster",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "CSE Quick Check 16:00",
-   "detail": "09:30 answer drop done on Page (verified). Verbal C1-V023 poster posted live. Group answer drops and group copies in progress via browser session.",
-   "currentTask": "Group answer drops for C1-G009 and group copies for C1-V023",
-   "lastHeartbeat": "2026-12-06T08:00:00.000Z",
-   "observedAt": "2026-12-06T08:00:00.000Z",
-   "needsUser": false,
-   "category": "cse"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -2999,16 +2985,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "cse-quick-check-1600",
+   "name": "CSE Quick Check 16:00",
+   "role": "poster",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CSE Quick Check 16:00",
+   "detail": "Complete. 09:30 answer drop done on Page + 2 group copies. Verbal C1-V023 live on Page and 2 groups. Answer drop due 19:30.",
+   "currentTask": "Done. Logged to used file and posts log.",
+   "lastHeartbeat": "2026-12-06T08:07:00.000Z",
+   "observedAt": "2026-12-06T08:07:00.000Z",
+   "needsUser": false,
+   "category": "cse"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 and were skipped.",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 and were skipped.",
    "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-06T08:03:00.000Z",
-   "observedAt": "2026-12-06T08:03:00.000Z",
+   "lastHeartbeat": "2026-12-06T08:07:00.000Z",
+   "observedAt": "2026-12-06T08:07:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
