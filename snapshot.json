@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T17:36:00.000Z",
- "summary": "Improvement cycle 1556 running.",
+ "generatedAt": "2026-12-06T17:37:30.000Z",
+ "summary": "Improvement cycle 1556 complete: no validation pick, scoreboard 59/14/6 re-verified.",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team Improvement Cycle 1556",
-   "detail": "Cycle 1556 started: tracker check, no validation pick expected, next routing check cycle 1560.",
-   "currentTask": "Cycle 1556: verify tracker, no validation pick expected",
-   "lastHeartbeat": "2026-12-06T17:36:00.000Z",
-   "observedAt": "2026-12-06T17:36:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -2999,6 +2985,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki Lead Alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done, exit 0: 0 new leads, 0 alerts sent. Booking feed skipped (HTTP 400).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-06T17:37:30.000Z",
+   "observedAt": "2026-12-06T17:37:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team Improvement Cycle 1556",
+   "detail": "Cycle 1556 done: no validation pick, tracker re-verified 59 validated, 14 flagged, 6 unvalidated (deferred set). Scoreboard unchanged. Next routing check cycle 1560.",
+   "currentTask": "Cycle 1556 filed: no validation pick, tracker 59/14/6 re-verified",
+   "lastHeartbeat": "2026-12-06T17:37:30.000Z",
+   "observedAt": "2026-12-06T17:37:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "whop-townhall-posts",
    "name": "whop-townhall-posts",
    "role": "poster",
@@ -3025,20 +3039,6 @@
    "observedAt": "2026-12-06T17:34:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking feed skipped (HTTP 400).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-06T17:32:07.000Z",
-   "observedAt": "2026-12-06T17:32:07.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-routing-panel-1550",
