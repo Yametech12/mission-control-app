@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T10:22:00.000Z",
- "summary": "Chatsuki lead alert check completed: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-12-06T10:27:18.000Z",
+ "summary": "Cycle 1526 complete: no validation pick available, tracker re-verified 59/14/6, scoreboard unchanged, next routing check cycle 1530.",
  "agents": [
   {
    "agentId": null,
@@ -2986,31 +2986,17 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki Lead Alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check ran clean: 0 new leads, 0 alerts sent. Booking and order feeds skipped (404).",
-   "currentTask": "Chatsuki new-lead alert check",
-   "lastHeartbeat": "2026-12-06T10:22:00.000Z",
-   "observedAt": "2026-12-06T10:22:00.000Z",
+   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking and order feeds skipped (404).",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-06T10:27:30.000Z",
+   "observedAt": "2026-12-06T10:27:30.000Z",
    "needsUser": false,
-   "category": "Chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1525",
-   "detail": "Cycle 1525 done: routing check 277, 5 of 5 clean sweep, all picks unanimous 8-0; rule 72 stands; tracker 59/14/6.",
-   "currentTask": "Cycle 1525 complete: routing check 277, 5 of 5 clean sweep",
-   "lastHeartbeat": "2026-12-06T10:21:42.000Z",
-   "observedAt": "2026-12-06T10:21:42.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
+   "category": "chatsuki"
   },
   {
    "agentId": "team-routing-panel-1520",
@@ -3641,34 +3627,6 @@
    "observedAt": "2026-12-04T11:20:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-routing-coordinator",
-   "name": "Routing check Coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check Coordinator cycle 1325",
-   "detail": "Coordinator for routing check 237 (cycle 1325) complete: picks sealed, tasks.md filed. Item posted by the job lead.",
-   "currentTask": "Cycle 1325 picks sealed and filed",
-   "lastHeartbeat": "2026-12-04T10:26:00.000Z",
-   "observedAt": "2026-12-04T10:26:00.000Z",
-   "needsUser": false,
-   "category": "Ghostname Team"
-  },
-  {
-   "agentId": "team-routing-panel",
-   "name": "Routing check division-leads panel",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check panel cycle 1325",
-   "detail": "Division-leads panel for routing check 237 (cycle 1325) complete: panel-picks.md filed, 2 of 5. Item posted by the job lead.",
-   "currentTask": "Cycle 1325 votes filed",
-   "lastHeartbeat": "2026-12-04T10:26:00.000Z",
-   "observedAt": "2026-12-04T10:26:00.000Z",
-   "needsUser": false,
-   "category": "Ghostname Team"
   }
  ]
 }
