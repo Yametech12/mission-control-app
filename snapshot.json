@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T14:36:02.000Z",
- "summary": "Ghostname Team improvement cycle 1545 started: 281st routing check.",
+ "generatedAt": "2026-12-06T14:45:30.000Z",
+ "summary": "Cycle 1545: 281st routing check, 5 of 5, clean sweep; scoreboard unchanged at 59 validated, 14 flagged, 6 unvalidated; next routing check cycle 1550.",
  "agents": [
   {
    "agentId": null,
@@ -981,20 +981,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1545",
-   "detail": "Cycle 1545 started: 281st routing check, harvesting fresh Dec 6 legs.",
-   "currentTask": "281st routing check: harvesting fresh Dec 6 legs.",
-   "lastHeartbeat": "2026-12-06T14:36:02.000Z",
-   "observedAt": "2026-12-06T14:36:02.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -3013,16 +2999,44 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1545",
+   "detail": "Cycle 1545 done: 281st routing check, 5 of 5, clean sweep, 70 in 281. Data Engineer 6-1-1 x3, Watcher 6-1-1 x2. Rule 72 stands.",
+   "currentTask": "Cycle 1545 complete: 281st routing check filed.",
+   "lastHeartbeat": "2026-12-06T14:45:30.000Z",
+   "observedAt": "2026-12-06T14:45:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-routing-panel-1545",
+   "name": "Routing Panel 1545",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check panel cycle 1545",
+   "detail": "Panel done: Data Engineer wins RC-T1, RC-T2, RC-T3; Watcher wins RC-T4, RC-T5.",
+   "currentTask": "Panel complete.",
+   "lastHeartbeat": "2026-12-06T14:43:30.000Z",
+   "observedAt": "2026-12-06T14:43:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-06T14:37:05.000Z",
-   "observedAt": "2026-12-06T14:37:05.000Z",
+   "detail": "Check done, exit 0: 0 new leads, 0 rows fetched. Booking feed skipped (HTTP 400).",
+   "currentTask": "Lead check complete",
+   "lastHeartbeat": "2026-12-06T14:42:00.000Z",
+   "observedAt": "2026-12-06T14:42:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
