@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T11:20:39.000Z",
- "summary": "Routing check panel cycle 1530 complete: Data Engineer wins RC-T1 to RC-T3, Watcher wins RC-T4 and RC-T5.",
+ "generatedAt": "2026-12-06T11:26:40.000Z",
+ "summary": "Cycle 1531 complete: no validation pick available, scoreboard unchanged at 59 validated, 14 flagged, 6 unvalidated; next routing check cycle 1535.",
  "agents": [
   {
    "agentId": null,
@@ -981,20 +981,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle",
-   "detail": "Cycle 1530 started: routing check 278, sealing coordinator picks, panel judging 5 fresh legs.",
-   "currentTask": "Routing check 278: sealing coordinator picks, panel judging 5 fresh legs",
-   "lastHeartbeat": "2026-12-06T11:19:30.000Z",
-   "observedAt": "2026-12-06T11:19:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -3013,6 +2999,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki Lead Alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki Lead Alert Check",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "currentTask": "Chatsuki new-lead alert check",
+   "lastHeartbeat": "2026-12-06T11:22:00.000Z",
+   "observedAt": "2026-12-06T11:22:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-routing-panel-1530",
    "name": "Routing Panel 1530",
    "role": "auditor",
@@ -3025,20 +3025,6 @@
    "observedAt": "2026-12-06T11:20:39.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done, 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Chatsuki new-lead alert check complete",
-   "lastHeartbeat": "2026-12-06T11:17:05.000Z",
-   "observedAt": "2026-12-06T11:17:05.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-routing-panel-1520",
@@ -3641,20 +3627,6 @@
    "observedAt": "2026-12-04T11:45:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "gt-316-coordinator",
-   "name": "GT-316 coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-316 Chatsuki audit fix pass",
-   "detail": "Delivered: pilot reorder and error mapping live, Messenger dedupe/throttle/order/timing-safe in code (engine still off), headers live, draft 019 in repo. 380/380 tests, deployment READY.",
-   "currentTask": "Complete: final report filed at GT-20261204-316-reports/final-report.md",
-   "lastHeartbeat": "2026-12-04T11:24:00.000Z",
-   "observedAt": "2026-12-04T11:24:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   }
  ]
 }
