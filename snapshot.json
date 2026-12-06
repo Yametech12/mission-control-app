@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T13:36:00.000Z",
- "summary": "Routing check panel cycle 1540 started: 8 division leads voting on 5 legs.",
+ "generatedAt": "2026-12-06T13:39:02.000Z",
+ "summary": "Ghostname Team improvement cycle 1540 complete: 280th routing check, 5 of 5, clean sweep.",
  "agents": [
   {
    "agentId": null,
@@ -967,34 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-routing-panel-1540",
-   "name": "Routing check panel cycle 1540",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Routing check panel cycle 1540",
-   "detail": "Panel voting on 5 routing legs RC-T1 to RC-T5 from ROSTER_INDEX.md triggers only.",
-   "currentTask": "Panel voting on 5 routing legs RC-T1 to RC-T5.",
-   "lastHeartbeat": "2026-12-06T13:36:00.000Z",
-   "observedAt": "2026-12-06T13:36:00.000Z",
-   "needsUser": false,
-   "category": "Ghostname Team"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1540",
-   "detail": "Cycle 1540 started: 280th routing check, harvesting fresh Dec 6 legs.",
-   "currentTask": "Cycle 1540: 280th routing check, harvesting fresh legs",
-   "lastHeartbeat": "2026-12-06T13:26:05.000Z",
-   "observedAt": "2026-12-06T13:26:05.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -3013,18 +2985,46 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1540",
+   "detail": "Cycle 1540 done: 280th routing check, 5 of 5, clean sweep, 69 in 280; scoreboard unchanged 59/14/6.",
+   "currentTask": "Cycle 1540 done: 280th routing check, 5 of 5, clean sweep",
+   "lastHeartbeat": "2026-12-06T13:39:02.000Z",
+   "observedAt": "2026-12-06T13:39:02.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404, expected).",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
    "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-06T13:32:00.000Z",
-   "observedAt": "2026-12-06T13:32:00.000Z",
+   "lastHeartbeat": "2026-12-06T13:37:00.000Z",
+   "observedAt": "2026-12-06T13:37:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-routing-panel-1540",
+   "name": "Routing check panel cycle 1540",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check panel cycle 1540",
+   "detail": "Panel done: Data Engineer wins RC-T1, RC-T2, RC-T3; Watcher wins RC-T4, RC-T5. File panel-picks.md verified, 11075 bytes, 0 em dashes.",
+   "currentTask": "Panel picks filed for RC-T1 to RC-T5.",
+   "lastHeartbeat": "2026-12-06T13:37:00.000Z",
+   "observedAt": "2026-12-06T13:37:00.000Z",
+   "needsUser": false,
+   "category": "Ghostname Team"
   },
   {
    "agentId": "cse-page-comment-watch",
