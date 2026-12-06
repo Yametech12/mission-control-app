@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T09:17:09.000Z",
- "summary": "Chatsuki lead alert check ran clean: 0 new leads.",
+ "generatedAt": "2026-12-06T09:26:12.000Z",
+ "summary": "Ghostname Team improvement cycle 1520 done: routing check 276, 5 of 5 clean sweep, rule 72 stands.",
  "agents": [
   {
    "agentId": null,
@@ -981,20 +981,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "improvement-cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle",
-   "detail": "Cycle 1520 in progress: 276th routing check, 5 fresh legs.",
-   "currentTask": "Harvesting 5 fresh legs for routing check 276",
-   "lastHeartbeat": "2026-12-06T09:16:52.000Z",
-   "observedAt": "2026-12-06T09:16:52.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -3013,16 +2999,44 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "improvement-cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle",
+   "detail": "Cycle 1520 done: routing check 276, 5 of 5 clean sweep, clean sweeps 65 in 276; rule 72 stands; scoreboard 59/14/6 unchanged.",
+   "currentTask": "Cycle 1520 complete",
+   "lastHeartbeat": "2026-12-06T09:26:12.000Z",
+   "observedAt": "2026-12-06T09:26:12.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-routing-panel-1520",
+   "name": "Routing Panel 1520",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing check 1520 panel",
+   "detail": "Routing check 1520 panel done: T1 Watcher, T2 Watcher, T3 Data Engineer, T4 Watcher, T5 Data Engineer.",
+   "currentTask": "Routing check 1520 panel complete",
+   "lastHeartbeat": "2026-12-06T09:23:00.000Z",
+   "observedAt": "2026-12-06T09:23:00.000Z",
+   "needsUser": false,
+   "category": "Ghostname Team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean, exit 0: 0 new leads, 0 rows fetched. No Telegram alert needed.",
+   "detail": "Check done, 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
    "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-06T09:17:09.000Z",
-   "observedAt": "2026-12-06T09:17:09.000Z",
+   "lastHeartbeat": "2026-12-06T09:22:00.000Z",
+   "observedAt": "2026-12-06T09:22:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
