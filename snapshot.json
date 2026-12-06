@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T22:23:00.000Z",
- "summary": "Chatsuki lead alert check complete: 0 new leads.",
+ "generatedAt": "2026-12-06T22:30:00.000Z",
+ "summary": "CSE Quick Check 06:30 run started: Numerical C1-N009 poster built and Page post live; group copies in progress.",
  "agents": [
   {
    "agentId": null,
@@ -953,6 +953,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "cse-quick-check-6h",
+   "name": "CSE Quick Check 06:30",
+   "role": "poster",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CSE Quick Check 06:30",
+   "detail": "Numerical C1-N009 posted to Page; group copies in progress via browser.",
+   "currentTask": "Group copies via shared browser session",
+   "lastHeartbeat": "2026-12-06T22:30:00.000Z",
+   "observedAt": "2026-12-06T22:30:00.000Z",
+   "needsUser": false,
+   "category": "cse"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -2985,32 +2999,32 @@
    "category": "routing"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1573",
+   "detail": "Cycle 1573 complete: no validation pick available; tracker re-verified 59 validated, 14 flagged, 6 unvalidated (deferred set); scoreboard unchanged; next routing check cycle 1575.",
+   "currentTask": "Cycle 1573 filed; no validation pick available",
+   "lastHeartbeat": "2026-12-06T22:27:34.000Z",
+   "observedAt": "2026-12-06T22:27:34.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, 0 new leads, 0 alerts sent. Booking feed skipped (HTTP 400) but leads feed OK.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-06T22:23:00.000Z",
-   "observedAt": "2026-12-06T22:23:00.000Z",
+   "detail": "Exit 0: 0 new leads, 0 alerts sent. Booking feed skipped (HTTP 400) but leads feed OK.",
+   "currentTask": "Lead check complete",
+   "lastHeartbeat": "2026-12-06T22:27:00.000Z",
+   "observedAt": "2026-12-06T22:27:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1572",
-   "detail": "Cycle 1572 complete: no validation pick (59/14/6, deferred set); tracker re-verified, scoreboard unchanged; next routing check cycle 1575.",
-   "currentTask": "Cycle 1572 complete",
-   "lastHeartbeat": "2026-12-06T22:08:21.000Z",
-   "observedAt": "2026-12-06T22:08:21.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "routing-panel-cycle-1570",
@@ -3333,20 +3347,6 @@
    "observedAt": "2026-12-05T23:41:40.000Z",
    "needsUser": false,
    "category": "ghostnam team"
-  },
-  {
-   "agentId": "cse-quick-check-6h",
-   "name": "CSE Quick Check 06:30",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Quick Check 06:30",
-   "detail": "Done: Analytical C1-A008 (answer D) live on Page + 2 group copies, both approved after pending. No removals.",
-   "currentTask": "Complete: C1-A008 posted, logged",
-   "lastHeartbeat": "2026-12-05T22:37:46.000Z",
-   "observedAt": "2026-12-05T22:37:46.000Z",
-   "needsUser": false,
-   "category": "cse-reviewer"
   },
   {
    "agentId": "routing-panel-1465",
