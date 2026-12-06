@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T14:52:30.000Z",
- "summary": "GT-331 builder started on the Chatsuki AI Agent Access panel.",
+ "generatedAt": "2026-12-06T15:00:00.000Z",
+ "summary": "GT-331 builder completed the Chatsuki AI Agent Access panel and pushed commit db4fdd9.",
  "agents": [
   {
    "agentId": null,
@@ -981,20 +981,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "gt-331-agent-keys",
-   "name": "gt-331-agent-keys",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-331 Chatsuki AI Agent Access panel",
-   "detail": "GT-331 started: dashboard AI Agent Access panel, owner-scoped agent_api_keys policies, key generation lib and tests",
-   "currentTask": "Building GT-331: migration 022, agentKeys lib, dashboard section",
-   "lastHeartbeat": "2026-12-06T14:52:30.000Z",
-   "observedAt": "2026-12-06T14:52:30.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -3013,6 +2999,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt-331-agent-keys",
+   "name": "gt-331-agent-keys",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-331 Chatsuki AI Agent Access panel",
+   "detail": "GT-331 done: AI Agent Access panel, agentKeys lib and tests, migration 022 drafted (not applied). Suite 450/450 TZ=UTC, tsc clean, commit db4fdd9 pushed. No deploy.",
+   "currentTask": "GT-331 complete: committed db4fdd9 and pushed to main; not deployed, 022 not applied",
+   "lastHeartbeat": "2026-12-06T15:00:00.000Z",
+   "observedAt": "2026-12-06T15:00:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking feed skipped (HTTP 400).",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-06T14:52:00.000Z",
+   "observedAt": "2026-12-06T14:52:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Ghostname Team Improvement Cycle",
    "role": "coordinator",
@@ -3025,20 +3039,6 @@
    "observedAt": "2026-12-06T14:49:45.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. Booking feed skipped (HTTP 400 note).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-06T14:47:00.000Z",
-   "observedAt": "2026-12-06T14:47:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-routing-panel-1545",
