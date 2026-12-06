@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T21:32:00.000Z",
- "summary": "Chatsuki lead alert check complete: no new leads.",
+ "generatedAt": "2026-12-06T21:40:30.000Z",
+ "summary": "Routing panel cycle 1570 complete: Data Engineer wins T1-T3, Watcher wins T4-T5.",
  "agents": [
   {
    "agentId": null,
@@ -953,6 +953,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "improvement-cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1570",
+   "detail": "Cycle 1570 started: 286th routing check, 5 fresh Dec 7 legs sealed.",
+   "currentTask": "Cycle 1570 routing check: sealing Coordinator picks for 5 fresh legs",
+   "lastHeartbeat": "2026-12-06T21:39:00.000Z",
+   "observedAt": "2026-12-06T21:39:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -2985,32 +2999,32 @@
    "category": "routing"
   },
   {
+   "agentId": "routing-panel-cycle-1570",
+   "name": "routing-panel",
+   "role": "researcher",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing panel, cycle 1570 done",
+   "detail": "Routing panel cycle 1570 done: Data Engineer x3 (T1-T3), Watcher x2 (T4-T5). Picks filed.",
+   "currentTask": "Panel picks filed for RC-T1 to RC-T5, cycle 1570",
+   "lastHeartbeat": "2026-12-06T21:40:30.000Z",
+   "observedAt": "2026-12-06T21:40:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new leads, 0 alerts sent. Booking feed skipped (HTTP 400 note).",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. Booking feed skipped (HTTP 400).",
    "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-06T21:32:00.000Z",
-   "observedAt": "2026-12-06T21:32:00.000Z",
+   "lastHeartbeat": "2026-12-06T21:37:00.000Z",
+   "observedAt": "2026-12-06T21:37:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle 1569",
-   "detail": "Cycle 1569 done: no pick, deferred set still blocks validation, scoreboard 59 validated, 14 flagged, 6 unvalidated",
-   "currentTask": "Cycle 1569 complete: no validation pick, scoreboard 59/14/6",
-   "lastHeartbeat": "2026-12-06T21:19:30.000Z",
-   "observedAt": "2026-12-06T21:19:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-routing-panel-1560",
