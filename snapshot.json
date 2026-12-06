@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T16:09:00.000Z",
- "summary": "Chatsuki lead alert check complete: 0 new leads.",
+ "generatedAt": "2026-12-06T16:13:00.000Z",
+ "summary": "Routing panel, cycle 1550 started: 8 division leads voting on 5 fresh legs.",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-routing-panel-1550",
+   "name": "Routing Panel 1550",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Routing panel, cycle 1550",
+   "detail": "Routing panel cycle 1550 started: 8 division leads voting on 5 fresh legs.",
+   "currentTask": "Voting on 5 routing legs from ROSTER_INDEX.md triggers only",
+   "lastHeartbeat": "2026-12-06T16:13:00.000Z",
+   "observedAt": "2026-12-06T16:13:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1550 running",
+   "detail": "Cycle 1550 running: 282nd routing check, 5 fresh Dec 6 legs, coordinator picks sealed.",
+   "currentTask": "Cycle 1550 routing check (282nd): 5 fresh legs sealed, panel voting",
+   "lastHeartbeat": "2026-12-06T16:12:00.000Z",
+   "observedAt": "2026-12-06T16:12:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -2986,31 +3014,17 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran, 0 new leads, 0 alerts sent. Booking feed skipped (HTTP 400), leads feed OK.",
+   "detail": "Lead alert check done: 0 new leads, 0 alerts sent. Booking feed skipped (HTTP 400).",
    "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-06T16:09:00.000Z",
-   "observedAt": "2026-12-06T16:09:00.000Z",
+   "lastHeartbeat": "2026-12-06T16:12:00.000Z",
+   "observedAt": "2026-12-06T16:12:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1549",
-   "detail": "Cycle 1549 done: tracker re-verified 59 validated, 14 flagged, 6 unvalidated (deferred set); no validation run, no routing check due; scoreboard unchanged.",
-   "currentTask": "Cycle 1549 filed: VALIDATION.md, IMPROVEMENTS.md, PROGRESS.md, state file",
-   "lastHeartbeat": "2026-12-06T15:47:31.000Z",
-   "observedAt": "2026-12-06T15:47:31.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "gt-331-agent-keys",
