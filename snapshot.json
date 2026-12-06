@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T02:16:00.000Z",
- "summary": "Improvement cycle 1486 complete: no validation pick, scoreboard unchanged",
+ "generatedAt": "2026-12-06T02:17:00.000Z",
+ "summary": "Chatsuki lead alert check done: no new leads.",
  "agents": [
   {
    "agentId": null,
@@ -18,17 +18,17 @@
   },
   {
    "agentId": null,
-   "name": "Telegram session watchdog blocked",
+   "name": "TG session watchdog",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Telegram session watchdog blocked",
-   "detail": "9 consecutive failures. Desktop confirmed logged out; Telegram Web unverified, pending user approval for web.telegram.org before re-login can be checked.",
+   "title": "TG session watchdog",
+   "detail": "Blocked: 9 consecutive failures. Telegram Desktop confirmed logged out; Telegram Web check needs user action on web.telegram.org before re-login can be verified.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-05T23:03:39.000Z",
    "needsUser": true,
-   "category": "Telegram"
+   "category": "Telegram session"
   },
   {
    "agentId": null,
@@ -2985,6 +2985,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-12-06T02:17:00.000Z",
+   "observedAt": "2026-12-06T02:17:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Ghostname Team Improvement Cycle",
    "role": "coordinator",
@@ -2997,20 +3011,6 @@
    "observedAt": "2026-12-06T02:16:00.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran OK: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-06T02:12:00.000Z",
-   "observedAt": "2026-12-06T02:12:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-routing-panel-1485",
@@ -3639,20 +3639,6 @@
    "currentTask": "Complete: final report filed",
    "lastHeartbeat": "2026-12-04T03:39:00.000Z",
    "observedAt": "2026-12-04T03:39:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-312-scout",
-   "name": "gt-312-scout",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-312 Chatsuki full audit scout",
-   "detail": "GT-312 complete: sellable, 0 Blocker, 2 Major, 3 Minor, 3 Nit. Majors: bot evades zero monthly fee fact; 11 of 12 function slots used, 7 junk endpoints 500 live. Report at ghostname-team/jobs/GT-20261204-312-reports/final-report.md.",
-   "currentTask": "GT-312 complete. Final report filed.",
-   "lastHeartbeat": "2026-12-04T02:16:00.000Z",
-   "observedAt": "2026-12-04T02:16:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   }
