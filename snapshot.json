@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T23:17:00.000Z",
- "summary": "Chatsuki lead alert check complete: no new leads.",
+ "generatedAt": "2026-12-06T23:22:00.000Z",
+ "summary": "Ghostname Team improvement cycle 1575 complete: routing check 287 scored 2 of 5; rule 72 re-examination held, STANDS, decision point cycle 1580.",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle",
-   "detail": "Cycle 1575 running: 287th routing check, no validation pick expected.",
-   "currentTask": "Routing check 287: sealing Coordinator picks",
-   "lastHeartbeat": "2026-12-06T23:10:19.000Z",
-   "observedAt": "2026-12-06T23:10:19.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -3014,17 +3000,31 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki Lead Alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Chatsuki Lead Alert Check",
-   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking feed skipped (HTTP 400).",
-   "currentTask": "Lead check complete, no new leads",
-   "lastHeartbeat": "2026-12-06T23:17:00.000Z",
-   "observedAt": "2026-12-06T23:17:00.000Z",
+   "title": "Chatsuki lead alert check",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking feed skipped (HTTP 400).",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-12-06T23:22:00.000Z",
+   "observedAt": "2026-12-06T23:22:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle",
+   "detail": "Cycle 1575 complete: routing check 287 scored 2 of 5; rule 72 re-examination held, STANDS, DIA watch stays OPEN, decision point cycle 1580; tracker 59/14/6, scoreboard unchanged.",
+   "currentTask": "Cycle 1575 filed: routing check 287 done, 2 of 5",
+   "lastHeartbeat": "2026-12-06T23:22:00.000Z",
+   "observedAt": "2026-12-06T23:22:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "team-routing-panel-1575",
