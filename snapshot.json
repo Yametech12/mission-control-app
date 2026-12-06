@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-06T18:12:00.000Z",
- "summary": "Chatsuki lead alert check done: 0 new leads.",
+ "generatedAt": "2026-12-06T18:18:00.000Z",
+ "summary": "Ghostname Team improvement cycle 1558 complete: no validation pick, scoreboard 59/14/6 unchanged.",
  "agents": [
   {
    "agentId": null,
-   "name": "Telegram session watchdog",
+   "name": "TG session watchdog",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Telegram session watchdog",
-   "detail": "12 consecutive failures; last run failed 01:12:58 PHT. Desktop logged out, web approval pending; only the owner can re-approve Telegram Web.",
+   "title": "TG session watchdog",
+   "detail": "Blocked: web.telegram.org needs an action only the user can take. 12 consecutive failures; last success Dec 5, last run failed 01:12 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-06T17:12:58.000Z",
    "needsUser": true,
-   "category": "Monitoring"
+   "category": "Messaging"
   },
   {
    "agentId": null,
@@ -99,20 +99,6 @@
    "observedAt": "2026-12-05T00:31:51.000Z",
    "needsUser": false,
    "category": "Trading"
-  },
-  {
-   "agentId": null,
-   "name": "Stale agents pending init",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Stale agents pending init",
-   "detail": "2 agents show running with no activity for about 7 days and raw status pending_init: the owner-declined items record and the ClinicFlow GT-141 diagnosis. They are not executing work.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-04T18:17:00.000Z",
-   "needsUser": false,
-   "category": "Ghostname Team"
   },
   {
    "agentId": "gt-300-coordinator",
@@ -2985,32 +2971,32 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alert(s), 0 row(s) fetched. Booking feed skipped (HTTP 400), leads feed OK.",
-   "currentTask": "Lead poll complete, no new leads",
-   "lastHeartbeat": "2026-12-06T18:12:00.000Z",
-   "observedAt": "2026-12-06T18:12:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
    "agentId": "team-improvement-cycle",
    "name": "Ghostname Team Improvement Cycle",
    "role": "coordinator",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Ghostname Team Improvement Cycle 1557",
-   "detail": "Cycle 1557 done: no validation pick. Tracker re-verified 59 validated, 14 flagged, 6 unvalidated (deferred set). No run, no card touched. Next routing check cycle 1560.",
-   "currentTask": "Cycle 1557 filed: no validation pick, scoreboard unchanged",
-   "lastHeartbeat": "2026-12-06T17:58:00.000Z",
-   "observedAt": "2026-12-06T17:58:00.000Z",
+   "title": "Improvement cycle 1558",
+   "detail": "Cycle 1558 complete 02:17 PHT: no validation pick; tracker re-verified 59 validated, 14 flagged, 6 unvalidated (deferred set); scoreboard unchanged.",
+   "currentTask": "Cycle 1558 filed: no validation pick available",
+   "lastHeartbeat": "2026-12-06T18:18:00.000Z",
+   "observedAt": "2026-12-06T18:18:00.000Z",
    "needsUser": false,
-   "category": "ghostname-team"
+   "category": "ghostnameteam"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done, exit 0: 0 new leads, 0 alerts sent. Booking feed note: HTTP 400 skipped.",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-12-06T18:17:00.000Z",
+   "observedAt": "2026-12-06T18:17:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "whop-townhall-posts",
