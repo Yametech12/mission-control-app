@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T03:17:27.000Z",
- "summary": "Improvement cycle 1491 complete: no validation pick available, scoreboard 59 validated / 14 flagged / 6 unvalidated (deferred set), lead-alert publish watch at 1 of 3, VERITY still CLOSED.",
+ "generatedAt": "2026-12-06T03:22:00.000Z",
+ "summary": "Chatsuki lead alert check done: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2971,6 +2971,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-12-06T03:22:00.000Z",
+   "observedAt": "2026-12-06T03:22:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Team Improvement Cycle",
    "role": "coordinator",
@@ -2983,20 +2997,6 @@
    "observedAt": "2026-12-06T03:17:27.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-06T03:17:00.000Z",
-   "observedAt": "2026-12-06T03:17:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "whop-townhall-posts",
