@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T03:28:29.000Z",
- "summary": "Improvement cycle 1492 complete: no validation pick; 59/14/6 re-verified; next cycle 1493, 271st routing check on 1495.",
+ "generatedAt": "2026-12-06T03:31:49.000Z",
+ "summary": "Chatsuki lead alert check completed: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2971,6 +2971,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-06T03:31:49.000Z",
+   "observedAt": "2026-12-06T03:31:49.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "team-improvement-cycle",
    "role": "coordinator",
@@ -2983,20 +2997,6 @@
    "observedAt": "2026-12-06T03:28:29.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alert(s), 0 row(s) fetched. Booking/order feeds 404, skipped.",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-06T03:27:00.000Z",
-   "observedAt": "2026-12-06T03:27:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "whop-townhall-posts",
