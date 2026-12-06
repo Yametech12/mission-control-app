@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T11:47:18.000Z",
- "summary": "Improvement cycle 1533 complete: no validation pick available, tracker re-verified 59/14/6, scoreboard unchanged.",
+ "generatedAt": "2026-12-06T11:52:00.000Z",
+ "summary": "Chatsuki lead alert check ran clean: 0 new leads, no alerts sent.",
  "agents": [
   {
    "agentId": null,
@@ -2999,6 +2999,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check complete: 0 new leads, 0 alerts sent.",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-12-06T11:52:00.000Z",
+   "observedAt": "2026-12-06T11:52:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Team Improvement Cycle",
    "role": "coordinator",
@@ -3011,20 +3025,6 @@
    "observedAt": "2026-12-06T11:47:18.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new leads, 0 rows fetched. No Telegram alert needed.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-06T11:47:00.000Z",
-   "observedAt": "2026-12-06T11:47:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "cse-qc-evening-1930",
