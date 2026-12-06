@@ -1,20 +1,34 @@
 {
- "generatedAt": "2026-12-06T23:16:35.000Z",
- "summary": "Routing panel cycle 1575 complete: 5 winners filed in panel-picks.md.",
+ "generatedAt": "2026-12-06T23:17:00.000Z",
+ "summary": "Chatsuki lead alert check complete: no new leads.",
  "agents": [
   {
    "agentId": null,
-   "name": "Telegram session watchdog",
+   "name": "TG session watchdog",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Telegram session watchdog",
-   "detail": "Blocked: web.telegram.org needs an action only the user can take. 12 consecutive failures; last success Dec 5, 06:19 PHT.",
+   "title": "TG session watchdog",
+   "detail": "Blocked: Telegram Desktop logged out and Telegram Web needs a user approval; 12 consecutive failures, last success Dec 5. A probe run is in progress.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-06T17:12:58.000Z",
+   "observedAt": "2026-12-06T23:16:23.000Z",
    "needsUser": true,
    "category": "Telegram"
+  },
+  {
+   "agentId": null,
+   "name": "Zulti Monday promo code check",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Zulti Monday promo code check",
+   "detail": "Last run Nov 30 failed before finishing (spawn error, binding retired); 4 consecutive failures, last success Nov 4. Next run today 09:00 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-06T23:16:23.000Z",
+   "needsUser": false,
+   "category": "Zulti"
   },
   {
    "agentId": null,
@@ -2999,6 +3013,20 @@
    "category": "routing"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki Lead Alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki Lead Alert Check",
+   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking feed skipped (HTTP 400).",
+   "currentTask": "Lead check complete, no new leads",
+   "lastHeartbeat": "2026-12-06T23:17:00.000Z",
+   "observedAt": "2026-12-06T23:17:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-routing-panel-1575",
    "name": "Routing panel",
    "role": "researcher",
@@ -3011,20 +3039,6 @@
    "observedAt": "2026-12-06T23:16:35.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new leads, 0 alerts sent. Booking feed skipped (HTTP 400 note).",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-06T23:12:00.000Z",
-   "observedAt": "2026-12-06T23:12:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "whop-townhall-posts",
