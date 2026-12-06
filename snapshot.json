@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T01:52:00.000Z",
- "summary": "Chatsuki lead alert check done: no new leads.",
+ "generatedAt": "2026-12-06T01:58:47.000Z",
+ "summary": "Ghostname Team improvement cycle 1485 running: 269th routing check.",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1485",
+   "detail": "Cycle 1485 started 09:58 PHT: 269th routing check, gathering 5 fresh legs.",
+   "currentTask": "269th routing check: gathering 5 fresh legs",
+   "lastHeartbeat": "2026-12-06T01:58:47.000Z",
+   "observedAt": "2026-12-06T01:58:47.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -2986,31 +3000,17 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-06T01:52:00.000Z",
-   "observedAt": "2026-12-06T01:52:00.000Z",
+   "detail": "Check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-06T01:57:05.000Z",
+   "observedAt": "2026-12-06T01:57:05.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle",
-   "detail": "Cycle 1484 done: no validation pick, tracker verified 59/14/6, deferred set unchanged, VERITY still CLOSED, scoreboard unchanged.",
-   "currentTask": "Cycle 1484 complete: no pick, tracker 59/14/6 verified",
-   "lastHeartbeat": "2026-12-06T01:47:14.000Z",
-   "observedAt": "2026-12-06T01:47:14.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "cse-quick-check-0930",
