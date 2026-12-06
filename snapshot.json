@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T15:37:00.000Z",
- "summary": "Chatsuki lead alert check complete: no new leads.",
+ "generatedAt": "2026-12-06T15:47:00.000Z",
+ "summary": "Ghostname Team improvement cycle 1549 running: tracker re-verification, no validation pick available.",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 1549",
+   "detail": "Cycle 1549 started: re-verifying tracker 59/14/6, no validation pick available, no routing check due.",
+   "currentTask": "Re-verifying tracker and standing observations for cycle 1549",
+   "lastHeartbeat": "2026-12-06T15:47:00.000Z",
+   "observedAt": "2026-12-06T15:47:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -2986,31 +3000,17 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new lead alerts, 0 rows fetched. Exit 0.",
-   "currentTask": "Lead check complete",
-   "lastHeartbeat": "2026-12-06T15:37:00.000Z",
-   "observedAt": "2026-12-06T15:37:00.000Z",
+   "detail": "Check ran OK: 0 new leads, 0 alerts sent. Booking feed note: HTTP 400 skipped.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-06T15:42:30.000Z",
+   "observedAt": "2026-12-06T15:42:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1548",
-   "detail": "Cycle 1548 done: no validation pick available, tracker re-verified 59 validated, 14 flagged, 6 unvalidated (deferred set). No routing check due. Scoreboard unchanged.",
-   "currentTask": "Cycle 1548 filed: no validation pick, scoreboard 59/14/6 unchanged",
-   "lastHeartbeat": "2026-12-06T15:28:35.000Z",
-   "observedAt": "2026-12-06T15:28:35.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "gt-331-agent-keys",
