@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T20:23:08.000Z",
- "summary": "Ghostname Team improvement cycle 1565 complete: routing check 5 of 5, rule 72 stands, scoreboard unchanged at 59/14/6.",
+ "generatedAt": "2026-12-06T20:27:00.000Z",
+ "summary": "Chatsuki lead alert check done: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2985,6 +2985,20 @@
    "category": "routing"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check done: 0 new leads, 0 alerts sent. Booking feed skipped (HTTP 400 note).",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-12-06T20:27:00.000Z",
+   "observedAt": "2026-12-06T20:27:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Ghostname Team improvement cycle",
    "role": "coordinator",
@@ -2997,20 +3011,6 @@
    "observedAt": "2026-12-06T20:23:08.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking feed note: HTTP 400 skipped.",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-06T20:23:00.000Z",
-   "observedAt": "2026-12-06T20:23:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-routing-panel-1560",
