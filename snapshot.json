@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T14:57:00.000Z",
+ "generatedAt": "2026-12-06T15:02:00.000Z",
  "summary": "Chatsuki lead alert check done: no new leads.",
  "agents": [
   {
@@ -2999,6 +2999,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking feed skipped (HTTP 400 note).",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-12-06T15:02:00.000Z",
+   "observedAt": "2026-12-06T15:02:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt-331-agent-keys",
    "name": "gt-331-agent-keys",
    "role": "builder",
@@ -3009,20 +3023,6 @@
    "currentTask": "GT-331 complete: committed db4fdd9 and pushed to main; not deployed, 022 not applied",
    "lastHeartbeat": "2026-12-06T15:00:00.000Z",
    "observedAt": "2026-12-06T15:00:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki Lead Alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking feed skipped (HTTP 400 note).",
-   "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-12-06T14:57:00.000Z",
-   "observedAt": "2026-12-06T14:57:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
