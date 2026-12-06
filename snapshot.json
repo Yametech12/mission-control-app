@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T06:02:05.000Z",
- "summary": "Chatsuki lead alert check done: no new leads.",
+ "generatedAt": "2026-12-06T06:10:48.000Z",
+ "summary": "Routing panel 1505 complete: 5 picks filed.",
  "agents": [
   {
    "agentId": null,
@@ -981,6 +981,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Improvement cycle 1505 (routing check)",
+   "detail": "Cycle 1505 started: routing check 273; tracker re-verified 59 validated, 14 flagged, 6 unvalidated; no validation pick.",
+   "currentTask": "Routing check 273: harvesting 5 fresh Dec 6 legs",
+   "lastHeartbeat": "2026-12-06T06:07:00.000Z",
+   "observedAt": "2026-12-06T06:07:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -2999,32 +3013,32 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-routing-panel-1505",
+   "name": "Routing panel 1505",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing panel 1505",
+   "detail": "Routing panel 1505 done: DevOps 6-2 on RC-T1, RC-T2, RC-T5; Watcher 7-1 on RC-T3, RC-T4. Picks filed.",
+   "currentTask": "Picks filed to panel-picks.md",
+   "lastHeartbeat": "2026-12-06T06:10:48.000Z",
+   "observedAt": "2026-12-06T06:10:48.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "No new leads. 0 alerts sent. Booking/order feeds returned 404 and were skipped.",
-   "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-12-06T06:02:05.000Z",
-   "observedAt": "2026-12-06T06:02:05.000Z",
+   "detail": "Check passed, 0 new leads, 0 alerts sent. Booking/order feeds skipped (404, not yet live).",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-06T06:07:00.000Z",
+   "observedAt": "2026-12-06T06:07:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1504",
-   "detail": "Cycle 1504 done: tracker re-verified 59/14/6, deferred set only, no validation run, no routing check due, scoreboard unchanged.",
-   "currentTask": "Cycle 1504 complete: no validation pick, scoreboard unchanged",
-   "lastHeartbeat": "2026-12-06T05:57:21.000Z",
-   "observedAt": "2026-12-06T05:57:21.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "team-routing-panel-1500",
