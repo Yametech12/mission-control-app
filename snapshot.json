@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T04:03:00.000Z",
- "summary": "Chatsuki lead alert check completed: 0 new leads.",
+ "generatedAt": "2026-12-06T04:11:00.000Z",
+ "summary": "Ghostname Team improvement cycle 1495 running: 271st routing check.",
  "agents": [
   {
    "agentId": null,
@@ -953,6 +953,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "improvement-cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1495",
+   "detail": "Cycle 1495 running: 271st routing check, 5 fresh Dec 6 legs, coordinator picks sealed, panel voting.",
+   "currentTask": "Cycle 1495 routing check: 5 fresh Dec 6 legs, panel voting",
+   "lastHeartbeat": "2026-12-06T04:11:00.000Z",
+   "observedAt": "2026-12-06T04:11:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -2977,26 +2991,12 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-06T04:03:00.000Z",
-   "observedAt": "2026-12-06T04:03:00.000Z",
+   "detail": "Check ran OK: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 and were skipped.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-06T04:07:09.000Z",
+   "observedAt": "2026-12-06T04:07:09.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1494",
-   "detail": "Cycle 1494 done: no validation pick available, tracker re-verified 59/14/6, deferred set unchanged, VERITY CLOSED at snapshot 182.",
-   "currentTask": "Cycle 1494 filed: VALIDATION.md, IMPROVEMENTS.md, PROGRESS.md, state file",
-   "lastHeartbeat": "2026-12-06T03:59:30.000Z",
-   "observedAt": "2026-12-06T03:59:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "whop-townhall-posts",
@@ -3597,20 +3597,6 @@
    "currentTask": "Complete: deployed and bundle verified; live interaction check is the parent's step",
    "lastHeartbeat": "2026-12-04T04:12:00.000Z",
    "observedAt": "2026-12-04T04:12:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-314",
-   "name": "gt-314-coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-314 Chatsuki launcher drag fix",
-   "detail": "Shipped: draggable=false on the cat images, dragstart guard, cancel no longer swallows the next click. Tests 356/356, deploy READY with alias.",
-   "currentTask": "Done: final report filed",
-   "lastHeartbeat": "2026-12-04T04:08:00.000Z",
-   "observedAt": "2026-12-04T04:08:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   }
