@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T14:12:30.000Z",
- "summary": "Chatsuki lead alert check: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-12-06T14:16:30.000Z",
+ "summary": "1 Ghostname cycle running; Chatsuki leads, Yame Bridge and feed publishing clean. Telegram session watch needs user approval (11 failures); Zulti Monday promo failed on a platform spawn error. No artifact builds running.",
  "agents": [
   {
    "agentId": null,
@@ -9,12 +9,26 @@
    "agentStatus": null,
    "status": "attention",
    "title": "TG session watchdog",
-   "detail": "Blocked: 11 consecutive failures; web.telegram.org needs an action only the user can take. Last success Dec 5, 06:19 PHT.",
+   "detail": "Telegram Desktop confirmed logged out; Telegram Web unverified, blocked on pending web.telegram.org approval. 11 consecutive failures; last success Dec 4.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-06T11:09:49.000Z",
+   "observedAt": "2026-12-06T14:16:30.000Z",
    "needsUser": true,
-   "category": "Telegram"
+   "category": "Telegram session"
+  },
+  {
+   "agentId": null,
+   "name": "Zulti Monday promo code check",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Zulti Monday promo code check",
+   "detail": "Last run Nov 30 failed before execution: spawn error, message admission authority unavailable (binding_retired). 4 consecutive failures; last success Nov 3.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-06T14:16:30.000Z",
+   "needsUser": false,
+   "category": "Zulti"
   },
   {
    "agentId": null,
@@ -2991,10 +3005,10 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "detail": "Lead check done, exit 0: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
    "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-06T14:12:30.000Z",
-   "observedAt": "2026-12-06T14:12:30.000Z",
+   "lastHeartbeat": "2026-12-06T14:17:30.000Z",
+   "observedAt": "2026-12-06T14:17:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
