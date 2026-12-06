@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T03:15:09.000Z",
- "summary": "Cycle 1490 complete: 270th routing check 3 of 5, lead-alert publish watch at 1 of 3.",
+ "generatedAt": "2026-12-06T03:17:27.000Z",
+ "summary": "Improvement cycle 1491 complete: no validation pick available, scoreboard 59 validated / 14 flagged / 6 unvalidated (deferred set), lead-alert publish watch at 1 of 3, VERITY still CLOSED.",
  "agents": [
   {
    "agentId": null,
@@ -15,20 +15,6 @@
    "observedAt": "2026-12-05T23:12:24.000Z",
    "needsUser": false,
    "category": "Chatsuki"
-  },
-  {
-   "agentId": null,
-   "name": "TG session watchdog",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "TG session watchdog",
-   "detail": "Blocked: 9 consecutive failures. Telegram Desktop confirmed logged out; Telegram Web check needs user action on web.telegram.org before re-login can be verified.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-05T23:03:39.000Z",
-   "needsUser": true,
-   "category": "Telegram session"
   },
   {
    "agentId": null,
@@ -2986,29 +2972,29 @@
   },
   {
    "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
+   "name": "Team Improvement Cycle",
    "role": "coordinator",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Ghostname Team improvement cycle 1490",
-   "detail": "Cycle 1490 complete: 270th routing check 3 of 5, new lead-alert publish watch at 1 of 3, scoreboard 59/14/6.",
-   "currentTask": "Cycle 1490 complete: routing check 3 of 5",
-   "lastHeartbeat": "2026-12-06T03:15:09.000Z",
-   "observedAt": "2026-12-06T03:15:09.000Z",
+   "title": "Ghostname Team improvement cycle 1491",
+   "detail": "Cycle 1491 done: no validation pick, tracker re-verified 59/14/6, lead-alert publish watch stays 1 of 3, VERITY still CLOSED, scoreboard unchanged.",
+   "currentTask": "Cycle 1491 filed, no validation pick available",
+   "lastHeartbeat": "2026-12-06T03:17:27.000Z",
+   "observedAt": "2026-12-06T03:17:27.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki Lead Alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new leads, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Lead check complete: 0 new leads",
-   "lastHeartbeat": "2026-12-06T03:13:00.000Z",
-   "observedAt": "2026-12-06T03:13:00.000Z",
+   "detail": "Check done, exit 0: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-06T03:17:00.000Z",
+   "observedAt": "2026-12-06T03:17:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
