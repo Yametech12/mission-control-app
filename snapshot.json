@@ -1,7 +1,35 @@
 {
- "generatedAt": "2026-12-06T04:15:50.000Z",
- "summary": "CSE Quick Check 12:15 slot Dec 6, 2026: morning answer drop for C1-A008 posted and verified on Page; qc2 reel (C1-N004) upload in progress.",
+ "generatedAt": "2026-12-06T04:18:13.000Z",
+ "summary": "CSE Quick Check 12:15 slot Dec 6, 2026 complete: morning answer C1-A008 dropped on Page and both live group copies; qc2 reel C1-N004 live at https://www.facebook.com/reel/3035553620119096/. Video batch 2 is due.",
  "agents": [
+  {
+   "agentId": null,
+   "name": "TG session watchdog",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "TG session watchdog",
+   "detail": "Blocked: web.telegram.org needs an action only the user can take. 9 consecutive failures; last failed Dec 5 at 23:03:39Z, last success Dec 4.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-06T04:16:08.000Z",
+   "needsUser": true,
+   "category": "Telegram"
+  },
+  {
+   "agentId": null,
+   "name": "Zulti Monday promo code check",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Zulti Monday promo code check",
+   "detail": "4 consecutive failures; last run failed Nov 30, last success Nov 3. No reason recorded. Next run Dec 7 at 01:00:00Z.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-06T04:16:08.000Z",
+   "needsUser": false,
+   "category": "Zulti"
+  },
   {
    "agentId": null,
    "name": "Chatsuki booking/order feeds unwired",
@@ -953,20 +981,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "cse-qc-reel-1215",
-   "name": "CSE Quick Check Midday",
-   "role": "poster",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "CSE Quick Check 12:15",
-   "detail": "12:15 slot started: C1-A008 answer drop posted on Page, qc2 reel (C1-N004) uploading.",
-   "currentTask": "12:15 slot: morning answer drop + qc2 reel upload",
-   "lastHeartbeat": "2026-12-06T04:15:50.000Z",
-   "observedAt": "2026-12-06T04:15:50.000Z",
-   "needsUser": false,
-   "category": "cse-reviewer"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -2985,6 +2999,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "cse-qc-reel-1215",
+   "name": "CSE Quick Check Midday",
+   "role": "poster",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CSE Quick Check 12:15",
+   "detail": "12:15 slot done: C1-A008 answer on Page + 2 group copies; qc2 reel C1-N004 live at facebook.com/reel/3035553620119096/.",
+   "currentTask": "12:15 slot complete",
+   "lastHeartbeat": "2026-12-06T04:18:13.000Z",
+   "observedAt": "2026-12-06T04:18:13.000Z",
+   "needsUser": false,
+   "category": "cse-reviewer"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Lead alert check ok: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 (noted, not fatal).",
+   "currentTask": "Chatsuki lead alert check done",
+   "lastHeartbeat": "2026-12-06T04:17:00.000Z",
+   "observedAt": "2026-12-06T04:17:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "improvement-cycle",
    "role": "coordinator",
@@ -3011,20 +3053,6 @@
    "observedAt": "2026-12-06T04:16:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 and were skipped.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-06T04:12:00.000Z",
-   "observedAt": "2026-12-06T04:12:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "whop-townhall-posts",
