@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T05:56:34.000Z",
- "summary": "Ghostname Team improvement cycle 1504 running.",
+ "generatedAt": "2026-12-06T05:57:21.000Z",
+ "summary": "Ghostname Team improvement cycle 1504 complete: no validation pick available, scoreboard unchanged at 59/14/6.",
  "agents": [
   {
    "agentId": null,
@@ -981,20 +981,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1504",
-   "detail": "Cycle 1504 started: re-verifying tracker state, no validation pick expected (deferred set only).",
-   "currentTask": "Cycle 1504: verify tracker and standing observations",
-   "lastHeartbeat": "2026-12-06T05:56:34.000Z",
-   "observedAt": "2026-12-06T05:56:34.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -3014,17 +3000,31 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "Chatsuki Lead Alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking/order feeds skipped (404).",
+   "detail": "Check done, exit 0: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 and were skipped.",
    "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-06T05:52:00.000Z",
-   "observedAt": "2026-12-06T05:52:00.000Z",
+   "lastHeartbeat": "2026-12-06T05:57:30.000Z",
+   "observedAt": "2026-12-06T05:57:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1504",
+   "detail": "Cycle 1504 done: tracker re-verified 59/14/6, deferred set only, no validation run, no routing check due, scoreboard unchanged.",
+   "currentTask": "Cycle 1504 complete: no validation pick, scoreboard unchanged",
+   "lastHeartbeat": "2026-12-06T05:57:21.000Z",
+   "observedAt": "2026-12-06T05:57:21.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "team-routing-panel-1500",
