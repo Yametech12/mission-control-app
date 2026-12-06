@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T17:07:00.000Z",
- "summary": "Chatsuki lead alert check completed: 0 new leads.",
+ "generatedAt": "2026-12-06T17:16:19.000Z",
+ "summary": "Ghostname Team improvement cycle 1554 running: tracker re-verification, no validation pick expected.",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1554",
+   "detail": "Cycle 1554 started: tracker re-verification, no validation pick expected (59/14/6, deferred set only).",
+   "currentTask": "Verifying tracker and standing observations for cycle 1554",
+   "lastHeartbeat": "2026-12-06T17:16:19.000Z",
+   "observedAt": "2026-12-06T17:16:19.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -2986,31 +3000,17 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 rows fetched, no alerts sent. Booking feed skipped (HTTP 400).",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. Booking feed skipped (HTTP 400).",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-06T17:07:00.000Z",
-   "observedAt": "2026-12-06T17:07:00.000Z",
+   "lastHeartbeat": "2026-12-06T17:13:00.000Z",
+   "observedAt": "2026-12-06T17:13:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1553",
-   "detail": "Cycle 1553 done: no validation pick, tracker re-verified 59/14/6, deferred set unchanged, VERITY CLOSED.",
-   "currentTask": "Cycle 1553 filed: no validation pick, scoreboard 59/14/6 unchanged",
-   "lastHeartbeat": "2026-12-06T16:58:17.000Z",
-   "observedAt": "2026-12-06T16:58:17.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-routing-panel-1550",
