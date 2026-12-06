@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T17:30:00.000Z",
- "summary": "Routing panel, cycle 1555 started: 8 division leads voting on 5 fresh legs.",
+ "generatedAt": "2026-12-06T17:36:00.000Z",
+ "summary": "Improvement cycle 1556 running.",
  "agents": [
   {
    "agentId": null,
@@ -970,29 +970,15 @@
   },
   {
    "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
+   "name": "Ghostname Team Improvement Cycle",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Ghostname Team improvement cycle 1555 running",
-   "detail": "Ghostname Team improvement cycle 1555 running: routing check 283, 5 fresh legs (1554, 1553, 1552 publishes, 2 lead alerts).",
-   "currentTask": "Routing check cycle 1555: 283rd check, 5 fresh legs, panel voting",
-   "lastHeartbeat": "2026-12-06T17:30:00.000Z",
-   "observedAt": "2026-12-06T17:30:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-routing-panel-1555",
-   "name": "Routing Panel 1555",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Routing panel, cycle 1555 started",
-   "detail": "Routing panel, cycle 1555 started: 8 division leads voting on 5 fresh legs. Posted by parent on the panel's behalf.",
-   "currentTask": "8 division leads voting on 5 fresh legs",
-   "lastHeartbeat": "2026-12-06T17:30:00.000Z",
-   "observedAt": "2026-12-06T17:30:00.000Z",
+   "title": "Ghostname Team Improvement Cycle 1556",
+   "detail": "Cycle 1556 started: tracker check, no validation pick expected, next routing check cycle 1560.",
+   "currentTask": "Cycle 1556: verify tracker, no validation pick expected",
+   "lastHeartbeat": "2026-12-06T17:36:00.000Z",
+   "observedAt": "2026-12-06T17:36:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   },
@@ -3013,6 +2999,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "whop-townhall-posts",
+   "name": "whop-townhall-posts",
+   "role": "poster",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Whop Townhall post (rotation 2)",
+   "detail": "Posted Hook & Caption Agent $9 to Ghostname Townhall, verified visible at 1:35 AM PHT. Next rotation index 3.",
+   "currentTask": "Done: rotation-2 post verified in Townhall",
+   "lastHeartbeat": "2026-12-06T17:35:59.000Z",
+   "observedAt": "2026-12-06T17:35:59.000Z",
+   "needsUser": false,
+   "category": "whop"
+  },
+  {
+   "agentId": "team-routing-panel-1555",
+   "name": "Routing Panel 1555",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing panel, cycle 1555 done",
+   "detail": "Routing panel, cycle 1555 done: 5 of 5, Data Engineer 8-0 on all cycle publishes, Watcher 8-0 on both lead legs.",
+   "currentTask": "Panel done: 5 of 5, picks filed",
+   "lastHeartbeat": "2026-12-06T17:34:00.000Z",
+   "observedAt": "2026-12-06T17:34:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
@@ -3020,9 +3034,9 @@
    "status": "completed",
    "title": "Chatsuki lead alert check",
    "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking feed skipped (HTTP 400).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-06T17:28:00.000Z",
-   "observedAt": "2026-12-06T17:28:00.000Z",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-06T17:32:07.000Z",
+   "observedAt": "2026-12-06T17:32:07.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3095,20 +3109,6 @@
    "observedAt": "2026-12-06T12:58:18.000Z",
    "needsUser": false,
    "category": "cse-reviewer"
-  },
-  {
-   "agentId": "whop-townhall-posts",
-   "name": "whop-townhall-posts",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Whop Townhall post (rotation 1)",
-   "detail": "Posted Whop Listing Writer $9 text to Ghostname Townhall, verified visible 8:35 PM PHT. Next index 2.",
-   "currentTask": "Done: rotation-1 posted and verified in Townhall",
-   "lastHeartbeat": "2026-12-06T12:35:19.000Z",
-   "observedAt": "2026-12-06T12:35:19.000Z",
-   "needsUser": false,
-   "category": "whop"
   },
   {
    "agentId": "team-routing-panel-1535",
