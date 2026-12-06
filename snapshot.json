@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T02:42:30.000Z",
- "summary": "Chatsuki lead alert check ran clean: 0 new leads, 0 alerts sent.",
+ "generatedAt": "2026-12-06T02:48:47.000Z",
+ "summary": "Ghostname Team improvement cycle 1488 done: no validation pick available, scoreboard re-verified 59/14/6, no routing check due.",
  "agents": [
   {
    "agentId": null,
@@ -2985,16 +2985,30 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle",
+   "detail": "Cycle 1488 done: no validation pick available; tracker re-verified 59 validated, 14 flagged, 6 unvalidated (deferred set); no routing check; scoreboard unchanged.",
+   "currentTask": "Cycle 1488 filed: VALIDATION, IMPROVEMENTS, PROGRESS, state",
+   "lastHeartbeat": "2026-12-06T02:48:47.000Z",
+   "observedAt": "2026-12-06T02:48:47.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 and were skipped.",
    "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-06T02:42:30.000Z",
-   "observedAt": "2026-12-06T02:42:30.000Z",
+   "lastHeartbeat": "2026-12-06T02:47:30.000Z",
+   "observedAt": "2026-12-06T02:47:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3011,20 +3025,6 @@
    "observedAt": "2026-12-06T02:36:20.000Z",
    "needsUser": false,
    "category": "whop"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1487",
-   "detail": "Cycle 1487 done: no validation pick available, tracker re-verified 59/14/6, deferred set unchanged, VERITY still CLOSED.",
-   "currentTask": "Cycle 1487 complete: no validation pick, state re-verified and filed",
-   "lastHeartbeat": "2026-12-06T02:28:12.000Z",
-   "observedAt": "2026-12-06T02:28:12.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-routing-panel-1485",
