@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T19:07:40.000Z",
- "summary": "Chatsuki lead alert check complete: 0 new leads.",
+ "generatedAt": "2026-12-06T19:13:00.000Z",
+ "summary": "Ghostname Team improvement cycle 1560 complete: routing check 5 of 5, clean sweep 72 in 284, rule 72 stands.",
  "agents": [
   {
    "agentId": null,
@@ -953,20 +953,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Ghostname Team improvement cycle 1560",
-   "detail": "Cycle 1560 routing check running: tasks and sealed picks filed, division-leads panel voting now.",
-   "currentTask": "Routing check cycle 1560: panel voting on 5 fresh legs",
-   "lastHeartbeat": "2026-12-06T19:03:00.000Z",
-   "observedAt": "2026-12-06T19:03:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -2985,16 +2971,44 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1560",
+   "detail": "Cycle 1560 done: routing check 5 of 5, clean sweep 72 in 284. Rule 72 stands, watch stays closed. Scoreboard 59/14/6 unchanged.",
+   "currentTask": "Cycle 1560 filed: routing check 5 of 5",
+   "lastHeartbeat": "2026-12-06T19:13:00.000Z",
+   "observedAt": "2026-12-06T19:13:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-routing-panel-1560",
+   "name": "Routing Panel 1560",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing panel, cycle 1560 done",
+   "detail": "Routing panel, cycle 1560 done: 5 of 5, Data Engineer 5-2-1 on all cycle publishes, Watcher 6-2 on both lead legs. Posted by the cycle parent; panel also reported its own completion saved.",
+   "currentTask": "Panel done: 5 of 5, picks filed",
+   "lastHeartbeat": "2026-12-06T19:13:00.000Z",
+   "observedAt": "2026-12-06T19:13:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new leads, 0 rows fetched. Note: booking feed skipped (HTTP 400).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-06T19:07:40.000Z",
-   "observedAt": "2026-12-06T19:07:40.000Z",
+   "detail": "Check complete: 0 new leads, 0 alerts sent. Booking feed skipped (HTTP 400).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-06T19:12:00.000Z",
+   "observedAt": "2026-12-06T19:12:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
