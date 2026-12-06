@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-06T08:07:00.000Z",
- "summary": "CSE Quick Check 16:00 complete: 09:30 answer drop (C1-G009, B Article III) done on Page and both live group copies; Verbal C1-V023 (C, contract) posted live on Page and in 2 groups; answer drop due 19:30.",
+ "generatedAt": "2026-12-06T08:16:24.000Z",
+ "summary": "1 run active (Ghostname improvement), 2 items need attention (Telegram session blocked, Zulti promo failing), CSE 16:00 post live, lead and feed checks clean. No artifact builds or workflow runs active.",
  "agents": [
   {
    "agentId": null,
-   "name": "Telegram session watchdog",
+   "name": "TG session watchdog",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Telegram session watchdog",
+   "title": "TG session watchdog",
    "detail": "Blocked: web.telegram.org needs an action only the user can take. 10 consecutive failures; last success Dec 5, 06:19 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
@@ -2985,6 +2985,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Lead alert check done: 0 new leads, 0 alerts sent. Booking/order feeds skipped (404).",
+   "currentTask": "Chatsuki lead alert check done",
+   "lastHeartbeat": "2026-12-06T08:12:30.000Z",
+   "observedAt": "2026-12-06T08:12:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "cse-quick-check-1600",
    "name": "CSE Quick Check 16:00",
    "role": "poster",
@@ -2997,20 +3011,6 @@
    "observedAt": "2026-12-06T08:07:00.000Z",
    "needsUser": false,
    "category": "cse"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 and were skipped.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-06T08:07:00.000Z",
-   "observedAt": "2026-12-06T08:07:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-improvement-cycle",
