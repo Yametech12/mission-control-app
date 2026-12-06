@@ -1,31 +1,17 @@
 {
- "generatedAt": "2026-12-06T13:12:00.000Z",
- "summary": "Chatsuki lead alert check complete: no new leads.",
+ "generatedAt": "2026-12-06T13:17:00.000Z",
+ "summary": "Cycle 1539: no validation pick available; scoreboard unchanged at 59 validated, 14 flagged, 6 unvalidated; next routing check cycle 1540.",
  "agents": [
   {
    "agentId": null,
-   "name": "Zulti Monday promo code check",
+   "name": "TG session watchdog",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Zulti Monday promo code check",
-   "detail": "4 consecutive failures; last run Nov 30 failed with no recorded reason, last success Nov 4. Next run Mon Dec 7, 09:00 PHT.",
+   "title": "TG session watchdog",
+   "detail": "Blocked: 11 consecutive failures; web.telegram.org needs an action only the user can take. Last success Dec 5, 06:19 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-06T12:16:06.000Z",
-   "needsUser": false,
-   "category": "Zulti"
-  },
-  {
-   "agentId": "d803864d-c02c-4655-a6ab-fcffcb24e3c1",
-   "name": "TG session browser task",
-   "role": "monitor",
-   "agentStatus": "error",
-   "status": "attention",
-   "title": "TG session watchdog",
-   "detail": "Blocked: 11 consecutive failures. Telegram Desktop logged out; Telegram Web unverified pending user approval for web.telegram.org. Last success Dec 5.",
-   "currentTask": "Check Telegram Web signed-in status",
-   "lastHeartbeat": "2026-12-06T11:07:32.000Z",
    "observedAt": "2026-12-06T11:09:49.000Z",
    "needsUser": true,
    "category": "Telegram"
@@ -3005,12 +2991,26 @@
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Lead check done: 0 new leads, 0 rows fetched. Booking/order feeds skipped (404).",
-   "currentTask": "Lead check complete: 0 new leads",
-   "lastHeartbeat": "2026-12-06T13:12:00.000Z",
-   "observedAt": "2026-12-06T13:12:00.000Z",
+   "detail": "Done: 0 new leads, 0 alerts sent. Booking/order feeds returned 404 (skipped, notes only).",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-12-06T13:17:00.000Z",
+   "observedAt": "2026-12-06T13:17:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team Improvement Cycle 1539",
+   "detail": "Cycle 1539 done: no validation pick; tracker re-verified 59 validated, 14 flagged, 6 unvalidated (deferred set); scoreboard unchanged; next routing check cycle 1540.",
+   "currentTask": "Cycle 1539 filed; no validation pick available",
+   "lastHeartbeat": "2026-12-06T13:17:00.000Z",
+   "observedAt": "2026-12-06T13:17:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "cse-page-comment-watch",
@@ -3025,20 +3025,6 @@
    "observedAt": "2026-12-06T12:58:18.000Z",
    "needsUser": false,
    "category": "cse-reviewer"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1538",
-   "detail": "Cycle 1538 done, no validation pick available. Tracker re-verified 59 validated, 14 flagged, 6 unvalidated (deferred set). Scoreboard unchanged. Next routing check cycle 1540.",
-   "currentTask": "Cycle 1538 filed, no validation pick available",
-   "lastHeartbeat": "2026-12-06T12:58:00.000Z",
-   "observedAt": "2026-12-06T12:58:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "whop-townhall-posts",
@@ -3083,20 +3069,6 @@
    "category": "cse"
   },
   {
-   "agentId": "2ad39805-b80b-42e0-bfac-7edc63639d30",
-   "name": "CSE evening browser task",
-   "role": "poster",
-   "agentStatus": "idle",
-   "status": "completed",
-   "title": "CSE conversion slot evening 19:30",
-   "detail": "Both Quick Check answer comments posted as CSE Practice Hub PH and verified in the group comment lists.",
-   "currentTask": "Post CSE Quick Check answers to 2 Facebook groups",
-   "lastHeartbeat": "2026-12-06T11:32:08.000Z",
-   "observedAt": "2026-12-06T11:32:46.000Z",
-   "needsUser": false,
-   "category": "CSE reviewer"
-  },
-  {
    "agentId": "team-routing-panel-1530",
    "name": "Routing Panel 1530",
    "role": "auditor",
@@ -3137,20 +3109,6 @@
    "observedAt": "2026-12-06T08:21:00.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "017691ec-7595-47ad-9fcc-c3253337f54c",
-   "name": "CSE 16:00 browser task",
-   "role": "poster",
-   "agentStatus": "idle",
-   "status": "completed",
-   "title": "CSE Quick Check afternoon 16:00",
-   "detail": "All four actions completed as CSE Practice Hub PH; Facebook session stayed signed in, no post removed or flagged.",
-   "currentTask": "CSE Quick Check 16:00 Page and group actions",
-   "lastHeartbeat": "2026-12-06T08:07:10.000Z",
-   "observedAt": "2026-12-06T08:08:11.000Z",
-   "needsUser": false,
-   "category": "CSE reviewer"
   },
   {
    "agentId": "cse-quick-check-1600",
