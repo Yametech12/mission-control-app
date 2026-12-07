@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-07T02:52:00.000Z",
- "summary": "Chatsuki lead alert check: 0 new leads, no alerts sent.",
+ "generatedAt": "2026-12-07T02:57:00.000Z",
+ "summary": "Chatsuki lead alert check complete, 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2986,15 +2986,15 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking feed skipped (HTTP 400).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-07T02:52:00.000Z",
-   "observedAt": "2026-12-07T02:52:00.000Z",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched. Booking feed skipped (HTTP 400 note).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-07T02:57:00.000Z",
+   "observedAt": "2026-12-07T02:57:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3723,20 +3723,6 @@
    "currentTask": "Scout complete, report filed",
    "lastHeartbeat": "2026-12-05T03:00:00.000Z",
    "observedAt": "2026-12-05T03:00:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-322-plan",
-   "name": "gt-322-plan",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-322 Chatsuki plan scout",
-   "detail": "Plan written to GT-20261205-322-reports/plan.md: Pass 1 chat retry hardening, then owner-gated SQL close-out",
-   "currentTask": "Plan delivered",
-   "lastHeartbeat": "2026-12-05T02:55:39.000Z",
-   "observedAt": "2026-12-05T02:55:39.000Z",
    "needsUser": false,
    "category": "chatsuki"
   }
