@@ -1,21 +1,7 @@
 {
- "generatedAt": "2026-12-07T05:47:30.000Z",
- "summary": "Chatsuki lead alert check failed 4th time in a row (URLError timeout); leads safe in Supabase, not alerting.",
+ "generatedAt": "2026-12-07T05:53:00.000Z",
+ "summary": "Chatsuki lead alert check complete: no new leads.",
  "agents": [
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "error",
-   "status": "attention",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check FAILED 4th time in a row: URLError timed out. No new-lead alerts sent; leads still safe in Supabase.",
-   "currentTask": "Check failed; owner alert due (failcount 4)",
-   "lastHeartbeat": "2026-12-07T05:47:30.000Z",
-   "observedAt": "2026-12-07T05:47:30.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
   {
    "agentId": null,
    "name": "Telegram session watchdog",
@@ -2997,6 +2983,20 @@
    "observedAt": "2026-12-07T12:23:30.000Z",
    "needsUser": false,
    "category": "routing"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "No new leads; 0 alerts sent. Booking feed note: HTTP 400 skipped.",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-07T05:53:00.000Z",
+   "observedAt": "2026-12-07T05:53:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "team-improvement-cycle",
