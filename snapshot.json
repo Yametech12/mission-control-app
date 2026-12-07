@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-07T04:22:30.000Z",
- "summary": "Chatsuki lead alert check complete: 0 new leads.",
+ "generatedAt": "2026-12-07T04:31:16.000Z",
+ "summary": "Cycle 1595 routing check complete: 1 of 5",
  "agents": [
   {
    "agentId": null,
@@ -2985,32 +2985,32 @@
    "category": "routing"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle",
+   "detail": "Cycle 1595 complete: routing check 1 of 5, rule 72 watch re-opens, decision point at cycle 1600",
+   "currentTask": "Cycle 1595 done: routing check filed",
+   "lastHeartbeat": "2026-12-07T04:31:16.000Z",
+   "observedAt": "2026-12-07T04:31:16.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, 0 new leads, 0 alerts sent. Booking feed skipped (HTTP 400).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-07T04:22:30.000Z",
-   "observedAt": "2026-12-07T04:22:30.000Z",
+   "detail": "No new leads; 0 alerts sent. Booking feed skipped (HTTP 400).",
+   "currentTask": "Check complete; no new leads",
+   "lastHeartbeat": "2026-12-07T04:27:00.000Z",
+   "observedAt": "2026-12-07T04:27:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle 1594",
-   "detail": "Cycle 1594 done: no validation pick available, tracker re-verified 59 validated, 14 flagged, 6 unvalidated (deferred set). No routing check due; 291st check at cycle 1595.",
-   "currentTask": "Cycle 1594 filed: no validation pick, scoreboard 59/14/6 unchanged",
-   "lastHeartbeat": "2026-12-07T04:17:14.000Z",
-   "observedAt": "2026-12-07T04:17:14.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "cse-qc-reel-1215",
