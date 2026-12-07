@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-07T02:32:00.000Z",
- "summary": "Chatsuki lead alert check done: 0 new leads.",
+ "generatedAt": "2026-12-07T02:40:00.000Z",
+ "summary": "Cycle 1587 complete: no validation pick available, scoreboard unchanged at 59 validated, 14 flagged, 6 unvalidated (deferred set); 290th routing check and rule 72 decision point fall on cycle 1590.",
  "agents": [
   {
    "agentId": null,
@@ -2985,32 +2985,32 @@
    "category": "routing"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Improvement cycle 1587",
+   "detail": "Cycle 1587 done 10:35 PHT: tracker re-verified 59 validated, 14 flagged, 6 unvalidated (deferred set rows 57, 59, 61, 63, 64, 65); no validation pick, no routing check; scoreboard unchanged.",
+   "currentTask": "Cycle 1587 filed; no validation pick, no routing check due",
+   "lastHeartbeat": "2026-12-07T02:40:00.000Z",
+   "observedAt": "2026-12-07T02:40:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new leads, 0 alerts sent. Booking feed skipped (HTTP 400).",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-07T02:32:00.000Z",
-   "observedAt": "2026-12-07T02:32:00.000Z",
+   "detail": "Check done, exit 0: 0 new lead alerts, 0 rows fetched.",
+   "currentTask": "Lead check complete",
+   "lastHeartbeat": "2026-12-07T02:37:00.000Z",
+   "observedAt": "2026-12-07T02:37:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Improvement cycle 1586",
-   "detail": "Cycle 1586 done: no validation pick, tracker re-verified 59/14/6, scoreboard unchanged.",
-   "currentTask": "Cycle 1586 complete",
-   "lastHeartbeat": "2026-12-07T02:24:55.000Z",
-   "observedAt": "2026-12-07T02:24:55.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "cse-quick-check-0930",
