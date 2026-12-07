@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-07T02:24:55.000Z",
- "summary": "Improvement cycle 1586 complete: no validation pick, scoreboard unchanged at 59/14/6.",
+ "generatedAt": "2026-12-07T02:27:00.000Z",
+ "summary": "Chatsuki lead alert check done: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2985,6 +2985,20 @@
    "category": "routing"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Done: 0 new lead alerts, 0 rows fetched. Note: booking feed skipped (HTTP 400).",
+   "currentTask": "Check complete, no new leads",
+   "lastHeartbeat": "2026-12-07T02:27:00.000Z",
+   "observedAt": "2026-12-07T02:27:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Team Improvement Cycle",
    "role": "auditor",
@@ -2997,20 +3011,6 @@
    "observedAt": "2026-12-07T02:24:55.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "No new leads. 0 alerts sent, 0 rows fetched. Booking feed skipped (HTTP 400).",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-07T02:22:00.000Z",
-   "observedAt": "2026-12-07T02:22:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "cse-quick-check-0930",
