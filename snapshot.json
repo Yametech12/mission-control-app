@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-07T00:21:00.000Z",
- "summary": "GT-332 Chatsuki improvement started: S1 audit of the 3 Dec 6 audit Majors against code and live site.",
+ "generatedAt": "2026-12-07T00:27:00.000Z",
+ "summary": "GT-332: QA and design audits done, all 3 Majors confirmed open; overflow audit still running.",
  "agents": [
   {
    "agentId": null,
@@ -975,24 +975,10 @@
    "agentStatus": "active",
    "status": "working",
    "title": "GT-332 Chatsuki improvement",
-   "detail": "GT-332 Chatsuki improvement started: S1 audit of the 3 Dec 6 Majors (OAuth notice, 1358px overflow, /privacy /terms 404) against code and live site.",
-   "currentTask": "S1 audit fan-out: verifying the 3 Dec 6 audit Majors",
-   "lastHeartbeat": "2026-12-07T00:21:00.000Z",
-   "observedAt": "2026-12-07T00:21:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-design-auditor",
-   "name": "Design Auditor",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-332 Design Auditor audit",
-   "detail": "GT-332 audit (posted by job lead): Design Auditor verifying privacy/terms pages and Still Space rules for fixes.",
-   "currentTask": "S1: verify /privacy /terms status and Still Space compliance of fix directions",
-   "lastHeartbeat": "2026-12-07T00:21:00.000Z",
-   "observedAt": "2026-12-07T00:21:00.000Z",
+   "detail": "GT-332: QA and design audits done. All 3 Majors confirmed open; new D1 Major found (no SPA fallback rewrite). Overflow audit still running.",
+   "currentTask": "S1 audit: QA and design done; waiting on overflow audit, then build fan-out",
+   "lastHeartbeat": "2026-12-07T00:27:00.000Z",
+   "observedAt": "2026-12-07T00:27:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -1005,22 +991,8 @@
    "title": "GT-332 Device Rendering Tester audit",
    "detail": "GT-332 audit (posted by job lead): Device Rendering Tester tracing the dashboard overflow at 1358px.",
    "currentTask": "S1: root-cause the 1358px dashboard overflow from CSS and layout code",
-   "lastHeartbeat": "2026-12-07T00:21:00.000Z",
-   "observedAt": "2026-12-07T00:21:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-qa-tester",
-   "name": "QA Tester",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-332 QA Tester audit",
-   "detail": "GT-332 audit (posted by job lead): QA Tester verifying OAuth error handling and /privacy /terms in code and live.",
-   "currentTask": "S1: verify Major 1 OAuth notice and Major 3 routes in code and live",
-   "lastHeartbeat": "2026-12-07T00:21:00.000Z",
-   "observedAt": "2026-12-07T00:21:00.000Z",
+   "lastHeartbeat": "2026-12-07T00:27:00.000Z",
+   "observedAt": "2026-12-07T00:27:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3055,6 +3027,48 @@
    "category": "routing"
   },
   {
+   "agentId": "team-design-auditor",
+   "name": "Design Auditor",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-332 Design Auditor audit",
+   "detail": "GT-332 audit (posted by job lead): Design Auditor done. Privacy/terms open, fix directions compliant, report filed, 115 lines.",
+   "currentTask": "Done: privacy/terms open, all 3 fix directions COMPLIANT, 2 Major + 2 Minor defects",
+   "lastHeartbeat": "2026-12-07T00:27:00.000Z",
+   "observedAt": "2026-12-07T00:27:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-qa-tester",
+   "name": "QA Tester",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-332 QA Tester audit",
+   "detail": "GT-332 audit (posted by job lead): QA Tester done. Major 1 and Major 3 confirmed still open; report filed, 105 lines.",
+   "currentTask": "Done: Majors 1 and 3 confirmed open, sweep 1 Major + 3 Minor",
+   "lastHeartbeat": "2026-12-07T00:27:00.000Z",
+   "observedAt": "2026-12-07T00:27:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check complete: 0 new lead alerts, 0 rows fetched. Booking feed skipped (HTTP 400 note).",
+   "currentTask": "Lead alert check complete.",
+   "lastHeartbeat": "2026-12-07T00:22:00.000Z",
+   "observedAt": "2026-12-07T00:22:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Team Improvement Cycle",
    "role": "coordinator",
@@ -3067,20 +3081,6 @@
    "observedAt": "2026-12-07T00:21:30.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking feed skipped (HTTP 400).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-07T00:17:30.000Z",
-   "observedAt": "2026-12-07T00:17:30.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-routing-panel-1575",
