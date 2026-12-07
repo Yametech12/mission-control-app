@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-07T05:08:00.000Z",
- "summary": "Improvement cycle 1598 complete: no validation pick available, state re-verified.",
+ "generatedAt": "2026-12-07T05:16:00.000Z",
+ "summary": "Improvement cycle 1599 running.",
  "agents": [
   {
    "agentId": null,
-   "name": "TG session watchdog",
+   "name": "Telegram session watchdog",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "TG session watchdog",
-   "detail": "Blocked: Telegram web needs an action only the user can take. 13 consecutive failures; last success Dec 4, 22:19 UTC.",
+   "title": "Telegram session watchdog",
+   "detail": "Blocked: Telegram Desktop logged out and Telegram Web unverified; 13 consecutive failures, last success Dec 5. Needs user action on web.telegram.org.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-07T04:16:09.000Z",
+   "observedAt": "2026-12-06T23:24:05.000Z",
    "needsUser": true,
-   "category": "Telegram"
+   "category": "Messaging"
   },
   {
    "agentId": null,
@@ -911,6 +911,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1599",
+   "detail": "Cycle 1599 started: tracker re-verification, scoreboard 59/14/6 expected, no routing check due.",
+   "currentTask": "Cycle 1599: re-verify tracker, no validation pick expected",
+   "lastHeartbeat": "2026-12-07T05:16:00.000Z",
+   "observedAt": "2026-12-07T05:16:00.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
   },
   {
    "agentId": "clipp-freecash-clip2",
@@ -2985,30 +2999,16 @@
    "category": "routing"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle",
-   "detail": "Cycle 1598 done: no validation pick, tracker re-verified 59/14/6, deferred set rows 57/59/61/63/64/65; scoreboard unchanged.",
-   "currentTask": "Cycle 1598 filed; next routing check and rule 72 decision point at cycle 1600",
-   "lastHeartbeat": "2026-12-07T05:08:00.000Z",
-   "observedAt": "2026-12-07T05:08:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam team"
-  },
-  {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done: 0 new leads, 0 alerts sent. Booking feed skipped (HTTP 400) but leads feed ran clean.",
+   "detail": "Check complete: 0 new lead alerts, 0 rows fetched. Booking feed skipped (HTTP 400).",
    "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-07T05:07:30.000Z",
-   "observedAt": "2026-12-07T05:07:30.000Z",
+   "lastHeartbeat": "2026-12-07T05:12:30.000Z",
+   "observedAt": "2026-12-07T05:12:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3641,20 +3641,6 @@
    "observedAt": "2026-12-05T06:01:38.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-routing-panel-1395",
-   "name": "Routing check panel 1395",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check panel 1395",
-   "detail": "Panel 1395: Data Engineer 6-1-1, Watcher 6-1-1, Watcher 7-1, Data Engineer 6-1-1, Watcher 7-1.",
-   "currentTask": "Panel picks filed for cycle 1395",
-   "lastHeartbeat": "2026-12-05T05:08:54.000Z",
-   "observedAt": "2026-12-05T05:08:54.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   }
  ]
 }
