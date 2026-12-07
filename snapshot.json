@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-07T03:28:00.000Z",
- "summary": "Improvement cycle 1591 complete: no validation pick, scoreboard unchanged at 59/14/6.",
+ "generatedAt": "2026-12-07T03:35:27.000Z",
+ "summary": "Whop Townhall poster completed: rotation-4 post live in Townhall.",
  "agents": [
   {
    "agentId": null,
@@ -2985,6 +2985,34 @@
    "category": "routing"
   },
   {
+   "agentId": "whop-townhall-posts",
+   "name": "whop-townhall-posts",
+   "role": "poster",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Whop Townhall post (rotation 4)",
+   "detail": "Posted Seller Launch Bundle ($60) text in Ghostname Townhall, verified visible 11:35 AM PHT. Next index 5.",
+   "currentTask": "Done: rotation-4 post live in Townhall",
+   "lastHeartbeat": "2026-12-07T03:35:27.000Z",
+   "observedAt": "2026-12-07T03:35:27.000Z",
+   "needsUser": false,
+   "category": "whop"
+  },
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "No new leads. 0 alerts sent. Booking feed skipped (HTTP 400), leads poll OK.",
+   "currentTask": "Check complete, no new leads",
+   "lastHeartbeat": "2026-12-07T03:32:00.000Z",
+   "observedAt": "2026-12-07T03:32:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Team Improvement Cycle",
    "role": "coordinator",
@@ -2997,20 +3025,6 @@
    "observedAt": "2026-12-07T03:28:00.000Z",
    "needsUser": false,
    "category": "ghostnam team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Lead alert check done: 0 new leads, 0 alerts sent. Booking feed skipped (HTTP 400).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-07T03:27:00.000Z",
-   "observedAt": "2026-12-07T03:27:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-routing-panel-1590",
@@ -3165,20 +3179,6 @@
    "observedAt": "2026-12-06T23:16:35.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "whop-townhall-posts",
-   "name": "whop-townhall-posts",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Whop Townhall post",
-   "detail": "Posted rotation index 3 (Competitor Snapshot $9) in Ghostname Townhall, verified 6:36 AM; next index 4",
-   "currentTask": "Posted rotation index 3 (Competitor Snapshot) to Townhall; next index 4",
-   "lastHeartbeat": "2026-12-06T22:36:21.000Z",
-   "observedAt": "2026-12-06T22:36:21.000Z",
-   "needsUser": false,
-   "category": "whop"
   },
   {
    "agentId": "cse-quick-check-6h",
