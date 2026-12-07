@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-07T01:27:00.000Z",
- "summary": "GT-332 CLOSED: the three Dec 6 audit Majors are fixed and live on production dpl_6NcQ2VZQ14FRVU1iN4PjgZ2kWMvq at sha 3ccc650. Live Verifier re-check PASS, Evidence Auditor PASS. Open owner checks and one decision carried in the delivery.",
+ "generatedAt": "2026-12-07T01:29:45.000Z",
+ "summary": "Ghostname Team improvement cycle 1583 complete, no validation pick available",
  "agents": [
   {
    "agentId": null,
@@ -927,16 +927,30 @@
    "category": "Trading sprint"
   },
   {
+   "agentId": "cse-quick-check-0930",
+   "name": "CSE Quick Check 09:30",
+   "role": "poster",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CSE Quick Check 09:30",
+   "detail": "09:30 Quick Check starting: Analytical C1-A009 built fresh (set numeral 31), poster verified clean, posting to CSE Page.",
+   "currentTask": "Posting Analytical C1-A009 to CSE Page",
+   "lastHeartbeat": "2026-12-07T01:30:00.000Z",
+   "observedAt": "2026-12-07T01:30:00.000Z",
+   "needsUser": false,
+   "category": "cse-reviewer"
+  },
+  {
    "agentId": "clipp-freecash-clip2",
    "name": "Freecash clip 2 builder",
    "role": "coordinator",
    "agentStatus": "waiting",
    "status": "working",
    "title": "Freecash clip 2: RV freestyle",
-   "detail": "QA passed, Lobot preview msg 1183. IG LIVE. TikTok retry scheduled 09:25 PHT, YouTube scheduled 16:05 PHT.",
-   "currentTask": "Waiting on TikTok retry 09:25 PHT and YouTube 16:05 PHT",
-   "lastHeartbeat": "2026-12-07T01:14:00.000Z",
-   "observedAt": "2026-12-07T01:14:00.000Z",
+   "detail": "IG LIVE. TikTok blocked by Uplika creator cap, auto-retry hourly to 21:25 PHT. YouTube scheduled 16:05 PHT.",
+   "currentTask": "TikTok auto-retry hourly until 21:25 PHT; YouTube at 16:05 PHT",
+   "lastHeartbeat": "2026-12-07T01:30:00.000Z",
+   "observedAt": "2026-12-07T01:30:00.000Z",
    "needsUser": false,
    "category": "clipping"
   },
@@ -2999,32 +3013,32 @@
    "category": "routing"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Ghostname Team improvement cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team improvement cycle 1583",
+   "detail": "Cycle 1583 complete: tracker re-verified 59 validated, 14 flagged, 6 unvalidated (deferred set); no routing check due; scoreboard unchanged.",
+   "currentTask": "Cycle 1583 complete: no validation pick, scoreboard unchanged",
+   "lastHeartbeat": "2026-12-07T01:29:45.000Z",
+   "observedAt": "2026-12-07T01:29:45.000Z",
+   "needsUser": false,
+   "category": "ghostnameteam"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki Lead Alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Done: 0 new lead alerts, 0 rows fetched. Booking feed skipped (HTTP 400).",
-   "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-12-07T01:23:00.000Z",
-   "observedAt": "2026-12-07T01:23:00.000Z",
+   "detail": "Lead check done: 0 new lead alerts, 0 rows fetched. Booking feed skipped (HTTP 400 note).",
+   "currentTask": "Lead alert check complete, no new leads",
+   "lastHeartbeat": "2026-12-07T01:27:00.000Z",
+   "observedAt": "2026-12-07T01:27:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1582",
-   "detail": "Cycle 1582 complete: no validation pick, tracker 59/14/6 re-verified, deferred set unchanged, scoreboard unchanged.",
-   "currentTask": "Cycle 1582 complete: no pick, state re-verified and filed",
-   "lastHeartbeat": "2026-12-07T01:09:01.000Z",
-   "observedAt": "2026-12-07T01:09:01.000Z",
-   "needsUser": true,
-   "category": "ghostnameteam"
   },
   {
    "agentId": "team-qa-tester",
@@ -3445,20 +3459,6 @@
    "observedAt": "2026-12-06T02:07:46.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "cse-quick-check-0930",
-   "name": "CSE Quick Check 09:30",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Quick Check 09:30",
-   "detail": "09:30 slot complete. General Information C1-G009, answer B Article III. Page post live, hook comment 14 verified, both group copies live, no removal or flag.",
-   "currentTask": "Done: C1-G009 posted to Page and 2 groups live",
-   "lastHeartbeat": "2026-12-06T01:33:00.000Z",
-   "observedAt": "2026-12-06T01:33:00.000Z",
-   "needsUser": false,
-   "category": "cse-reviewer"
   },
   {
    "agentId": "team-routing-coordinator-1475",
