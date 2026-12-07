@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-12-07T07:37:30.000Z",
- "summary": "Chatsuki lead alert check failed 17 times in a row (URLError timeout).",
+ "generatedAt": "2026-12-07T07:42:30.000Z",
+ "summary": "Chatsuki lead alert check failed 18 times in a row (URLError timeout).",
  "agents": [
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
    "role": "monitor",
    "agentStatus": "error",
    "status": "attention",
    "title": "Chatsuki lead alert check",
-   "detail": "CHECK FAILED (URLError): urlopen error timed out; failcount=17. Leads safe in Supabase, not alerting.",
-   "currentTask": "Check failed; owner alert due (failcount 17)",
-   "lastHeartbeat": "2026-12-07T07:37:30.000Z",
-   "observedAt": "2026-12-07T07:37:30.000Z",
-   "needsUser": false,
+   "detail": "FAILED 18x in a row: URLError timed out. Leads safe in Supabase, alerts not sending.",
+   "currentTask": "Check failed: URLError timed out, failcount 18",
+   "lastHeartbeat": "2026-12-07T07:42:30.000Z",
+   "observedAt": "2026-12-07T07:42:30.000Z",
+   "needsUser": true,
    "category": "chatsuki"
   },
   {
