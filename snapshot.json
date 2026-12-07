@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-07T02:07:51.000Z",
- "summary": "Cycle 1585 running: 289th routing check, 5 fresh legs, panel voting.",
+ "generatedAt": "2026-12-07T02:14:22.000Z",
+ "summary": "Routing panel cycle 1585 done: Data Engineer wins RC-T1, RC-T2, RC-T3; Watcher wins RC-T4; Page Operator wins RC-T5. Picks filed in panel-picks.md.",
  "agents": [
   {
    "agentId": null,
@@ -3014,15 +3014,15 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
+   "name": "Chatsuki Lead Alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, 0 new leads, 0 alerts sent. Booking feed skipped (HTTP 400 note).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-07T02:07:00.000Z",
-   "observedAt": "2026-12-07T02:07:00.000Z",
+   "detail": "Check done, exit 0: 0 new leads, 0 rows fetched, no alerts sent",
+   "currentTask": "Lead check complete, no new leads",
+   "lastHeartbeat": "2026-12-07T02:12:00.000Z",
+   "observedAt": "2026-12-07T02:12:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
