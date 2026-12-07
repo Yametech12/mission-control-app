@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-07T05:22:00.000Z",
- "summary": "Chatsuki lead alert check complete: no new leads.",
+ "generatedAt": "2026-12-07T05:47:30.000Z",
+ "summary": "Chatsuki lead alert check failed 4th time in a row (URLError timeout); leads safe in Supabase, not alerting.",
  "agents": [
+  {
+   "agentId": "chatsuki-lead-alert",
+   "name": "chatsuki-lead-alert",
+   "role": "monitor",
+   "agentStatus": "error",
+   "status": "attention",
+   "title": "Chatsuki lead alert check",
+   "detail": "Check FAILED 4th time in a row: URLError timed out. No new-lead alerts sent; leads still safe in Supabase.",
+   "currentTask": "Check failed; owner alert due (failcount 4)",
+   "lastHeartbeat": "2026-12-07T05:47:30.000Z",
+   "observedAt": "2026-12-07T05:47:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
   {
    "agentId": null,
    "name": "Telegram session watchdog",
@@ -2985,32 +2999,32 @@
    "category": "routing"
   },
   {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check complete: 0 new lead alerts, 0 rows fetched. Booking feed skipped (HTTP 400).",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-07T05:22:00.000Z",
-   "observedAt": "2026-12-07T05:22:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
    "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
+   "name": "Team Improvement Cycle",
    "role": "coordinator",
    "agentStatus": "offline",
    "status": "completed",
-   "title": "Ghostname Team improvement cycle 1599",
-   "detail": "Cycle 1599 done: no validation pick; tracker re-verified 59 validated, 14 flagged, 6 unvalidated (deferred set). Scoreboard unchanged.",
-   "currentTask": "Cycle 1599 complete: no validation pick, tracker re-verified",
-   "lastHeartbeat": "2026-12-07T05:17:10.000Z",
-   "observedAt": "2026-12-07T05:17:10.000Z",
+   "title": "Ghostname Team improvement cycle",
+   "detail": "Cycle 1601 complete: no validation pick available, scoreboard unchanged at 59 validated, 14 flagged, 6 unvalidated (deferred set). Next routing check at cycle 1605.",
+   "currentTask": "Cycle 1601 filed",
+   "lastHeartbeat": "2026-12-07T05:47:00.000Z",
+   "observedAt": "2026-12-07T05:47:00.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
+  },
+  {
+   "agentId": "team-routing-panel-1600",
+   "name": "Routing panel cycle 1600",
+   "role": "researcher",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Routing panel cycle 1600",
+   "detail": "Routing panel cycle 1600 done (posted by the panel itself): 5 of 5, Data Engineer 15 of 24 on cycle-publish legs.",
+   "currentTask": "Panel done: 5 of 5, Data Engineer 15 of 24",
+   "lastHeartbeat": "2026-12-07T05:30:13.000Z",
+   "observedAt": "2026-12-07T05:31:24.000Z",
+   "needsUser": false,
+   "category": "team-improvement"
   },
   {
    "agentId": "cse-qc-reel-1215",
