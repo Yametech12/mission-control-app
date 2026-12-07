@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-07T04:57:14.000Z",
- "summary": "Ghostname Team improvement cycle 1597 complete: no validation pick available, tracker re-verified 59/14/6, scoreboard unchanged.",
+ "generatedAt": "2026-12-07T05:06:30.000Z",
+ "summary": "Improvement cycle 1598 running.",
  "agents": [
   {
    "agentId": null,
@@ -911,6 +911,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team Improvement Cycle",
+   "detail": "Cycle 1598 started: tracker re-verification in progress, scoreboard 59/14/6 expected.",
+   "currentTask": "Cycle 1598: verifying tracker state, no validation pick expected",
+   "lastHeartbeat": "2026-12-07T05:06:30.000Z",
+   "observedAt": "2026-12-07T05:06:30.000Z",
+   "needsUser": false,
+   "category": "ghostnam team"
   },
   {
    "agentId": "clipp-freecash-clip2",
@@ -2985,30 +2999,16 @@
    "category": "routing"
   },
   {
-   "agentId": "team-improvement-cycle",
-   "name": "Team improvement cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1597",
-   "detail": "Cycle 1597 complete: no validation pick; tracker re-verified 59 validated, 14 flagged, 6 unvalidated (deferred set); scoreboard unchanged.",
-   "currentTask": "Cycle 1597 complete: state re-verified and filed",
-   "lastHeartbeat": "2026-12-07T04:57:14.000Z",
-   "observedAt": "2026-12-07T04:57:14.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0. 0 new lead alerts, 0 rows fetched. Booking feed skipped (HTTP 400).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-07T04:57:00.000Z",
-   "observedAt": "2026-12-07T04:57:00.000Z",
+   "detail": "Done: 0 new lead alert(s), 0 rows fetched. Booking feed skipped (HTTP 400).",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-12-07T05:02:30.000Z",
+   "observedAt": "2026-12-07T05:02:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3655,48 +3655,6 @@
    "observedAt": "2026-12-05T05:08:54.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "gt-325-security",
-   "name": "gt-325-security",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-325 Chatsuki security sweep",
-   "detail": "Complete. HEAD f9c2f93. 0 Blocker, 0 Major, 4 Minor, 3 Nit. Verdict: safe to keep selling today. GT-324 agent API flagged for re-sweep once it lands.",
-   "currentTask": "Sweep complete, report filed",
-   "lastHeartbeat": "2026-12-05T05:02:00.000Z",
-   "observedAt": "2026-12-05T05:02:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-326-agent-security",
-   "name": "cyber-security",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-326 Chatsuki agent API security re-sweep",
-   "detail": "Completed: 0 Blocker, 0 Major, 2 Minor, 4 Nit. 021 safe after 019; first key safe after 021 if keys are generated, not chosen.",
-   "currentTask": "Re-sweep complete, report filed",
-   "lastHeartbeat": "2026-12-05T05:01:27.000Z",
-   "observedAt": "2026-12-05T05:01:27.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-324-agent-api",
-   "name": "gt-324-agent-api",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-324 Chatsuki Agent API + MCP",
-   "detail": "Done: API and MCP deployed (dpl_EaAQs1BrpjsUPVDFCQaNCbMHFLnv READY), tests 440/440, live smoke green. Activates with a real key after the owner applies SQL 021.",
-   "currentTask": "Complete",
-   "lastHeartbeat": "2026-12-05T04:57:57.000Z",
-   "observedAt": "2026-12-05T04:57:57.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   }
  ]
 }
