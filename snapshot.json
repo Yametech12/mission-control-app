@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-07T01:12:00.000Z",
- "summary": "Chatsuki lead alert check: 0 new leads, 0 alerts sent.",
+ "generatedAt": "2026-12-07T01:24:00.000Z",
+ "summary": "GT-332: Live Verifier re-check PASS on dpl_6NcQ2VZQ14FRVU1iN4PjgZ2kWMvq (sha 3ccc650). The /api gate answers 401 JSON, the fallback and the pages are intact. Evidence Auditor is grading the decisive claims; hygiene gate and delivery follow its grade.",
  "agents": [
+  {
+   "agentId": null,
+   "name": "Ghostname Team improvement cycle",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Ghostname Team improvement cycle",
+   "detail": "Cycle 1582 completed; validation is paused on the deferred set until the owner decides. 59 validated, 14 flagged, 6 unvalidated.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-07T01:15:56.000Z",
+   "needsUser": true,
+   "category": "Team improvement"
+  },
   {
    "agentId": null,
    "name": "TG session watchdog",
@@ -9,26 +23,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "TG session watchdog",
-   "detail": "Blocked: 13 consecutive failures, last success Dec 5. Paused because web.telegram.org needs an action only the user can take.",
+   "detail": "13 consecutive failures; Telegram Desktop logged out and Web unverified, blocked on web.telegram.org action only the user can take. Last success Dec 4.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-07T00:16:20.000Z",
+   "observedAt": "2026-12-06T23:24:05.000Z",
    "needsUser": true,
-   "category": "Telegram"
-  },
-  {
-   "agentId": null,
-   "name": "Zulti Monday promo code check",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Zulti Monday promo code check",
-   "detail": "4 consecutive failures; last run Nov 30 failed with no recorded reason, last success Nov 4. Next run due Mon 09:00 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-07T00:16:20.000Z",
-   "needsUser": false,
-   "category": "Zulti"
+   "category": "Monitoring"
   },
   {
    "agentId": null,
@@ -939,20 +939,6 @@
    "observedAt": "2026-12-07T01:14:00.000Z",
    "needsUser": false,
    "category": "clipping"
-  },
-  {
-   "agentId": "team-lead-gt332",
-   "name": "Coordinator",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-332 Chatsuki improvement",
-   "detail": "Production live: dpl_82wWSKqcragfF7RxC8FoKyPh2yom READY, alias chatsuki.vercel.app, /privacy and /terms 200. Live Verifier running.",
-   "currentTask": "Deployed to production at dpl_82wWSKqcragfF7RxC8FoKyPh2yom; Live Verifier running with the /api gate",
-   "lastHeartbeat": "2026-12-07T01:05:00.000Z",
-   "observedAt": "2026-12-07T01:05:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-live-verifier",
@@ -3021,8 +3007,8 @@
    "title": "Chatsuki lead alert check",
    "detail": "Lead check done: 0 new leads, 0 alerts sent. Booking feed skipped (HTTP 400).",
    "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-07T01:12:00.000Z",
-   "observedAt": "2026-12-07T01:12:00.000Z",
+   "lastHeartbeat": "2026-12-07T01:17:30.000Z",
+   "observedAt": "2026-12-07T01:17:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
