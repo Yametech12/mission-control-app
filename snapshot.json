@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-07T00:16:20.000Z",
- "summary": "1 Ghostname cycle running; TG session watchdog blocked on a user action and Zulti promo failed 4 times; lead, feed, bridge and PAGCOR checks completed; CSE slots and keep-alives scheduled. No artifact builds or workflow runs active.",
+ "generatedAt": "2026-12-07T00:21:00.000Z",
+ "summary": "GT-332 Chatsuki improvement started: S1 audit of the 3 Dec 6 audit Majors against code and live site.",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,62 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-lead-gt332",
+   "name": "GT-332 job lead",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-332 Chatsuki improvement",
+   "detail": "GT-332 Chatsuki improvement started: S1 audit of the 3 Dec 6 Majors (OAuth notice, 1358px overflow, /privacy /terms 404) against code and live site.",
+   "currentTask": "S1 audit fan-out: verifying the 3 Dec 6 audit Majors",
+   "lastHeartbeat": "2026-12-07T00:21:00.000Z",
+   "observedAt": "2026-12-07T00:21:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-design-auditor",
+   "name": "Design Auditor",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-332 Design Auditor audit",
+   "detail": "GT-332 audit (posted by job lead): Design Auditor verifying privacy/terms pages and Still Space rules for fixes.",
+   "currentTask": "S1: verify /privacy /terms status and Still Space compliance of fix directions",
+   "lastHeartbeat": "2026-12-07T00:21:00.000Z",
+   "observedAt": "2026-12-07T00:21:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-device-rendering-tester",
+   "name": "Device and Rendering Tester",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-332 Device Rendering Tester audit",
+   "detail": "GT-332 audit (posted by job lead): Device Rendering Tester tracing the dashboard overflow at 1358px.",
+   "currentTask": "S1: root-cause the 1358px dashboard overflow from CSS and layout code",
+   "lastHeartbeat": "2026-12-07T00:21:00.000Z",
+   "observedAt": "2026-12-07T00:21:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-qa-tester",
+   "name": "QA Tester",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-332 QA Tester audit",
+   "detail": "GT-332 audit (posted by job lead): QA Tester verifying OAuth error handling and /privacy /terms in code and live.",
+   "currentTask": "S1: verify Major 1 OAuth notice and Major 3 routes in code and live",
+   "lastHeartbeat": "2026-12-07T00:21:00.000Z",
+   "observedAt": "2026-12-07T00:21:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "8ec873c5-160d-4112-bab4-5036f4fd1091",
@@ -2999,32 +3055,32 @@
    "category": "routing"
   },
   {
+   "agentId": "team-improvement-cycle",
+   "name": "Team Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Ghostname Team validation cycle 1579",
+   "detail": "Cycle 1579 complete: no validation pick, tracker 59/14/6 verified, deferred set only, no routing check due.",
+   "currentTask": "Cycle 1579 complete: no validation pick, scoreboard 59/14/6",
+   "lastHeartbeat": "2026-12-07T00:21:30.000Z",
+   "observedAt": "2026-12-07T00:21:30.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
    "agentId": "chatsuki-lead-alert",
    "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, 0 new leads, no alerts sent. Booking feed skipped (HTTP 400).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-07T00:12:00.000Z",
-   "observedAt": "2026-12-07T00:12:00.000Z",
+   "detail": "Check ran clean: 0 new leads, 0 alerts sent. Booking feed skipped (HTTP 400).",
+   "currentTask": "Lead alert check complete",
+   "lastHeartbeat": "2026-12-07T00:17:30.000Z",
+   "observedAt": "2026-12-07T00:17:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Ghostname Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team Improvement Cycle",
-   "detail": "Cycle 1578 done: no validation pick, tracker re-verified 59/14/6, deferred set unchanged, no routing check due.",
-   "currentTask": "Cycle 1578 complete: no validation pick, scoreboard 59/14/6",
-   "lastHeartbeat": "2026-12-06T23:59:31.000Z",
-   "observedAt": "2026-12-06T23:59:31.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   },
   {
    "agentId": "team-routing-panel-1575",
