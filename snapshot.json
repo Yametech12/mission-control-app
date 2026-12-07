@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-07T03:35:27.000Z",
- "summary": "Whop Townhall poster completed: rotation-4 post live in Townhall.",
+ "generatedAt": "2026-12-07T03:37:00.000Z",
+ "summary": "Chatsuki lead alert check done: no new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2985,6 +2985,20 @@
    "category": "routing"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki lead alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki lead alert check",
+   "detail": "No new leads. 0 alerts sent. Booking feed skipped (HTTP 400 note, exit 0).",
+   "currentTask": "Check complete",
+   "lastHeartbeat": "2026-12-07T03:37:00.000Z",
+   "observedAt": "2026-12-07T03:37:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "whop-townhall-posts",
    "name": "whop-townhall-posts",
    "role": "poster",
@@ -2997,20 +3011,6 @@
    "observedAt": "2026-12-07T03:35:27.000Z",
    "needsUser": false,
    "category": "whop"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "No new leads. 0 alerts sent. Booking feed skipped (HTTP 400), leads poll OK.",
-   "currentTask": "Check complete, no new leads",
-   "lastHeartbeat": "2026-12-07T03:32:00.000Z",
-   "observedAt": "2026-12-07T03:32:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-improvement-cycle",
