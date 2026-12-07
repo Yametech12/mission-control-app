@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-07T03:20:00.000Z",
- "summary": "Cycle 1590 complete: 290th routing check 5 of 5, rule 72 decision point answered.",
+ "generatedAt": "2026-12-07T03:22:03.000Z",
+ "summary": "Chatsuki lead alert check completed: 0 new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2985,6 +2985,20 @@
    "category": "routing"
   },
   {
+   "agentId": "chatsuki-lead-alert",
+   "name": "Chatsuki Lead Alert",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki Lead Alert Check",
+   "detail": "Lead alert check done: 0 new leads, 0 alerts sent. Booking feed skipped (HTTP 400).",
+   "currentTask": "Lead alert check complete, 0 new leads",
+   "lastHeartbeat": "2026-12-07T03:22:03.000Z",
+   "observedAt": "2026-12-07T03:22:03.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-improvement-cycle",
    "name": "Ghostname Team improvement cycle",
    "role": "coordinator",
@@ -3011,20 +3025,6 @@
    "observedAt": "2026-12-07T03:18:54.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done 11:17 PHT: 0 new leads, 0 alerts sent. Booking feed skipped (HTTP 400), leads feed OK.",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-07T03:17:00.000Z",
-   "observedAt": "2026-12-07T03:17:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "cse-quick-check-0930",
@@ -3697,20 +3697,6 @@
    "observedAt": "2026-12-05T04:57:57.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-routing-panel",
-   "name": "Routing check panel (8 division leads)",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check panel cycle 1385",
-   "detail": "Panel item posted by job lead. Panel votes: Watcher 6-1-1, Data Engineer 5-2-1, Systems Builder 5-2-1, Watcher 6-2, Watcher 7-1.",
-   "currentTask": "Cycle 1385 panel voting complete",
-   "lastHeartbeat": "2026-12-05T03:18:56.000Z",
-   "observedAt": "2026-12-05T03:21:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
