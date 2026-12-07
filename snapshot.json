@@ -1,20 +1,76 @@
 {
- "generatedAt": "2026-12-07T15:18:00.000Z",
- "summary": "1 run active, 3 CSE slots failed on the VM egress outage, Mission Control feed failing repeatedly, and the remaining enabled schedules are on track for their next runs.",
+ "generatedAt": "2026-12-07T17:16:08.000Z",
+ "summary": "17 verified items: 1 run active (TG session watch), 4 attention items from failed CSE, outreach and backup runs, plus scheduled CSE, OJT, keep-alive and promo work. No artifact builds or workflow runs were active.",
  "agents": [
   {
    "agentId": null,
-   "name": "Mission Control feed publish",
+   "name": "CSE Quick Check afternoon 16:00",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Mission Control feed publish",
-   "detail": "12 consecutive failures; latest run fetched the dashboard but the GitHub snapshot publish timed out on the Dec 7 VM egress outage. Retries every 5 min.",
+   "title": "CSE Quick Check afternoon 16:00",
+   "detail": "Last run Dec 7 failed with no recorded reason; last success Dec 6. Next run Dec 8 16:00 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-07T15:14:16.000Z",
+   "observedAt": "2026-12-07T17:16:08.000Z",
    "needsUser": false,
-   "category": "Mission Control"
+   "category": "CSE Reviewer"
+  },
+  {
+   "agentId": null,
+   "name": "CSE conversion slot evening 19:30",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE conversion slot evening 19:30",
+   "detail": "Last run Dec 7 failed with no recorded reason; last success Dec 6. Next run Dec 8 19:30 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-07T17:16:08.000Z",
+   "needsUser": false,
+   "category": "CSE Reviewer"
+  },
+  {
+   "agentId": null,
+   "name": "CSE group outreach",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE group outreach",
+   "detail": "Last run Dec 7 failed with no recorded reason; last success Dec 4. Next run Dec 10 17:53 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-07T17:16:08.000Z",
+   "needsUser": false,
+   "category": "CSE Reviewer"
+  },
+  {
+   "agentId": null,
+   "name": "Memory daily backup to Google Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "Last run Dec 7 23:30 PHT failed with no recorded reason; last success Dec 6. Next run Dec 8 23:30 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-07T17:16:08.000Z",
+   "needsUser": false,
+   "category": "Backup"
+  },
+  {
+   "agentId": null,
+   "name": "Mission Control feed publish failing",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Mission Control feed publish failing",
+   "detail": "6 consecutive failures; latest 00:11 PHT Dec 8 failed at the GitHub snapshot PUT (context deadline exceeded). VM egress outage persists; job retries every 5 min.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-07T16:16:17.000Z",
+   "needsUser": false,
+   "category": "Mission Control feed"
   },
   {
    "agentId": null,
@@ -31,20 +87,6 @@
    "category": "Chatsuki leads"
   },
   {
-   "agentId": null,
-   "name": "CSE evening slot 19:30",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE evening slot 19:30",
-   "detail": "Dec 7 evening slot blocked: answer drops and free-sample post not published; Graph API unreachable in VM egress outage. Carries to Dec 8 06:30 catch-up.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-07T12:02:23.000Z",
-   "needsUser": false,
-   "category": "CSE Reviewer"
-  },
-  {
    "agentId": "cse-qc-evening-1930",
    "name": "CSE Evening 19:30",
    "role": "poster",
@@ -57,20 +99,6 @@
    "observedAt": "2026-12-07T12:01:58.000Z",
    "needsUser": false,
    "category": "cse"
-  },
-  {
-   "agentId": null,
-   "name": "CSE group outreach",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE group outreach",
-   "detail": "Dec 7 scan finished with incomplete coverage in 3 high-volume groups; no seeker found, but a seeker may have been missed. Next scan Dec 10.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-07T11:36:52.000Z",
-   "needsUser": false,
-   "category": "CSE Reviewer"
   },
   {
    "agentId": "chatsuki-lead-alert",
@@ -141,20 +169,6 @@
    "observedAt": "2026-12-07T09:47:00.000Z",
    "needsUser": false,
    "category": "cse"
-  },
-  {
-   "agentId": null,
-   "name": "CSE Quick Check afternoon 16:00",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE Quick Check afternoon 16:00",
-   "detail": "Dec 7 16:00 slot incomplete: poster built but posting blocked by Graph API outage and browser jam; answer drop carries to Dec 8 06:30.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-07T09:46:49.000Z",
-   "needsUser": false,
-   "category": "CSE Reviewer"
   },
   {
    "agentId": null,
@@ -3739,34 +3753,6 @@
    "observedAt": "2026-12-05T18:03:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-routing-panel-1445",
-   "name": "routing-panel-1445",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing panel cycle 1445",
-   "detail": "Routing panel 1445 done: RC-T1 Data Engineer 6-1-1, RC-T2 Data Engineer 6-1-1, RC-T3 Watcher 5-1-1-1, RC-T4 Watcher 5-1-1-1, RC-T5 Watcher 6-1-1.",
-   "currentTask": "Panel picks filed to panel-picks.md",
-   "lastHeartbeat": "2026-12-05T17:00:30.000Z",
-   "observedAt": "2026-12-05T17:00:30.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "routing-panel-1440",
-   "name": "Routing Panel 1440",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing panel 1440",
-   "detail": "Routing panel 1440 complete: Data Engineer 6-1-1 x2, Watcher 6-1-1 x2, Knowledge Manager 6-1-1. Posted by cycle lead.",
-   "currentTask": "Panel voting complete: 5 of 5 matches",
-   "lastHeartbeat": "2026-12-05T15:45:48.000Z",
-   "observedAt": "2026-12-05T15:52:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam team"
   }
  ]
 }
