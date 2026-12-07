@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-07T00:57:00.000Z",
- "summary": "GT-332 deploy blocked by Vercel 400 invalid_rewrite on the lookahead pattern; fallback revised to the documented SPA catch-all at a4a3931, suite 454/454. Scoped Fresh-Eye re-check running before the deploy retry.",
+ "generatedAt": "2026-12-07T01:02:30.000Z",
+ "summary": "Lead alert check ok: 0 new leads, 0 rows fetched. Booking feed skipped (HTTP 400).",
  "agents": [
   {
    "agentId": null,
@@ -85,20 +85,6 @@
    "observedAt": "2026-12-05T01:11:08.000Z",
    "needsUser": false,
    "category": "Trading"
-  },
-  {
-   "agentId": null,
-   "name": "Chatsuki Manus keep-alive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki Manus keep-alive",
-   "detail": "Blocked: owner browser unavailable, the 685th consecutive blocked run; no Manus thread was read and queue item 2 remains unfinished.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-05T00:59:43.000Z",
-   "needsUser": true,
-   "category": "Chatsuki"
   },
   {
    "agentId": "gt-300-coordinator",
@@ -3039,20 +3025,6 @@
    "observedAt": "2026-12-07T12:23:30.000Z",
    "needsUser": false,
    "category": "routing"
-  },
-  {
-   "agentId": "chatsuki-lead-alert",
-   "name": "chatsuki-lead-alert",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new leads, 0 alerts sent. Booking feed skipped (HTTP 400).",
-   "currentTask": "Chatsuki lead alert check complete",
-   "lastHeartbeat": "2026-12-07T00:58:00.000Z",
-   "observedAt": "2026-12-07T00:58:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-qa-tester",
