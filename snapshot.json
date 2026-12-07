@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-07T03:37:00.000Z",
- "summary": "Chatsuki lead alert check done: no new leads.",
+ "generatedAt": "2026-12-07T03:46:32.000Z",
+ "summary": "Improvement cycle 1592 in progress.",
  "agents": [
   {
    "agentId": null,
@@ -911,6 +911,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-improvement-cycle",
+   "name": "Improvement Cycle",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Ghostname Team improvement cycle 1592",
+   "detail": "Cycle 1592 running: no validation pick available, tracker re-verification in progress.",
+   "currentTask": "Cycle 1592: re-verify tracker and standing observations",
+   "lastHeartbeat": "2026-12-07T03:46:32.000Z",
+   "observedAt": "2026-12-07T03:46:32.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   },
   {
    "agentId": "clipp-freecash-clip2",
@@ -2986,15 +3000,15 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "No new leads. 0 alerts sent. Booking feed skipped (HTTP 400 note, exit 0).",
-   "currentTask": "Check complete",
-   "lastHeartbeat": "2026-12-07T03:37:00.000Z",
-   "observedAt": "2026-12-07T03:37:00.000Z",
+   "detail": "11:41 run done: 0 new leads, 0 alerts sent. Booking feed skipped (HTTP 400), lead feed OK.",
+   "currentTask": "Chatsuki lead alert check complete",
+   "lastHeartbeat": "2026-12-07T03:42:00.000Z",
+   "observedAt": "2026-12-07T03:42:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3011,20 +3025,6 @@
    "observedAt": "2026-12-07T03:35:27.000Z",
    "needsUser": false,
    "category": "whop"
-  },
-  {
-   "agentId": "team-improvement-cycle",
-   "name": "Team Improvement Cycle",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Ghostname Team improvement cycle 1591",
-   "detail": "Cycle 1591 complete: no validation pick available, tracker re-verified 59/14/6, no routing check due, scoreboard unchanged.",
-   "currentTask": "Cycle 1591 complete: no validation pick, scoreboard 59/14/6",
-   "lastHeartbeat": "2026-12-07T03:28:00.000Z",
-   "observedAt": "2026-12-07T03:28:00.000Z",
-   "needsUser": false,
-   "category": "ghostnam team"
   },
   {
    "agentId": "team-routing-panel-1590",
