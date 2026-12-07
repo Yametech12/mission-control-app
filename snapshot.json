@@ -1,34 +1,76 @@
 {
- "generatedAt": "2026-12-07T19:16:20.000Z",
- "summary": "14 items verified at 03:16 PHT Dec 8: 2 running, 6 completed, 2 scheduled, 4 attention. Dec 7 CSE evening slots failed on VM egress outage; Whop post succeeded. Silent feed job excluded per task.",
+ "generatedAt": "2026-12-07T21:17:00.000Z",
+ "summary": "1 working, 3 completed, 10 scheduled, 5 attention. The attention items trace to the Dec 7-8 VM egress outage. No artifact builds or workflow runs are active.",
  "agents": [
   {
    "agentId": null,
-   "name": "Mission Control feed publish failing",
+   "name": "CSE Quick Check afternoon 16:00",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Mission Control feed publish failing",
-   "detail": "6 consecutive failures; latest 00:11 PHT Dec 8 failed at the GitHub snapshot PUT (context deadline exceeded). VM egress outage persists; job retries every 5 min.",
+   "title": "CSE Quick Check afternoon 16:00",
+   "detail": "Dec 7 16:00 slot failed (last success Dec 6); Dec 7 evening CSE slots failed amid the VM egress outage. Next run today 16:00 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-07T16:16:17.000Z",
+   "observedAt": "2026-12-07T21:16:29.000Z",
    "needsUser": false,
-   "category": "Mission Control feed"
+   "category": "CSE Reviewer"
   },
   {
    "agentId": null,
-   "name": "Memory daily backup to Drive",
+   "name": "CSE conversion slot evening 19:30",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Memory daily backup to Drive",
-   "detail": "Dec 7 23:30 backup failed: Drive upload failed twice while VM egress was down. Local memory files are safe; next attempt tonight 23:30.",
+   "title": "CSE conversion slot evening 19:30",
+   "detail": "Dec 7 19:30 slot failed (last success Dec 6); evening CSE slots failed amid the VM egress outage. Next run today 19:30 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-07T15:30:16.000Z",
+   "observedAt": "2026-12-07T21:16:29.000Z",
    "needsUser": false,
-   "category": "Memory backup"
+   "category": "CSE Reviewer"
+  },
+  {
+   "agentId": null,
+   "name": "Memory daily backup to Google Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "Dec 7 23:30 PHT run failed (last success Dec 6); Drive uploads were still blocked by the VM egress outage. Retries tonight 23:30 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-07T21:16:29.000Z",
+   "needsUser": false,
+   "category": "Backup"
+  },
+  {
+   "agentId": null,
+   "name": "CSE group outreach",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE group outreach",
+   "detail": "Dec 7 19:36 PHT run failed (last success Dec 4). Next run Thu Dec 10 17:53 PHT; replies to reviewer seekers, one run per 3 days.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-07T21:16:29.000Z",
+   "needsUser": false,
+   "category": "CSE Reviewer"
+  },
+  {
+   "agentId": null,
+   "name": "Mission Control feed publish",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Mission Control feed publish",
+   "detail": "12 consecutive failures; latest 05:11 PHT run fetched the feed (3,817 items) but the GitHub publish timed out on dead VM egress. Retries every 5 min.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-07T21:16:17.000Z",
+   "needsUser": false,
+   "category": "Publishing"
   },
   {
    "agentId": null,
@@ -45,20 +87,6 @@
    "category": "Chatsuki leads"
   },
   {
-   "agentId": null,
-   "name": "CSE evening slot 19:30",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE evening slot 19:30",
-   "detail": "Dec 7 19:30 run blocked: answer drops for C1-A004 and C1-G010 plus free-sample post not published. VM egress outage; run report says Facebook reconnect is an owner step.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-07T12:02:23.000Z",
-   "needsUser": true,
-   "category": "CSE Quick Check"
-  },
-  {
    "agentId": "cse-qc-evening-1930",
    "name": "CSE Evening 19:30",
    "role": "poster",
@@ -71,20 +99,6 @@
    "observedAt": "2026-12-07T12:01:58.000Z",
    "needsUser": false,
    "category": "cse"
-  },
-  {
-   "agentId": null,
-   "name": "CSE group outreach",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE group outreach",
-   "detail": "Dec 7 run failed with incomplete coverage in 3 high-volume groups; only newest posts scanned, 0 replies posted. A seeker may have been missed; next run Thu Dec 10 17:53.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-07T11:36:52.000Z",
-   "needsUser": false,
-   "category": "CSE outreach"
   },
   {
    "agentId": "chatsuki-lead-alert",
@@ -155,20 +169,6 @@
    "observedAt": "2026-12-07T09:47:00.000Z",
    "needsUser": false,
    "category": "cse"
-  },
-  {
-   "agentId": null,
-   "name": "CSE Quick Check 16:00",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE Quick Check 16:00",
-   "detail": "Dec 7 16:00 run failed: C1-G010 poster built and verified, but posting stopped by Graph API egress outage and jammed browser. Post carries to retry; next run today 16:00.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-07T09:46:49.000Z",
-   "needsUser": false,
-   "category": "CSE Quick Check"
   },
   {
    "agentId": null,
@@ -1051,20 +1051,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "cse-page-comment-watch",
-   "name": "cse-page-comment-watch",
-   "role": "monitor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "CSE Page comment watch",
-   "detail": "Comment watch started: checking CSE Page posts from the last 7 days for new genuine comments.",
-   "currentTask": "Checking CSE Page posts Dec 1-8 for new comments",
-   "lastHeartbeat": "2026-12-07T18:35:00.000Z",
-   "observedAt": "2026-12-07T18:35:00.000Z",
-   "needsUser": false,
-   "category": "cse-reviewer"
   },
   {
    "agentId": "clipp-freecash-clip2",
@@ -3153,6 +3139,62 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "4d7c414b-4dbb-4fcf-a122-e8d0709a2918",
+   "name": "CSE comment watcher",
+   "role": "monitor",
+   "agentStatus": "idle",
+   "status": "completed",
+   "title": "CSE Page comment watch",
+   "detail": "04:54 PHT run succeeded; one new genuine comment found and handled across Dec 2-8 posts and group shares. Next check 08:32 PHT.",
+   "currentTask": "CSE Page comment watch, Dec 2-8 posts",
+   "lastHeartbeat": "2026-12-07T20:53:41.000Z",
+   "observedAt": "2026-12-07T21:16:17.000Z",
+   "needsUser": false,
+   "category": "CSE Reviewer"
+  },
+  {
+   "agentId": "60755c84-85f4-4348-9f09-4633b2eedce3",
+   "name": "Whop Townhall poster",
+   "role": "poster",
+   "agentStatus": "idle",
+   "status": "completed",
+   "title": "Whop Townhall posts",
+   "detail": "03:13 PHT run succeeded; Townhall message posted in the Ghostname Whop after an earlier browser window failed to open tabs.",
+   "currentTask": "Post Townhall message for Ghostname Whop",
+   "lastHeartbeat": "2026-12-07T19:13:07.000Z",
+   "observedAt": "2026-12-07T21:16:17.000Z",
+   "needsUser": false,
+   "category": "Community"
+  },
+  {
+   "agentId": "e4f763a5-ed40-4f34-8250-936b8796c9d0",
+   "name": "Freecash clip submitter",
+   "role": "poster",
+   "agentStatus": "idle",
+   "status": "completed",
+   "title": "Freecash clip submitted to Clipster",
+   "detail": "YouTube post submitted to the Freecash Christmas Express clipping campaign as ryuvibes; account was already signed in, no sign-in step needed.",
+   "currentTask": "Submit Freecash YouTube post to Clipster",
+   "lastHeartbeat": "2026-12-07T18:00:22.000Z",
+   "observedAt": "2026-12-07T21:16:17.000Z",
+   "needsUser": false,
+   "category": "Clipping"
+  },
+  {
+   "agentId": "cse-page-comment-watch",
+   "name": "cse-page-comment-watch",
+   "role": "monitor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CSE Page comment watch",
+   "detail": "Comment watch done: 30 Page posts Dec 2-8 checked, 1 new comment Loved and replied to, no payment claims or order intent. Dec 1 unchecked, next run.",
+   "currentTask": "Run complete: 1 new comment handled (Ritch Momo Consuegra)",
+   "lastHeartbeat": "2026-12-07T20:55:00.000Z",
+   "observedAt": "2026-12-07T20:55:00.000Z",
+   "needsUser": false,
+   "category": "cse-reviewer"
+  },
+  {
    "agentId": "whop-townhall-posts",
    "name": "whop-townhall-posts",
    "role": "poster",
@@ -3711,34 +3753,6 @@
    "observedAt": "2026-12-05T23:41:40.000Z",
    "needsUser": false,
    "category": "ghostnam team"
-  },
-  {
-   "agentId": "routing-panel-1465",
-   "name": "Routing Panel 1465",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing Panel 1465",
-   "detail": "Panel done: Data Engineer won RC-T1 (5-2-1) and RC-T2 (6-1-1); Watcher won RC-T3 (6-1-1), RC-T4 (7-1), RC-T5 (5-2-1).",
-   "currentTask": "Panel picks filed for RC-T1 to RC-T5",
-   "lastHeartbeat": "2026-12-05T21:03:00.000Z",
-   "observedAt": "2026-12-05T21:03:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-routing-panel-1460",
-   "name": "Routing Panel 1460",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing Panel 1460",
-   "detail": "Routing panel 1460 done: Data Engineer for RC-T1 and RC-T2, Watcher for RC-T3, RC-T4 and RC-T5. Picks filed to panel-picks.md.",
-   "currentTask": "Panel picks filed for RC-T1 to RC-T5",
-   "lastHeartbeat": "2026-12-05T20:08:31.000Z",
-   "observedAt": "2026-12-05T20:08:31.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   }
  ]
 }
