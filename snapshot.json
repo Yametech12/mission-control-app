@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-07T05:57:00.000Z",
- "summary": "Chatsuki lead alert check complete: 0 new leads.",
+ "generatedAt": "2026-12-07T06:02:00.000Z",
+ "summary": "Chatsuki lead alert check done: no new leads.",
  "agents": [
   {
    "agentId": null,
@@ -2986,15 +2986,15 @@
   },
   {
    "agentId": "chatsuki-lead-alert",
-   "name": "Chatsuki lead alert",
+   "name": "chatsuki-lead-alert",
    "role": "monitor",
    "agentStatus": "offline",
    "status": "completed",
    "title": "Chatsuki lead alert check",
-   "detail": "Check done, exit 0: 0 new leads, 0 alerts sent. Booking feed skipped (HTTP 400).",
-   "currentTask": "Lead alert check complete",
-   "lastHeartbeat": "2026-12-07T05:57:00.000Z",
-   "observedAt": "2026-12-07T05:57:00.000Z",
+   "detail": "No new leads. 0 alerts sent. Booking feed skipped (HTTP 400), leads poll OK.",
+   "currentTask": "Check complete, no new leads",
+   "lastHeartbeat": "2026-12-07T06:02:00.000Z",
+   "observedAt": "2026-12-07T06:02:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3639,20 +3639,6 @@
    "currentTask": "Complete: Developers page live and verified",
    "lastHeartbeat": "2026-12-05T06:18:19.000Z",
    "observedAt": "2026-12-05T06:18:19.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "gt-327",
-   "name": "gt-327-builder",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-327 Chatsuki final fix pass",
-   "detail": "Complete and live: CSP and Permissions-Policy on chatsuki.vercel.app, agent API key docs require CSPRNG keys, spec marked built. Commit c322170, tests 440/440, all live probes passed.",
-   "currentTask": "Done: final fix pass shipped and verified live",
-   "lastHeartbeat": "2026-12-05T06:01:38.000Z",
-   "observedAt": "2026-12-05T06:01:38.000Z",
    "needsUser": false,
    "category": "chatsuki"
   }
