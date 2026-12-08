@@ -1,34 +1,20 @@
 {
- "generatedAt": "2026-12-08T11:09:35.000Z",
- "summary": "Round 15 complete: 20 ML-core candidates, all panel-simulated. Tally 3 SURVIVES, 17 CONDITIONAL PASS, 0 WOULD NOT SURVIVE.",
+ "generatedAt": "2026-12-08T11:16:08.000Z",
+ "summary": "1 run active (TG session watch). Epimetheus Supabase project is down and needs the owner to restore it. 5 CSE and campaign runs completed today; 5 schedules failed recently, 4 without a recorded reason.",
  "agents": [
   {
    "agentId": null,
-   "name": "Chatsuki Supabase keep-alive",
+   "name": "Epimetheus Supabase keep-alive",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Chatsuki Supabase keep-alive",
-   "detail": "Last run failed at 9:00 AM PHT today; last success was Dec 6. Next ping is Thu Dec 10.",
+   "title": "Epimetheus Supabase keep-alive",
+   "detail": "Project DOWN at 19:07 PHT: auth and REST both returned HTTP 000, consistent with a paused free-tier project. Restore it in the Supabase dashboard.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-08T17:00:50.000Z",
-   "needsUser": false,
-   "category": "Chatsuki"
-  },
-  {
-   "agentId": null,
-   "name": "CSE Quick Check 06:30",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE Quick Check 06:30",
-   "detail": "Failed today: VM egress outage blocked posting and the browser fallback; poster C1-A010 is built and ready, two answer drops still pending.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-08T15:03:23.000Z",
+   "observedAt": "2026-12-08T11:07:52.000Z",
    "needsUser": true,
-   "category": "CSE Reviewer"
+   "category": "monitoring"
   },
   {
    "agentId": "epimetheus-keepalive",
@@ -46,20 +32,6 @@
   },
   {
    "agentId": null,
-   "name": "Memory daily backup to Drive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Memory daily backup to Drive",
-   "detail": "Dec 7 upload failed during the egress outage; local memory files are safe and the next attempt is tonight at 11:30 PM.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-08T07:30:16.000Z",
-   "needsUser": false,
-   "category": "Backup"
-  },
-  {
-   "agentId": null,
    "name": "Telegram security banner unanswered",
    "role": null,
    "agentStatus": null,
@@ -74,31 +46,17 @@
   },
   {
    "agentId": null,
-   "name": "CSE evening slot 19:30",
+   "name": "Chatsuki Supabase keep-alive ping",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "CSE evening slot 19:30",
-   "detail": "Dec 7 run failed in the egress outage: two answer drops and the free-sample post were not delivered; tonight's slot is the How to Order post.",
+   "title": "Chatsuki Supabase keep-alive ping",
+   "detail": "Failed today at 09:00 PHT with no recorded reason. Last success was Sun Dec 6.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-08T04:02:23.000Z",
+   "observedAt": "2026-12-08T01:00:50.000Z",
    "needsUser": false,
-   "category": "CSE Reviewer"
-  },
-  {
-   "agentId": null,
-   "name": "CSE group outreach",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE group outreach",
-   "detail": "Last run failed Dec 7; last success was Dec 4. Next run is Thu Dec 10.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-08T03:36:52.000Z",
-   "needsUser": false,
-   "category": "CSE Reviewer"
+   "category": "monitoring"
   },
   {
    "agentId": null,
@@ -113,6 +71,20 @@
    "observedAt": "2026-12-08T01:00:18.000Z",
    "needsUser": false,
    "category": "monitoring"
+  },
+  {
+   "agentId": null,
+   "name": "CSE Quick Check morning 06:30",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE Quick Check morning 06:30",
+   "detail": "Failed at 07:03 PHT today with no recorded reason. Last success was Mon Dec 7 at 06:34 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-07T23:03:23.000Z",
+   "needsUser": false,
+   "category": "cse"
   },
   {
    "agentId": "cse-quick-check-6h",
@@ -130,6 +102,20 @@
   },
   {
    "agentId": null,
+   "name": "Memory daily backup to Google Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "Failed Mon Dec 7 at 23:30 PHT with no recorded reason. Last success was Sun Dec 6. Next run tonight 23:30 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-07T15:30:16.000Z",
+   "needsUser": false,
+   "category": "backup"
+  },
+  {
+   "agentId": null,
    "name": "Chatsuki lead alert checker",
    "role": null,
    "agentStatus": null,
@@ -143,6 +129,20 @@
    "category": "Chatsuki leads"
   },
   {
+   "agentId": null,
+   "name": "CSE conversion slot evening 19:30",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE conversion slot evening 19:30",
+   "detail": "Failed Mon Dec 7 at 20:02 PHT with no recorded reason. Last success was Sun Dec 6. Next run tonight 19:30 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-07T12:02:23.000Z",
+   "needsUser": false,
+   "category": "cse"
+  },
+  {
    "agentId": "cse-qc-evening-1930",
    "name": "CSE Evening 19:30",
    "role": "poster",
@@ -153,6 +153,20 @@
    "currentTask": "Blocked: VM egress down, browser unusable; slot recorded, drops carry to 06:30 catch-up",
    "lastHeartbeat": "2026-12-07T12:01:58.000Z",
    "observedAt": "2026-12-07T12:01:58.000Z",
+   "needsUser": false,
+   "category": "cse"
+  },
+  {
+   "agentId": null,
+   "name": "CSE group outreach",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE group outreach",
+   "detail": "Failed Mon Dec 7 at 19:36 PHT with no recorded reason. Last success was Fri Dec 4.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-07T11:36:52.000Z",
    "needsUser": false,
    "category": "cse"
   },
