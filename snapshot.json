@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-08T00:05:48.000Z",
- "summary": "Whop Townhall post done",
+ "generatedAt": "2026-12-08T00:32:05.000Z",
+ "summary": "CSE comment watch run started at 08:32 PHT, checking Page posts Dec 1-8.",
  "agents": [
   {
    "agentId": null,
@@ -18,17 +18,17 @@
   },
   {
    "agentId": null,
-   "name": "CSE Quick Check 06:30",
+   "name": "CSE Quick Check morning 06:30",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "CSE Quick Check 06:30",
-   "detail": "Dec 8 06:30 slot blocked: nothing posted. Poster C1-A010 built and verified; Graph API and browser both unreachable on egress outage. Two catch-up answer drops still due.",
+   "title": "CSE Quick Check morning 06:30",
+   "detail": "Today 06:30 slot failed: nothing posted. VM egress dead and browser could not open tabs; poster C1-A010 ready. Facebook connector unlinked; reconnect is owner-only.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-07T23:03:23.000Z",
-   "needsUser": false,
-   "category": "CSE Reviewer"
+   "needsUser": true,
+   "category": "CSE Quick Check"
   },
   {
    "agentId": "cse-quick-check-6h",
@@ -46,12 +46,12 @@
   },
   {
    "agentId": null,
-   "name": "Memory daily backup to Drive",
+   "name": "Memory daily backup to Google Drive",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Memory daily backup to Drive",
-   "detail": "Dec 7 23:30 run failed; last success Dec 6. Drive upload blocked by the same egress outage. Next run tonight 23:30 PHT.",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "Dec 7 23:30 backup failed: Drive upload did not occur during VM egress outage; local memory files safe, retry tonight.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-07T15:30:16.000Z",
@@ -74,17 +74,17 @@
   },
   {
    "agentId": null,
-   "name": "CSE conversion slot 19:30",
+   "name": "CSE conversion slot evening 19:30",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "CSE conversion slot 19:30",
-   "detail": "Last run Dec 7 20:02 PHT failed on the outage; last success Dec 6. Next slot today 19:30 PHT.",
+   "title": "CSE conversion slot evening 19:30",
+   "detail": "Dec 7 19:30 slot blocked: evening conversion post and two answer drops not published; egress outage and browser failure.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-07T12:02:23.000Z",
-   "needsUser": false,
-   "category": "CSE Reviewer"
+   "needsUser": true,
+   "category": "CSE Quick Check"
   },
   {
    "agentId": "cse-qc-evening-1930",
@@ -107,12 +107,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "CSE group outreach",
-   "detail": "Last run Dec 7 19:36 PHT failed; last success Dec 4. Next run Dec 10.",
+   "detail": "Dec 7 scan incomplete in 3 high-volume groups; no eligible seeker found and 0 replies posted.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-07T11:36:52.000Z",
    "needsUser": false,
-   "category": "CSE Reviewer"
+   "category": "CSE outreach"
   },
   {
    "agentId": "chatsuki-lead-alert",
@@ -186,17 +186,17 @@
   },
   {
    "agentId": null,
-   "name": "CSE Quick Check 16:00",
+   "name": "CSE Quick Check afternoon 16:00",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "CSE Quick Check 16:00",
-   "detail": "Last run Dec 7 17:46 PHT failed; last success Dec 6. Next slot today 16:00 PHT.",
+   "title": "CSE Quick Check afternoon 16:00",
+   "detail": "Dec 7 16:00 slot failed: 09:30 answer drop done, but C1-G010 post and group copies not posted; poster ready for retry.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-07T09:46:49.000Z",
    "needsUser": false,
-   "category": "CSE Reviewer"
+   "category": "CSE Quick Check"
   },
   {
    "agentId": "epimetheus-keepalive",
@@ -1065,6 +1065,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "cse-page-comment-watch",
+   "name": "CSE comment watcher",
+   "role": "monitor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CSE Page comment watch",
+   "detail": "Comment watch run started: checking CSE Page posts Dec 1-8 and group shares for new comments.",
+   "currentTask": "Checking CSE Page posts Dec 1-8 for new genuine comments",
+   "lastHeartbeat": "2026-12-08T00:32:05.000Z",
+   "observedAt": "2026-12-08T00:32:05.000Z",
+   "needsUser": false,
+   "category": "cse-reviewer"
+  },
+  {
+   "agentId": "f9ae599d-f5fc-4e8e-9de2-e5f440b0a0dd",
+   "name": "TG session browser check",
+   "role": "monitor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "TG session watchdog",
+   "detail": "Running now; previous 08:05 run found Telegram Desktop logged out, Telegram Web signed in, and VM egress dead, so re-login was not attempted.",
+   "currentTask": "Check Telegram Web signed-in state",
+   "lastHeartbeat": "2026-12-08T00:16:02.000Z",
+   "observedAt": "2026-12-08T00:16:05.000Z",
+   "needsUser": false,
+   "category": "Telegram"
   },
   {
    "agentId": "clipp-freecash-clip2",
@@ -3179,20 +3207,6 @@
    "observedAt": "2026-12-07T21:16:17.000Z",
    "needsUser": false,
    "category": "Clipping"
-  },
-  {
-   "agentId": "cse-page-comment-watch",
-   "name": "cse-page-comment-watch",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Page comment watch",
-   "detail": "Comment watch done: 30 Page posts Dec 2-8 checked, 1 new comment Loved and replied to, no payment claims or order intent. Dec 1 unchecked, next run.",
-   "currentTask": "Run complete: 1 new comment handled (Ritch Momo Consuegra)",
-   "lastHeartbeat": "2026-12-07T20:55:00.000Z",
-   "observedAt": "2026-12-07T20:55:00.000Z",
-   "needsUser": false,
-   "category": "cse-reviewer"
   },
   {
    "agentId": "team-lead-esp32-nat-router",
