@@ -1,20 +1,90 @@
 {
- "generatedAt": "2026-12-08T03:42:21.000Z",
- "summary": "ESP32 NAT gateway with per-client 2 Mbps limit and MAC whitelist, compile-verified.",
+ "generatedAt": "2026-12-08T04:16:16.000Z",
+ "summary": "1 run working, 6 CSE and outreach tasks completed today, 6 failures need review (mostly Dec 7-8 egress outage), and 5 schedules waiting for their next run. No artifact builds running.",
  "agents": [
   {
    "agentId": null,
-   "name": "Chatsuki Supabase keep-alive",
+   "name": "CSE Quick Check 06:30",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Chatsuki Supabase keep-alive",
-   "detail": "Failed today at 09:00 PHT (HTTP 000, VM egress outage). Last success Dec 6, still inside the 4-day freshness window; next ping Dec 10.",
+   "title": "CSE Quick Check 06:30",
+   "detail": "Failed Dec 8 07:03 PHT: VM egress outage blocked Graph API and browser fallback; poster C1-A010 is built and ready, catch-up answer drops still due.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-08T01:00:50.000Z",
+   "observedAt": "2026-12-08T04:16:09.000Z",
+   "needsUser": true,
+   "category": "CSE Quick Check"
+  },
+  {
+   "agentId": null,
+   "name": "Chatsuki Supabase keep-alive ping",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Chatsuki Supabase keep-alive ping",
+   "detail": "Failed Dec 8 09:00 PHT with http=000 (VM egress outage); last success Dec 6, still inside the 4-day freshness window.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-08T04:16:09.000Z",
    "needsUser": false,
    "category": "Chatsuki"
+  },
+  {
+   "agentId": null,
+   "name": "Memory daily backup to Google Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "Failed Dec 7 23:30 PHT: Drive upload failed during egress outage; local memory files are safe. Next run tonight 23:30 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-08T04:16:09.000Z",
+   "needsUser": false,
+   "category": "Backup"
+  },
+  {
+   "agentId": null,
+   "name": "CSE Quick Check 16:00",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE Quick Check 16:00",
+   "detail": "Last run failed Mon Dec 7 17:46 PHT without a recorded reason; last success Sun Dec 6. Next run today 16:00 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-08T04:16:09.000Z",
+   "needsUser": false,
+   "category": "CSE Quick Check"
+  },
+  {
+   "agentId": null,
+   "name": "CSE Quick Check evening 19:30",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE Quick Check evening 19:30",
+   "detail": "Last run failed Mon Dec 7 20:02 PHT without a recorded reason; last success Sun Dec 6. Next run today 19:30 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-08T04:16:09.000Z",
+   "needsUser": false,
+   "category": "CSE Quick Check"
+  },
+  {
+   "agentId": null,
+   "name": "CSE group outreach",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE group outreach",
+   "detail": "Last run failed Mon Dec 7 19:36 PHT without a recorded reason; last success Fri Dec 4. Next run Thu Dec 10 17:53 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-08T04:16:09.000Z",
+   "needsUser": false,
+   "category": "CSE outreach"
   },
   {
    "agentId": null,
@@ -29,20 +99,6 @@
    "observedAt": "2026-12-08T01:00:18.000Z",
    "needsUser": false,
    "category": "monitoring"
-  },
-  {
-   "agentId": null,
-   "name": "CSE Quick Check 06:30",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE Quick Check 06:30",
-   "detail": "Failed today: VM egress outage and browser fallback failure, so nothing posted; poster C1-A010 was ready. Its answer drops were caught up at 09:30.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-07T23:03:23.000Z",
-   "needsUser": false,
-   "category": "CSE Reviewer"
   },
   {
    "agentId": "cse-quick-check-6h",
@@ -60,20 +116,6 @@
   },
   {
    "agentId": null,
-   "name": "Memory daily backup to Drive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Memory daily backup to Drive",
-   "detail": "Failed Dec 7: Drive upload failed during the VM egress outage; local memory files remain safe. Next run tonight 23:30 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-07T15:30:16.000Z",
-   "needsUser": false,
-   "category": "Backup"
-  },
-  {
-   "agentId": null,
    "name": "Chatsuki lead alert checker",
    "role": null,
    "agentStatus": null,
@@ -85,20 +127,6 @@
    "observedAt": "2026-12-07T12:16:02.000Z",
    "needsUser": false,
    "category": "Chatsuki leads"
-  },
-  {
-   "agentId": null,
-   "name": "CSE evening slot 19:30",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE evening slot 19:30",
-   "detail": "Failed Dec 7: evening conversion post and two answer drops not delivered during the egress outage. Answer drops were caught up Dec 8 at 09:30.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-07T12:02:23.000Z",
-   "needsUser": false,
-   "category": "CSE Reviewer"
   },
   {
    "agentId": "cse-qc-evening-1930",
@@ -113,20 +141,6 @@
    "observedAt": "2026-12-07T12:01:58.000Z",
    "needsUser": false,
    "category": "cse"
-  },
-  {
-   "agentId": null,
-   "name": "CSE group outreach",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE group outreach",
-   "detail": "Failed Dec 7: scan incomplete in 3 high-volume groups, 0 replies posted; coverage may have missed an eligible seeker. Next run Dec 10.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-07T11:36:52.000Z",
-   "needsUser": false,
-   "category": "CSE Reviewer"
   },
   {
    "agentId": "chatsuki-lead-alert",
@@ -197,20 +211,6 @@
    "observedAt": "2026-12-07T09:47:00.000Z",
    "needsUser": false,
    "category": "cse"
-  },
-  {
-   "agentId": null,
-   "name": "CSE Quick Check 16:00",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE Quick Check 16:00",
-   "detail": "Failed Dec 7: answer drop done, but the C1-G010 post was not published after Graph API egress failure and a jammed browser. Retry at today's 16:00 slot.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-07T09:46:49.000Z",
-   "needsUser": false,
-   "category": "CSE Reviewer"
   },
   {
    "agentId": "epimetheus-keepalive",
@@ -3167,6 +3167,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "cse-qc-reel-1215",
+   "name": "CSE QC Reel 12:15",
+   "role": "poster",
+   "agentStatus": "idle",
+   "status": "completed",
+   "title": "CSE Quick Check Reel 12:15",
+   "detail": "Completed Dec 8 12:15 PHT: Reel C1-G003 (RA 6713) posted live and verified; answer drop due at the 16:00 run.",
+   "currentTask": "CSE Quick Check Reel C1-G003",
+   "lastHeartbeat": "2026-12-08T04:14:10.000Z",
+   "observedAt": "2026-12-08T04:16:09.000Z",
+   "needsUser": false,
+   "category": "CSE Quick Check"
+  },
+  {
+   "agentId": "cse-qc-reel-1215",
+   "name": "CSE Quick Check Reel 12:15",
+   "role": "poster",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CSE Quick Check 12:15 Reel",
+   "detail": "Reel C1-G003 live: facebook.com/reel/1828117255145190/ (Public, ready). Morning answer drop skipped: no undropped 06:30 entry; C1-A010 answer drops at 16:00. Video batch 2 due.",
+   "currentTask": "Reel posted; morning answer drop skipped (no undropped 06:30 entry)",
+   "lastHeartbeat": "2026-12-08T04:13:46.000Z",
+   "observedAt": "2026-12-08T04:13:46.000Z",
+   "needsUser": false,
+   "category": "cse-reviewer"
+  },
+  {
    "agentId": "esp32-limiter-build",
    "name": "esp32-limiter-build",
    "role": "builder",
@@ -3375,20 +3403,6 @@
    "observedAt": "2026-12-07T05:31:24.000Z",
    "needsUser": false,
    "category": "team-improvement"
-  },
-  {
-   "agentId": "cse-qc-reel-1215",
-   "name": "cse-qc-reel-1215",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Quick Check 12:15 reel",
-   "detail": "Reel C1-A004 live at facebook.com/reel/1208414191859618. Morning answer (C1-N009, D 40 m) dropped on Page post. Both group copies still pending admin approval, no group drops.",
-   "currentTask": "12:15 CSE Quick Check reel posted; morning answer dropped on Page; group copies still pending",
-   "lastHeartbeat": "2026-12-07T04:15:23.000Z",
-   "observedAt": "2026-12-07T04:15:23.000Z",
-   "needsUser": false,
-   "category": "cse-quick-check"
   },
   {
    "agentId": "team-routing-panel-1590",
@@ -3709,20 +3723,6 @@
    "currentTask": "Routing panel cycle 1500 complete, picks filed",
    "lastHeartbeat": "2026-12-06T05:10:37.000Z",
    "observedAt": "2026-12-06T05:10:37.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-routing-panel-1495",
-   "name": "routing-panel-1495",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing panel cycle 1495",
-   "detail": "Routing panel cycle 1495 done: 5 of 5, clean sweep. Start snapshot failed twice on args (carried by parent); completion saved.",
-   "currentTask": "Panel voting done: 5 of 5",
-   "lastHeartbeat": "2026-12-06T04:16:00.000Z",
-   "observedAt": "2026-12-06T04:16:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   }
