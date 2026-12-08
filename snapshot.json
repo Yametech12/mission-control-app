@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-08T14:35:00.000Z",
- "summary": "Whop Townhall rotation-3 posted and verified.",
+ "generatedAt": "2026-12-08T15:16:14.000Z",
+ "summary": "1 run working, 6 failures need attention, 6 tasks completed today, and 3 scheduled. No artifact builds or workflow runs were active; feed pulses, heartbeat and system jobs were excluded.",
  "agents": [
   {
    "agentId": null,
@@ -9,12 +9,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "CSE Page comment watch",
-   "detail": "Dec 8 20:32 run failed and unverified: browser could not open any tab, so no posts or comments were checked and no hearts or replies were posted.",
+   "detail": "20:32 run blocked and unverified: browser could not open any tab, so no posts or comments were checked and no hearts or replies were posted.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-08T12:54:45.000Z",
    "needsUser": false,
-   "category": "CSE reviewer"
+   "category": "CSE"
   },
   {
    "agentId": "cse-page-comment-watch",
@@ -37,12 +37,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "PAGCOR NDRP reply watch",
-   "detail": "Dec 8 20:06 run failed: Gmail reads failed with a connector grant error, so a new reply could neither be confirmed nor ruled out. Retry is scheduled.",
+   "detail": "20:06 reply check unverified: every Gmail mailbox read failed with a connector grant error, so a new reply could neither be confirmed nor ruled out.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-08T12:18:24.000Z",
    "needsUser": false,
-   "category": "PAGCOR reply watch"
+   "category": "PAGCOR"
   },
   {
    "agentId": "epimetheus-keepalive",
@@ -79,7 +79,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki Supabase keep-alive ping",
-   "detail": "Dec 8 ping failed with egress http=000. Last success Dec 6, still inside the 4-day freshness window; next run Dec 10.",
+   "detail": "Dec 8 ping failed with HTTP 000 during the VM egress outage. Last successful ping was Dec 6, still inside the 4-day freshness window.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-08T01:00:50.000Z",
@@ -88,17 +88,17 @@
   },
   {
    "agentId": null,
-   "name": "CSE Quick Check 06:30",
+   "name": "CSE Quick Check morning 06:30",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "CSE Quick Check 06:30",
-   "detail": "Dec 8 morning slot failed: nothing posted. Egress outage and browser tabs failed; poster C1-A010 is built and ready, with catch-up answer drops still due.",
+   "title": "CSE Quick Check morning 06:30",
+   "detail": "06:30 slot failed: nothing posted. VM egress was down and the browser could not open tabs; poster C1-A010 is built and ready for retry, with two answer drops still due.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-07T23:03:23.000Z",
    "needsUser": false,
-   "category": "CSE reviewer"
+   "category": "CSE"
   },
   {
    "agentId": "cse-quick-check-6h",
@@ -121,12 +121,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Google Drive",
-   "detail": "Dec 7 backup failed: Drive upload did not occur during the egress outage and connector grant error. Local files stayed safe; next run Dec 8 at 23:30 PHT.",
+   "detail": "Dec 7 backup failed: Drive upload did not occur while shell egress was down. Local memory files remain safe; retry is due tonight at 23:30 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-07T15:30:16.000Z",
    "needsUser": false,
-   "category": "Memory backup"
+   "category": "Backup"
   },
   {
    "agentId": null,
@@ -149,12 +149,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "CSE group outreach",
-   "detail": "Dec 7 run failed on incomplete coverage: only the newest posts in 3 high-volume groups were scanned, so an eligible seeker may have been missed. Next run Dec 10.",
+   "detail": "Dec 7 scan had incomplete coverage in 3 high-volume groups and found no eligible seeker; only the newest posts were scanned there, so a seeker may have been missed.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-07T11:36:52.000Z",
    "needsUser": false,
-   "category": "CSE reviewer"
+   "category": "CSE"
   },
   {
    "agentId": "chatsuki-lead-alert",
@@ -4255,34 +4255,6 @@
    "currentTask": "Panel done",
    "lastHeartbeat": "2026-12-06T16:24:40.000Z",
    "observedAt": "2026-12-06T16:24:40.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "gt-331-agent-keys",
-   "name": "gt-331-agent-keys",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-331 Chatsuki AI Agent Access panel",
-   "detail": "GT-331 done: AI Agent Access panel, agentKeys lib and tests, migration 022 drafted (not applied). Suite 450/450 TZ=UTC, tsc clean, commit db4fdd9 pushed. No deploy.",
-   "currentTask": "GT-331 complete: committed db4fdd9 and pushed to main; not deployed, 022 not applied",
-   "lastHeartbeat": "2026-12-06T15:00:00.000Z",
-   "observedAt": "2026-12-06T15:00:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-routing-panel-1545",
-   "name": "Routing Panel 1545",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check panel cycle 1545",
-   "detail": "Panel done: Data Engineer wins RC-T1, RC-T2, RC-T3; Watcher wins RC-T4, RC-T5.",
-   "currentTask": "Panel complete.",
-   "lastHeartbeat": "2026-12-06T14:43:30.000Z",
-   "observedAt": "2026-12-06T14:43:30.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   }
