@@ -1,63 +1,7 @@
 {
- "generatedAt": "2026-12-07T21:17:00.000Z",
- "summary": "1 working, 3 completed, 10 scheduled, 5 attention. The attention items trace to the Dec 7-8 VM egress outage. No artifact builds or workflow runs are active.",
+ "generatedAt": "2026-12-07T23:34:24.000Z",
+ "summary": "Whop Townhall post running",
  "agents": [
-  {
-   "agentId": null,
-   "name": "CSE Quick Check afternoon 16:00",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE Quick Check afternoon 16:00",
-   "detail": "Dec 7 16:00 slot failed (last success Dec 6); Dec 7 evening CSE slots failed amid the VM egress outage. Next run today 16:00 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-07T21:16:29.000Z",
-   "needsUser": false,
-   "category": "CSE Reviewer"
-  },
-  {
-   "agentId": null,
-   "name": "CSE conversion slot evening 19:30",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE conversion slot evening 19:30",
-   "detail": "Dec 7 19:30 slot failed (last success Dec 6); evening CSE slots failed amid the VM egress outage. Next run today 19:30 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-07T21:16:29.000Z",
-   "needsUser": false,
-   "category": "CSE Reviewer"
-  },
-  {
-   "agentId": null,
-   "name": "Memory daily backup to Google Drive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Memory daily backup to Google Drive",
-   "detail": "Dec 7 23:30 PHT run failed (last success Dec 6); Drive uploads were still blocked by the VM egress outage. Retries tonight 23:30 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-07T21:16:29.000Z",
-   "needsUser": false,
-   "category": "Backup"
-  },
-  {
-   "agentId": null,
-   "name": "CSE group outreach",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE group outreach",
-   "detail": "Dec 7 19:36 PHT run failed (last success Dec 4). Next run Thu Dec 10 17:53 PHT; replies to reviewer seekers, one run per 3 days.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-07T21:16:29.000Z",
-   "needsUser": false,
-   "category": "CSE Reviewer"
-  },
   {
    "agentId": null,
    "name": "Mission Control feed publish",
@@ -65,12 +9,54 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Mission Control feed publish",
-   "detail": "12 consecutive failures; latest 05:11 PHT run fetched the feed (3,817 items) but the GitHub publish timed out on dead VM egress. Retries every 5 min.",
+   "detail": "18 consecutive failures; latest 07:14 PHT run failed on GitHub PUT timeout (VM egress outage). Dashboard fetch still works; snapshot not committed.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-07T21:16:17.000Z",
+   "observedAt": "2026-12-07T23:14:51.000Z",
    "needsUser": false,
    "category": "Publishing"
+  },
+  {
+   "agentId": null,
+   "name": "CSE Quick Check 06:30",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE Quick Check 06:30",
+   "detail": "Dec 8 06:30 slot blocked: nothing posted. Poster C1-A010 built and verified; Graph API and browser both unreachable on egress outage. Two catch-up answer drops still due.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-07T23:03:23.000Z",
+   "needsUser": false,
+   "category": "CSE Reviewer"
+  },
+  {
+   "agentId": "cse-quick-check-6h",
+   "name": "CSE Quick Check 06:30",
+   "role": "poster",
+   "agentStatus": "error",
+   "status": "attention",
+   "title": "CSE Quick Check 06:30",
+   "detail": "BLOCKED: VM egress down, browser slot jammed, nothing posted. Poster C1-A010 verified and ready for retry; catch-up drops still pending.",
+   "currentTask": "Blocked: egress outage + browser jam, logged",
+   "lastHeartbeat": "2026-12-07T23:02:58.000Z",
+   "observedAt": "2026-12-07T23:02:58.000Z",
+   "needsUser": false,
+   "category": "cse"
+  },
+  {
+   "agentId": null,
+   "name": "Memory daily backup to Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Drive",
+   "detail": "Dec 7 23:30 run failed; last success Dec 6. Drive upload blocked by the same egress outage. Next run tonight 23:30 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-07T15:30:16.000Z",
+   "needsUser": false,
+   "category": "Backup"
   },
   {
    "agentId": null,
@@ -87,6 +73,20 @@
    "category": "Chatsuki leads"
   },
   {
+   "agentId": null,
+   "name": "CSE conversion slot 19:30",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE conversion slot 19:30",
+   "detail": "Last run Dec 7 20:02 PHT failed on the outage; last success Dec 6. Next slot today 19:30 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-07T12:02:23.000Z",
+   "needsUser": false,
+   "category": "CSE Reviewer"
+  },
+  {
    "agentId": "cse-qc-evening-1930",
    "name": "CSE Evening 19:30",
    "role": "poster",
@@ -99,6 +99,20 @@
    "observedAt": "2026-12-07T12:01:58.000Z",
    "needsUser": false,
    "category": "cse"
+  },
+  {
+   "agentId": null,
+   "name": "CSE group outreach",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE group outreach",
+   "detail": "Last run Dec 7 19:36 PHT failed; last success Dec 4. Next run Dec 10.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-07T11:36:52.000Z",
+   "needsUser": false,
+   "category": "CSE Reviewer"
   },
   {
    "agentId": "chatsuki-lead-alert",
@@ -172,17 +186,17 @@
   },
   {
    "agentId": null,
-   "name": "Chatsuki booking/order feeds unwired",
+   "name": "CSE Quick Check 16:00",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Chatsuki booking/order feeds unwired",
-   "detail": "Booking and order feeds return HTTP 404 and are skipped on every lead check; only the leads feed runs. No lead was missed, but bookings/orders are not monitored.",
+   "title": "CSE Quick Check 16:00",
+   "detail": "Last run Dec 7 17:46 PHT failed; last success Dec 6. Next slot today 16:00 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-05T23:12:24.000Z",
+   "observedAt": "2026-12-07T09:46:49.000Z",
    "needsUser": false,
-   "category": "Chatsuki"
+   "category": "CSE Reviewer"
   },
   {
    "agentId": "epimetheus-keepalive",
@@ -1051,6 +1065,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "whop-townhall-posts",
+   "name": "whop-townhall-posts",
+   "role": "poster",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Whop Townhall post (rotation 0)",
+   "detail": "Posting Free Sample Pack message in Ghostname Townhall; browser task running.",
+   "currentTask": "Browser posting rotation-0 text in Townhall",
+   "lastHeartbeat": "2026-12-07T23:34:24.000Z",
+   "observedAt": "2026-12-07T23:34:24.000Z",
+   "needsUser": false,
+   "category": "whop"
   },
   {
    "agentId": "clipp-freecash-clip2",
@@ -3139,34 +3167,6 @@
    "category": "sase-exam"
   },
   {
-   "agentId": "4d7c414b-4dbb-4fcf-a122-e8d0709a2918",
-   "name": "CSE comment watcher",
-   "role": "monitor",
-   "agentStatus": "idle",
-   "status": "completed",
-   "title": "CSE Page comment watch",
-   "detail": "04:54 PHT run succeeded; one new genuine comment found and handled across Dec 2-8 posts and group shares. Next check 08:32 PHT.",
-   "currentTask": "CSE Page comment watch, Dec 2-8 posts",
-   "lastHeartbeat": "2026-12-07T20:53:41.000Z",
-   "observedAt": "2026-12-07T21:16:17.000Z",
-   "needsUser": false,
-   "category": "CSE Reviewer"
-  },
-  {
-   "agentId": "60755c84-85f4-4348-9f09-4633b2eedce3",
-   "name": "Whop Townhall poster",
-   "role": "poster",
-   "agentStatus": "idle",
-   "status": "completed",
-   "title": "Whop Townhall posts",
-   "detail": "03:13 PHT run succeeded; Townhall message posted in the Ghostname Whop after an earlier browser window failed to open tabs.",
-   "currentTask": "Post Townhall message for Ghostname Whop",
-   "lastHeartbeat": "2026-12-07T19:13:07.000Z",
-   "observedAt": "2026-12-07T21:16:17.000Z",
-   "needsUser": false,
-   "category": "Community"
-  },
-  {
    "agentId": "e4f763a5-ed40-4f34-8250-936b8796c9d0",
    "name": "Freecash clip submitter",
    "role": "poster",
@@ -3193,20 +3193,6 @@
    "observedAt": "2026-12-07T20:55:00.000Z",
    "needsUser": false,
    "category": "cse-reviewer"
-  },
-  {
-   "agentId": "whop-townhall-posts",
-   "name": "whop-townhall-posts",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Whop Townhall post",
-   "detail": "Posted rotation 7 (intake matcher) in Townhall at 3:12 AM PHT, verified visible. First browser window failed to open any tab; retry succeeded.",
-   "currentTask": "Townhall post complete",
-   "lastHeartbeat": "2026-12-07T19:13:00.000Z",
-   "observedAt": "2026-12-07T19:13:00.000Z",
-   "needsUser": false,
-   "category": "whop"
   },
   {
    "agentId": "team-lead-esp32-nat-router",
@@ -3501,20 +3487,6 @@
    "observedAt": "2026-12-06T23:16:35.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "cse-quick-check-6h",
-   "name": "CSE Quick Check 06:30",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Quick Check 06:30",
-   "detail": "Numerical C1-N009 live on Page; 2 group copies posted-pending; answer drop due 12:15.",
-   "currentTask": "Done: Numerical C1-N009 live; answer drop due 12:15",
-   "lastHeartbeat": "2026-12-06T22:33:00.000Z",
-   "observedAt": "2026-12-06T22:33:00.000Z",
-   "needsUser": false,
-   "category": "cse"
   },
   {
    "agentId": "routing-panel-cycle-1570",
