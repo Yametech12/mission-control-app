@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-08T14:27:00.000Z",
- "summary": "Round 17: Block A1 complete and verified (10 candidates, 4 SURVIVES). Only E1 half-block still running.",
+ "generatedAt": "2026-12-08T14:28:00.000Z",
+ "summary": "Round 17: coordinator found A20 and E3 restate A1 (dish recognition); replacements being written. All other blocks verified.",
  "agents": [
+  {
+   "agentId": "thesis-scout-r17",
+   "name": "Thesis Scout R17 Coordinator",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "attention",
+   "title": "Thesis Scout Round 17 Coordinator",
+   "detail": "Validation found A20 and E3 restate A1 (Food-101 dish recognition). Both dropped, replacement scout writing 2 new candidates. Tally so far: 34 SURVIVES / 66 CONDITIONAL.",
+   "currentTask": "Waiting on 2 replacement candidates, then consolidate",
+   "lastHeartbeat": "2026-12-08T14:28:00.000Z",
+   "observedAt": "2026-12-08T14:28:00.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
   {
    "agentId": "r17-block-a",
    "name": "R17 Block A Scout",
@@ -1095,16 +1109,16 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "thesis-scout-r17",
-   "name": "Thesis Scout R17 Coordinator",
-   "role": "coordinator",
+   "agentId": "r17-block-r",
+   "name": "R17 Replacement Scout",
+   "role": "researcher",
    "agentStatus": "active",
    "status": "working",
-   "title": "Thesis Scout Round 17 Coordinator",
-   "detail": "Block A1 verified on disk: 385 lines, 4 SURVIVES / 6 CONDITIONAL. Waiting on E1 only.",
-   "currentTask": "Waiting on E1 half-block, then consolidate",
-   "lastHeartbeat": "2026-12-08T14:27:00.000Z",
-   "observedAt": "2026-12-08T14:27:00.000Z",
+   "title": "R17 Replacements: A20 and E3",
+   "detail": "Posted by job lead: replacement scout running, 2 new candidates to replace dropped dish-recognition restatements.",
+   "currentTask": "Writing 2 replacement candidates",
+   "lastHeartbeat": "2026-12-08T14:28:00.000Z",
+   "observedAt": "2026-12-08T14:28:00.000Z",
    "needsUser": false,
    "category": "thesis"
   },
