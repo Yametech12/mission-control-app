@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-08T22:20:00.000Z",
- "summary": "17 items: 1 Telegram session check running now, 4 schedules failed on their last run (CSE 06:30, CSE group outreach, PAGCOR watch, Chatsuki keep-alive), 8 scheduled, 4 completed. No artifact builds running.",
+ "generatedAt": "2026-12-08T22:35:00.000Z",
+ "summary": "Dec 9 06:30 CSE Quick Check: Verbal C1-V024 (antonym of frugal, answer D extravagant) posted live on CSE Page; group copies in progress.",
  "agents": [
   {
    "agentId": null,
@@ -85,20 +85,6 @@
    "observedAt": "2026-12-08T04:19:05.000Z",
    "needsUser": true,
    "category": "Telegram"
-  },
-  {
-   "agentId": "cse-quick-check-6h",
-   "name": "CSE Quick Check 06:30",
-   "role": "poster",
-   "agentStatus": "error",
-   "status": "attention",
-   "title": "CSE Quick Check 06:30",
-   "detail": "BLOCKED: VM egress down, browser slot jammed, nothing posted. Poster C1-A010 verified and ready for retry; catch-up drops still pending.",
-   "currentTask": "Blocked: egress outage + browser jam, logged",
-   "lastHeartbeat": "2026-12-07T23:02:58.000Z",
-   "observedAt": "2026-12-07T23:02:58.000Z",
-   "needsUser": false,
-   "category": "cse"
   },
   {
    "agentId": null,
@@ -1023,6 +1009,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "cse-quick-check-6h",
+   "name": "CSE Quick Check 06:30",
+   "role": "poster",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CSE Quick Check 06:30",
+   "detail": "Verbal C1-V024 posted live on Page; group copies in progress via browser session",
+   "currentTask": "Group copies in 1874873903166428 and 1181804859726035",
+   "lastHeartbeat": "2026-12-08T22:35:00.000Z",
+   "observedAt": "2026-12-08T22:35:00.000Z",
+   "needsUser": false,
+   "category": "cse"
   },
   {
    "agentId": "0b715bf8-26f5-456f-9d58-e9ef8b103637",
