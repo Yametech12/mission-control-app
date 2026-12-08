@@ -1,62 +1,20 @@
 {
- "generatedAt": "2026-12-08T22:35:00.000Z",
- "summary": "Dec 9 06:30 CSE Quick Check complete: Verbal C1-V024 (antonym of frugal, answer D extravagant) live on Page; group copy live in 1874873903166428, pending in 1181804859726035; answer drop due 12:15.",
+ "generatedAt": "2026-12-08T23:18:00.000Z",
+ "summary": "1 job running, 3 attention items, and the CSE daily slots on schedule. PAGCOR reply watch failed on a Gmail grant error and needs attention; CSE outreach coverage was incomplete on Dec 7.",
  "agents": [
   {
    "agentId": null,
-   "name": "CSE Quick Check morning 06:30 failed",
+   "name": "PAGCOR NDRP reply watch",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "CSE Quick Check morning 06:30 failed",
-   "detail": "Last run Tue Dec 8 07:03 failed with no recorded reason; last success was Mon Dec 7 06:34. Next run today 06:30.",
+   "title": "PAGCOR NDRP reply watch",
+   "detail": "Dec 8 20:06 check failed and unverified: every Gmail read failed with a connector grant error, so replies could not be checked.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-08T22:16:04.000Z",
-   "needsUser": false,
-   "category": "CSE"
-  },
-  {
-   "agentId": null,
-   "name": "CSE group outreach failed",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE group outreach failed",
-   "detail": "Last run Mon Dec 7 19:36 failed with no recorded reason; last success was Fri Dec 4 18:00. Next run Thu Dec 10 17:53.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-08T22:16:04.000Z",
-   "needsUser": false,
-   "category": "CSE"
-  },
-  {
-   "agentId": null,
-   "name": "PAGCOR NDRP reply watch failed",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "PAGCOR NDRP reply watch failed",
-   "detail": "Last run Tue Dec 8 20:18 failed with no recorded reason; last success was Tue Dec 8 08:07. Next run today 08:06.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-08T22:16:04.000Z",
-   "needsUser": false,
-   "category": "PAGCOR"
-  },
-  {
-   "agentId": null,
-   "name": "Chatsuki Supabase keep-alive failed",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki Supabase keep-alive failed",
-   "detail": "Last run Tue Dec 8 09:00 failed with no recorded reason; last success was Sun Dec 6 08:55. Next run Thu Dec 10 09:00.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-08T22:16:04.000Z",
-   "needsUser": false,
-   "category": "Chatsuki"
+   "observedAt": "2026-12-08T12:18:24.000Z",
+   "needsUser": true,
+   "category": "PAGCOR NDRP"
   },
   {
    "agentId": "epimetheus-keepalive",
@@ -88,6 +46,20 @@
   },
   {
    "agentId": null,
+   "name": "Chatsuki Supabase keep-alive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Chatsuki Supabase keep-alive",
+   "detail": "Dec 8 09:00 ping failed with http=000, matching the VM egress outage pattern. Last success Dec 6, still inside the 4-day window.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-08T01:00:50.000Z",
+   "needsUser": false,
+   "category": "Chatsuki"
+  },
+  {
+   "agentId": null,
    "name": "Chatsuki lead alert checker",
    "role": null,
    "agentStatus": null,
@@ -99,6 +71,20 @@
    "observedAt": "2026-12-07T12:16:02.000Z",
    "needsUser": false,
    "category": "Chatsuki leads"
+  },
+  {
+   "agentId": null,
+   "name": "CSE group outreach",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE group outreach",
+   "detail": "Dec 7 run failed: scan incomplete for 3 high-volume groups, only newest posts checked; 0 replies posted and no eligible seeker found.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-07T11:36:52.000Z",
+   "needsUser": false,
+   "category": "CSE Reviewer"
   },
   {
    "agentId": "chatsuki-lead-alert",
@@ -1009,20 +995,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "0b715bf8-26f5-456f-9d58-e9ef8b103637",
-   "name": "TG watchdog browser check",
-   "role": "monitor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Telegram session watchdog",
-   "detail": "30-minute session check started 06:15 PHT and is running now; previous check at 05:15 confirmed both sessions signed in and healthy.",
-   "currentTask": "Verify Telegram Web sign-in status",
-   "lastHeartbeat": "2026-12-08T22:16:02.000Z",
-   "observedAt": "2026-12-08T22:16:04.000Z",
-   "needsUser": false,
-   "category": "Telegram"
   },
   {
    "agentId": "thesis-scout-r12-a",
@@ -4173,20 +4145,6 @@
    "observedAt": "2026-12-07T00:33:50.000Z",
    "needsUser": false,
    "category": "ghostnameteam"
-  },
-  {
-   "agentId": "team-routing-panel-1575",
-   "name": "Routing panel",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing panel, cycle 1575",
-   "detail": "Routing panel cycle 1575 done: RC-T1 Data Integrity Auditor 3-2-2-1, RC-T2 Data Integrity Auditor 5-2-1, RC-T3 Data Integrity Auditor 4-2-1-1, RC-T4 Watcher 4-2-1-1, RC-T5 Watcher 5-2-1.",
-   "currentTask": "Routing panel cycle 1575 picks filed in panel-picks.md",
-   "lastHeartbeat": "2026-12-06T23:16:35.000Z",
-   "observedAt": "2026-12-06T23:16:35.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
   }
  ]
 }
