@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-08T03:16:04.000Z",
- "summary": "1 run active (TG session watch); CSE 09:30 slot completed with catch-ups, but Dec 7 CSE evening/16:00 slots, Dec 8 06:30 slot, memory backup and Chatsuki keep-alive failed during the VM egress outage.",
+ "generatedAt": "2026-12-08T03:22:52.000Z",
+ "summary": "Building ESP32 NAT gateway with per-client 2 Mbps rate limiting.",
  "agents": [
   {
    "agentId": null,
@@ -1079,6 +1079,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "esp32-limiter-build",
+   "name": "esp32-limiter-build",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "ESP32 limiter build",
+   "detail": "ESP32 NAT gateway with per-client 2 Mbps limit: arduino-cli installed, ESP32 core installing, sketch next",
+   "currentTask": "Installing ESP32 board package, then writing the NAT limiter sketch",
+   "lastHeartbeat": "2026-12-08T03:22:52.000Z",
+   "observedAt": "2026-12-08T03:22:52.000Z",
+   "needsUser": false,
+   "category": "esp32"
   },
   {
    "agentId": "clipp-freecash-clip2",
