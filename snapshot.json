@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-08T11:23:49.000Z",
- "summary": "Round 16 thesis scout started: 20 school/campus candidates, six domain scouts running, quality bar raised to prefer L9.",
+ "generatedAt": "2026-12-08T11:31:00.000Z",
+ "summary": "CSE 19:30 evening slot in progress: Step 0 answer drops, then Day 5 How to Order conversion post.",
  "agents": [
   {
    "agentId": null,
@@ -139,20 +139,6 @@
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-07T12:02:23.000Z",
-   "needsUser": false,
-   "category": "cse"
-  },
-  {
-   "agentId": "cse-qc-evening-1930",
-   "name": "CSE Evening 19:30",
-   "role": "poster",
-   "agentStatus": "error",
-   "status": "attention",
-   "title": "CSE Evening 19:30",
-   "detail": "CSE evening 19:30 BLOCKED: VM egress down (Graph API unreachable), browser failed in 2 windows (no usable tab). Reel + 16:00 answer drops missed, Day 4 Free Sample post not published. Drops carry to Dec 8 06:30 catch-up.",
-   "currentTask": "Blocked: VM egress down, browser unusable; slot recorded, drops carry to 06:30 catch-up",
-   "lastHeartbeat": "2026-12-07T12:01:58.000Z",
-   "observedAt": "2026-12-07T12:01:58.000Z",
    "needsUser": false,
    "category": "cse"
   },
@@ -1081,16 +1067,30 @@
    "category": "Trading sprint"
   },
   {
+   "agentId": "cse-qc-evening-1930",
+   "name": "CSE evening poster",
+   "role": "poster",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CSE evening slot 19:30",
+   "detail": "19:30 evening slot started. Token verified as CSE Practice Hub PH. Dropping Reel and 16:00 answers, then Day 5 How to Order post.",
+   "currentTask": "Step 0 answer drops for Dec 8 Reel and 16:00 post",
+   "lastHeartbeat": "2026-12-08T11:31:00.000Z",
+   "observedAt": "2026-12-08T11:31:00.000Z",
+   "needsUser": false,
+   "category": "cse-reviewer"
+  },
+  {
    "agentId": "thesis-scout-r16",
    "name": "thesis-scout-r16",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Thesis scout round 16 (school/campus)",
-   "detail": "Round 16 started: 20 school/campus candidates, quality bar raised (prefer L9). Six domain scouts running.",
-   "currentTask": "Six domain scouts finding 20 school/campus candidates",
-   "lastHeartbeat": "2026-12-08T11:23:49.000Z",
-   "observedAt": "2026-12-08T11:23:49.000Z",
+   "title": "Thesis scout round 16 (100 candidates)",
+   "detail": "Scope expanded to 100 candidates: 20 school block done, 8 expansion scouts finding 80 more; school sims running.",
+   "currentTask": "Scope expanded to 100 candidates; 8 expansion scouts running",
+   "lastHeartbeat": "2026-12-08T11:29:05.000Z",
+   "observedAt": "2026-12-08T11:29:05.000Z",
    "needsUser": false,
    "category": "thesis"
   },
