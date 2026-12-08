@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-08T04:35:13.000Z",
- "summary": "Whop Townhall post complete: rotation 1 posted and verified.",
+ "generatedAt": "2026-12-08T05:16:45.000Z",
+ "summary": "1 run active (TG session watch); CSE reel, Whop post and morning checks completed today, while 3 CSE slots, group outreach, memory backup and Chatsuki keep-alive failed during the Dec 7-8 egress outage.",
  "agents": [
   {
    "agentId": null,
-   "name": "CSE Quick Check 06:30",
+   "name": "Telegram security banner unanswered",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "CSE Quick Check 06:30",
-   "detail": "Failed Dec 8 07:03 PHT: VM egress outage blocked Graph API and browser fallback; poster C1-A010 is built and ready, catch-up answer drops still due.",
+   "title": "Telegram security banner unanswered",
+   "detail": "12:15 Telegram watch saw a security banner about a new login from this VM; it was not answered. Confirm in Telegram whether it was you.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-08T04:16:09.000Z",
+   "observedAt": "2026-12-08T04:19:05.000Z",
    "needsUser": true,
-   "category": "CSE Quick Check"
+   "category": "Telegram"
   },
   {
    "agentId": null,
@@ -23,68 +23,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki Supabase keep-alive ping",
-   "detail": "Failed Dec 8 09:00 PHT with http=000 (VM egress outage); last success Dec 6, still inside the 4-day freshness window.",
+   "detail": "Last run failed Dec 8 at 09:00 PHT; last success was Dec 6. Next ping is Dec 10 at 09:00 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-08T04:16:09.000Z",
+   "observedAt": "2026-12-08T01:00:50.000Z",
    "needsUser": false,
    "category": "Chatsuki"
-  },
-  {
-   "agentId": null,
-   "name": "Memory daily backup to Google Drive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Memory daily backup to Google Drive",
-   "detail": "Failed Dec 7 23:30 PHT: Drive upload failed during egress outage; local memory files are safe. Next run tonight 23:30 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-08T04:16:09.000Z",
-   "needsUser": false,
-   "category": "Backup"
-  },
-  {
-   "agentId": null,
-   "name": "CSE Quick Check 16:00",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE Quick Check 16:00",
-   "detail": "Last run failed Mon Dec 7 17:46 PHT without a recorded reason; last success Sun Dec 6. Next run today 16:00 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-08T04:16:09.000Z",
-   "needsUser": false,
-   "category": "CSE Quick Check"
-  },
-  {
-   "agentId": null,
-   "name": "CSE Quick Check evening 19:30",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE Quick Check evening 19:30",
-   "detail": "Last run failed Mon Dec 7 20:02 PHT without a recorded reason; last success Sun Dec 6. Next run today 19:30 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-08T04:16:09.000Z",
-   "needsUser": false,
-   "category": "CSE Quick Check"
-  },
-  {
-   "agentId": null,
-   "name": "CSE group outreach",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE group outreach",
-   "detail": "Last run failed Mon Dec 7 19:36 PHT without a recorded reason; last success Fri Dec 4. Next run Thu Dec 10 17:53 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-08T04:16:09.000Z",
-   "needsUser": false,
-   "category": "CSE outreach"
   },
   {
    "agentId": null,
@@ -99,6 +43,20 @@
    "observedAt": "2026-12-08T01:00:18.000Z",
    "needsUser": false,
    "category": "monitoring"
+  },
+  {
+   "agentId": null,
+   "name": "CSE Quick Check morning 06:30",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE Quick Check morning 06:30",
+   "detail": "Dec 8 run failed: egress outage blocked posting. Poster C1-A010 is ready; 2 answer drops from Dec 7 are still pending.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-07T23:03:23.000Z",
+   "needsUser": false,
+   "category": "CSE Reviewer"
   },
   {
    "agentId": "cse-quick-check-6h",
@@ -116,6 +74,20 @@
   },
   {
    "agentId": null,
+   "name": "Memory daily backup to Drive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Memory daily backup to Drive",
+   "detail": "Dec 7 run failed: Drive upload did not occur during the egress outage. Local memory files were present and safe.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-07T15:30:16.000Z",
+   "needsUser": false,
+   "category": "Backup"
+  },
+  {
+   "agentId": null,
    "name": "Chatsuki lead alert checker",
    "role": null,
    "agentStatus": null,
@@ -127,6 +99,20 @@
    "observedAt": "2026-12-07T12:16:02.000Z",
    "needsUser": false,
    "category": "Chatsuki leads"
+  },
+  {
+   "agentId": null,
+   "name": "CSE evening slot 19:30",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE evening slot 19:30",
+   "detail": "Dec 7 run blocked by the egress outage: 2 answer drops and the evening free-sample post were not published.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-07T12:02:23.000Z",
+   "needsUser": false,
+   "category": "CSE Reviewer"
   },
   {
    "agentId": "cse-qc-evening-1930",
@@ -141,6 +127,20 @@
    "observedAt": "2026-12-07T12:01:58.000Z",
    "needsUser": false,
    "category": "cse"
+  },
+  {
+   "agentId": null,
+   "name": "CSE group outreach",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE group outreach",
+   "detail": "Dec 7 run failed: scan was incomplete for 3 high-volume groups, 0 replies posted; an eligible seeker may have been missed.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-07T11:36:52.000Z",
+   "needsUser": false,
+   "category": "CSE Reviewer"
   },
   {
    "agentId": "chatsuki-lead-alert",
@@ -211,6 +211,20 @@
    "observedAt": "2026-12-07T09:47:00.000Z",
    "needsUser": false,
    "category": "cse"
+  },
+  {
+   "agentId": null,
+   "name": "CSE Quick Check afternoon 16:00",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE Quick Check afternoon 16:00",
+   "detail": "Dec 7 run incomplete: 09:30 answer drop done, but poster C1-G010 was not posted to Page or groups due to the egress outage.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-07T09:46:49.000Z",
+   "needsUser": false,
+   "category": "CSE Reviewer"
   },
   {
    "agentId": "epimetheus-keepalive",
@@ -3182,20 +3196,6 @@
   },
   {
    "agentId": "cse-qc-reel-1215",
-   "name": "CSE QC Reel 12:15",
-   "role": "poster",
-   "agentStatus": "idle",
-   "status": "completed",
-   "title": "CSE Quick Check Reel 12:15",
-   "detail": "Completed Dec 8 12:15 PHT: Reel C1-G003 (RA 6713) posted live and verified; answer drop due at the 16:00 run.",
-   "currentTask": "CSE Quick Check Reel C1-G003",
-   "lastHeartbeat": "2026-12-08T04:14:10.000Z",
-   "observedAt": "2026-12-08T04:16:09.000Z",
-   "needsUser": false,
-   "category": "CSE Quick Check"
-  },
-  {
-   "agentId": "cse-qc-reel-1215",
    "name": "CSE Quick Check Reel 12:15",
    "role": "poster",
    "agentStatus": "offline",
@@ -3709,20 +3709,6 @@
    "currentTask": "Picks filed to panel-picks.md",
    "lastHeartbeat": "2026-12-06T06:10:48.000Z",
    "observedAt": "2026-12-06T06:10:48.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-routing-panel-1500",
-   "name": "Routing panel 1500",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing panel cycle 1500",
-   "detail": "Panel done: RC-T1 DevOps and Release Engineer 6-2; RC-T2 to RC-T5 Watcher 7-1 each. Picks filed.",
-   "currentTask": "Routing panel cycle 1500 complete, picks filed",
-   "lastHeartbeat": "2026-12-06T05:10:37.000Z",
-   "observedAt": "2026-12-06T05:10:37.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   }
