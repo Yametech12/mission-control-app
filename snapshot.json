@@ -1,21 +1,7 @@
 {
- "generatedAt": "2026-12-08T01:34:00.000Z",
- "summary": "CSE Quick Check 09:30 complete",
+ "generatedAt": "2026-12-08T02:20:00.000Z",
+ "summary": "1 run active (Telegram session watch). 5 items completed today, 6 runs failed and need retry after the VM egress outage, rest scheduled. No user action required; failures are outage-driven and self-retry.",
  "agents": [
-  {
-   "agentId": null,
-   "name": "Chatsuki Supabase keep-alive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki Supabase keep-alive",
-   "detail": "09:00 ping failed: SELECT http=000, VM egress outage. Last success Dec 6, inside the 4-day window; no 7-day pause risk yet.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-08T01:00:50.000Z",
-   "needsUser": false,
-   "category": "Chatsuki"
-  },
   {
    "agentId": null,
    "name": "Mission Control feed publish",
@@ -32,17 +18,31 @@
   },
   {
    "agentId": null,
-   "name": "CSE Quick Check 06:30",
+   "name": "Chatsuki Supabase keep-alive ping",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "CSE Quick Check 06:30",
-   "detail": "This morning's Quick Check did not post: the browser could not open any tab 06:33-07:01. Next run Dec 9, 06:30.",
+   "title": "Chatsuki Supabase keep-alive ping",
+   "detail": "Keep-alive ping failed this morning (egress, http=000). Last success Dec 6, still inside the 4-day freshness window.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-08T00:54:10.000Z",
+   "needsUser": false,
+   "category": "Chatsuki"
+  },
+  {
+   "agentId": null,
+   "name": "CSE Quick Check morning 06:30",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE Quick Check morning 06:30",
+   "detail": "06:30 slot blocked by VM egress outage; nothing posted. Poster C1-A010 was built and posted in the 09:30 run instead.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-07T23:03:23.000Z",
    "needsUser": false,
-   "category": "CSE"
+   "category": "CSE Reviewer"
   },
   {
    "agentId": "cse-quick-check-6h",
@@ -65,12 +65,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Memory daily backup to Drive",
-   "detail": "Last run Dec 7, 23:30 failed; last success Dec 6, 23:28. Next run tonight 23:30.",
+   "detail": "Dec 7 backup upload to Drive failed during the egress outage; local memory files are safe. Next attempt tonight.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-07T15:30:16.000Z",
    "needsUser": false,
-   "category": "backup"
+   "category": "Memory Backup"
   },
   {
    "agentId": null,
@@ -88,17 +88,17 @@
   },
   {
    "agentId": null,
-   "name": "CSE conversion slot 19:30",
+   "name": "CSE evening slot 19:30",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "CSE conversion slot 19:30",
-   "detail": "Last run Dec 7, 20:02 failed; last success Dec 6, 19:32. Next run today 19:30.",
+   "title": "CSE evening slot 19:30",
+   "detail": "Dec 7 evening slot blocked by egress outage: conversion post unpublished; its answer drops were caught up in today's 09:30 run.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-07T12:02:23.000Z",
    "needsUser": false,
-   "category": "CSE"
+   "category": "CSE Reviewer"
   },
   {
    "agentId": "cse-qc-evening-1930",
@@ -121,12 +121,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "CSE group outreach",
-   "detail": "Last run Dec 7, 19:36 failed; last success Dec 4. Next run Dec 10, 17:53 (one run per 3 days).",
+   "detail": "Dec 7 scan incomplete: 3 high-volume groups only partly scanned, so an eligible seeker may have been missed. 0 replies posted.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-07T11:36:52.000Z",
    "needsUser": false,
-   "category": "CSE"
+   "category": "CSE Reviewer"
   },
   {
    "agentId": "chatsuki-lead-alert",
@@ -200,17 +200,17 @@
   },
   {
    "agentId": null,
-   "name": "CSE Quick Check 16:00",
+   "name": "CSE Quick Check afternoon 16:00",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "CSE Quick Check 16:00",
-   "detail": "Last run Dec 7, 17:46 failed; last success Dec 6, 16:08. Next run today 16:00.",
+   "title": "CSE Quick Check afternoon 16:00",
+   "detail": "Dec 7 16:00 slot incomplete: C1-G010 poster built but never posted after Graph API egress failure. Retries at today's 16:00 slot.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-07T09:46:49.000Z",
    "needsUser": false,
-   "category": "CSE"
+   "category": "CSE Reviewer"
   },
   {
    "agentId": "epimetheus-keepalive",
@@ -1081,32 +1081,18 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "052a38bd-2e6f-4f71-93dc-51c24838630e",
-   "name": "TG session watchdog",
+   "agentId": "d80ce09d-8fa7-47f9-a7d2-3178f0c3748b",
+   "name": "Telegram session check",
    "role": "monitor",
    "agentStatus": "active",
    "status": "working",
-   "title": "TG session watchdog",
-   "detail": "Run started 09:15 PHT; checking Telegram Web signed-in state. Last check 08:45 confirmed signed in.",
-   "currentTask": "Check Telegram Web signed-in state",
-   "lastHeartbeat": "2026-12-08T01:15:58.000Z",
-   "observedAt": "2026-12-08T01:15:52.000Z",
+   "title": "Telegram session watch",
+   "detail": "Session check running now; verifying Telegram Web and Desktop sessions are signed in.",
+   "currentTask": "Checking Telegram Web sign-in status",
+   "lastHeartbeat": "2026-12-08T02:16:03.000Z",
+   "observedAt": "2026-12-08T02:15:52.000Z",
    "needsUser": false,
-   "category": "monitoring"
-  },
-  {
-   "agentId": "8921599a-34c2-4221-b7d7-ca6c53c0b3d0",
-   "name": "CSE comment watcher",
-   "role": "poster",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "CSE Page comment watch",
-   "detail": "Run started 08:32 PHT and still in progress, hearting and replying to CSE Page comments. Last run finished 04:54.",
-   "currentTask": "Heart and reply to CSE Page comments",
-   "lastHeartbeat": "2026-12-08T00:35:32.000Z",
-   "observedAt": "2026-12-08T00:32:05.000Z",
-   "needsUser": false,
-   "category": "CSE"
+   "category": "Telegram"
   },
   {
    "agentId": "clipp-freecash-clip2",
@@ -3737,20 +3723,6 @@
    "currentTask": "Panel voting done: 5 of 5",
    "lastHeartbeat": "2026-12-06T04:16:00.000Z",
    "observedAt": "2026-12-06T04:16:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-routing-panel-1485",
-   "name": "Routing check panel 1485",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check panel, cycle 1485",
-   "detail": "Panel done: Watcher 6-2 and 5-3 on RC-T1 and RC-T2; Data Engineer 6-2, 7-1, 8-0 on RC-T3, RC-T4, RC-T5.",
-   "currentTask": "Panel vote complete: five winning picks filed",
-   "lastHeartbeat": "2026-12-06T02:07:46.000Z",
-   "observedAt": "2026-12-06T02:07:46.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   }
