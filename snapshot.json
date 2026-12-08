@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-08T18:17:00.000Z",
- "summary": "1 run working now; 4 recent failures need attention (CSE comment watch, group outreach, 06:30 Quick Check, PAGCOR reply watch); 7 tasks completed Dec 7-8; 2 OJT reminders scheduled. No artifact builds or workflow runs active.",
+ "generatedAt": "2026-12-08T18:32:05.000Z",
+ "summary": "CSE comment watch run started Dec 9 02:32 PHT",
  "agents": [
   {
    "agentId": null,
@@ -57,20 +57,6 @@
    "observedAt": "2026-12-08T18:16:15.000Z",
    "needsUser": false,
    "category": "cse"
-  },
-  {
-   "agentId": "cse-page-comment-watch",
-   "name": "cse-page-comment-watch",
-   "role": "monitor",
-   "agentStatus": "error",
-   "status": "attention",
-   "title": "CSE Page comment watch",
-   "detail": "Comment watch 20:32 run BLOCKED and UNVERIFIED: browser could not open any tab (3 pool timeouts, then 2 tasks failed to open facebook.com or google.com). No posts checked, no actions taken.",
-   "currentTask": "Blocked: browser could not open any tab",
-   "lastHeartbeat": "2026-12-08T12:54:00.000Z",
-   "observedAt": "2026-12-08T12:54:00.000Z",
-   "needsUser": false,
-   "category": "cse-reviewer"
   },
   {
    "agentId": "epimetheus-keepalive",
@@ -1051,6 +1037,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "cse-page-comment-watch",
+   "name": "CSE Page Comment Watcher",
+   "role": "monitor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CSE Page Comment Watch",
+   "detail": "Comment watch started: checking CSE Page posts Dec 2-9 for new comments",
+   "currentTask": "Checking CSE Page posts Dec 2-9 for new comments",
+   "lastHeartbeat": "2026-12-08T18:32:05.000Z",
+   "observedAt": "2026-12-08T18:32:05.000Z",
+   "needsUser": false,
+   "category": "civil-service-reviewer"
   },
   {
    "agentId": "65356f2a-f0de-44a4-b071-b4bd95dde88d",
