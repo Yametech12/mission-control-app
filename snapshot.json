@@ -1,20 +1,48 @@
 {
- "generatedAt": "2026-12-08T11:35:00.000Z",
- "summary": "CSE 19:30 evening slot complete: both answer drops done on Page and group copies, Day 5 How to Order post live, daily tally A0 B not exposed C0 D1 pending E0.",
+ "generatedAt": "2026-12-08T13:17:00.000Z",
+ "summary": "2 runs in flight (Mission Control feed, TG session watch); 6 items need attention, mostly from the Dec 7-8 VM egress outage and a Gmail grant error; CSE evening slot completed and 5 more runs completed today.",
  "agents": [
   {
    "agentId": null,
-   "name": "Epimetheus Supabase keep-alive",
+   "name": "CSE Page comment watch",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Epimetheus Supabase keep-alive",
-   "detail": "Project DOWN at 19:07 PHT: auth and REST both returned HTTP 000, consistent with a paused free-tier project. Restore it in the Supabase dashboard.",
+   "title": "CSE Page comment watch",
+   "detail": "20:32 run failed: browser pool timeouts, no posts or comments checked; Dec 8 19:30 slot posts stay unchecked and pending.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-08T11:07:52.000Z",
-   "needsUser": true,
-   "category": "monitoring"
+   "observedAt": "2026-12-08T12:54:45.000Z",
+   "needsUser": false,
+   "category": "CSE Reviewer"
+  },
+  {
+   "agentId": "cse-page-comment-watch",
+   "name": "cse-page-comment-watch",
+   "role": "monitor",
+   "agentStatus": "error",
+   "status": "attention",
+   "title": "CSE Page comment watch",
+   "detail": "Comment watch 20:32 run BLOCKED and UNVERIFIED: browser could not open any tab (3 pool timeouts, then 2 tasks failed to open facebook.com or google.com). No posts checked, no actions taken.",
+   "currentTask": "Blocked: browser could not open any tab",
+   "lastHeartbeat": "2026-12-08T12:54:00.000Z",
+   "observedAt": "2026-12-08T12:54:00.000Z",
+   "needsUser": false,
+   "category": "cse-reviewer"
+  },
+  {
+   "agentId": null,
+   "name": "PAGCOR NDRP reply watch",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "PAGCOR NDRP reply watch",
+   "detail": "20:06 run failed: Gmail reads failed with a connector grant error, so reply status is unverified; no reply confirmed or ruled out.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-08T12:18:24.000Z",
+   "needsUser": false,
+   "category": "PAGCOR"
   },
   {
    "agentId": "epimetheus-keepalive",
@@ -46,31 +74,17 @@
   },
   {
    "agentId": null,
-   "name": "Chatsuki Supabase keep-alive ping",
+   "name": "Chatsuki Supabase keep-alive",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Chatsuki Supabase keep-alive ping",
-   "detail": "Failed today at 09:00 PHT with no recorded reason. Last success was Sun Dec 6.",
+   "title": "Chatsuki Supabase keep-alive",
+   "detail": "Last run failed Dec 8 09:00; last success Dec 6. Keep-alive ping not confirmed; next attempt Thu Dec 10 09:00.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-08T01:00:50.000Z",
    "needsUser": false,
-   "category": "monitoring"
-  },
-  {
-   "agentId": null,
-   "name": "Mission Control feed publish",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Mission Control feed publish",
-   "detail": "Repeated GitHub publish timeouts this morning (VM egress outage); runs at 09:06 and 09:11 finished but snapshot currency unconfirmed. Retries every 5 min; silent per owner order.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-08T01:00:18.000Z",
-   "needsUser": false,
-   "category": "monitoring"
+   "category": "Chatsuki"
   },
   {
    "agentId": null,
@@ -79,12 +93,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "CSE Quick Check morning 06:30",
-   "detail": "Failed at 07:03 PHT today with no recorded reason. Last success was Mon Dec 7 at 06:34 PHT.",
+   "detail": "06:30 slot blocked, nothing posted: VM egress outage plus browser jam. Poster C1-A010 is built and ready; catch-up answer drops still due.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-07T23:03:23.000Z",
    "needsUser": false,
-   "category": "cse"
+   "category": "CSE Reviewer"
   },
   {
    "agentId": "cse-quick-check-6h",
@@ -102,17 +116,17 @@
   },
   {
    "agentId": null,
-   "name": "Memory daily backup to Google Drive",
+   "name": "Memory daily backup to Drive",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Memory daily backup to Google Drive",
-   "detail": "Failed Mon Dec 7 at 23:30 PHT with no recorded reason. Last success was Sun Dec 6. Next run tonight 23:30 PHT.",
+   "title": "Memory daily backup to Drive",
+   "detail": "Dec 7 run failed: Drive upload blocked by egress outage and a connector grant error; local memory files safe. Next run 23:30 tonight.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-07T15:30:16.000Z",
    "needsUser": false,
-   "category": "backup"
+   "category": "Memory Backup"
   },
   {
    "agentId": null,
@@ -130,31 +144,17 @@
   },
   {
    "agentId": null,
-   "name": "CSE conversion slot evening 19:30",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE conversion slot evening 19:30",
-   "detail": "Failed Mon Dec 7 at 20:02 PHT with no recorded reason. Last success was Sun Dec 6. Next run tonight 19:30 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-07T12:02:23.000Z",
-   "needsUser": false,
-   "category": "cse"
-  },
-  {
-   "agentId": null,
    "name": "CSE group outreach",
    "role": null,
    "agentStatus": null,
    "status": "attention",
    "title": "CSE group outreach",
-   "detail": "Failed Mon Dec 7 at 19:36 PHT with no recorded reason. Last success was Fri Dec 4.",
+   "detail": "Last run failed Dec 7; last success Dec 4. Reviewer-seeker replies not checked; next run Thu Dec 10.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-07T11:36:52.000Z",
    "needsUser": false,
-   "category": "cse"
+   "category": "CSE Reviewer"
   },
   {
    "agentId": "chatsuki-lead-alert",
@@ -1065,20 +1065,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "thesis-scout-r16",
-   "name": "thesis-scout-r16",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Thesis scout round 16 (100 candidates)",
-   "detail": "Scope expanded to 100 candidates: 20 school block done, 8 expansion scouts finding 80 more; school sims running.",
-   "currentTask": "Scope expanded to 100 candidates; 8 expansion scouts running",
-   "lastHeartbeat": "2026-12-08T11:29:05.000Z",
-   "observedAt": "2026-12-08T11:29:05.000Z",
-   "needsUser": false,
-   "category": "thesis"
   },
   {
    "agentId": "thesis-scout-r12-a",
@@ -3377,6 +3363,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "thesis-scout-r16",
+   "name": "thesis-scout-r16",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Thesis scout round 16 (100 candidates)",
+   "detail": "Round 16 done: 100 candidates, 23 SURVIVES, 77 CONDITIONAL, 0 killed. Full report, top-20 list, collision list v8 (370) written.",
+   "currentTask": "Round 16 complete: 100 candidates scouted and simulated, 3 deliverables written",
+   "lastHeartbeat": "2026-12-08T12:21:23.000Z",
+   "observedAt": "2026-12-08T12:21:23.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
    "agentId": "cse-qc-evening-1930",
    "name": "CSE evening poster",
    "role": "poster",
@@ -3641,20 +3641,6 @@
    "observedAt": "2026-12-08T08:02:39.000Z",
    "needsUser": false,
    "category": "cse"
-  },
-  {
-   "agentId": "cse-page-comment-watch",
-   "name": "CSE comment watcher",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Page comment watch",
-   "detail": "CSE comment watch done: all Dec 1-8 Page posts and group shares checked, no new genuine comments, 0 hearts, 0 replies, nothing flagged.",
-   "currentTask": "Run complete: no new comments, no actions taken",
-   "lastHeartbeat": "2026-12-08T06:46:50.000Z",
-   "observedAt": "2026-12-08T06:46:50.000Z",
-   "needsUser": false,
-   "category": "civil-service-reviewer"
   },
   {
    "agentId": "thesis-scout-r8",
@@ -4159,20 +4145,6 @@
    "observedAt": "2026-12-06T13:37:00.000Z",
    "needsUser": false,
    "category": "Ghostname Team"
-  },
-  {
-   "agentId": "team-routing-panel-1535",
-   "name": "Routing check panel cycle 1535",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check panel cycle 1535",
-   "detail": "Routing check panel cycle 1535 complete: Data Engineer won RC-T1 to RC-T3, Watcher won RC-T4 and RC-T5. Picks filed in panel-picks.md.",
-   "currentTask": "Routing check panel cycle 1535 complete: picks filed for legs RC-T1 to RC-T5",
-   "lastHeartbeat": "2026-12-06T12:08:23.000Z",
-   "observedAt": "2026-12-06T12:08:23.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   }
  ]
 }
