@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-08T06:11:22.000Z",
- "summary": "Round 8 scout running; shadow panel simulation on top 3 added per owner instruction, to be appended to the report before any owner delivery.",
+ "generatedAt": "2026-12-08T06:13:29.000Z",
+ "summary": "Panel simulation complete for Banana Ripeness Grading and Sorting Station. Verdict: SURVIVE at proposal stage, conditional on adviser go and the fix list.",
  "agents": [
   {
    "agentId": null,
@@ -1095,16 +1095,58 @@
    "category": "Trading sprint"
   },
   {
+   "agentId": "thesis-scout-r8-a2",
+   "name": "Scout R8 Agri-Health 2",
+   "role": "researcher",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Scout R8: Agri-Health 2",
+   "detail": "Posted by job lead. Expansion scout A2 started: 7 new L8+ candidates.",
+   "currentTask": "Expansion batch: 7 more L8+ agri/health/food candidates",
+   "lastHeartbeat": "2026-12-08T06:12:39.000Z",
+   "observedAt": "2026-12-08T06:12:39.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
+   "agentId": "thesis-scout-r8-c2",
+   "name": "Scout R8 Env-Safety 2",
+   "role": "researcher",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Scout R8: Env-Safety 2",
+   "detail": "Posted by job lead. Expansion scout C2 started: 6 new L8+ candidates.",
+   "currentTask": "Expansion batch: 6 more L8+ env/safety/education candidates",
+   "lastHeartbeat": "2026-12-08T06:12:39.000Z",
+   "observedAt": "2026-12-08T06:12:39.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
+   "agentId": "thesis-scout-r8-b2",
+   "name": "Scout R8 Industry 2",
+   "role": "researcher",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Scout R8: Industry 2",
+   "detail": "Posted by job lead. Expansion scout B2 started: 6 new L8+ candidates.",
+   "currentTask": "Expansion batch: 6 more L8+ industry/energy candidates",
+   "lastHeartbeat": "2026-12-08T06:12:39.000Z",
+   "observedAt": "2026-12-08T06:12:39.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
    "agentId": "thesis-scout-r8",
    "name": "Thesis Scout R8",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
    "title": "Thesis Scout Round 8",
-   "detail": "Owner added step: shadow panel simulation on each top-3 candidate after shortlist, using defense-panel-sim approach. No interim owner report; parent reports once scout plus sim are complete.",
-   "currentTask": "Waiting on 3 domain scouts; panel sim queued after shortlist",
-   "lastHeartbeat": "2026-12-08T06:11:22.000Z",
-   "observedAt": "2026-12-08T06:11:22.000Z",
+   "detail": "Scope change: 20 to 30 candidates, all L8+. First 20 done; only 11 score L8+, so 19 more L8+ candidates needed. Dataset spot-checks passed (casting 71.7% leak, MangoLeafBD, RP-1043, KolektorSDD2, NIH TB, NASA milling).",
+   "currentTask": "Expanding to 30 L8+ candidates: 19 more needed, 3 scouts out",
+   "lastHeartbeat": "2026-12-08T06:12:39.000Z",
+   "observedAt": "2026-12-08T06:12:39.000Z",
    "needsUser": false,
    "category": "thesis"
   },
@@ -3235,6 +3277,34 @@
    "observedAt": "2026-10-13T02:42:00.000Z",
    "needsUser": false,
    "category": "sase-exam"
+  },
+  {
+   "agentId": "panel-sim-banana",
+   "name": "Panel Sim Banana",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Panel Sim: Banana Ripeness Station",
+   "detail": "Panel simulation complete: 8 ranked questions, fix list, verdict SURVIVE conditional on title/adviser go and written novelty, split protocol, and two-claim separation.",
+   "currentTask": "Panel simulation complete; verdict filed.",
+   "lastHeartbeat": "2026-12-08T06:13:29.000Z",
+   "observedAt": "2026-12-08T06:13:29.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
+   "agentId": "panel-sim-pcb",
+   "name": "Panel Sim PCB",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Panel Sim: PCB Defect Inspection Station",
+   "detail": "Panel sim complete for PCB Defect Inspection Station: 8 ranked questions, verdict conditional pass, 8 fixes before Dec 10.",
+   "currentTask": "Panel simulation complete for PCB defect inspection station",
+   "lastHeartbeat": "2026-12-08T06:13:23.000Z",
+   "observedAt": "2026-12-08T06:13:23.000Z",
+   "needsUser": false,
+   "category": "thesis"
   },
   {
    "agentId": "whop-townhall-posts",
