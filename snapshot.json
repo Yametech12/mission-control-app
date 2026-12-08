@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-08T17:16:18.000Z",
- "summary": "1 run working (TG session watch), 5 items need attention after Dec 8 failures, 5 recent completions, 6 schedules waiting for their next run. No artifact builds or workflow runs active.",
+ "generatedAt": "2026-12-08T18:17:00.000Z",
+ "summary": "1 run working now; 4 recent failures need attention (CSE comment watch, group outreach, 06:30 Quick Check, PAGCOR reply watch); 7 tasks completed Dec 7-8; 2 OJT reminders scheduled. No artifact builds or workflow runs active.",
  "agents": [
   {
    "agentId": null,
@@ -9,12 +9,54 @@
    "agentStatus": null,
    "status": "attention",
    "title": "CSE Page comment watch",
-   "detail": "Dec 8 20:32 run failed: browser could not open any tab, so Dec 8 evening posts and group shares went unchecked. No hearts or replies posted.",
+   "detail": "20:32 run failed: browser could not open any tab, so the Dec 8 19:30 slot posts and comments went unchecked. Retries 02:32.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-08T12:54:45.000Z",
+   "observedAt": "2026-12-08T18:16:15.000Z",
    "needsUser": false,
-   "category": "CSE Reviewer"
+   "category": "cse"
+  },
+  {
+   "agentId": null,
+   "name": "CSE Quick Check 06:30",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE Quick Check 06:30",
+   "detail": "Dec 8 06:30 slot blocked by VM egress outage: poster built but nothing posted, and two Dec 7 answer drops are still due. Retries 06:30.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-08T18:16:15.000Z",
+   "needsUser": false,
+   "category": "cse"
+  },
+  {
+   "agentId": null,
+   "name": "PAGCOR NDRP reply watch",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "PAGCOR NDRP reply watch",
+   "detail": "Dec 8 20:06 check failed: every Gmail read failed with a connector grant error, so a new reply can neither be confirmed nor ruled out. Retries 08:06.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-08T18:16:15.000Z",
+   "needsUser": false,
+   "category": "pagcor"
+  },
+  {
+   "agentId": null,
+   "name": "CSE group outreach",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE group outreach",
+   "detail": "Dec 7 run failed with incomplete coverage of 3 high-volume groups and 0 replies posted; an eligible seeker may have been missed. Next run Dec 10 17:53.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-08T18:16:15.000Z",
+   "needsUser": false,
+   "category": "cse"
   },
   {
    "agentId": "cse-page-comment-watch",
@@ -29,20 +71,6 @@
    "observedAt": "2026-12-08T12:54:00.000Z",
    "needsUser": false,
    "category": "cse-reviewer"
-  },
-  {
-   "agentId": null,
-   "name": "PAGCOR NDRP reply watch",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "PAGCOR NDRP reply watch",
-   "detail": "Dec 8 20:06 run failed: every Gmail read failed with a connector grant error, so the reply check is unverified. Retries on the next run.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-08T12:18:24.000Z",
-   "needsUser": false,
-   "category": "PAGCOR"
   },
   {
    "agentId": "epimetheus-keepalive",
@@ -87,20 +115,6 @@
    "category": "Chatsuki"
   },
   {
-   "agentId": null,
-   "name": "CSE Quick Check 06:30",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE Quick Check 06:30",
-   "detail": "Dec 8 06:30 slot blocked: nothing posted. VM egress outage and browser unusable; poster C1-A010 is built and ready, answer drops still due.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-07T23:03:23.000Z",
-   "needsUser": false,
-   "category": "CSE Reviewer"
-  },
-  {
    "agentId": "cse-quick-check-6h",
    "name": "CSE Quick Check 06:30",
    "role": "poster",
@@ -127,20 +141,6 @@
    "observedAt": "2026-12-07T12:16:02.000Z",
    "needsUser": false,
    "category": "Chatsuki leads"
-  },
-  {
-   "agentId": null,
-   "name": "CSE group outreach",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE group outreach",
-   "detail": "Dec 7 run had incomplete coverage in 3 high-volume groups, scanning only the newest posts; 0 replies posted and a seeker may have been missed.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-07T11:36:52.000Z",
-   "needsUser": false,
-   "category": "CSE Reviewer"
   },
   {
    "agentId": "chatsuki-lead-alert",
@@ -1051,6 +1051,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "65356f2a-f0de-44a4-b071-b4bd95dde88d",
+   "name": "TG session watchdog browser check",
+   "role": "monitor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "TG session watchdog",
+   "detail": "Run started 02:15 PHT and is still verifying the Telegram Web session; the 00:45 PHT check found both sessions signed in.",
+   "currentTask": "Check Telegram Web session is signed in",
+   "lastHeartbeat": "2026-12-08T18:16:02.000Z",
+   "observedAt": "2026-12-08T18:16:15.000Z",
+   "needsUser": false,
+   "category": "monitoring"
   },
   {
    "agentId": "thesis-scout-r12-a",
@@ -4213,20 +4227,6 @@
    "currentTask": "Panel done: 5 of 5, picks filed",
    "lastHeartbeat": "2026-12-06T19:13:00.000Z",
    "observedAt": "2026-12-06T19:13:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-routing-panel-1555",
-   "name": "Routing Panel 1555",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing panel, cycle 1555 done",
-   "detail": "Routing panel, cycle 1555 done: 5 of 5, Data Engineer 8-0 on all cycle publishes, Watcher 8-0 on both lead legs.",
-   "currentTask": "Panel done: 5 of 5, picks filed",
-   "lastHeartbeat": "2026-12-06T17:34:00.000Z",
-   "observedAt": "2026-12-06T17:34:00.000Z",
    "needsUser": false,
    "category": "ghostname-team"
   }
