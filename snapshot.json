@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-08T10:47:00.000Z",
- "summary": "Round 14 thesis scout: all 20 novel candidates found; panel simulations running (4 batches).",
+ "generatedAt": "2026-12-08T10:49:00.000Z",
+ "summary": "Round 14 complete: 20 novel CpE candidates, all panel-simulated. 1 SURVIVES, 19 CONDITIONAL PASS, 0 WOULD NOT SURVIVE.",
  "agents": [
   {
    "agentId": null,
@@ -1065,20 +1065,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "thesis-scout-r14",
-   "name": "thesis-scout-r14",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Round 14 thesis scout: novel CpE candidates",
-   "detail": "All 6 domain scouts done, 20 first-to-make candidates with named closest prior work. 4 sim batches running.",
-   "currentTask": "Waiting for 4 panel-simulation batches, then consolidating",
-   "lastHeartbeat": "2026-12-08T10:47:00.000Z",
-   "observedAt": "2026-12-08T10:47:00.000Z",
-   "needsUser": false,
-   "category": "thesis"
   },
   {
    "agentId": "thesis-scout-r12-a",
@@ -3375,6 +3361,20 @@
    "observedAt": "2026-10-13T02:42:00.000Z",
    "needsUser": false,
    "category": "sase-exam"
+  },
+  {
+   "agentId": "thesis-scout-r14",
+   "name": "thesis-scout-r14",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Round 14 thesis scout: novel CpE candidates",
+   "detail": "Complete. 20 first-to-make candidates with documented novelty, all simulated as dialogues with novelty attack. 1 SURVIVES (dumping-pile growth monitor), 19 CONDITIONAL PASS.",
+   "currentTask": "Done. Report delivered to parent.",
+   "lastHeartbeat": "2026-12-08T10:49:00.000Z",
+   "observedAt": "2026-12-08T10:49:00.000Z",
+   "needsUser": false,
+   "category": "thesis"
   },
   {
    "agentId": "thesis-scout-r13",
