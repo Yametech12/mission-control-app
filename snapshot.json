@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-08T13:17:00.000Z",
- "summary": "2 runs in flight (Mission Control feed, TG session watch); 6 items need attention, mostly from the Dec 7-8 VM egress outage and a Gmail grant error; CSE evening slot completed and 5 more runs completed today.",
+ "generatedAt": "2026-12-08T14:16:05.000Z",
+ "summary": "17 verified items: 1 run active, 7 completed today, 3 scheduled ahead, 6 attention items from failed runs tied mainly to VM egress and browser capacity. Feed pulses, heartbeat and system jobs excluded.",
  "agents": [
   {
    "agentId": null,
@@ -9,12 +9,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "CSE Page comment watch",
-   "detail": "20:32 run failed: browser pool timeouts, no posts or comments checked; Dec 8 19:30 slot posts stay unchecked and pending.",
+   "detail": "Dec 8 20:32 run failed and unverified: browser could not open any tab, so no posts or comments were checked and no hearts or replies were posted.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-08T12:54:45.000Z",
    "needsUser": false,
-   "category": "CSE Reviewer"
+   "category": "CSE reviewer"
   },
   {
    "agentId": "cse-page-comment-watch",
@@ -37,12 +37,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "PAGCOR NDRP reply watch",
-   "detail": "20:06 run failed: Gmail reads failed with a connector grant error, so reply status is unverified; no reply confirmed or ruled out.",
+   "detail": "Dec 8 20:06 run failed: Gmail reads failed with a connector grant error, so a new reply could neither be confirmed nor ruled out. Retry is scheduled.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-08T12:18:24.000Z",
    "needsUser": false,
-   "category": "PAGCOR"
+   "category": "PAGCOR reply watch"
   },
   {
    "agentId": "epimetheus-keepalive",
@@ -74,12 +74,12 @@
   },
   {
    "agentId": null,
-   "name": "Chatsuki Supabase keep-alive",
+   "name": "Chatsuki Supabase keep-alive ping",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Chatsuki Supabase keep-alive",
-   "detail": "Last run failed Dec 8 09:00; last success Dec 6. Keep-alive ping not confirmed; next attempt Thu Dec 10 09:00.",
+   "title": "Chatsuki Supabase keep-alive ping",
+   "detail": "Dec 8 ping failed with egress http=000. Last success Dec 6, still inside the 4-day freshness window; next run Dec 10.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-08T01:00:50.000Z",
@@ -88,17 +88,17 @@
   },
   {
    "agentId": null,
-   "name": "CSE Quick Check morning 06:30",
+   "name": "CSE Quick Check 06:30",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "CSE Quick Check morning 06:30",
-   "detail": "06:30 slot blocked, nothing posted: VM egress outage plus browser jam. Poster C1-A010 is built and ready; catch-up answer drops still due.",
+   "title": "CSE Quick Check 06:30",
+   "detail": "Dec 8 morning slot failed: nothing posted. Egress outage and browser tabs failed; poster C1-A010 is built and ready, with catch-up answer drops still due.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-07T23:03:23.000Z",
    "needsUser": false,
-   "category": "CSE Reviewer"
+   "category": "CSE reviewer"
   },
   {
    "agentId": "cse-quick-check-6h",
@@ -116,17 +116,17 @@
   },
   {
    "agentId": null,
-   "name": "Memory daily backup to Drive",
+   "name": "Memory daily backup to Google Drive",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Memory daily backup to Drive",
-   "detail": "Dec 7 run failed: Drive upload blocked by egress outage and a connector grant error; local memory files safe. Next run 23:30 tonight.",
+   "title": "Memory daily backup to Google Drive",
+   "detail": "Dec 7 backup failed: Drive upload did not occur during the egress outage and connector grant error. Local files stayed safe; next run Dec 8 at 23:30 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-07T15:30:16.000Z",
    "needsUser": false,
-   "category": "Memory Backup"
+   "category": "Memory backup"
   },
   {
    "agentId": null,
@@ -149,12 +149,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "CSE group outreach",
-   "detail": "Last run failed Dec 7; last success Dec 4. Reviewer-seeker replies not checked; next run Thu Dec 10.",
+   "detail": "Dec 7 run failed on incomplete coverage: only the newest posts in 3 high-volume groups were scanned, so an eligible seeker may have been missed. Next run Dec 10.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-07T11:36:52.000Z",
    "needsUser": false,
-   "category": "CSE Reviewer"
+   "category": "CSE reviewer"
   },
   {
    "agentId": "chatsuki-lead-alert",
@@ -1065,6 +1065,90 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "thesis-scout-r17",
+   "name": "Thesis Scout R17 Coordinator",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Thesis Scout Round 17 Coordinator",
+   "detail": "Started: 5 block scouts running (A school, B embedded, C networks, D signal, E city ML). 100 new candidates, all simulated.",
+   "currentTask": "Coordinating 5 block scouts for Round 17",
+   "lastHeartbeat": "2026-12-08T14:16:00.000Z",
+   "observedAt": "2026-12-08T14:16:00.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
+   "agentId": "r17-block-a",
+   "name": "R17 Block A Scout",
+   "role": "researcher",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "R17 Block A: School and Campus (20)",
+   "detail": "Posted by job lead: block scout running, 20 new school candidates with specific Iligan places.",
+   "currentTask": "Scouting 20 school candidates",
+   "lastHeartbeat": "2026-12-08T14:16:00.000Z",
+   "observedAt": "2026-12-08T14:16:00.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
+   "agentId": "r17-block-b",
+   "name": "R17 Block B Scout",
+   "role": "researcher",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "R17 Block B: Embedded and IoT (20)",
+   "detail": "Posted by job lead: block scout running, 20 new embedded and IoT candidates.",
+   "currentTask": "Scouting 20 embedded candidates",
+   "lastHeartbeat": "2026-12-08T14:16:00.000Z",
+   "observedAt": "2026-12-08T14:16:00.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
+   "agentId": "r17-block-c",
+   "name": "R17 Block C Scout",
+   "role": "researcher",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "R17 Block C: Networks and Security (20)",
+   "detail": "Posted by job lead: block scout running, 20 new networks and security candidates.",
+   "currentTask": "Scouting 20 networks candidates",
+   "lastHeartbeat": "2026-12-08T14:16:00.000Z",
+   "observedAt": "2026-12-08T14:16:00.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
+   "agentId": "r17-block-d",
+   "name": "R17 Block D Scout",
+   "role": "researcher",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "R17 Block D: Signal and Audio (20)",
+   "detail": "Posted by job lead: block scout running, 20 new signal and audio candidates.",
+   "currentTask": "Scouting 20 signal candidates",
+   "lastHeartbeat": "2026-12-08T14:16:00.000Z",
+   "observedAt": "2026-12-08T14:16:00.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
+   "agentId": "r17-block-e",
+   "name": "R17 Block E Scout",
+   "role": "researcher",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "R17 Block E: City ML (20)",
+   "detail": "Posted by job lead: block scout running, 20 new applied city ML candidates.",
+   "currentTask": "Scouting 20 city ML candidates",
+   "lastHeartbeat": "2026-12-08T14:16:00.000Z",
+   "observedAt": "2026-12-08T14:16:00.000Z",
+   "needsUser": false,
+   "category": "thesis"
   },
   {
    "agentId": "thesis-scout-r12-a",
@@ -4131,20 +4215,6 @@
    "observedAt": "2026-12-06T14:43:30.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-routing-panel-1540",
-   "name": "Routing check panel cycle 1540",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing check panel cycle 1540",
-   "detail": "Panel done: Data Engineer wins RC-T1, RC-T2, RC-T3; Watcher wins RC-T4, RC-T5. File panel-picks.md verified, 11075 bytes, 0 em dashes.",
-   "currentTask": "Panel picks filed for RC-T1 to RC-T5.",
-   "lastHeartbeat": "2026-12-06T13:37:00.000Z",
-   "observedAt": "2026-12-06T13:37:00.000Z",
-   "needsUser": false,
-   "category": "Ghostname Team"
   }
  ]
 }
