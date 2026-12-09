@@ -1,35 +1,7 @@
 {
- "generatedAt": "2026-12-09T04:18:43.000Z",
- "summary": "Breadboard layout builder started: top-view MB-102 layout for the simple 3-LED smart traffic light.",
+ "generatedAt": "2026-12-09T05:17:00.000Z",
+ "summary": "1 run active now (TG session watch), CSE midday reel completed, 2 attention items: CSE group outreach failed on incomplete coverage and Chatsuki keep-alive failed; all other listed schedules are waiting for their next run.",
  "agents": [
-  {
-   "agentId": null,
-   "name": "Chatsuki Supabase keep-alive ping",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki Supabase keep-alive ping",
-   "detail": "Last run failed Dec 8 with no recorded reason; last success was Dec 5. Next run is scheduled Dec 10.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-09T04:16:09.000Z",
-   "needsUser": false,
-   "category": "Chatsuki"
-  },
-  {
-   "agentId": null,
-   "name": "CSE group outreach",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE group outreach",
-   "detail": "Last run failed Dec 7 with no recorded reason; last success was Dec 4. Next run is scheduled Dec 10.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-09T04:16:05.000Z",
-   "needsUser": false,
-   "category": "CSE Quick Check"
-  },
   {
    "agentId": "epimetheus-keepalive",
    "name": "epimetheus-keepalive",
@@ -60,6 +32,20 @@
   },
   {
    "agentId": null,
+   "name": "Chatsuki Supabase keep-alive ping",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Chatsuki Supabase keep-alive ping",
+   "detail": "Last run Dec 8 failed with no recorded reason; last success was Dec 5. Next attempt is scheduled Dec 10.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-08T01:00:50.000Z",
+   "needsUser": false,
+   "category": "Keep-alive"
+  },
+  {
+   "agentId": null,
    "name": "Chatsuki lead alert checker",
    "role": null,
    "agentStatus": null,
@@ -71,6 +57,20 @@
    "observedAt": "2026-12-07T12:16:02.000Z",
    "needsUser": false,
    "category": "Chatsuki leads"
+  },
+  {
+   "agentId": null,
+   "name": "CSE group outreach: reviewer seekers",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE group outreach: reviewer seekers",
+   "detail": "Last run Dec 7 failed: scan covered only the newest posts in 3 high-volume groups, so an eligible seeker may have been missed; 0 replies posted.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-07T11:36:52.000Z",
+   "needsUser": false,
+   "category": "CSE"
   },
   {
    "agentId": "chatsuki-lead-alert",
@@ -995,34 +995,6 @@
    "observedAt": "2026-12-09T04:18:43.000Z",
    "needsUser": false,
    "category": "arduino"
-  },
-  {
-   "agentId": "892d9f5d-b569-47db-ad62-ecc1a5b8e207",
-   "name": "CSE Reel Browser Agent",
-   "role": "poster",
-   "agentStatus": "idle",
-   "status": "working",
-   "title": "CSE Quick Check Reel 12:15",
-   "detail": "Run started 12:12 PHT and is still in progress; a browser agent already posted the answer comment as CSE Practice Hub PH.",
-   "currentTask": "Post CSE Quick Check answer comment as CSE Practice Hub PH",
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-09T04:16:05.000Z",
-   "needsUser": false,
-   "category": "CSE Quick Check"
-  },
-  {
-   "agentId": "ff0aaf7c-df9a-4e3b-9cc6-e0480f542ef2",
-   "name": "TG Session Browser Agent",
-   "role": "monitor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Telegram session watchdog",
-   "detail": "Run started 12:15 PHT and is still in progress, checking whether Telegram Web is signed in.",
-   "currentTask": "Check whether Telegram Web is signed in",
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-09T04:16:05.000Z",
-   "needsUser": false,
-   "category": "Monitoring"
   },
   {
    "agentId": "thesis-scout-r12-a",
