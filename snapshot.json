@@ -1,7 +1,35 @@
 {
- "generatedAt": "2026-12-09T08:06:30.000Z",
- "summary": "CSE 16:00 Dec 9 done: C1-N010 answer dropped on Page; both group copies still pending. C1-A011 (B Carla) live on Page and 2 groups. Answer drop due 19:30.",
+ "generatedAt": "2026-12-09T08:16:15.000Z",
+ "summary": "1 run active (TG session watch), CSE 16:00 slot completed today, 2 attention items: CSE group outreach coverage incomplete Dec 7 and Chatsuki keep-alive ping failed on a VM egress outage Dec 8.",
  "agents": [
+  {
+   "agentId": null,
+   "name": "CSE group outreach",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE group outreach",
+   "detail": "Last run Dec 7 failed: scan covered only the newest posts in 3 high-volume groups, not the full 3-day window, and may have missed a seeker. Retries Dec 10.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-09T08:16:15.000Z",
+   "needsUser": false,
+   "category": "CSE Groups"
+  },
+  {
+   "agentId": null,
+   "name": "Chatsuki Supabase keep-alive ping",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Chatsuki Supabase keep-alive ping",
+   "detail": "Last ping Dec 8 failed with http=000, a VM egress outage; last success Dec 6, still inside the 4-day freshness window, no pause risk yet.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-09T08:16:15.000Z",
+   "needsUser": false,
+   "category": "Chatsuki"
+  },
   {
    "agentId": "epimetheus-keepalive",
    "name": "epimetheus-keepalive",
@@ -32,20 +60,6 @@
   },
   {
    "agentId": null,
-   "name": "Chatsuki Supabase keep-alive ping",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki Supabase keep-alive ping",
-   "detail": "Dec 8 run failed with no HTTP response during a VM egress outage; last good ping Dec 6, still inside the 4-day window. Next run Dec 10.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-08T01:00:50.000Z",
-   "needsUser": false,
-   "category": "Chatsuki"
-  },
-  {
-   "agentId": null,
    "name": "Chatsuki lead alert checker",
    "role": null,
    "agentStatus": null,
@@ -57,20 +71,6 @@
    "observedAt": "2026-12-07T12:16:02.000Z",
    "needsUser": false,
    "category": "Chatsuki leads"
-  },
-  {
-   "agentId": null,
-   "name": "CSE group outreach",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE group outreach",
-   "detail": "Dec 7 run failed: scan coverage was incomplete in 3 high-volume groups, so an eligible seeker may have been missed. Next run Dec 10.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-07T11:36:52.000Z",
-   "needsUser": false,
-   "category": "CSE"
   },
   {
    "agentId": "chatsuki-lead-alert",
