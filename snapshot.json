@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-10T06:21:00.000Z",
- "summary": "Round 79 done and verified: 71 SURVIVES / 28 CONDITIONAL / 1 WNS, total 6,670 counted. Round 80 workers spawning next.",
+ "generatedAt": "2026-12-09T22:17:56.000Z",
+ "summary": "16 items verified Dec 10, 06:18 Manila: 1 thesis scout running, 2 attention (CSE outreach partial scan Dec 7; Chatsuki keep-alive egress failure Dec 8), 12 schedules waiting, plus OJT reminders Dec 16-17. No artifact builds running.",
  "agents": [
   {
    "agentId": null,
@@ -9,12 +9,26 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki Supabase keep-alive ping",
-   "detail": "Dec 8 ping failed during a VM egress outage (http=000); last success Dec 6, still inside the 4-day freshness window. Next ping Dec 10 09:00 PHT.",
+   "detail": "Dec 8 ping failed, http=000 VM egress outage; last success Dec 6, still inside 4-day freshness window. Next run today 09:00 Manila.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-09T20:17:03.000Z",
+   "observedAt": "2026-12-09T22:16:34.000Z",
    "needsUser": false,
    "category": "Chatsuki"
+  },
+  {
+   "agentId": null,
+   "name": "CSE group outreach: reply to reviewer seekers",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE group outreach: reply to reviewer seekers",
+   "detail": "Dec 7 run failed: only newest posts scanned in 3 high-volume groups, 0 replies posted; full 3-day scan not met. Next run today 17:53 Manila.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-09T22:16:23.000Z",
+   "needsUser": false,
+   "category": "CSE reviewer"
   },
   {
    "agentId": "thesis-scout-r31-35-coordinator",
@@ -43,6 +57,20 @@
    "observedAt": "2026-12-08T11:07:32.000Z",
    "needsUser": true,
    "category": "epimetheus"
+  },
+  {
+   "agentId": null,
+   "name": "Telegram security banner unanswered",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Telegram security banner unanswered",
+   "detail": "12:15 Telegram watch saw a security banner about a new login from this VM; it was not answered. Confirm in Telegram whether it was you.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-08T04:19:05.000Z",
+   "needsUser": true,
+   "category": "Telegram"
   },
   {
    "agentId": "chatsuki-lead-alert",
@@ -925,6 +953,20 @@
    "observedAt": "2026-12-10T01:32:00.000Z",
    "needsUser": false,
    "category": "thesis"
+  },
+  {
+   "agentId": "d5b70482-4501-46d7-bc98-dc2cf49b5c56",
+   "name": "Thesis title scout",
+   "role": "researcher",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Thesis title scout: 10,000 candidates",
+   "detail": "Scout agent running rounds 46-135, 100 titles each, college-level with a named AI algorithm. Active seconds ago; expansion ordered Dec 10.",
+   "currentTask": "Thesis titles rounds 46-135 (10,000 candidates)",
+   "lastHeartbeat": "2026-12-09T22:16:43.000Z",
+   "observedAt": "2026-12-09T22:16:43.000Z",
+   "needsUser": false,
+   "category": "Thesis"
   },
   {
    "agentId": "d5b70482-4501-46d7-bc98-dc2cf49b5c56",
@@ -4747,6 +4789,104 @@
    "observedAt": "2026-12-08T08:13:37.000Z",
    "needsUser": false,
    "category": "thesis"
+  },
+  {
+   "agentId": "thesis-scout-r8",
+   "name": "Thesis Scout R8",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Thesis Scout Round 8",
+   "detail": "Round 8 complete: 30 L8+ candidates, titles list, top-3 shadow panel sim appended (all 3 SURVIVES). Top 3: TB X-ray, disaster tweet triage, road damage triage.",
+   "currentTask": "Complete: 30 L8+ candidates, titles list, top-3 panel sim done",
+   "lastHeartbeat": "2026-12-08T06:18:43.000Z",
+   "observedAt": "2026-12-08T06:18:43.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
+   "agentId": "thesis-scout-r8-a2",
+   "name": "Scout R8 Agri-Health 2",
+   "role": "researcher",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Scout R8: Agri-Health 2",
+   "detail": "Posted by job lead. Scout A2 complete: 7 candidates (DFU L9, Pap smear, pneumonia, BreakHis, corn leaf, fish disease, pineapple).",
+   "currentTask": "Complete: 7 L8+ agri/health/food candidates",
+   "lastHeartbeat": "2026-12-08T06:14:17.000Z",
+   "observedAt": "2026-12-08T06:14:17.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
+   "agentId": "thesis-scout-r8-b2",
+   "name": "Scout R8 Industry 2",
+   "role": "researcher",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Scout R8: Industry 2",
+   "detail": "Posted by job lead. Scout B2 complete: 6 candidates (road damage L9, gearbox, transformer DGA, wind blade, sewer, leak).",
+   "currentTask": "Complete: 6 L8+ industry/energy candidates",
+   "lastHeartbeat": "2026-12-08T06:14:13.000Z",
+   "observedAt": "2026-12-08T06:14:13.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
+   "agentId": "thesis-scout-r8-c2",
+   "name": "Scout R8 Env-Safety 2",
+   "role": "researcher",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Scout R8: Env-Safety 2",
+   "detail": "Posted by job lead. Scout C2 complete: 6 candidates (disaster tweet L9, AI-text L9, botnet watchdog, ID forgery, flood triage, bird monitoring).",
+   "currentTask": "Complete: 6 L8+ env/safety/education candidates",
+   "lastHeartbeat": "2026-12-08T06:14:08.000Z",
+   "observedAt": "2026-12-08T06:14:08.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
+   "agentId": "panel-sim-banana",
+   "name": "Panel Sim Banana",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Panel Sim: Banana Ripeness Station",
+   "detail": "Panel simulation complete: 8 ranked questions, fix list, verdict SURVIVE conditional on title/adviser go and written novelty, split protocol, and two-claim separation.",
+   "currentTask": "Panel simulation complete; verdict filed.",
+   "lastHeartbeat": "2026-12-08T06:13:29.000Z",
+   "observedAt": "2026-12-08T06:13:29.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
+   "agentId": "panel-sim-pcb",
+   "name": "Panel Sim PCB",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Panel Sim: PCB Defect Inspection Station",
+   "detail": "Panel sim complete for PCB Defect Inspection Station: 8 ranked questions, verdict conditional pass, 8 fixes before Dec 10.",
+   "currentTask": "Panel simulation complete for PCB defect inspection station",
+   "lastHeartbeat": "2026-12-08T06:13:23.000Z",
+   "observedAt": "2026-12-08T06:13:23.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
+   "agentId": "esp32-limiter-build",
+   "name": "esp32-limiter-build",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "ESP32 limiter build",
+   "detail": "ESP32 NAT limiter done: sketch compiles clean (951,213 bytes), per-client 2 Mbps token bucket + MAC whitelist, SETUP.md written. Not hardware-tested.",
+   "currentTask": "Done: sketch + guide compile-verified",
+   "lastHeartbeat": "2026-12-08T03:42:21.000Z",
+   "observedAt": "2026-12-08T03:42:21.000Z",
+   "needsUser": false,
+   "category": "esp32"
   }
  ]
 }
