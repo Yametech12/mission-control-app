@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-09T07:17:00.000Z",
- "summary": "1 run working, 6 CSE and monitoring tasks completed today, 2 attention items from failed runs, and 8 schedules waiting for their next run. No artifact builds running.",
+ "generatedAt": "2026-12-09T08:06:30.000Z",
+ "summary": "CSE 16:00 Dec 9 done: C1-N010 answer dropped on Page; both group copies still pending. C1-A011 (B Carla) live on Page and 2 groups. Answer drop due 19:30.",
  "agents": [
   {
    "agentId": "epimetheus-keepalive",
@@ -3293,6 +3293,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "cse-quick-check-1600",
+   "name": "CSE Quick Check 16:00",
+   "role": "poster",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CSE Quick Check 16:00",
+   "detail": "C1-N010 answer dropped on Page (verified); both C1-N010 group copies still pending. C1-A011 Analytical posted live on Page and 2 groups.",
+   "currentTask": "16:00 slot complete: C1-N010 answer dropped, C1-A011 posted",
+   "lastHeartbeat": "2026-12-09T08:06:30.000Z",
+   "observedAt": "2026-12-09T08:06:30.000Z",
+   "needsUser": false,
+   "category": "cse"
+  },
+  {
    "agentId": "cse-page-comment-watch",
    "name": "CSE comment watcher",
    "role": "monitor",
@@ -3811,20 +3825,6 @@
    "category": "thesis"
   },
   {
-   "agentId": "cse-quick-check-1600",
-   "name": "CSE Quick Check 16:00",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Quick Check 16:00",
-   "detail": "Done: C1-A010 answer dropped (Page + 2 groups); C1-G012 (C, RA 8749) Page post live, group copy live in 832426539069120, pending in 959140462089787.",
-   "currentTask": "Complete: 16:00 slot posted and logged",
-   "lastHeartbeat": "2026-12-08T08:02:39.000Z",
-   "observedAt": "2026-12-08T08:02:39.000Z",
-   "needsUser": false,
-   "category": "cse"
-  },
-  {
    "agentId": "thesis-scout-r8",
    "name": "Thesis Scout R8",
    "role": "coordinator",
@@ -4033,20 +4033,6 @@
    "observedAt": "2026-12-07T10:19:31.000Z",
    "needsUser": false,
    "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-routing-panel-1610",
-   "name": "Routing panel 1610",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing panel 1610",
-   "detail": "Routing panel 1610 complete: Data Engineer won RC-T1 to RC-T3, Watcher won RC-T4 and RC-T5.",
-   "currentTask": "Panel picks filed for routing check cycle 1610",
-   "lastHeartbeat": "2026-12-07T07:30:00.000Z",
-   "observedAt": "2026-12-07T07:30:00.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   }
  ]
 }
