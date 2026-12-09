@@ -1,21 +1,7 @@
 {
- "generatedAt": "2026-12-09T14:04:00.000Z",
- "summary": "GT-334 gate package delivered: branch gt-334/sase-cse-improve HEAD ea57b76, 14 screenshots, QA GO to present, deploy NO-GO until owner confirms the GCash number and decides H1. Production untouched.",
+ "generatedAt": "2026-12-09T14:16:48.000Z",
+ "summary": "1 run active (TG session watch); CSE evening, reel and comment slots completed today; Whop Townhall posted; 2 failures need review: CSE group outreach and Chatsuki keep-alive; OJT reminders and Zulti promo scheduled.",
  "agents": [
-  {
-   "agentId": null,
-   "name": "Chatsuki Supabase keep-alive ping",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki Supabase keep-alive ping",
-   "detail": "Dec 8 ping failed (http=000, VM egress outage pattern). Last good ping Dec 6, still inside 4-day freshness window; next run Dec 10 09:00.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-08T17:00:50.000Z",
-   "needsUser": false,
-   "category": "Chatsuki"
-  },
   {
    "agentId": "epimetheus-keepalive",
    "name": "epimetheus-keepalive",
@@ -43,6 +29,20 @@
    "observedAt": "2026-12-08T04:19:05.000Z",
    "needsUser": true,
    "category": "Telegram"
+  },
+  {
+   "agentId": null,
+   "name": "Chatsuki Supabase keep-alive ping",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Chatsuki Supabase keep-alive ping",
+   "detail": "Last run Dec 8 failed with no recorded reason; last success was Dec 6. Next attempt Dec 10.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-08T01:00:50.000Z",
+   "needsUser": false,
+   "category": "Chatsuki"
   },
   {
    "agentId": "chatsuki-lead-alert",
@@ -953,20 +953,6 @@
    "observedAt": "2026-12-09T13:21:00.000Z",
    "needsUser": false,
    "category": "thesis"
-  },
-  {
-   "agentId": "7cfa334a-3015-44e3-b123-b08b584938e8",
-   "name": "TG session watchdog",
-   "role": "monitor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "TG session watchdog",
-   "detail": "Run started 21:15 PHT is checking Telegram Web sign-in status. Previous check at 20:45 confirmed both sessions signed in, no action needed.",
-   "currentTask": "Check Telegram Web sign-in status",
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-09T13:15:52.000Z",
-   "needsUser": false,
-   "category": "Monitoring"
   },
   {
    "agentId": "550a8f65-0375-44d4-b646-15817a815e0d",
@@ -3585,20 +3571,6 @@
    "observedAt": "2026-12-09T13:21:30.000Z",
    "needsUser": false,
    "category": "sase-cse"
-  },
-  {
-   "agentId": "b8223948-54d5-4428-8900-dceb349e60fc",
-   "name": "CSE comment watcher",
-   "role": "monitor",
-   "agentStatus": "idle",
-   "status": "completed",
-   "title": "CSE Page comment watch",
-   "detail": "Evening run checked 35 posts from Dec 2-9: 1 heart added, 1 reply posted, no flags. Session healthy as CSE Practice Hub PH.",
-   "currentTask": "CSE Page comment watch run complete",
-   "lastHeartbeat": "2026-12-09T12:46:55.000Z",
-   "observedAt": "2026-12-09T12:47:49.000Z",
-   "needsUser": false,
-   "category": "CSE reviewer"
   },
   {
    "agentId": "cse-page-comment-watch",
