@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-09T08:16:15.000Z",
- "summary": "1 run active (TG session watch), CSE 16:00 slot completed today, 2 attention items: CSE group outreach coverage incomplete Dec 7 and Chatsuki keep-alive ping failed on a VM egress outage Dec 8.",
+ "generatedAt": "2026-12-09T09:17:00.000Z",
+ "summary": "18 items verified Dec 9, 17:16 PHT: TG session watch running; CSE slots and monitors completed; 2 attention items (CSE group outreach and Chatsuki keepalive failed last runs, no user action needed); OJT reminders set for Dec 16-17.",
  "agents": [
   {
    "agentId": null,
@@ -9,24 +9,24 @@
    "agentStatus": null,
    "status": "attention",
    "title": "CSE group outreach",
-   "detail": "Last run Dec 7 failed: scan covered only the newest posts in 3 high-volume groups, not the full 3-day window, and may have missed a seeker. Retries Dec 10.",
+   "detail": "Last run Dec 7 at 19:36 PHT failed with no recorded reason; last success Dec 4. Next run Dec 10 at 17:53 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-09T08:16:15.000Z",
+   "observedAt": "2026-12-09T09:16:14.000Z",
    "needsUser": false,
-   "category": "CSE Groups"
+   "category": "CSE Reviewer"
   },
   {
    "agentId": null,
-   "name": "Chatsuki Supabase keep-alive ping",
+   "name": "Chatsuki Supabase keep-alive",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Chatsuki Supabase keep-alive ping",
-   "detail": "Last ping Dec 8 failed with http=000, a VM egress outage; last success Dec 6, still inside the 4-day freshness window, no pause risk yet.",
+   "title": "Chatsuki Supabase keep-alive",
+   "detail": "Last run Dec 8 at 09:00 PHT failed with no recorded reason; last success Dec 6. Next run Dec 10 at 09:00 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-09T08:16:15.000Z",
+   "observedAt": "2026-12-09T09:16:14.000Z",
    "needsUser": false,
    "category": "Chatsuki"
   },
