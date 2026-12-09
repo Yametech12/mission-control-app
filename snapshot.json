@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-09T11:49:36.000Z",
- "summary": "Round 22 thesis scout complete: 65 SURVIVES, 35 CONDITIONAL PASS, 0 would not survive; 79 L9, 21 L8; all three deliverables verified on disk.",
+ "generatedAt": "2026-12-10T04:16:13.000Z",
+ "summary": "20:16 PHT check: 1 run active (TG session watch), 2 attention items (CSE outreach incomplete Dec 7; Chatsuki keep-alive failed Dec 8 on egress outage), CSE evening slot complete, all other CSE slots succeeded today. No artifact builds running.",
  "agents": [
   {
    "agentId": null,
@@ -9,26 +9,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki Supabase keep-alive ping",
-   "detail": "Last run Dec 8 failed: ping returned http=000, a VM egress outage. Last success Dec 6, still inside the 4-day window, so no pause risk yet.",
+   "detail": "Dec 8 ping failed (http=000, VM egress outage pattern). Last good ping Dec 6, still inside 4-day freshness window; next run Dec 10 09:00.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-09T11:16:06.000Z",
+   "observedAt": "2026-12-08T17:00:50.000Z",
    "needsUser": false,
-   "category": "Keep-alive"
-  },
-  {
-   "agentId": null,
-   "name": "CSE group outreach: reply to reviewer seekers",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE group outreach: reply to reviewer seekers",
-   "detail": "Last run Dec 7 failed: scan covered only the newest posts in 3 high-volume groups, not the full 3-day window, and 0 replies were posted.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-09T11:16:06.000Z",
-   "needsUser": false,
-   "category": "CSE"
+   "category": "Chatsuki"
   },
   {
    "agentId": "epimetheus-keepalive",
@@ -57,20 +43,6 @@
    "observedAt": "2026-12-08T04:19:05.000Z",
    "needsUser": true,
    "category": "Telegram"
-  },
-  {
-   "agentId": null,
-   "name": "Chatsuki lead alert checker",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki lead alert checker",
-   "detail": "Disabled; last run failed at 19:27 PHT after 63 consecutive timeout failures. Leads remain safe in Supabase, but no Telegram alerts are being sent.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-07T12:16:02.000Z",
-   "needsUser": false,
-   "category": "Chatsuki leads"
   },
   {
    "agentId": "chatsuki-lead-alert",
@@ -953,20 +925,6 @@
    "observedAt": "2026-12-10T01:32:00.000Z",
    "needsUser": false,
    "category": "thesis"
-  },
-  {
-   "agentId": "873bb4fa-ffc7-481d-ae62-fcde0a16bffd",
-   "name": "TG session check browser task",
-   "role": "monitor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "TG session watchdog check",
-   "detail": "19:15 Manila run is executing now, checking whether the Telegram Web session is signed in.",
-   "currentTask": "Check Telegram Web sign-in status",
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-09T11:16:06.000Z",
-   "needsUser": false,
-   "category": "Monitoring"
   },
   {
    "agentId": "breadboard-layout",
@@ -4383,90 +4341,6 @@
    "observedAt": "2026-12-08T06:13:23.000Z",
    "needsUser": false,
    "category": "thesis"
-  },
-  {
-   "agentId": "esp32-limiter-build",
-   "name": "esp32-limiter-build",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "ESP32 limiter build",
-   "detail": "ESP32 NAT limiter done: sketch compiles clean (951,213 bytes), per-client 2 Mbps token bucket + MAC whitelist, SETUP.md written. Not hardware-tested.",
-   "currentTask": "Done: sketch + guide compile-verified",
-   "lastHeartbeat": "2026-12-08T03:42:21.000Z",
-   "observedAt": "2026-12-08T03:42:21.000Z",
-   "needsUser": false,
-   "category": "esp32"
-  },
-  {
-   "agentId": "e4f763a5-ed40-4f34-8250-936b8796c9d0",
-   "name": "Freecash clip submitter",
-   "role": "poster",
-   "agentStatus": "idle",
-   "status": "completed",
-   "title": "Freecash clip submitted to Clipster",
-   "detail": "YouTube post submitted to the Freecash Christmas Express clipping campaign as ryuvibes; account was already signed in, no sign-in step needed.",
-   "currentTask": "Submit Freecash YouTube post to Clipster",
-   "lastHeartbeat": "2026-12-07T18:00:22.000Z",
-   "observedAt": "2026-12-07T21:16:17.000Z",
-   "needsUser": false,
-   "category": "Clipping"
-  },
-  {
-   "agentId": "team-lead-esp32-nat-router",
-   "name": "GT-333 job lead",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-20261207-333 esp32_nat_router (killed)",
-   "detail": "Killed by owner order nevermind at 22:58 PHT. Architect plan saved, no build, no external actions. Posted by Coordinator.",
-   "currentTask": "Job killed by owner order, close-out done",
-   "lastHeartbeat": "2026-12-07T15:01:00.000Z",
-   "observedAt": "2026-12-07T15:01:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-architect",
-   "name": "Architect",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-333 Architect",
-   "detail": "Architect plan delivered (architect-plan.md). Job killed after. Posted by job lead.",
-   "currentTask": "Plan delivered, job killed",
-   "lastHeartbeat": "2026-12-07T15:01:00.000Z",
-   "observedAt": "2026-12-07T15:01:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-systems-builder",
-   "name": "Systems Builder",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-333 Systems Builder",
-   "detail": "Stopped mid-task by owner kill order. Project folder empty, no binaries. Posted by job lead.",
-   "currentTask": "Stopped by owner kill order, no files built",
-   "lastHeartbeat": "2026-12-07T15:01:00.000Z",
-   "observedAt": "2026-12-07T15:01:00.000Z",
-   "needsUser": false,
-   "category": "ghostname-team"
-  },
-  {
-   "agentId": "team-routing-panel-1565",
-   "name": "Routing Panel 1565",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing panel 1565 done",
-   "detail": "Panel done: Data Engineer for RC-T1/T2/T3, Watcher for RC-T4/T5. Picks filed in panel-picks.md, 3588 bytes, 0 em/en dashes.",
-   "currentTask": "Routing check cycle 1565 panel picks",
-   "lastHeartbeat": "2026-12-07T12:23:30.000Z",
-   "observedAt": "2026-12-07T12:23:30.000Z",
-   "needsUser": false,
-   "category": "routing"
   }
  ]
 }
