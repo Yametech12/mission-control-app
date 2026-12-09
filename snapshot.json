@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-09T19:17:46.000Z",
- "summary": "1 run working (TG session check), thesis scout actively running rounds 46-135; CSE comment watch completed with 1 heart and 1 reply; 2 attention items (CSE outreach coverage, Chatsuki keep-alive) need no user action; rest scheduled.",
+ "generatedAt": "2026-12-09T19:22:06.000Z",
+ "summary": "Thesis scout round 51 done and verified (74 SURVIVES, 24 CONDITIONAL, 2 WNS). 3,870 counted titles. Round 52 starting.",
  "agents": [
   {
    "agentId": "thesis-scout-r31-35-coordinator",
@@ -941,6 +941,20 @@
    "category": "thesis"
   },
   {
+   "agentId": "thesis-scout-r36-45-coordinator",
+   "name": "Thesis Scout R36-135 Coordinator",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Thesis scout round 51 complete: 74/24/2, total 3,870",
+   "detail": "Round 51 verified: 74 SURVIVES / 24 CONDITIONAL / 2 WNS. Total 3,870 counted titles. Round 52 workers spawning next.",
+   "currentTask": "Round 51 done and verified; spawning round 52 workers",
+   "lastHeartbeat": "2026-12-09T19:22:06.000Z",
+   "observedAt": "2026-12-09T19:22:06.000Z",
+   "needsUser": false,
+   "category": "research"
+  },
+  {
    "agentId": "d5b70482-4501-46d7-bc98-dc2cf49b5c56",
    "name": "Thesis scout (10,000 titles)",
    "role": "researcher",
@@ -967,20 +981,6 @@
    "observedAt": "2026-12-09T19:16:25.000Z",
    "needsUser": false,
    "category": "Monitoring"
-  },
-  {
-   "agentId": "thesis-scout-r36-45-coordinator",
-   "name": "Thesis Scout Coordinator",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Round 50 complete: 75/24/1, total 3770",
-   "detail": "Round 50 done and verified: 75 SURVIVES, 24 CONDITIONAL, 1 WOULD NOT SURVIVE. Total 3770 counted titles. Round 51 workers running.",
-   "currentTask": "Round 50 verified 75/24/1, total 3770; round 51 workers running",
-   "lastHeartbeat": "2026-12-09T19:15:00.000Z",
-   "observedAt": "2026-12-09T19:15:00.000Z",
-   "needsUser": false,
-   "category": "thesis-scout"
   },
   {
    "agentId": "thesis-scout-r26-coordinator",
