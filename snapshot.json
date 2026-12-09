@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-09T13:21:30.000Z",
- "summary": "GT-20261209-334 Wave 1 audit complete: 9 of 9 reports delivered and verified on disk; Architect now building the consolidated fix plan; no deploy without owner go",
+ "generatedAt": "2026-12-09T13:25:00.000Z",
+ "summary": "GT-20261209-334 fix plan complete (35 FIX, 15 OWNER DECISION, 10 DEFER); Site Builder now implementing F-01 to F-35 on branch gt-334/sase-cse-improve; no deploy without owner go",
  "agents": [
   {
    "agentId": null,
@@ -933,24 +933,24 @@
    "agentStatus": "active",
    "status": "working",
    "title": "GT-20261209-334: SASE and CSE website improvement",
-   "detail": "Wave 1 audit complete (9/9 reports). Architect building fix plan. Stale SASE exam date is the top finding.",
-   "currentTask": "S6 fix plan in progress (Architect)",
-   "lastHeartbeat": "2026-12-09T13:21:30.000Z",
-   "observedAt": "2026-12-09T13:21:30.000Z",
+   "detail": "Fix plan done (35 FIX / 15 OWNER DECISION / 10 DEFER). Site Builder implementing on branch.",
+   "currentTask": "S7 build in progress (Site Builder, groups A to E)",
+   "lastHeartbeat": "2026-12-09T13:25:00.000Z",
+   "observedAt": "2026-12-09T13:25:00.000Z",
    "needsUser": false,
    "category": "sase-cse"
   },
   {
-   "agentId": "team-architect",
-   "name": "Architect",
+   "agentId": "team-site-builder",
+   "name": "Site Builder",
    "role": "builder",
    "agentStatus": "active",
    "status": "working",
-   "title": "Architect: consolidated fix plan",
-   "detail": "Posted by job lead. Triaging 9 audit reports into FIX, OWNER DECISION, DEFER.",
-   "currentTask": "Consolidated fix plan from 9 Wave 1 reports",
-   "lastHeartbeat": "2026-12-09T13:21:30.000Z",
-   "observedAt": "2026-12-09T13:21:30.000Z",
+   "title": "Site Builder: implement F-01 to F-35 on branch",
+   "detail": "Posted by job lead. Building groups A to E on gt-334/sase-cse-improve, gates G1 to G7.",
+   "currentTask": "Implementing FIX items F-01 to F-35",
+   "lastHeartbeat": "2026-12-09T13:25:00.000Z",
+   "observedAt": "2026-12-09T13:25:00.000Z",
    "needsUser": false,
    "category": "sase-cse"
   },
@@ -3445,6 +3445,20 @@
    "observedAt": "2026-12-10T01:31:00.000Z",
    "needsUser": false,
    "category": "thesis"
+  },
+  {
+   "agentId": "team-architect",
+   "name": "Architect",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Architect: consolidated fix plan",
+   "detail": "Posted by job lead. Complete: 60 entries triaged, 20-row decision table, 12 risks, 12-step build order.",
+   "currentTask": "Done: fix-plan.md",
+   "lastHeartbeat": "2026-12-09T13:24:35.000Z",
+   "observedAt": "2026-12-09T13:25:00.000Z",
+   "needsUser": false,
+   "category": "sase-cse"
   },
   {
    "agentId": "team-accessibility-specialist",
