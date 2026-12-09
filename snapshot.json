@@ -1,20 +1,34 @@
 {
- "generatedAt": "2026-12-08T23:18:00.000Z",
- "summary": "1 job running, 3 attention items, and the CSE daily slots on schedule. PAGCOR reply watch failed on a Gmail grant error and needs attention; CSE outreach coverage was incomplete on Dec 7.",
+ "generatedAt": "2026-12-09T00:16:16.000Z",
+ "summary": "1 run active (TG session watch), 2 items need attention (CSE outreach incomplete scan Dec 7; Chatsuki keep-alive failed on VM egress outage Dec 8), CSE morning check and PAGCOR watch completed today; 11 schedules waiting for their next run. No artifact builds running.",
  "agents": [
   {
    "agentId": null,
-   "name": "PAGCOR NDRP reply watch",
+   "name": "CSE group outreach",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "PAGCOR NDRP reply watch",
-   "detail": "Dec 8 20:06 check failed and unverified: every Gmail read failed with a connector grant error, so replies could not be checked.",
+   "title": "CSE group outreach",
+   "detail": "Dec 7 run failed: only the newest posts in 3 high-volume groups were scanned, not the full 3-day window; an eligible seeker may have been missed. Next run Dec 10 17:53 PHT.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-08T12:18:24.000Z",
-   "needsUser": true,
-   "category": "PAGCOR NDRP"
+   "observedAt": "2026-12-09T00:16:11.000Z",
+   "needsUser": false,
+   "category": "CSE reviewer"
+  },
+  {
+   "agentId": null,
+   "name": "Chatsuki Supabase keep-alive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Chatsuki Supabase keep-alive",
+   "detail": "Dec 8 ping failed (http=000, VM egress outage); last success Dec 6, still inside the 4-day freshness window, no pause risk yet. Next ping Dec 10 09:00 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-09T00:16:11.000Z",
+   "needsUser": false,
+   "category": "Chatsuki"
   },
   {
    "agentId": "epimetheus-keepalive",
@@ -46,20 +60,6 @@
   },
   {
    "agentId": null,
-   "name": "Chatsuki Supabase keep-alive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki Supabase keep-alive",
-   "detail": "Dec 8 09:00 ping failed with http=000, matching the VM egress outage pattern. Last success Dec 6, still inside the 4-day window.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-08T01:00:50.000Z",
-   "needsUser": false,
-   "category": "Chatsuki"
-  },
-  {
-   "agentId": null,
    "name": "Chatsuki lead alert checker",
    "role": null,
    "agentStatus": null,
@@ -71,20 +71,6 @@
    "observedAt": "2026-12-07T12:16:02.000Z",
    "needsUser": false,
    "category": "Chatsuki leads"
-  },
-  {
-   "agentId": null,
-   "name": "CSE group outreach",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE group outreach",
-   "detail": "Dec 7 run failed: scan incomplete for 3 high-volume groups, only newest posts checked; 0 replies posted and no eligible seeker found.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-07T11:36:52.000Z",
-   "needsUser": false,
-   "category": "CSE Reviewer"
   },
   {
    "agentId": "chatsuki-lead-alert",
