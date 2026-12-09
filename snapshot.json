@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-09T19:15:00.000Z",
- "summary": "Thesis scout round 50 complete and verified: 75 SURVIVES, 24 CONDITIONAL PASS, 1 WOULD NOT SURVIVE, 3,770 counted titles. Round 51 workers running.",
+ "generatedAt": "2026-12-09T19:17:46.000Z",
+ "summary": "1 run working (TG session check), thesis scout actively running rounds 46-135; CSE comment watch completed with 1 heart and 1 reply; 2 attention items (CSE outreach coverage, Chatsuki keep-alive) need no user action; rest scheduled.",
  "agents": [
   {
    "agentId": "thesis-scout-r31-35-coordinator",
@@ -51,7 +51,7 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Chatsuki Supabase keep-alive ping",
-   "detail": "Dec 8 ping failed (VM egress outage, http=000). Last success Dec 6, still inside the 4-day freshness window; no pause risk yet. Next ping Dec 10 09:00 PHT.",
+   "detail": "Dec 8 ping failed (VM egress outage, http=000); last success Dec 6, still inside the 4-day window, no pause risk yet.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-08T01:00:50.000Z",
@@ -939,6 +939,34 @@
    "observedAt": "2026-12-10T01:32:00.000Z",
    "needsUser": false,
    "category": "thesis"
+  },
+  {
+   "agentId": "d5b70482-4501-46d7-bc98-dc2cf49b5c56",
+   "name": "Thesis scout (10,000 titles)",
+   "role": "researcher",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Thesis title scout: 10,000 candidates",
+   "detail": "Scout agent actively running rounds 46-135 (100 titles each), college-level with a named AI algorithm each.",
+   "currentTask": "Thesis title scout rounds 46-135, 10,000 candidates",
+   "lastHeartbeat": "2026-12-09T19:16:15.000Z",
+   "observedAt": "2026-12-09T19:17:46.000Z",
+   "needsUser": false,
+   "category": "Thesis"
+  },
+  {
+   "agentId": "b0566e8f-1b32-450b-a21e-a39f94a75eeb",
+   "name": "TG session browser check",
+   "role": "monitor",
+   "agentStatus": "idle",
+   "status": "working",
+   "title": "TG session watchdog",
+   "detail": "Run started 03:15 PHT and is still in progress; Telegram Web session check is running now.",
+   "currentTask": "Telegram Web session check (read-only)",
+   "lastHeartbeat": "2026-12-09T19:16:34.000Z",
+   "observedAt": "2026-12-09T19:16:25.000Z",
+   "needsUser": false,
+   "category": "Monitoring"
   },
   {
    "agentId": "thesis-scout-r36-45-coordinator",
@@ -3529,6 +3557,20 @@
    "observedAt": "2026-12-09T19:13:00.000Z",
    "needsUser": false,
    "category": "cse-reviewer"
+  },
+  {
+   "agentId": "13edc40a-f509-4c6b-a095-0debd75783fa",
+   "name": "Thesis scout rounds 33-35",
+   "role": "researcher",
+   "agentStatus": "idle",
+   "status": "completed",
+   "title": "Thesis scout rounds 33-35",
+   "detail": "300 candidates (rounds 33-35) done and verified; no topic picked, no adviser brief drafted.",
+   "currentTask": "Thesis scout rounds 33-35 (300 candidates)",
+   "lastHeartbeat": "2026-12-09T16:54:10.000Z",
+   "observedAt": "2026-12-09T16:54:10.000Z",
+   "needsUser": false,
+   "category": "Thesis"
   },
   {
    "agentId": "thesis-scout-r33-35-coordinator",
