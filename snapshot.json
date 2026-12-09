@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-09T00:16:16.000Z",
- "summary": "1 run active (TG session watch), 2 items need attention (CSE outreach incomplete scan Dec 7; Chatsuki keep-alive failed on VM egress outage Dec 8), CSE morning check and PAGCOR watch completed today; 11 schedules waiting for their next run. No artifact builds running.",
+ "generatedAt": "2026-12-09T00:35:00.000Z",
+ "summary": "Whop Townhall post complete: rotation 5 (DupeSafe $15) posted and verified; next index 6.",
  "agents": [
   {
    "agentId": null,
@@ -981,6 +981,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "cse-page-comment-watch",
+   "name": "cse-page-comment-watch",
+   "role": "monitor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CSE Page comment watch",
+   "detail": "Comment watch run started: checking CSE Page posts from the last 7 days for new comments to heart and answer.",
+   "currentTask": "Checking CSE Page posts Dec 2-9 for new comments",
+   "lastHeartbeat": "2026-12-09T00:32:05.000Z",
+   "observedAt": "2026-12-09T00:32:05.000Z",
+   "needsUser": false,
+   "category": "cse-reviewer"
   },
   {
    "agentId": "thesis-scout-r12-a",
@@ -3279,6 +3293,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "whop-townhall-posts",
+   "name": "whop-townhall-posts",
+   "role": "poster",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Whop Townhall Post",
+   "detail": "Rotation 5 (DupeSafe $15) posted in Townhall, verified visible at 8:35 AM PHT",
+   "currentTask": "Rotation 5 (DupeSafe $15) posted to Townhall; next index 6",
+   "lastHeartbeat": "2026-12-09T00:35:00.000Z",
+   "observedAt": "2026-12-09T00:35:00.000Z",
+   "needsUser": false,
+   "category": "whop"
+  },
+  {
    "agentId": "cse-quick-check-6h",
    "name": "CSE Quick Check 06:30",
    "role": "poster",
@@ -3291,34 +3319,6 @@
    "observedAt": "2026-12-08T22:35:00.000Z",
    "needsUser": false,
    "category": "cse"
-  },
-  {
-   "agentId": "whop-townhall-posts",
-   "name": "whop-townhall-posts",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Whop Townhall post",
-   "detail": "Posted rotation 4 (Seller Launch Bundle $60) in Townhall as GhostnameWorldwide, verified visible 3:35 AM PHT. Next index 5.",
-   "currentTask": "Townhall post done; state updated to next_index 5",
-   "lastHeartbeat": "2026-12-08T19:36:00.000Z",
-   "observedAt": "2026-12-08T19:36:00.000Z",
-   "needsUser": false,
-   "category": "whop"
-  },
-  {
-   "agentId": "cse-page-comment-watch",
-   "name": "CSE Page Comment Watcher",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Page Comment Watch",
-   "detail": "Comment watch complete: 31 Page posts Dec 2-8 checked, no new genuine comments, 0 hearts, 0 replies, no flags",
-   "currentTask": "Run complete: no new comments",
-   "lastHeartbeat": "2026-12-08T18:48:17.000Z",
-   "observedAt": "2026-12-08T18:48:17.000Z",
-   "needsUser": false,
-   "category": "civil-service-reviewer"
   },
   {
    "agentId": "thesis-scout-r17",
@@ -4117,20 +4117,6 @@
    "observedAt": "2026-12-07T01:05:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "team-routing-panel-1580",
-   "name": "Routing panel cycle 1580",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Routing panel, cycle 1580 done",
-   "detail": "Panel complete: 5 of 5, clean sweep; Data Engineer 8-0 on all three cycle-publish legs, Watcher 8-0 on both lead legs.",
-   "currentTask": "Panel complete",
-   "lastHeartbeat": "2026-12-07T00:33:50.000Z",
-   "observedAt": "2026-12-07T00:33:50.000Z",
-   "needsUser": false,
-   "category": "ghostnameteam"
   }
  ]
 }
