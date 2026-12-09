@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-10T04:16:13.000Z",
- "summary": "20:16 PHT check: 1 run active (TG session watch), 2 attention items (CSE outreach incomplete Dec 7; Chatsuki keep-alive failed Dec 8 on egress outage), CSE evening slot complete, all other CSE slots succeeded today. No artifact builds running.",
+ "generatedAt": "2026-12-09T12:32:05.000Z",
+ "summary": "CSE comment watch run started at 20:32 PHT Dec 9.",
  "agents": [
   {
    "agentId": null,
@@ -43,6 +43,20 @@
    "observedAt": "2026-12-08T04:19:05.000Z",
    "needsUser": true,
    "category": "Telegram"
+  },
+  {
+   "agentId": null,
+   "name": "CSE group outreach",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE group outreach",
+   "detail": "Dec 7 run failed: scan incomplete in 3 high-volume groups, only newest posts covered; no seeker found, 0 replies posted. Next run Dec 10 17:53.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-08T03:36:52.000Z",
+   "needsUser": false,
+   "category": "CSE"
   },
   {
    "agentId": "chatsuki-lead-alert",
@@ -925,6 +939,20 @@
    "observedAt": "2026-12-10T01:32:00.000Z",
    "needsUser": false,
    "category": "thesis"
+  },
+  {
+   "agentId": "cse-page-comment-watch",
+   "name": "CSE Page Comment Watcher",
+   "role": "monitor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CSE Page Comment Watch",
+   "detail": "Comment watch run started: checking CSE Page posts Dec 2-9 for new comments",
+   "currentTask": "Checking CSE Page posts Dec 2-9 for new comments",
+   "lastHeartbeat": "2026-12-09T12:32:05.000Z",
+   "observedAt": "2026-12-09T12:32:05.000Z",
+   "needsUser": false,
+   "category": "cse-reviewer"
   },
   {
    "agentId": "breadboard-layout",
@@ -3769,20 +3797,6 @@
    "category": "cse"
   },
   {
-   "agentId": "cse-page-comment-watch",
-   "name": "CSE comment watcher",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Page comment watch",
-   "detail": "14:32 run done: 5 new comments on #35 CSC share handled (4 Loved, 5 replies). No payment claims or order intent. Session healthy, CSE identity verified.",
-   "currentTask": "Run complete: 5 comments handled on #35 CSC share",
-   "lastHeartbeat": "2026-12-09T06:49:00.000Z",
-   "observedAt": "2026-12-09T06:49:00.000Z",
-   "needsUser": false,
-   "category": "cse-reviewer"
-  },
-  {
    "agentId": "cse-qc-reel-1215",
    "name": "CSE Quick Check Reel 12:15",
    "role": "poster",
@@ -4341,6 +4355,76 @@
    "observedAt": "2026-12-08T06:13:23.000Z",
    "needsUser": false,
    "category": "thesis"
+  },
+  {
+   "agentId": "esp32-limiter-build",
+   "name": "esp32-limiter-build",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "ESP32 limiter build",
+   "detail": "ESP32 NAT limiter done: sketch compiles clean (951,213 bytes), per-client 2 Mbps token bucket + MAC whitelist, SETUP.md written. Not hardware-tested.",
+   "currentTask": "Done: sketch + guide compile-verified",
+   "lastHeartbeat": "2026-12-08T03:42:21.000Z",
+   "observedAt": "2026-12-08T03:42:21.000Z",
+   "needsUser": false,
+   "category": "esp32"
+  },
+  {
+   "agentId": "e4f763a5-ed40-4f34-8250-936b8796c9d0",
+   "name": "Freecash clip submitter",
+   "role": "poster",
+   "agentStatus": "idle",
+   "status": "completed",
+   "title": "Freecash clip submitted to Clipster",
+   "detail": "YouTube post submitted to the Freecash Christmas Express clipping campaign as ryuvibes; account was already signed in, no sign-in step needed.",
+   "currentTask": "Submit Freecash YouTube post to Clipster",
+   "lastHeartbeat": "2026-12-07T18:00:22.000Z",
+   "observedAt": "2026-12-07T21:16:17.000Z",
+   "needsUser": false,
+   "category": "Clipping"
+  },
+  {
+   "agentId": "team-lead-esp32-nat-router",
+   "name": "GT-333 job lead",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-20261207-333 esp32_nat_router (killed)",
+   "detail": "Killed by owner order nevermind at 22:58 PHT. Architect plan saved, no build, no external actions. Posted by Coordinator.",
+   "currentTask": "Job killed by owner order, close-out done",
+   "lastHeartbeat": "2026-12-07T15:01:00.000Z",
+   "observedAt": "2026-12-07T15:01:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-architect",
+   "name": "Architect",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-333 Architect",
+   "detail": "Architect plan delivered (architect-plan.md). Job killed after. Posted by job lead.",
+   "currentTask": "Plan delivered, job killed",
+   "lastHeartbeat": "2026-12-07T15:01:00.000Z",
+   "observedAt": "2026-12-07T15:01:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
+  },
+  {
+   "agentId": "team-systems-builder",
+   "name": "Systems Builder",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-333 Systems Builder",
+   "detail": "Stopped mid-task by owner kill order. Project folder empty, no binaries. Posted by job lead.",
+   "currentTask": "Stopped by owner kill order, no files built",
+   "lastHeartbeat": "2026-12-07T15:01:00.000Z",
+   "observedAt": "2026-12-07T15:01:00.000Z",
+   "needsUser": false,
+   "category": "ghostname-team"
   }
  ]
 }
