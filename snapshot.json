@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-09T13:57:00.000Z",
- "summary": "GT-334 Wave 3 build complete: 34/35 fixes on branch gt-334/sase-cse-improve (HEAD 2f0c782). Preview deployment success but behind Vercel Deployment Protection. Wave 4 verification running. No production deploy.",
+ "generatedAt": "2026-12-09T14:02:00.000Z",
+ "summary": "GT-334 Wave 4 complete: QA GO to present, deploy NO-GO until 4 items close (QR GCash mismatch Critical, F1 fix, H1 O-07, sitemap/live checks). One-line fix pass running.",
  "agents": [
   {
    "agentId": null,
@@ -3041,20 +3041,6 @@
    "category": "pandorabook"
   },
   {
-   "agentId": "team-accessibility-specialist",
-   "name": "Accessibility Specialist",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Accessibility Specialist: Wave 4 re-check",
-   "detail": "Wave 4 accessibility re-check of H1-H5 and the accessibility F-items on the branch.",
-   "currentTask": "Re-check H1-H5 on branch",
-   "lastHeartbeat": "2026-12-09T13:57:00.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "Ghostname Team"
-  },
-  {
    "agentId": "sase-landing-portal-audit",
    "name": "Audit Coordinator",
    "role": "coordinator",
@@ -3153,20 +3139,6 @@
    "category": "Audit"
   },
   {
-   "agentId": "team-fresh-eye",
-   "name": "Fresh-Eye Reviewer",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Fresh-Eye Reviewer: Wave 4",
-   "detail": "Wave 4 fresh read of phone/desktop light/dark/strip/weak-topic/wrong-answer shots.",
-   "currentTask": "Judge 10 builder screenshots",
-   "lastHeartbeat": "2026-12-09T13:57:00.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "Ghostname Team"
-  },
-  {
    "agentId": "gt186-raw-archive",
    "name": "GT-186 Raw Archive",
    "role": "builder",
@@ -3187,9 +3159,9 @@
    "agentStatus": "active",
    "status": "working",
    "title": "GT-334 SASE/CSE website improvement",
-   "detail": "Wave 3 build complete, Wave 4 verification running; preview success but protection-walled.",
-   "currentTask": "Wave 4 verification; gate package next",
-   "lastHeartbeat": "2026-12-09T13:57:00.000Z",
+   "detail": "Wave 4 complete: QA GO to present, deploy NO-GO until 4 items close. One-line fix pass running.",
+   "currentTask": "Gate package for owner deploy decision",
+   "lastHeartbeat": "2026-12-09T14:02:00.000Z",
    "observedAt": null,
    "needsUser": false,
    "category": "Ghostname Team job"
@@ -3209,20 +3181,6 @@
    "category": "Audit"
   },
   {
-   "agentId": "team-live-verifier",
-   "name": "Live Verifier",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Live Verifier: Wave 4",
-   "detail": "Wave 4 live check: preview deployment success, protection wall, production unchanged.",
-   "currentTask": "Verify preview and production live state",
-   "lastHeartbeat": "2026-12-09T13:57:00.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "Ghostname Team"
-  },
-  {
    "agentId": "sase-neon-deploy",
    "name": "Neon Deploy Worker",
    "role": "builder",
@@ -3235,20 +3193,6 @@
    "observedAt": null,
    "needsUser": false,
    "category": "SASE portal"
-  },
-  {
-   "agentId": "team-qa-tester",
-   "name": "QA Tester",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "QA Tester: Wave 4 re-verification",
-   "detail": "Wave 4 independent re-verification of all F-items, gates, QR mismatch, F-01/G1 contradiction.",
-   "currentTask": "Re-verify 35 F-items and G1-G7",
-   "lastHeartbeat": "2026-12-09T13:57:00.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "Ghostname Team"
   },
   {
    "agentId": "thesis-scout-r9",
@@ -3291,6 +3235,20 @@
    "observedAt": null,
    "needsUser": false,
    "category": "validation"
+  },
+  {
+   "agentId": "team-site-builder",
+   "name": "Site Builder",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Site Builder: F1+M6 fix pass",
+   "detail": "Fix pass on gt-334: delete toc h3 border-bottom, raise scroll-padding to 110px.",
+   "currentTask": "One-line fix pass: F1 divider + M6 padding",
+   "lastHeartbeat": "2026-12-09T14:02:00.000Z",
+   "observedAt": null,
+   "needsUser": false,
+   "category": "Ghostname Team"
   },
   {
    "agentId": "team-qa-tester",
