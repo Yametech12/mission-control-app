@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-09T05:35:00.000Z",
- "summary": "Whop Townhall post done: rotation-6 (Landing Page Build $79) posted and verified in Townhall.",
+ "generatedAt": "2026-12-09T06:17:00.000Z",
+ "summary": "14 items verified Dec 9 06:17 UTC: Telegram watchdog running now; Whop post and all CSE Quick Check slots completed; group outreach failed Dec 7 with incomplete coverage; OJT reminders and Zulti check scheduled.",
  "agents": [
   {
    "agentId": "epimetheus-keepalive",
@@ -60,17 +60,17 @@
   },
   {
    "agentId": null,
-   "name": "CSE group outreach: reviewer seekers",
+   "name": "CSE group outreach incomplete",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "CSE group outreach: reviewer seekers",
-   "detail": "Last run Dec 7 failed: scan covered only the newest posts in 3 high-volume groups, so an eligible seeker may have been missed; 0 replies posted.",
+   "title": "CSE group outreach incomplete",
+   "detail": "Dec 7 run failed: scan covered only the newest posts in 3 high-volume groups, not the full 3-day window, so an eligible seeker may have been missed. Last success Dec 4.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-07T11:36:52.000Z",
    "needsUser": false,
-   "category": "CSE"
+   "category": "CSE Outreach"
   },
   {
    "agentId": "chatsuki-lead-alert",
@@ -981,6 +981,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "995ec48b-ae33-4798-9bc9-ba2a05cf7b93",
+   "name": "TG session watchdog browser check",
+   "role": "monitor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Telegram session watchdog",
+   "detail": "Watchdog run started 06:15:52Z and is still executing; browser agent checking Telegram Web sign-in. Previous run at 05:46:59Z confirmed both sessions signed in.",
+   "currentTask": "Verify Telegram Web session is signed in",
+   "lastHeartbeat": "2026-12-09T06:16:07.000Z",
+   "observedAt": "2026-12-09T06:15:52.000Z",
+   "needsUser": false,
+   "category": "Telegram"
   },
   {
    "agentId": "breadboard-layout",
