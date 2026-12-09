@@ -1,35 +1,7 @@
 {
- "generatedAt": "2026-12-09T10:06:14.000Z",
- "summary": "Round 20 thesis scout complete: 25 SURVIVES, 75 CONDITIONAL, 0 would not survive. Thesis-grade filter applied; all files verified.",
+ "generatedAt": "2026-12-09T10:17:30.000Z",
+ "summary": "19 items: 1 working, 2 need attention, 10 completed today, 6 scheduled. Telegram watchdog is running; CSE 16:00 and comment watch completed; thesis scout rounds 18-20 finished. CSE outreach and Chatsuki keep-alive last failed.",
  "agents": [
-  {
-   "agentId": null,
-   "name": "CSE group outreach",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE group outreach",
-   "detail": "Last run Dec 7 at 19:36 PHT failed with no recorded reason; last success Dec 4. Next run Dec 10 at 17:53 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-09T09:16:14.000Z",
-   "needsUser": false,
-   "category": "CSE Reviewer"
-  },
-  {
-   "agentId": null,
-   "name": "Chatsuki Supabase keep-alive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki Supabase keep-alive",
-   "detail": "Last run Dec 8 at 09:00 PHT failed with no recorded reason; last success Dec 6. Next run Dec 10 at 09:00 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-09T09:16:14.000Z",
-   "needsUser": false,
-   "category": "Chatsuki"
-  },
   {
    "agentId": "epimetheus-keepalive",
    "name": "epimetheus-keepalive",
@@ -60,6 +32,20 @@
   },
   {
    "agentId": null,
+   "name": "Chatsuki Supabase keep-alive ping",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Chatsuki Supabase keep-alive ping",
+   "detail": "Dec 8 ping failed with http=000, indicating a VM egress outage. Last success Dec 6; still inside the 4-day freshness window, no pause risk yet.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-08T01:00:50.000Z",
+   "needsUser": false,
+   "category": "Monitoring"
+  },
+  {
+   "agentId": null,
    "name": "Chatsuki lead alert checker",
    "role": null,
    "agentStatus": null,
@@ -71,6 +57,20 @@
    "observedAt": "2026-12-07T12:16:02.000Z",
    "needsUser": false,
    "category": "Chatsuki leads"
+  },
+  {
+   "agentId": null,
+   "name": "CSE group outreach",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE group outreach",
+   "detail": "Dec 7 run failed: scan covered only the newest posts in 3 high-volume groups, not the full 3-day window, so an eligible seeker may have been missed. 0 replies posted.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-07T11:36:52.000Z",
+   "needsUser": false,
+   "category": "CSE"
   },
   {
    "agentId": "chatsuki-lead-alert",
@@ -113,20 +113,6 @@
    "observedAt": "2026-12-07T10:44:59.000Z",
    "needsUser": false,
    "category": "Yame Bridge"
-  },
-  {
-   "agentId": null,
-   "name": "Freecash clip 2 YouTube recheck",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Freecash clip 2 YouTube recheck",
-   "detail": "Third consecutive unverified check: VM egress down over 2 hours, Uplika unreachable. TikTok and Instagram legs remain live and Eligible; no blind retry.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-07T10:12:09.000Z",
-   "needsUser": false,
-   "category": "Clipping"
   },
   {
    "agentId": "gt-300-coordinator",
