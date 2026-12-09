@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-09T16:42:15.000Z",
- "summary": "Round 34 complete and verified (59/37/4, 2,170 titles). Round 35 starting.",
+ "generatedAt": "2026-12-09T16:53:49.000Z",
+ "summary": "Thesis scout rounds 33-35 complete: 300 candidates, 2270 counted titles",
  "agents": [
   {
    "agentId": "thesis-scout-r31-35-coordinator",
@@ -937,20 +937,6 @@
    "currentTask": "Validating block files as they arrive; 9 of 10 blocks done",
    "lastHeartbeat": "2026-12-10T01:32:00.000Z",
    "observedAt": "2026-12-10T01:32:00.000Z",
-   "needsUser": false,
-   "category": "thesis"
-  },
-  {
-   "agentId": "thesis-scout-r33-35-coordinator",
-   "name": "Thesis Scout R33-35 Coordinator",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Thesis scout rounds 33-35",
-   "detail": "Round 34 done and verified: 59 SURVIVES, 37 CONDITIONAL, 4 WNS (1 duplicate dropped and replaced). Total 2,170 titles. Starting round 35.",
-   "currentTask": "Spawning round 35 block workers (100 candidates)",
-   "lastHeartbeat": "2026-12-09T16:42:15.000Z",
-   "observedAt": "2026-12-09T16:42:15.000Z",
    "needsUser": false,
    "category": "thesis"
   },
@@ -3513,6 +3499,20 @@
    "currentTask": "Block A complete: 10 campus infrastructure candidates",
    "lastHeartbeat": "2026-12-10T01:31:00.000Z",
    "observedAt": "2026-12-10T01:31:00.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
+   "agentId": "thesis-scout-r33-35-coordinator",
+   "name": "Thesis Scout R33-35 Coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Thesis Scout Rounds 33-35",
+   "detail": "Rounds 33-35 done: R33 57/39/4, R34 59/37/4, R35 61/32/7. Total 2270 counted titles, all files verified on disk.",
+   "currentTask": "Rounds 33-35 complete: 300 candidates, 2270 counted titles",
+   "lastHeartbeat": "2026-12-09T16:53:49.000Z",
+   "observedAt": "2026-12-09T16:53:49.000Z",
    "needsUser": false,
    "category": "thesis"
   },
