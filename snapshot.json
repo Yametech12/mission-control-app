@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-09T17:16:18.000Z",
- "summary": "14 verified items: 1 run active, 1 CSE outreach failure needing attention, 9 recent completions, 3 scheduled. No artifact builds or workflow runs in progress.",
+ "generatedAt": "2026-12-10T01:47:00.000Z",
+ "summary": "Thesis scout rounds 36-45 coordinator: round 36 block workers (A-J) dispatched, 100 candidates in progress.",
  "agents": [
   {
    "agentId": "thesis-scout-r31-35-coordinator",
@@ -43,20 +43,6 @@
    "observedAt": "2026-12-08T04:19:05.000Z",
    "needsUser": true,
    "category": "Telegram"
-  },
-  {
-   "agentId": null,
-   "name": "Chatsuki Supabase keep-alive ping",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki Supabase keep-alive ping",
-   "detail": "Dec 8 ping failed (VM egress outage, http=000). Last success Dec 6, still inside the 4-day freshness window; no pause risk yet. Next ping Dec 10 09:00 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-08T01:00:50.000Z",
-   "needsUser": false,
-   "category": "Chatsuki"
   },
   {
    "agentId": "chatsuki-lead-alert",
@@ -925,6 +911,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "thesis-scout-r36-45-coordinator",
+   "name": "Thesis scout R36-45 coordinator",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Thesis scout rounds 36-45",
+   "detail": "Round 36 running: 10 block workers writing 100 college-level AI-angle candidates (numbers 2282-2381).",
+   "currentTask": "Round 36 block workers running",
+   "lastHeartbeat": "2026-12-10T01:47:00.000Z",
+   "observedAt": "2026-12-10T01:47:00.000Z",
+   "needsUser": false,
+   "category": "thesis"
   },
   {
    "agentId": "thesis-scout-r18",
@@ -4677,20 +4677,6 @@
    "observedAt": "2026-12-08T03:42:21.000Z",
    "needsUser": false,
    "category": "esp32"
-  },
-  {
-   "agentId": "e4f763a5-ed40-4f34-8250-936b8796c9d0",
-   "name": "Freecash clip submitter",
-   "role": "poster",
-   "agentStatus": "idle",
-   "status": "completed",
-   "title": "Freecash clip submitted to Clipster",
-   "detail": "YouTube post submitted to the Freecash Christmas Express clipping campaign as ryuvibes; account was already signed in, no sign-in step needed.",
-   "currentTask": "Submit Freecash YouTube post to Clipster",
-   "lastHeartbeat": "2026-12-07T18:00:22.000Z",
-   "observedAt": "2026-12-07T21:16:17.000Z",
-   "needsUser": false,
-   "category": "Clipping"
   }
  ]
 }
