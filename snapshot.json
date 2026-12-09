@@ -1,7 +1,35 @@
 {
- "generatedAt": "2026-12-09T15:10:00.000Z",
- "summary": "Round 29 complete and verified (39/44/17). Top 5 all L9 D4 T10. Round 30 now running. 400 of 500 candidates done.",
+ "generatedAt": "2026-12-09T15:20:00.000Z",
+ "summary": "All 500 thesis candidates done (rounds 26-30). R30: 40 SURVIVES, 43 CONDITIONAL, 17 WNS. Total counted titles 1,770 plus 1 reserve. Bislish pick still live, no new pick made.",
  "agents": [
+  {
+   "agentId": null,
+   "name": "CSE group outreach",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE group outreach",
+   "detail": "Dec 7 run failed: scan coverage incomplete for 3 high-volume groups, 0 replies posted; next run Dec 10 17:53 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-09T15:16:26.000Z",
+   "needsUser": false,
+   "category": "CSE Reviewer"
+  },
+  {
+   "agentId": null,
+   "name": "Chatsuki Supabase keep-alive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Chatsuki Supabase keep-alive",
+   "detail": "Dec 8 ping failed (HTTP 000, VM egress outage); last success Dec 6, inside 4-day window; next run Dec 10 09:00 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-09T15:16:26.000Z",
+   "needsUser": false,
+   "category": "Chatsuki"
+  },
   {
    "agentId": "epimetheus-keepalive",
    "name": "epimetheus-keepalive",
@@ -29,20 +57,6 @@
    "observedAt": "2026-12-08T04:19:05.000Z",
    "needsUser": true,
    "category": "Telegram"
-  },
-  {
-   "agentId": null,
-   "name": "Chatsuki Supabase keep-alive ping",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki Supabase keep-alive ping",
-   "detail": "Last run Dec 8 failed with no recorded reason; last success was Dec 6. Next attempt Dec 10.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-08T01:00:50.000Z",
-   "needsUser": false,
-   "category": "Chatsuki"
   },
   {
    "agentId": "chatsuki-lead-alert",
