@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-09T01:31:00.000Z",
- "summary": "CSE Quick Check 09:30 slot complete: Numerical C1-N010 posted to the CSE Page with hook comment; both group copies posted-pending admin approval; answer drop due at 16:00.",
+ "generatedAt": "2026-12-09T02:16:15.000Z",
+ "summary": "16 verified items: 1 run in progress, 6 completed today, 2 attention flags, 7 scheduled. No artifact builds running.",
  "agents": [
   {
    "agentId": "epimetheus-keepalive",
@@ -32,12 +32,12 @@
   },
   {
    "agentId": null,
-   "name": "Chatsuki Supabase keep-alive ping",
+   "name": "Chatsuki Supabase keep-alive",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "Chatsuki Supabase keep-alive ping",
-   "detail": "Failed Dec 8 09:00 PST: ping returned http=000, matching the VM egress outage pattern. Last success Dec 6; still inside the 4-day window.",
+   "title": "Chatsuki Supabase keep-alive",
+   "detail": "Dec 8 ping failed with a VM egress outage (http=000). Last success was Dec 6, still inside the 4-day window; no pause risk yet.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-08T01:00:50.000Z",
@@ -65,12 +65,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "CSE group outreach",
-   "detail": "Failed Dec 7 17:53 PST: scan coverage was incomplete for 3 high-volume groups, so an eligible seeker may have been missed; 0 replies posted.",
+   "detail": "Dec 7 run failed: scan coverage was incomplete for 3 high-volume groups and 0 replies were posted; may have missed a seeker.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-07T11:36:52.000Z",
    "needsUser": false,
-   "category": "CSE reviewer"
+   "category": "CSE"
   },
   {
    "agentId": "chatsuki-lead-alert",
