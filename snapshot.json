@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-09T10:35:00.000Z",
- "summary": "Whop Townhall posting run complete.",
+ "generatedAt": "2026-12-09T10:56:25.000Z",
+ "summary": "Round 21 thesis scout started: 100 agriculture candidates across 10 blocks, thesis-grade filter carried from Round 20.",
  "agents": [
   {
    "agentId": "epimetheus-keepalive",
@@ -99,20 +99,6 @@
    "observedAt": "2026-12-07T11:13:59.000Z",
    "needsUser": false,
    "category": "Memory Backup"
-  },
-  {
-   "agentId": null,
-   "name": "Yame Bridge queue watcher",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Yame Bridge queue watcher",
-   "detail": "Blocked: github.com offline, 6 consecutive failures. Local queue shows 7 tasks all done, but remote queue state could not be verified.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-07T10:44:59.000Z",
-   "needsUser": false,
-   "category": "Yame Bridge"
   },
   {
    "agentId": "gt-300-coordinator",
@@ -979,6 +965,20 @@
    "currentTask": "Validating block files as they arrive; 9 of 10 blocks done",
    "lastHeartbeat": "2026-12-10T01:32:00.000Z",
    "observedAt": "2026-12-10T01:32:00.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
+   "agentId": "thesis-scout-r21",
+   "name": "thesis-scout-r21",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Thesis scout Round 21 (agriculture)",
+   "detail": "Round 21 started: 100 agriculture candidates, thesis-grade filter, 10 block workers dispatched",
+   "currentTask": "Round 21: 100 agriculture thesis candidates, 10 blocks fanned out",
+   "lastHeartbeat": "2026-12-09T10:56:25.000Z",
+   "observedAt": "2026-12-09T10:56:25.000Z",
    "needsUser": false,
    "category": "thesis"
   },
