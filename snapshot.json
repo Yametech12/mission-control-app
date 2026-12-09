@@ -1,35 +1,7 @@
 {
- "generatedAt": "2026-12-09T16:12:12.000Z",
- "summary": "Thesis scout rounds 31-35 running: 500 candidates, AI angle mandatory, round 31 blocks in progress.",
+ "generatedAt": "2026-12-09T16:16:30.000Z",
+ "summary": "17 items verified Dec 10 00:16 PHT: TG session watch running; Whop post, memory backup and CSE slots completed Dec 9; CSE group outreach and Chatsuki keep-alive need attention after failed runs; OJT reminders and Zulti promo scheduled.",
  "agents": [
-  {
-   "agentId": null,
-   "name": "CSE group outreach",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE group outreach",
-   "detail": "Dec 7 run failed: scan coverage incomplete for 3 high-volume groups, 0 replies posted; next run Dec 10 17:53 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-09T15:16:26.000Z",
-   "needsUser": false,
-   "category": "CSE Reviewer"
-  },
-  {
-   "agentId": null,
-   "name": "Chatsuki Supabase keep-alive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki Supabase keep-alive",
-   "detail": "Dec 8 ping failed (HTTP 000, VM egress outage); last success Dec 6, inside 4-day window; next run Dec 10 09:00 PHT.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-09T15:16:26.000Z",
-   "needsUser": false,
-   "category": "Chatsuki"
-  },
   {
    "agentId": "epimetheus-keepalive",
    "name": "epimetheus-keepalive",
@@ -57,6 +29,20 @@
    "observedAt": "2026-12-08T04:19:05.000Z",
    "needsUser": true,
    "category": "Telegram"
+  },
+  {
+   "agentId": null,
+   "name": "Chatsuki Supabase keep-alive ping",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Chatsuki Supabase keep-alive ping",
+   "detail": "Dec 8 ping failed (VM egress outage, http=000). Last success Dec 6, still inside the 4-day freshness window; no pause risk yet. Next ping Dec 10 09:00 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-08T01:00:50.000Z",
+   "needsUser": false,
+   "category": "Chatsuki"
   },
   {
    "agentId": "chatsuki-lead-alert",
