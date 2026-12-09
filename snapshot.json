@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-09T16:22:21.000Z",
- "summary": "Thesis scout rounds 31-35: round 31 done and verified (47/40/13); round 32 in progress.",
+ "generatedAt": "2026-12-09T16:29:23.000Z",
+ "summary": "Thesis scout rounds 33-35 coordinator started: 300 candidates, AI angle mandatory, rounds 31-32 done (1,970 titles).",
  "agents": [
+  {
+   "agentId": "thesis-scout-r31-35-coordinator",
+   "name": "thesis-scout-r31-35-coordinator",
+   "role": "coordinator",
+   "agentStatus": "error",
+   "status": "attention",
+   "title": "Thesis scout rounds 31-35 (500 candidates)",
+   "detail": "Rounds 31-35: rounds 31-32 done and verified (47/40/13, 52/37/11; 1970 counted titles). Round 33 blocked: this session cannot spawn more workers. Needs a fresh coordinator for rounds 33-35.",
+   "currentTask": "BLOCKED: cannot spawn round 33 workers (subagent bootstrap no longer authorized). Rounds 31-32 done.",
+   "lastHeartbeat": "2026-12-09T16:28:30.000Z",
+   "observedAt": "2026-12-09T16:28:30.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
   {
    "agentId": "epimetheus-keepalive",
    "name": "epimetheus-keepalive",
@@ -927,16 +941,16 @@
    "category": "thesis"
   },
   {
-   "agentId": "thesis-scout-r31-35-coordinator",
-   "name": "thesis-scout-r31-35-coordinator",
+   "agentId": "thesis-scout-r33-35-coordinator",
+   "name": "Thesis Scout R33-35 Coordinator",
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Thesis scout rounds 31-35 (500 candidates)",
-   "detail": "Rounds 31-35: round 31 verified (47 SURVIVES / 40 CONDITIONAL / 13 WNS, 1870 counted titles). Round 32 blocks running.",
-   "currentTask": "Round 31 done (47/40/13). Round 32 blocks starting: candidates 1882-1981",
-   "lastHeartbeat": "2026-12-09T16:22:21.000Z",
-   "observedAt": "2026-12-09T16:22:21.000Z",
+   "title": "Thesis scout rounds 33-35",
+   "detail": "Rounds 33-35: 300 more thesis candidates, AI angle mandatory. Starting round 33.",
+   "currentTask": "Spawning round 33 block workers (100 candidates)",
+   "lastHeartbeat": "2026-12-09T16:29:23.000Z",
+   "observedAt": "2026-12-09T16:29:23.000Z",
    "needsUser": false,
    "category": "thesis"
   },
