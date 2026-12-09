@@ -1,7 +1,35 @@
 {
- "generatedAt": "2026-12-09T11:01:30.000Z",
- "summary": "Round 21 thesis scout complete: 100 agriculture candidates, 42 SURVIVES, 58 CONDITIONAL PASS, 0 WOULD NOT SURVIVE. Deliverables verified on disk.",
+ "generatedAt": "2026-12-09T11:16:49.000Z",
+ "summary": "1 run active (TG session check), 2 recent failures need watching (Chatsuki keep-alive, CSE outreach), thesis Rounds 20 and 21 done, Whop and CSE slots completed today.",
  "agents": [
+  {
+   "agentId": null,
+   "name": "Chatsuki Supabase keep-alive ping",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Chatsuki Supabase keep-alive ping",
+   "detail": "Last run Dec 8 failed: ping returned http=000, a VM egress outage. Last success Dec 6, still inside the 4-day window, so no pause risk yet.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-09T11:16:06.000Z",
+   "needsUser": false,
+   "category": "Keep-alive"
+  },
+  {
+   "agentId": null,
+   "name": "CSE group outreach: reply to reviewer seekers",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE group outreach: reply to reviewer seekers",
+   "detail": "Last run Dec 7 failed: scan covered only the newest posts in 3 high-volume groups, not the full 3-day window, and 0 replies were posted.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-09T11:16:06.000Z",
+   "needsUser": false,
+   "category": "CSE"
+  },
   {
    "agentId": "epimetheus-keepalive",
    "name": "epimetheus-keepalive",
@@ -32,20 +60,6 @@
   },
   {
    "agentId": null,
-   "name": "Chatsuki Supabase keep-alive ping",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki Supabase keep-alive ping",
-   "detail": "Dec 8 ping failed with http=000, indicating a VM egress outage. Last success Dec 6; still inside the 4-day freshness window, no pause risk yet.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-08T01:00:50.000Z",
-   "needsUser": false,
-   "category": "Monitoring"
-  },
-  {
-   "agentId": null,
    "name": "Chatsuki lead alert checker",
    "role": null,
    "agentStatus": null,
@@ -57,20 +71,6 @@
    "observedAt": "2026-12-07T12:16:02.000Z",
    "needsUser": false,
    "category": "Chatsuki leads"
-  },
-  {
-   "agentId": null,
-   "name": "CSE group outreach",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "CSE group outreach",
-   "detail": "Dec 7 run failed: scan covered only the newest posts in 3 high-volume groups, not the full 3-day window, so an eligible seeker may have been missed. 0 replies posted.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-07T11:36:52.000Z",
-   "needsUser": false,
-   "category": "CSE"
   },
   {
    "agentId": "chatsuki-lead-alert",
@@ -85,20 +85,6 @@
    "observedAt": "2026-12-07T11:27:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": null,
-   "name": "Memory full backup upload retry",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Memory full backup upload retry",
-   "detail": "Network still down at the last check; local 14 MB archive verified present, no upload attempted. Retries every 15 minutes.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-07T11:13:59.000Z",
-   "needsUser": false,
-   "category": "Memory Backup"
   },
   {
    "agentId": "gt-300-coordinator",
@@ -967,6 +953,20 @@
    "observedAt": "2026-12-10T01:32:00.000Z",
    "needsUser": false,
    "category": "thesis"
+  },
+  {
+   "agentId": "873bb4fa-ffc7-481d-ae62-fcde0a16bffd",
+   "name": "TG session check browser task",
+   "role": "monitor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "TG session watchdog check",
+   "detail": "19:15 Manila run is executing now, checking whether the Telegram Web session is signed in.",
+   "currentTask": "Check Telegram Web sign-in status",
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-09T11:16:06.000Z",
+   "needsUser": false,
+   "category": "Monitoring"
   },
   {
    "agentId": "breadboard-layout",
@@ -3405,6 +3405,20 @@
    "category": "thesis"
   },
   {
+   "agentId": "09dcb6ff-a563-4a85-8218-e66b1a24a8e7",
+   "name": "Thesis scout Round 21 coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Thesis scout Round 21: agriculture candidates",
+   "detail": "Round 21 complete: 100 agriculture candidates drafted, simulated and ranked. 42 SURVIVES, 58 conditional, none rejected.",
+   "currentTask": "Round 21 agriculture thesis candidates",
+   "lastHeartbeat": "2026-12-09T11:01:38.000Z",
+   "observedAt": "2026-12-09T11:01:38.000Z",
+   "needsUser": false,
+   "category": "Thesis"
+  },
+  {
    "agentId": "thesis-scout-r21",
    "name": "thesis-scout-r21",
    "role": "coordinator",
@@ -3431,6 +3445,20 @@
    "observedAt": "2026-12-09T10:35:00.000Z",
    "needsUser": false,
    "category": "whop"
+  },
+  {
+   "agentId": "0728276d-5fb3-448d-9301-206f89ea9923",
+   "name": "Thesis scout Round 20 coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Thesis scout Round 20: thesis-grade candidates",
+   "detail": "Round 20 complete: 100 candidates drafted, simulated and ranked under the strict thesis-grade filter. 25 SURVIVES, 75 conditional.",
+   "currentTask": "Round 20 thesis-grade candidates",
+   "lastHeartbeat": "2026-12-09T10:06:30.000Z",
+   "observedAt": "2026-12-09T10:06:30.000Z",
+   "needsUser": false,
+   "category": "Thesis"
   },
   {
    "agentId": "thesis-scout-r20",
