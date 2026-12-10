@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-10T21:17:00.000Z",
- "summary": "1 run working now (Telegram session watch); CSE slots, Zulti, PAGCOR, Whop and OJT jobs are scheduled with no failures; no artifact builds running.",
+ "generatedAt": "2026-12-10T21:36:10.000Z",
+ "summary": "Whop Townhall rotation 6 posted and verified; next rotation 7.",
  "agents": [
   {
    "agentId": null,
@@ -3643,6 +3643,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "whop-townhall-posts",
+   "name": "whop-townhall-posts",
+   "role": "poster",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Whop Townhall post (rotation 6)",
+   "detail": "Rotation 6 (Landing Page Build $79) posted in Townhall, verified visible at 5:35 AM. No prompts or issues.",
+   "currentTask": "Done: rotation 6 posted to Ghostname Whop Townhall",
+   "lastHeartbeat": "2026-12-10T21:36:10.000Z",
+   "observedAt": "2026-12-10T21:36:10.000Z",
+   "needsUser": false,
+   "category": "whop"
+  },
+  {
    "agentId": "cse-page-comment-watch",
    "name": "CSE Page Comment Watcher",
    "role": "monitor",
@@ -3655,20 +3669,6 @@
    "observedAt": "2026-12-10T18:41:00.000Z",
    "needsUser": false,
    "category": "cse-reviewer"
-  },
-  {
-   "agentId": "whop-townhall-posts",
-   "name": "whop-townhall-posts",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Whop Townhall Post",
-   "detail": "Rotation 5 (DupeSafe $15) posted to Ghostname Whop Townhall, verified visible 12:35 AM PHT; next rotation 6",
-   "currentTask": "Rotation 5 (DupeSafe) posted to Townhall; state updated to next_index 6",
-   "lastHeartbeat": "2026-12-10T16:36:09.000Z",
-   "observedAt": "2026-12-10T16:36:09.000Z",
-   "needsUser": false,
-   "category": "whop"
   },
   {
    "agentId": "cse-group-outreach",
