@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-10T01:14:00.000Z",
- "summary": "Round 106 done: 47 SURVIVES / 52 CONDITIONAL / 1 WNS, total 9,370 titles. Spawning round 107 next.",
+ "generatedAt": "2026-12-10T01:21:00.000Z",
+ "summary": "Round 107 done: 42 SURVIVES / 54 CONDITIONAL / 4 WNS, total 9,470 titles. Spawning round 108 next.",
  "agents": [
+  {
+   "agentId": null,
+   "name": "CSE group outreach",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE group outreach",
+   "detail": "Dec 7 run failed: only the newest posts were scanned in 3 high-volume groups, so an eligible seeker may have been missed. Next run today 17:53 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-10T01:16:17.000Z",
+   "needsUser": false,
+   "category": "CSE"
+  },
   {
    "agentId": "thesis-scout-r36-45-coordinator",
    "name": "Thesis Scout Coordinator",
@@ -15,20 +29,6 @@
    "observedAt": "2026-12-09T23:24:30.000Z",
    "needsUser": false,
    "category": "thesis-scout"
-  },
-  {
-   "agentId": null,
-   "name": "Chatsuki Supabase keep-alive",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "Chatsuki Supabase keep-alive",
-   "detail": "Last run Dec 8 failed with no recorded reason; last success was Dec 6. Next run 09:00 PHT Dec 10.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-09T23:16:56.000Z",
-   "needsUser": false,
-   "category": "Chatsuki"
   },
   {
    "agentId": "thesis-scout-r31-35-coordinator",
@@ -961,12 +961,26 @@
    "agentStatus": "active",
    "status": "working",
    "title": "Thesis scout rounds 102-135",
-   "detail": "Round 106 done: 47 SURVIVES / 52 CONDITIONAL / 1 WNS, total 9,370 titles. Spawning round 107 next. 29 rounds left to R135.",
-   "currentTask": "Spawning round 107 workers (9382-9481)",
-   "lastHeartbeat": "2026-12-10T01:14:00.000Z",
-   "observedAt": "2026-12-10T01:14:00.000Z",
+   "detail": "Round 107 done: 42 SURVIVES / 54 CONDITIONAL / 4 WNS, total 9,470 titles. Spawning round 108 next. 28 rounds left to R135.",
+   "currentTask": "Spawning round 108 workers (9482-9581)",
+   "lastHeartbeat": "2026-12-10T01:21:00.000Z",
+   "observedAt": "2026-12-10T01:21:00.000Z",
    "needsUser": false,
    "category": "thesis-scout"
+  },
+  {
+   "agentId": "972bf946-123d-49d6-baee-39ce2f739861",
+   "name": "Thesis scout rounds 102-135",
+   "role": "researcher",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Thesis scout rounds 102-135",
+   "detail": "Rounds 102-135 running now (3,400 candidates); resumed after the round 102 spawn block stopped the prior coordinator at round 101.",
+   "currentTask": "Thesis scout rounds 102-135: 3,400 candidates",
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-10T01:17:00.000Z",
+   "needsUser": false,
+   "category": "Thesis"
   },
   {
    "agentId": "thesis-scout-r89-135-coordinator",
