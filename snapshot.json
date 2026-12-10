@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-10T05:17:00.000Z",
- "summary": "16 items verified: 1 run in progress (Telegram session watch), 3 CSE Quick Check slots completed today, 1 CSE outreach run failed Dec 7 with incomplete coverage, and 11 schedules waiting for their next run. No workflow runs active.",
+ "generatedAt": "2026-12-10T06:17:00.000Z",
+ "summary": "1 watchdog running, 1 failed CSE outreach run from Dec 7, 5 items completed today (CSE reels, Quick Checks, Outlier profile, dashboard refresh), 11 schedules waiting. No artifact builds or workflow runs active. Clip production and trading lanes remain disabled.",
  "agents": [
+  {
+   "agentId": null,
+   "name": "CSE group outreach",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE group outreach",
+   "detail": "Dec 7 run failed: scan covered only the newest posts in 3 high-volume groups, so an eligible seeker may have been missed. Next run Dec 10, 17:53 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-10T06:17:00.000Z",
+   "needsUser": false,
+   "category": "CSE reviewer"
+  },
   {
    "agentId": "thesis-scout-r102-135-coordinator",
    "name": "Thesis Scout R102-135 Coordinator",
@@ -3615,6 +3629,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "1b07afe2-b3eb-4f76-b175-0d0b687ac2ea",
+   "name": "CSE reel answer poster",
+   "role": "poster",
+   "agentStatus": "idle",
+   "status": "completed",
+   "title": "CSE Quick Check Reel 12:15",
+   "detail": "Answer comment (RA 9275) posted 12:16 PHT on the live group copy and verified visible. Second group copy still pending approval, comment skipped there.",
+   "currentTask": "CSE Quick Check 12:15 answer comment",
+   "lastHeartbeat": "2026-12-10T04:18:11.000Z",
+   "observedAt": "2026-12-10T06:17:00.000Z",
+   "needsUser": false,
+   "category": "CSE reviewer"
+  },
+  {
+   "agentId": "ef4deee7-7882-44a4-ae51-071b332f17b2",
+   "name": "Outlier profile browser agent",
+   "role": "auditor",
+   "agentStatus": "idle",
+   "status": "completed",
+   "title": "Outlier profile fix",
+   "detail": "Outlier profile fix completed: VPN block cleared, profile strength now Strong, bio and 20h availability set, Expert Match on. Python and TypeScript skills still need a re-check.",
+   "currentTask": "Outlier profile fix and verification",
+   "lastHeartbeat": "2026-12-10T04:37:06.000Z",
+   "observedAt": "2026-12-10T06:17:00.000Z",
+   "needsUser": false,
+   "category": "Profile"
+  },
+  {
    "agentId": "thesis-scout-r128-135-coordinator",
    "name": "Thesis Scout R128-135 Coordinator",
    "role": "coordinator",
@@ -4981,34 +5023,6 @@
    "title": "Thesis Scout R86 Block D done",
    "detail": "Block D complete: 0 SURVIVES, 10 CONDITIONAL, 0 WNS. Posted by job lead.",
    "currentTask": "Block D complete: 0/10/0",
-   "lastHeartbeat": "2026-12-09T23:07:46.000Z",
-   "observedAt": "2026-12-09T23:07:46.000Z",
-   "needsUser": false,
-   "category": "thesis-scout"
-  },
-  {
-   "agentId": "thesis-scout-r86-block-E",
-   "name": "Thesis Scout R86 Block E",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Thesis Scout R86 Block E done",
-   "detail": "Block E complete: 0 SURVIVES, 10 CONDITIONAL, 0 WNS. Posted by job lead.",
-   "currentTask": "Block E complete: 0/10/0",
-   "lastHeartbeat": "2026-12-09T23:07:46.000Z",
-   "observedAt": "2026-12-09T23:07:46.000Z",
-   "needsUser": false,
-   "category": "thesis-scout"
-  },
-  {
-   "agentId": "thesis-scout-r86-block-F",
-   "name": "Thesis Scout R86 Block F",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Thesis Scout R86 Block F done",
-   "detail": "Block F complete: 9 SURVIVES, 1 CONDITIONAL, 0 WNS. Posted by job lead.",
-   "currentTask": "Block F complete: 9/1/0",
    "lastHeartbeat": "2026-12-09T23:07:46.000Z",
    "observedAt": "2026-12-09T23:07:46.000Z",
    "needsUser": false,
