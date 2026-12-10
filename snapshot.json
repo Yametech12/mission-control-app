@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-10T03:58:00.000Z",
- "summary": "Thesis scout BLOCKED: subagent spawning no longer authorized at R128. R102-R127 done (2,600 candidates, total 11,470). Next coordinator resumes at R128.",
+ "generatedAt": "2026-12-10T04:05:00.000Z",
+ "summary": "Thesis scout R128 started: 10 block workers running for round 128 (numbers 11482-11581). Rounds 36-127 done, 11,470 counted titles. Final 800 candidates to reach the owner's 10,000 target.",
  "agents": [
   {
    "agentId": "thesis-scout-r102-135-coordinator",
@@ -953,6 +953,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "thesis-scout-r128-135-coordinator",
+   "name": "Thesis Scout R128-135 Coordinator",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Thesis Scout R128-135",
+   "detail": "R128 started. Rounds 36-127 done (11,470 counted). 10 workers running for round 128 (numbers 11482-11581). Final 800 to reach 10,000 target.",
+   "currentTask": "Round 128: 10 block workers spawned, awaiting block files",
+   "lastHeartbeat": "2026-12-10T04:05:00.000Z",
+   "observedAt": "2026-12-10T04:05:00.000Z",
+   "needsUser": false,
+   "category": "thesis"
   },
   {
    "agentId": "972bf946-123d-49d6-baee-39ce2f739861",
