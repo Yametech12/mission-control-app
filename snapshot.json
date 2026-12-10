@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-10T20:17:36.000Z",
- "summary": "1 run active now (Telegram session watch); 4 recent completions and 12 enabled schedules waiting, including CSE Quick Check slots, OJT reminders, and Zulti promo check. No failures or blockers found.",
+ "generatedAt": "2026-12-10T21:17:00.000Z",
+ "summary": "1 run working now (Telegram session watch); CSE slots, Zulti, PAGCOR, Whop and OJT jobs are scheduled with no failures; no artifact builds running.",
  "agents": [
   {
    "agentId": null,
@@ -953,6 +953,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "5a7e857d-63a0-459f-8d2d-6854d4f64155",
+   "name": "TG session watch agent",
+   "role": "monitor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Telegram session watch",
+   "detail": "A run started 05:15 PHT is still checking the Telegram Web session; the 04:46 PHT check found both sessions signed in.",
+   "currentTask": "Check Telegram Web session is signed in",
+   "lastHeartbeat": "2026-12-10T21:16:41.000Z",
+   "observedAt": "2026-12-10T21:16:41.000Z",
+   "needsUser": false,
+   "category": "Monitoring"
   },
   {
    "agentId": "d6dd0558-5a2c-4583-a65d-b9f877232109",
