@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-10T16:36:09.000Z",
- "summary": "Whop Townhall post done: rotation 5 (DupeSafe) live in Townhall",
+ "generatedAt": "2026-12-10T17:16:32.000Z",
+ "summary": "1 run active (TG session watch); Whop Townhall and CSE evening slot completed Dec 10; CSE, PAGCOR, OJT, Zulti and backup schedules are queued. No schedule failures in the recent runs checked.",
  "agents": [
+  {
+   "agentId": null,
+   "name": "Two stale chat agents from Nov 26",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Two stale chat agents from Nov 26",
+   "detail": "Two chat-owned agents show pending_init with no activity for about 14 days; no active work observed from them. Likely stale entries, no user action identified.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-10T17:16:32.000Z",
+   "needsUser": false,
+   "category": "Agents"
+  },
   {
    "agentId": "thesis-scout-r102-135-coordinator",
    "name": "Thesis Scout R102-135 Coordinator",
@@ -939,6 +953,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "82e4e25b-5040-4a19-b67b-e3e06b0a57fb",
+   "name": "TG session watch browser agent",
+   "role": "monitor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "TG session watchdog",
+   "detail": "Run started 01:15 PHT is actively checking the Telegram Web session; the previous check at 00:49 PHT succeeded.",
+   "currentTask": "Check Telegram Web session state, read-only",
+   "lastHeartbeat": "2026-12-10T17:16:28.000Z",
+   "observedAt": "2026-12-10T17:16:32.000Z",
+   "needsUser": false,
+   "category": "Monitoring"
   },
   {
    "agentId": "d6dd0558-5a2c-4583-a65d-b9f877232109",
