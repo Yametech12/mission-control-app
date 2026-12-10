@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-10T04:22:00.000Z",
- "summary": "Thesis scout round 131 complete and verified: 86 SURVIVES / 14 CONDITIONAL / 0 WNS, total 11,870 counted titles. Round 132 starting.",
+ "generatedAt": "2026-12-10T04:19:01.000Z",
+ "summary": "CSE 12:15 slot complete: Reel qc2 C1-N004 live, morning answer C1-G013 dropped on Page and live group copy; pending group copy skipped; video batch 2 due.",
  "agents": [
+  {
+   "agentId": null,
+   "name": "CSE group outreach",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "CSE group outreach",
+   "detail": "Dec 7 run failed: only the newest posts in 3 high-volume groups were scanned, so an eligible seeker may have been missed. Next run 17:53 PHT.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-10T04:16:22.000Z",
+   "needsUser": false,
+   "category": "CSE Outreach"
+  },
   {
    "agentId": "thesis-scout-r102-135-coordinator",
    "name": "Thesis Scout R102-135 Coordinator",
@@ -18,17 +32,17 @@
   },
   {
    "agentId": null,
-   "name": "CSE group outreach",
+   "name": "Outlier Python skill screening",
    "role": null,
    "agentStatus": null,
    "status": "attention",
-   "title": "CSE group outreach",
-   "detail": "Dec 7 run failed: scan was incomplete in 3 high-volume groups, 0 replies posted, and an eligible seeker may have been missed.",
+   "title": "Outlier Python skill screening",
+   "detail": "Owner is inside the timed, proctored Outlier Python skill screening; only he can answer the on-screen questions. DroidCam camera works; mic test still his to do.",
    "currentTask": null,
    "lastHeartbeat": null,
-   "observedAt": "2026-12-10T03:16:31.000Z",
-   "needsUser": false,
-   "category": "CSE reviewer"
+   "observedAt": "2026-12-10T03:34:38.000Z",
+   "needsUser": true,
+   "category": "Skill screening"
   },
   {
    "agentId": "thesis-scout-r36-45-coordinator",
@@ -71,6 +85,20 @@
    "observedAt": "2026-12-08T11:07:32.000Z",
    "needsUser": true,
    "category": "epimetheus"
+  },
+  {
+   "agentId": null,
+   "name": "Telegram security banner unanswered",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Telegram security banner unanswered",
+   "detail": "12:15 Telegram watch saw a security banner about a new login from this VM; it was not answered. Confirm in Telegram whether it was you.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-08T04:19:05.000Z",
+   "needsUser": true,
+   "category": "Telegram"
   },
   {
    "agentId": "chatsuki-lead-alert",
@@ -953,6 +981,48 @@
    "observedAt": "2026-12-10T04:22:00.000Z",
    "needsUser": false,
    "category": "thesis"
+  },
+  {
+   "agentId": "1b07afe2-b3eb-4f76-b175-0d0b687ac2ea",
+   "name": "CSE reel poster",
+   "role": "poster",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CSE Quick Check Reel 12:15",
+   "detail": "Midday reel run started 12:12 PHT and is still executing in the shared Facebook browser session.",
+   "currentTask": "Post the midday CSE Quick Check reel",
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-10T04:16:22.000Z",
+   "needsUser": false,
+   "category": "CSE Quick Check"
+  },
+  {
+   "agentId": "f26b104c-f821-4592-a99a-13997a0175a5",
+   "name": "TG session checker",
+   "role": "monitor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "TG session watchdog",
+   "detail": "30-minute watchdog run started 12:15 PHT; checking Telegram Web and Desktop sessions are still signed in.",
+   "currentTask": "Verify Telegram Web session is signed in",
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-10T04:16:22.000Z",
+   "needsUser": false,
+   "category": "Monitoring"
+  },
+  {
+   "agentId": "d6dd0558-5a2c-4583-a65d-b9f877232109",
+   "name": "Thesis scout R128-135",
+   "role": "researcher",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Thesis scout rounds 128-135",
+   "detail": "Final scout block running: rounds 128-135, 800 thesis title candidates, active for about 19 minutes.",
+   "currentTask": "Draft rounds 128-135: final 800 thesis candidates",
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-10T04:16:22.000Z",
+   "needsUser": false,
+   "category": "Thesis"
   },
   {
    "agentId": "972bf946-123d-49d6-baee-39ce2f739861",
@@ -3615,6 +3685,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "cse-qc-reel-1215",
+   "name": "CSE QC Reel 12:15",
+   "role": "poster",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CSE 12:15 Reel qc2 C1-N004 + C1-G013 answer drop",
+   "detail": "Reel qc2 C1-N004 live at facebook.com/reel/1138249252325414/; C1-G013 answer dropped on Page and live group copy, pending copy skipped.",
+   "currentTask": "12:15 slot done: reel C1-N004 live, C1-G013 answer dropped",
+   "lastHeartbeat": "2026-12-10T04:19:01.000Z",
+   "observedAt": "2026-12-10T04:19:01.000Z",
+   "needsUser": false,
+   "category": "cse-reviewer"
+  },
+  {
    "agentId": "thesis-scout-r127-block-a",
    "name": "R127 Block A worker",
    "role": "researcher",
@@ -4995,20 +5079,6 @@
    "title": "Thesis Scout R86 Block G done",
    "detail": "Block G complete: 9 SURVIVES, 1 CONDITIONAL, 0 WNS. Posted by job lead.",
    "currentTask": "Block G complete: 9/1/0",
-   "lastHeartbeat": "2026-12-09T23:07:46.000Z",
-   "observedAt": "2026-12-09T23:07:46.000Z",
-   "needsUser": false,
-   "category": "thesis-scout"
-  },
-  {
-   "agentId": "thesis-scout-r86-block-H",
-   "name": "Thesis Scout R86 Block H",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Thesis Scout R86 Block H done",
-   "detail": "Block H complete: 9 SURVIVES, 1 CONDITIONAL, 0 WNS. Posted by job lead.",
-   "currentTask": "Block H complete: 9/1/0",
    "lastHeartbeat": "2026-12-09T23:07:46.000Z",
    "observedAt": "2026-12-09T23:07:46.000Z",
    "needsUser": false,
