@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-11T04:20:44.000Z",
- "summary": "Round 144 complete (84/16/0, total 13,170). Round 145 in progress.",
+ "generatedAt": "2026-12-11T04:26:00.000Z",
+ "summary": "GT-20261211-336 started: finalizing drone mapping thesis Chapters 1-3 for submission; Phase 1 audit running (document, citation, fact check).",
  "agents": [
   {
    "agentId": null,
@@ -953,6 +953,62 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "team-document-auditor",
+   "name": "Document Auditor",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-336 S2 document audit",
+   "detail": "GT-336 S2: Document Auditor auditing v12 final (posted by lead)",
+   "currentTask": "S2 directive/format/figure audit",
+   "lastHeartbeat": "2026-12-11T04:26:00.000Z",
+   "observedAt": "2026-12-11T04:26:00.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
+   "agentId": "team-citation-auditor",
+   "name": "Citation Auditor",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-336 S3 citation audit",
+   "detail": "GT-336 S3: Citation Auditor auditing v12 references (posted by lead)",
+   "currentTask": "S3 reference audit",
+   "lastHeartbeat": "2026-12-11T04:26:00.000Z",
+   "observedAt": "2026-12-11T04:26:00.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
+   "agentId": "team-fact-checker",
+   "name": "Fact Checker",
+   "role": "auditor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-336 S4 fact check",
+   "detail": "GT-336 S4: Fact Checker verifying external stats (posted by lead)",
+   "currentTask": "S4 external stats check",
+   "lastHeartbeat": "2026-12-11T04:26:00.000Z",
+   "observedAt": "2026-12-11T04:26:00.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
+   "agentId": "gt-20261211-336-coordinator",
+   "name": "GT-336 Coordinator",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-336 drone thesis finalize Ch 1-3",
+   "detail": "GT-20261211-336: finalizing drone thesis Ch 1-3 for submission (Phase 1 audit running)",
+   "currentTask": "S2-S4 Phase 1 audit fan-out",
+   "lastHeartbeat": "2026-12-11T04:26:00.000Z",
+   "observedAt": "2026-12-11T04:26:00.000Z",
+   "needsUser": false,
+   "category": "thesis"
   },
   {
    "agentId": "thesis-scout-r144-155-coordinator",
