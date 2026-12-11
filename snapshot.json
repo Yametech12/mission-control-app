@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-11T12:57:00.000Z",
- "summary": "GT-343: clip 1 variant A previewed to the owner via Lobot. Posting and Clipster submission wait on his go.",
+ "generatedAt": "2026-12-11T13:52:00.000Z",
+ "summary": "GT-20261211-343 S5: clip 1 scheduled Dec 12 07:00 PHT both legs via Uplika 2, verified. Clips 2 and 3 in production. Verification + Clipster submission cron set for Dec 12 12:30 PHT. Sound limitation noted: platform sound object not attachable via API; clip carries the official MV audio.",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "gt-20261211-343-coordinator",
+   "name": "GT-343 coordinator",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-343 Pitbull x KISS: 3 clips",
+   "detail": "Clip 1 scheduled Dec 12 07:00 PHT both legs (TikTok post_a3132b62fe8fda9e, IG post_198fa39c45f8f856, verified). Clips 2 and 3 building; QA and preview next. Verification cron set Dec 12 12:30 PHT.",
+   "currentTask": "S5: clip 1 scheduled Dec 12; clips 2 and 3 in production",
+   "lastHeartbeat": "2026-12-11T13:52:00.000Z",
+   "observedAt": "2026-12-11T13:52:00.000Z",
+   "needsUser": false,
+   "category": "clipping"
   },
   {
    "agentId": "team-qa-tester",
@@ -3669,20 +3683,6 @@
    "observedAt": null,
    "needsUser": false,
    "category": "Thesis scout"
-  },
-  {
-   "agentId": "gt-20261211-343-coordinator",
-   "name": "GT-343 coordinator (continuation)",
-   "role": "coordinator",
-   "agentStatus": "waiting",
-   "status": "scheduled",
-   "title": "GT-343 Pitbull x KISS clip 1",
-   "detail": "GT-343: preview of clip 1 variant A sent to owner via Lobot (QA GO). Posting + Clipster submission wait on his go.",
-   "currentTask": "S5 gated: waiting on owner preview go before posting",
-   "lastHeartbeat": "2026-12-11T12:57:00.000Z",
-   "observedAt": "2026-12-11T12:57:00.000Z",
-   "needsUser": true,
-   "category": "clipping"
   },
   {
    "agentId": "team-qa-tester",
