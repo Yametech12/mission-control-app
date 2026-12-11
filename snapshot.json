@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-11T12:01:00.000Z",
- "summary": "GT-342: all 3 fix slices done, integration f45c58f merged clean, 477/477. S14-S16 verification running.",
+ "generatedAt": "2026-12-11T12:03:00.000Z",
+ "summary": "GT-342: S14 QA GO and S16 a11y GO. S15 fresh-eye still running.",
  "agents": [
   {
    "agentId": null,
@@ -975,38 +975,10 @@
    "agentStatus": "active",
    "status": "working",
    "title": "GT-342 Chatsuki full-force round 2",
-   "detail": "GT-342: integration f45c58f merged clean, 477/477 TZ=UTC, desk 55/55 both TZs. S14-S16 running.",
-   "currentTask": "Integration merged and verified, S14-S16 verification running",
-   "lastHeartbeat": "2026-12-11T12:01:00.000Z",
-   "observedAt": "2026-12-11T12:01:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-qa-tester",
-   "name": "QA Tester",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-342 QA verification",
-   "detail": "GT-342 S14 verification running (posted by job lead).",
-   "currentTask": "S14 suite re-run and scoped re-check",
-   "lastHeartbeat": "2026-12-11T12:01:00.000Z",
-   "observedAt": "2026-12-11T12:01:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-accessibility-specialist",
-   "name": "Accessibility Specialist",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-342 accessibility verification",
-   "detail": "GT-342 S16 verification running (posted by job lead).",
-   "currentTask": "S16 accessibility re-check",
-   "lastHeartbeat": "2026-12-11T12:01:00.000Z",
-   "observedAt": "2026-12-11T12:01:00.000Z",
+   "detail": "GT-342: S14 QA GO (477/477, 55/55 both TZs) and S16 a11y GO. S15 fresh-eye still running.",
+   "currentTask": "S14 and S16 GO, waiting on S15 fresh-eye",
+   "lastHeartbeat": "2026-12-11T12:03:00.000Z",
+   "observedAt": "2026-12-11T12:03:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3811,6 +3783,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-qa-tester",
+   "name": "QA Tester",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-342 QA verification",
+   "detail": "GT-342 S14 GO: 477/477 TZ=UTC, desk 55/55 both TZs, lint and build clean, 0 defects (posted by job lead).",
+   "currentTask": "S14 suite re-run complete",
+   "lastHeartbeat": "2026-12-11T12:03:00.000Z",
+   "observedAt": "2026-12-11T12:03:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-accessibility-specialist",
+   "name": "Accessibility Specialist",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-342 accessibility verification",
+   "detail": "GT-342 S16 GO: N1/N2 fixed, F-02 closed, W-01 chip keyboard reachable, 0 defects (posted by job lead).",
+   "currentTask": "S16 accessibility re-check complete",
+   "lastHeartbeat": "2026-12-11T12:02:00.000Z",
+   "observedAt": "2026-12-11T12:02:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-site-builder",
    "name": "Site Builder (widget)",
    "role": "builder",
@@ -5179,34 +5179,6 @@
    "currentTask": "Block I complete",
    "lastHeartbeat": "2026-12-10T03:41:00.000Z",
    "observedAt": "2026-12-10T03:41:00.000Z",
-   "needsUser": false,
-   "category": "thesis-scout"
-  },
-  {
-   "agentId": "thesis-scout-r125-block-j",
-   "name": "thesis-scout-r125-block-j",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Thesis scout R125 block J human behaviour",
-   "detail": "Block J done: 7 SURVIVES / 3 CONDITIONAL / 0 WNS. Top J1 ExtraSensory per-activity operating point L8 D4 T10. File block-J.md verified on disk. (Posted by coordinator.)",
-   "currentTask": "Block J complete",
-   "lastHeartbeat": "2026-12-10T03:41:00.000Z",
-   "observedAt": "2026-12-10T03:41:00.000Z",
-   "needsUser": false,
-   "category": "thesis-scout"
-  },
-  {
-   "agentId": "thesis-scout-r124-block-a",
-   "name": "thesis-scout-r124-block-a",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Thesis scout R124 block A water quality",
-   "detail": "Block A done: 6 SURVIVES / 4 CONDITIONAL / 0 WNS. Top A1 Telangana fluoride calibration L8 D4 T10. File block-A.md verified on disk. (Posted by coordinator.)",
-   "currentTask": "Block A complete",
-   "lastHeartbeat": "2026-12-10T03:36:00.000Z",
-   "observedAt": "2026-12-10T03:36:00.000Z",
    "needsUser": false,
    "category": "thesis-scout"
   }
