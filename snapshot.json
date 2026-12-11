@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-11T11:08:07.000Z",
- "summary": "Epimetheus Supabase keep-alive check: DOWN, owner restore needed.",
+ "generatedAt": "2026-12-11T11:16:03.000Z",
+ "summary": "1 Telegram session check running; Epimetheus backend down for a third check and needs a manual restore; today's CSE Quick Check slots completed; evening CSE, PAGCOR, Whop and backup watches are scheduled.",
  "agents": [
+  {
+   "agentId": null,
+   "name": "Epimetheus Supabase keep-alive",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Epimetheus Supabase keep-alive",
+   "detail": "DOWN at 19:08 PHT: auth and REST endpoints returned empty replies after retries. Third consecutive DOWN (Dec 5, 8, 11); restore the paused project from the Supabase dashboard.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-11T11:08:38.000Z",
+   "needsUser": true,
+   "category": "Website health"
+  },
   {
    "agentId": "epimetheus-keepalive",
    "name": "epimetheus-keepalive",
