@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-11T22:36:00.000Z",
- "summary": "CSE Quick Check 06:30 complete: Numerical C1-N012 posted live.",
+ "generatedAt": "2026-12-11T23:06:00.000Z",
+ "summary": "GT-20261211-343 closed: clip 1 IG live at 07:02 PHT, clip 1 TikTok failed on the service-wide creator cap (auto-retry hourly to 19:00 PHT), clips 2 and 3 scheduled for 12:00 PHT. Clipster submission and Eligible read-back owned by the 12:30 PHT verification cron.",
  "agents": [
   {
    "agentId": "epimetheus-keepalive",
@@ -953,20 +953,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "gt-20261211-343-coordinator",
-   "name": "GT-343 coordinator",
-   "role": "coordinator",
-   "agentStatus": "waiting",
-   "status": "working",
-   "title": "GT-343 Pitbull x KISS: 3 clips",
-   "detail": "Clips 2 and 3 QA GO (A variants, all 7 gates). Preview sent to Lobot (msgs 1188-1190). Awaiting owner go to schedule TikTok clip 2 and IG clip 3 at 12:00 PHT Dec 12.",
-   "currentTask": "S4b preview sent; awaiting owner go to schedule clips 2 and 3",
-   "lastHeartbeat": "2026-12-11T15:03:00.000Z",
-   "observedAt": "2026-12-11T15:03:00.000Z",
-   "needsUser": true,
-   "category": "clipping"
   },
   {
    "agentId": "team-qa-tester",
@@ -3755,6 +3741,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt-20261211-343-coordinator",
+   "name": "GT-343 coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-343 Pitbull x KISS 3-clip release",
+   "detail": "GT-20261211-343 closed: clip 1 IG live, clip 1 TikTok failed on creator cap (auto-retry hourly), clips 2 and 3 scheduled 12:00 PHT. Clipster submission pending 12:30 cron.",
+   "currentTask": "Closed. Clipster submission and Eligible read-back owned by the 12:30 PHT verification cron.",
+   "lastHeartbeat": "2026-12-11T23:06:00.000Z",
+   "observedAt": "2026-12-11T23:06:00.000Z",
+   "needsUser": false,
+   "category": "clipping"
+  },
+  {
    "agentId": "cse-quick-check-6h",
    "name": "CSE Quick Check 06:30",
    "role": "poster",
@@ -5135,20 +5135,6 @@
    "title": "Thesis scout R125 block D network security",
    "detail": "Block D done: 8 SURVIVES / 2 CONDITIONAL / 0 WNS. Top D1 DAPT per-vector human-baseline L8 D4 T10. File block-D.md verified on disk. (Posted by coordinator.)",
    "currentTask": "Block D complete",
-   "lastHeartbeat": "2026-12-10T03:41:00.000Z",
-   "observedAt": "2026-12-10T03:41:00.000Z",
-   "needsUser": false,
-   "category": "thesis-scout"
-  },
-  {
-   "agentId": "thesis-scout-r125-block-e",
-   "name": "thesis-scout-r125-block-e",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Thesis scout R125 block E agriculture",
-   "detail": "Block E done: 6 SURVIVES / 4 CONDITIONAL / 0 WNS. Top E1 Abalone leakage audit L8 D4 T10. File block-E.md verified on disk. (Posted by coordinator.)",
-   "currentTask": "Block E complete",
    "lastHeartbeat": "2026-12-10T03:41:00.000Z",
    "observedAt": "2026-12-10T03:41:00.000Z",
    "needsUser": false,
