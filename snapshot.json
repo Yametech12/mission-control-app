@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-11T15:03:00.000Z",
- "summary": "GT-20261211-343: clips 2 and 3 QA GO, preview sent to Lobot, awaiting owner go to schedule. Clip 1 scheduled Dec 12 07:00 PHT both legs. Verification cron set Dec 12 12:30 PHT.",
+ "generatedAt": "2026-12-11T15:16:13.000Z",
+ "summary": "15 user-facing items verified at 23:16 PHT: 1 session check running, 8 tasks completed today, 6 scheduled ahead. No current failures; an earlier 21:15 dashboard refresh timeout was followed by successful refreshes at 22:15 and 23:15.",
  "agents": [
   {
    "agentId": null,
@@ -981,20 +981,6 @@
    "observedAt": "2026-12-11T15:03:00.000Z",
    "needsUser": true,
    "category": "clipping"
-  },
-  {
-   "agentId": "9c629fff-f70d-44f7-bc3c-09eba61bee74",
-   "name": "TG session check",
-   "role": "monitor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "TG session watchdog check running",
-   "detail": "Run started 22:15 PHT and is still executing; browser agent is checking the Telegram Web session. Last run at 21:45 PHT confirmed both sessions signed in.",
-   "currentTask": "Check Telegram Web session state",
-   "lastHeartbeat": "2026-12-11T14:16:04.000Z",
-   "observedAt": "2026-12-11T14:17:50.000Z",
-   "needsUser": false,
-   "category": "Session monitoring"
   },
   {
    "agentId": "team-qa-tester",
