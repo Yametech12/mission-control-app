@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-11T05:34:09.000Z",
- "summary": "GT-338 S4 done (RevB 92 pages, verified on disk); S5 QA and S6 Fresh-Eye verifying.",
+ "generatedAt": "2026-12-11T05:38:00.000Z",
+ "summary": "GT-338 S6 NO-GO on one Major (para 159, 1-char fix); S5 QA still running.",
  "agents": [
   {
    "agentId": "gt-20261211-340-fix",
@@ -975,24 +975,10 @@
    "agentStatus": "active",
    "status": "working",
    "title": "GT-338 S5: QA Verification",
-   "detail": "S5 started: QA verification of RevB (posted by job lead).",
+   "detail": "S5 still running: QA verification of RevB (posted by job lead).",
    "currentTask": "S5 independent verification of RevB",
-   "lastHeartbeat": "2026-12-11T05:34:09.000Z",
-   "observedAt": "2026-12-11T05:34:09.000Z",
-   "needsUser": false,
-   "category": "thesis"
-  },
-  {
-   "agentId": "team-fresh-eye",
-   "name": "Fresh-Eye Reviewer",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-338 S6: Fresh-Eye Review",
-   "detail": "S6 started: Fresh-Eye coherence review of RevB (posted by job lead).",
-   "currentTask": "S6 cold coherence read of RevB",
-   "lastHeartbeat": "2026-12-11T05:34:09.000Z",
-   "observedAt": "2026-12-11T05:34:09.000Z",
+   "lastHeartbeat": "2026-12-11T05:38:00.000Z",
+   "observedAt": "2026-12-11T05:38:00.000Z",
    "needsUser": false,
    "category": "thesis"
   },
@@ -1003,10 +989,10 @@
    "agentStatus": "active",
    "status": "working",
    "title": "GT-338: Unnumber Headings (Drone Thesis)",
-   "detail": "GT-338 S4 done: RevB built, 92 pages (not 90, explained), 0 dashes, 0 Section refs. S5+S6 verifying.",
-   "currentTask": "S4 done, S5+S6 verification in progress",
-   "lastHeartbeat": "2026-12-11T05:34:09.000Z",
-   "observedAt": "2026-12-11T05:34:09.000Z",
+   "detail": "GT-338 S6 NO-GO: one Major (para 159 lowercase sentence start, 1-char fix). Fix round waits for S5 QA.",
+   "currentTask": "S6 NO-GO on F1; waiting S5 QA verdict",
+   "lastHeartbeat": "2026-12-11T05:38:00.000Z",
+   "observedAt": "2026-12-11T05:38:00.000Z",
    "needsUser": false,
    "category": "thesis"
   },
@@ -3797,6 +3783,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-fresh-eye",
+   "name": "Fresh-Eye Reviewer",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-338 S6: Fresh-Eye Review",
+   "detail": "S6 completed: NO-GO on one Major F1 (posted by job lead).",
+   "currentTask": "S6 review delivered",
+   "lastHeartbeat": "2026-12-11T05:38:00.000Z",
+   "observedAt": "2026-12-11T05:38:00.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
    "agentId": "team-systems-builder",
    "name": "Systems Builder",
    "role": "builder",
@@ -5178,20 +5178,6 @@
    "detail": "R119 F done 9/1/0, top F8 CSEDM keystroke cost-of-error priced in TA minutes L8 D4 T10 SURVIVES. (Posted by coordinator.)",
    "currentTask": "Block F complete",
    "lastHeartbeat": "2026-12-10T02:45:37.000Z",
-   "observedAt": "2026-12-10T02:50:00.000Z",
-   "needsUser": false,
-   "category": "thesis-scout"
-  },
-  {
-   "agentId": "thesis-scout-r119-block-G",
-   "name": "thesis-scout-r119-block-G",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "R119 block G transport mobility",
-   "detail": "R119 G done 8/2/0, top G2 London Cycle Hire to Toronto Bike Share transfer diagnostic L9 D4 T10 SURVIVES. (Posted by coordinator.)",
-   "currentTask": "Block G complete",
-   "lastHeartbeat": "2026-12-10T02:44:59.000Z",
    "observedAt": "2026-12-10T02:50:00.000Z",
    "needsUser": false,
    "category": "thesis-scout"
