@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-11T11:29:46.000Z",
- "summary": "CSE evening 19:30 slot running: Step 0 answer drops, then Day 1 Inside the Reviewer conversion post.",
+ "generatedAt": "2026-12-11T11:35:00.000Z",
+ "summary": "GT-342: live checks done (S3). Only design audit still running.",
  "agents": [
   {
    "agentId": null,
@@ -975,10 +975,10 @@
    "agentStatus": "active",
    "status": "working",
    "title": "GT-342 Chatsuki full-force round 2",
-   "detail": "GT-342: security sweep done (S7). 2 audits still running.",
-   "currentTask": "Phase 1 audit: 6 of 8 done, 2 running",
-   "lastHeartbeat": "2026-12-11T11:30:00.000Z",
-   "observedAt": "2026-12-11T11:30:00.000Z",
+   "detail": "GT-342: live checks done (S3). Only design audit still running.",
+   "currentTask": "Phase 1 audit: 7 of 8 done, design audit running",
+   "lastHeartbeat": "2026-12-11T11:35:00.000Z",
+   "observedAt": "2026-12-11T11:35:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -1005,20 +1005,6 @@
    "title": "GT-342 design audit",
    "detail": "GT-342 audit: Design Auditor auditing vs Still Space and Standard v3 (posted by job lead).",
    "currentTask": "Design audit vs Still Space",
-   "lastHeartbeat": "2026-12-11T11:26:00.000Z",
-   "observedAt": "2026-12-11T11:26:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-live-verifier",
-   "name": "Live Verifier",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-342 live checks",
-   "detail": "GT-342 audit: Live Verifier checking live site routes (posted by job lead).",
-   "currentTask": "Live HTTP checks",
    "lastHeartbeat": "2026-12-11T11:26:00.000Z",
    "observedAt": "2026-12-11T11:26:00.000Z",
    "needsUser": false,
@@ -3811,6 +3797,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-live-verifier",
+   "name": "Live Verifier",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-342 live checks",
+   "detail": "Live checks GT-342: 19 URLs, all public 200, manifest fixed, provenance resolved, 0 defects (posted by job lead).",
+   "currentTask": "Live checks complete",
+   "lastHeartbeat": "2026-12-11T11:35:00.000Z",
+   "observedAt": "2026-12-11T11:35:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-security-auditor",
    "name": "Security Auditor",
    "role": "auditor",
@@ -5191,20 +5191,6 @@
    "title": "Thesis scout R124 block F education data",
    "detail": "Block F done: 7 SURVIVES / 3 CONDITIONAL / 0 WNS. Top F1 SEA-PLM 2024 per-school calibration L8 D4 T10. File block-F.md verified on disk. (Posted by coordinator.)",
    "currentTask": "Block F complete",
-   "lastHeartbeat": "2026-12-10T03:36:00.000Z",
-   "observedAt": "2026-12-10T03:36:00.000Z",
-   "needsUser": false,
-   "category": "thesis-scout"
-  },
-  {
-   "agentId": "thesis-scout-r124-block-g",
-   "name": "thesis-scout-r124-block-g",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Thesis scout R124 block G transport",
-   "detail": "Block G done: 7 SURVIVES / 3 CONDITIONAL / 0 WNS. Top G2 TLC plus Uber per-zone calibration L9 D4 T10. File block-G.md verified on disk. (Posted by coordinator.)",
-   "currentTask": "Block G complete",
    "lastHeartbeat": "2026-12-10T03:36:00.000Z",
    "observedAt": "2026-12-10T03:36:00.000Z",
    "needsUser": false,
