@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-11T12:03:00.000Z",
- "summary": "GT-342: S14 QA GO and S16 a11y GO. S15 fresh-eye still running.",
+ "generatedAt": "2026-12-11T12:10:00.000Z",
+ "summary": "GT-342 CLOSED: deployed live, commit 7821303, smoke green, 477/477, 3 GO verdicts.",
  "agents": [
   {
    "agentId": null,
@@ -967,34 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "gt-20261211-342-coordinator",
-   "name": "GT-342 Coordinator",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-342 Chatsuki full-force round 2",
-   "detail": "GT-342: S14 QA GO (477/477, 55/55 both TZs) and S16 a11y GO. S15 fresh-eye still running.",
-   "currentTask": "S14 and S16 GO, waiting on S15 fresh-eye",
-   "lastHeartbeat": "2026-12-11T12:03:00.000Z",
-   "observedAt": "2026-12-11T12:03:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-fresh-eye",
-   "name": "Fresh-Eye Reviewer",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-342 fresh-eye review",
-   "detail": "GT-342 S15 verification running (posted by job lead).",
-   "currentTask": "S15 fresh-eye review of the fixed build",
-   "lastHeartbeat": "2026-12-11T12:01:00.000Z",
-   "observedAt": "2026-12-11T12:01:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-qa-tester",
@@ -3783,6 +3755,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt-20261211-342-coordinator",
+   "name": "GT-342 Coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-342 Chatsuki full-force round 2",
+   "detail": "GT-342 CLOSED: deployed live dpl_9eiCSNL2ohghwR1nrQ6XrWHcACzA, commit 7821303, smoke green, 477/477. Distillation written.",
+   "currentTask": "GT-342 closed, deployed live",
+   "lastHeartbeat": "2026-12-11T12:10:00.000Z",
+   "observedAt": "2026-12-11T12:10:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "team-fresh-eye",
+   "name": "Fresh-Eye Reviewer",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-342 fresh-eye review",
+   "detail": "GT-342 S15 GO: fixes confirmed on fresh renders, 0 Critical, 0 Major, 1 non-blocking Minor (FE-1) (posted by job lead).",
+   "currentTask": "S15 fresh-eye review complete",
+   "lastHeartbeat": "2026-12-11T12:09:00.000Z",
+   "observedAt": "2026-12-11T12:09:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-qa-tester",
    "name": "QA Tester",
    "role": "auditor",
@@ -5149,34 +5149,6 @@
    "title": "Thesis scout R125 block G transport",
    "detail": "Block G done: 7 SURVIVES / 3 CONDITIONAL / 0 WNS. Top G1 Green Taxi per-borough cost-of-error L8 D4 T10. File block-G.md verified on disk. (Posted by coordinator.)",
    "currentTask": "Block G complete",
-   "lastHeartbeat": "2026-12-10T03:41:00.000Z",
-   "observedAt": "2026-12-10T03:41:00.000Z",
-   "needsUser": false,
-   "category": "thesis-scout"
-  },
-  {
-   "agentId": "thesis-scout-r125-block-h",
-   "name": "thesis-scout-r125-block-h",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Thesis scout R125 block H health records",
-   "detail": "Block H done: 6 SURVIVES / 4 CONDITIONAL / 0 WNS. Top H1 Debrecen per-image-quality calibration L8 D4 T10. File block-H.md verified on disk. (Posted by coordinator.)",
-   "currentTask": "Block H complete",
-   "lastHeartbeat": "2026-12-10T03:41:00.000Z",
-   "observedAt": "2026-12-10T03:41:00.000Z",
-   "needsUser": false,
-   "category": "thesis-scout"
-  },
-  {
-   "agentId": "thesis-scout-r125-block-i",
-   "name": "thesis-scout-r125-block-i",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Thesis scout R125 block I environmental sensing",
-   "detail": "Block I done: 8 SURVIVES / 2 CONDITIONAL / 0 WNS. Top I1 Beijing ozone calibration L8 D4 T10. File block-I.md verified on disk. (Posted by coordinator.)",
-   "currentTask": "Block I complete",
    "lastHeartbeat": "2026-12-10T03:41:00.000Z",
    "observedAt": "2026-12-10T03:41:00.000Z",
    "needsUser": false,
