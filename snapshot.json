@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-11T12:50:34.000Z",
- "summary": "GT-343: S3 build complete, both hook variants rendered and verified on disk. S4 independent QA now running.",
+ "generatedAt": "2026-12-11T12:57:00.000Z",
+ "summary": "GT-343: clip 1 variant A previewed to the owner via Lobot. Posting and Clipster submission wait on his go.",
  "agents": [
   {
    "agentId": null,
@@ -967,20 +967,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "gt-20261211-343-coordinator",
-   "name": "GT-343 coordinator (continuation)",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-343 Pitbull x KISS clip 1",
-   "detail": "GT-343: S3 done, both hook variants rendered (A recommended, 24.05s, -15.21 LUFS). QA now checking independently.",
-   "currentTask": "S4 independent QA of clip 1 (both hook variants)",
-   "lastHeartbeat": "2026-12-11T12:50:34.000Z",
-   "observedAt": "2026-12-11T12:50:34.000Z",
-   "needsUser": false,
-   "category": "clipping"
   },
   {
    "agentId": "team-qa-tester",
@@ -3685,6 +3671,20 @@
    "category": "Thesis scout"
   },
   {
+   "agentId": "gt-20261211-343-coordinator",
+   "name": "GT-343 coordinator (continuation)",
+   "role": "coordinator",
+   "agentStatus": "waiting",
+   "status": "scheduled",
+   "title": "GT-343 Pitbull x KISS clip 1",
+   "detail": "GT-343: preview of clip 1 variant A sent to owner via Lobot (QA GO). Posting + Clipster submission wait on his go.",
+   "currentTask": "S5 gated: waiting on owner preview go before posting",
+   "lastHeartbeat": "2026-12-11T12:57:00.000Z",
+   "observedAt": "2026-12-11T12:57:00.000Z",
+   "needsUser": true,
+   "category": "clipping"
+  },
+  {
    "agentId": "team-qa-tester",
    "name": "QA Tester",
    "role": "auditor",
@@ -3767,6 +3767,20 @@
    "observedAt": "2026-10-13T02:42:00.000Z",
    "needsUser": false,
    "category": "sase-exam"
+  },
+  {
+   "agentId": "gt-20261211-343-qa",
+   "name": "GT-343 QA checker",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-343 clip QA",
+   "detail": "GT-343 QA (posted by job lead): variant A GO all 7 gates, variant B NO-GO Gate 2. Independently measured, read-only.",
+   "currentTask": "QA complete",
+   "lastHeartbeat": "2026-12-11T12:56:00.000Z",
+   "observedAt": "2026-12-11T12:56:00.000Z",
+   "needsUser": false,
+   "category": "clipping"
   },
   {
    "agentId": "gt-20261211-343-builder",
@@ -5149,20 +5163,6 @@
    "title": "Thesis scout R125 block E agriculture",
    "detail": "Block E done: 6 SURVIVES / 4 CONDITIONAL / 0 WNS. Top E1 Abalone leakage audit L8 D4 T10. File block-E.md verified on disk. (Posted by coordinator.)",
    "currentTask": "Block E complete",
-   "lastHeartbeat": "2026-12-10T03:41:00.000Z",
-   "observedAt": "2026-12-10T03:41:00.000Z",
-   "needsUser": false,
-   "category": "thesis-scout"
-  },
-  {
-   "agentId": "thesis-scout-r125-block-f",
-   "name": "thesis-scout-r125-block-f",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Thesis scout R125 block F education data",
-   "detail": "Block F done: 6 SURVIVES / 4 CONDITIONAL / 0 WNS. Top F1 EdNet per-student calibration L8 D4 T10. File block-F.md verified on disk. (Posted by coordinator.)",
-   "currentTask": "Block F complete",
    "lastHeartbeat": "2026-12-10T03:41:00.000Z",
    "observedAt": "2026-12-10T03:41:00.000Z",
    "needsUser": false,
