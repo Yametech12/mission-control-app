@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-11T06:16:35.000Z",
- "summary": "1 run active (TG session watch), 7 CSE/PAGCOR/Whop/Mission Control tasks completed today, 10 enabled jobs scheduled; no failures in the last 30 runs and no artifact builds or workflow runs in progress.",
+ "generatedAt": "2026-12-11T06:31:00.000Z",
+ "summary": "GT-341 started: prep done on RevC; waiting for RevD from GT-340.",
  "agents": [
   {
    "agentId": "gt-20261211-340-fix",
@@ -967,6 +967,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "gt-20261211-341-fix",
+   "name": "GT-341 seal editor",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-341 SPC seal proper file swap",
+   "detail": "GT-341 started: prep done (RevC seal rId26 confirmed; owner 1600x1572 file copied, same artwork verified). Waiting for RevD before applying the swap; output RevE.",
+   "currentTask": "Prep done on RevC; waiting for RevD from GT-340",
+   "lastHeartbeat": "2026-12-11T06:31:00.000Z",
+   "observedAt": "2026-12-11T06:31:00.000Z",
+   "needsUser": false,
+   "category": "thesis"
   },
   {
    "agentId": "team-qa-tester",
