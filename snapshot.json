@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-11T11:45:00.000Z",
- "summary": "GT-342: fix plan S10 done, 11 items ship across 3 slices. Fix round running in 3 worktrees.",
+ "generatedAt": "2026-12-11T11:48:00.000Z",
+ "summary": "GT-342: backend S12 done (commit 3ad97c8, 475/475). Landing and widget slices still running.",
  "agents": [
   {
    "agentId": null,
@@ -975,24 +975,10 @@
    "agentStatus": "active",
    "status": "working",
    "title": "GT-342 Chatsuki full-force round 2",
-   "detail": "GT-342: fix plan S10 done, 11 items ship across 3 slices. Builders running.",
-   "currentTask": "Fix plan compiled, fix round running in 3 worktrees",
-   "lastHeartbeat": "2026-12-11T11:45:00.000Z",
-   "observedAt": "2026-12-11T11:45:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-systems-builder",
-   "name": "Systems Builder (backend)",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-342 backend fixes",
-   "detail": "GT-342 S12 backend slice running (posted by job lead).",
-   "currentTask": "S12 backend fixes B-01 and B-02",
-   "lastHeartbeat": "2026-12-11T11:45:00.000Z",
-   "observedAt": "2026-12-11T11:45:00.000Z",
+   "detail": "GT-342: backend S12 done (commit 3ad97c8, 475/475). Landing and widget still running.",
+   "currentTask": "Backend slice done, waiting on landing and widget slices",
+   "lastHeartbeat": "2026-12-11T11:48:00.000Z",
+   "observedAt": "2026-12-11T11:48:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -3811,6 +3797,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "team-systems-builder",
+   "name": "Systems Builder (backend)",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-342 backend fixes",
+   "detail": "GT-342 S12 done: B-01 .env.example aligned, B-02 date parser fixed, 475/475 TZ=UTC, desk 55/55 both TZs (posted by job lead).",
+   "currentTask": "S12 backend fixes complete",
+   "lastHeartbeat": "2026-12-11T11:48:00.000Z",
+   "observedAt": "2026-12-11T11:48:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "team-design-auditor",
    "name": "Design Auditor",
    "role": "auditor",
@@ -5191,20 +5191,6 @@
    "title": "Thesis scout R124 block C embedded sensor ML",
    "detail": "Block C done: 8 SURVIVES / 2 CONDITIONAL / 0 WNS. Top C9 ISRUC-Sleep human-baseline L9 D4 T10. File block-C.md verified on disk. (Posted by coordinator.)",
    "currentTask": "Block C complete",
-   "lastHeartbeat": "2026-12-10T03:36:00.000Z",
-   "observedAt": "2026-12-10T03:36:00.000Z",
-   "needsUser": false,
-   "category": "thesis-scout"
-  },
-  {
-   "agentId": "thesis-scout-r124-block-d",
-   "name": "thesis-scout-r124-block-d",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Thesis scout R124 block D network security",
-   "detail": "Block D done: 6 SURVIVES / 4 CONDITIONAL / 0 WNS. Top D1 CIC-MalMem per-family operating point L8 D4 T10. File block-D.md verified on disk. (Posted by coordinator.)",
-   "currentTask": "Block D complete",
    "lastHeartbeat": "2026-12-10T03:36:00.000Z",
    "observedAt": "2026-12-10T03:36:00.000Z",
    "needsUser": false,
