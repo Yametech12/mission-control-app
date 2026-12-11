@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-11T14:17:50.000Z",
- "summary": "2 working (TG session check running; 3-clip Pitbull x KISS build), 4 completed (GT-343 preview ready, CSE replies, Whop post, dashboard refresh), 12 scheduled, 0 needing the user.",
+ "generatedAt": "2026-12-11T14:37:00.000Z",
+ "summary": "GT-20261211-343: clips 2 and 3 built, files verified on disk, independent QA dispatched. Clip 1 scheduled Dec 12 07:00 PHT both legs. Preview of clips 2 and 3 follows QA.",
  "agents": [
   {
    "agentId": null,
@@ -969,6 +969,20 @@
    "category": "Trading sprint"
   },
   {
+   "agentId": "gt-20261211-343-coordinator",
+   "name": "GT-343 coordinator",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-343 Pitbull x KISS: 3 clips",
+   "detail": "Clips 2 and 3 built and verified on disk (clip 2 A 28.7 MB, clip 3 A 27.2 MB). Independent QA running now; preview to owner follows QA GO.",
+   "currentTask": "S4b: QA clips 2 and 3, then preview to owner",
+   "lastHeartbeat": "2026-12-11T14:37:00.000Z",
+   "observedAt": "2026-12-11T14:37:00.000Z",
+   "needsUser": false,
+   "category": "clipping"
+  },
+  {
    "agentId": "9c629fff-f70d-44f7-bc3c-09eba61bee74",
    "name": "TG session check",
    "role": "monitor",
@@ -981,20 +995,6 @@
    "observedAt": "2026-12-11T14:17:50.000Z",
    "needsUser": false,
    "category": "Session monitoring"
-  },
-  {
-   "agentId": "gt-20261211-343-coordinator",
-   "name": "GT-343 coordinator",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-343 Pitbull x KISS: 3 clips",
-   "detail": "Clip 1 scheduled Dec 12 07:00 PHT both legs (TikTok post_a3132b62fe8fda9e, IG post_198fa39c45f8f856, verified). Clips 2 and 3 building; QA and preview next. Verification cron set Dec 12 12:30 PHT.",
-   "currentTask": "S5: clip 1 scheduled Dec 12; clips 2 and 3 in production",
-   "lastHeartbeat": "2026-12-11T13:52:00.000Z",
-   "observedAt": "2026-12-11T13:52:00.000Z",
-   "needsUser": false,
-   "category": "clipping"
   },
   {
    "agentId": "team-qa-tester",
