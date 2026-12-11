@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-11T10:16:24.000Z",
- "summary": "1 job running (TG session watch); CSE slots ran today with the 19:30 slot due next; OJT reminders set for Dec 16-17; no failures seen across the checked schedules.",
+ "generatedAt": "2026-12-11T11:08:07.000Z",
+ "summary": "Epimetheus Supabase keep-alive check: DOWN, owner restore needed.",
  "agents": [
+  {
+   "agentId": "epimetheus-keepalive",
+   "name": "epimetheus-keepalive",
+   "role": "monitor",
+   "agentStatus": "error",
+   "status": "attention",
+   "title": "Epimetheus Supabase keep-alive",
+   "detail": "DOWN: auth and REST both HTTP 000 (empty reply after TLS handshake) on first try and after 60s retry; general internet OK. Project appears paused again.",
+   "currentTask": "Supabase keep-alive check: DOWN, restore needed",
+   "lastHeartbeat": "2026-12-11T11:08:07.000Z",
+   "observedAt": "2026-12-11T11:08:07.000Z",
+   "needsUser": true,
+   "category": "epimetheus"
+  },
   {
    "agentId": null,
    "name": "Two stale chat agents from Nov 26",
@@ -71,20 +85,6 @@
    "observedAt": "2026-12-09T16:28:30.000Z",
    "needsUser": false,
    "category": "thesis"
-  },
-  {
-   "agentId": "epimetheus-keepalive",
-   "name": "epimetheus-keepalive",
-   "role": "monitor",
-   "agentStatus": "error",
-   "status": "attention",
-   "title": "Epimetheus Supabase keep-alive",
-   "detail": "DOWN 2026-12-08 19:07 PST: auth and REST both 000, empty reply after TLS handshake, retry also failed. Project likely paused again; owner restore needed.",
-   "currentTask": "Supabase keep-alive check: project DOWN, awaiting owner restore",
-   "lastHeartbeat": "2026-12-08T11:07:32.000Z",
-   "observedAt": "2026-12-08T11:07:32.000Z",
-   "needsUser": true,
-   "category": "epimetheus"
   },
   {
    "agentId": "chatsuki-lead-alert",
