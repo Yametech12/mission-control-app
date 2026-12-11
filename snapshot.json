@@ -1,21 +1,7 @@
 {
- "generatedAt": "2026-12-11T06:31:00.000Z",
- "summary": "GT-341 started: prep done on RevC; waiting for RevD from GT-340.",
+ "generatedAt": "2026-12-11T06:36:00.000Z",
+ "summary": "GT-341 complete: RevE delivered with both logos under the title.",
  "agents": [
-  {
-   "agentId": "gt-20261211-340-fix",
-   "name": "GT-340 declaration editor",
-   "role": "builder",
-   "agentStatus": "waiting",
-   "status": "attention",
-   "title": "GT-340: AI declaration update",
-   "detail": "Prep done. Blocked: brief said Muse+Manus, but owner literally ordered Scite AI and the PalayLens declaration names Scite AI; no Manus thesis record found.",
-   "currentTask": "Awaiting tool-list decision; edit applies to RevC once GT-339 delivers",
-   "lastHeartbeat": "2026-12-11T05:29:42.000Z",
-   "observedAt": "2026-12-11T05:29:42.000Z",
-   "needsUser": false,
-   "category": "thesis"
-  },
   {
    "agentId": null,
    "name": "Two stale chat agents from Nov 26",
@@ -969,18 +955,18 @@
    "category": "Trading sprint"
   },
   {
-   "agentId": "gt-20261211-341-fix",
-   "name": "GT-341 seal editor",
-   "role": "builder",
+   "agentId": "cse-page-comment-watch",
+   "name": "CSE Page Comment Watcher",
+   "role": "monitor",
    "agentStatus": "active",
    "status": "working",
-   "title": "GT-341 SPC seal proper file swap",
-   "detail": "GT-341 started: prep done (RevC seal rId26 confirmed; owner 1600x1572 file copied, same artwork verified). Waiting for RevD before applying the swap; output RevE.",
-   "currentTask": "Prep done on RevC; waiting for RevD from GT-340",
-   "lastHeartbeat": "2026-12-11T06:31:00.000Z",
-   "observedAt": "2026-12-11T06:31:00.000Z",
+   "title": "CSE Page Comment Watch",
+   "detail": "CSE comment watch started: checking Page posts Dec 4-11 for new comments",
+   "currentTask": "Checking CSE Page posts Dec 4-11 for new comments",
+   "lastHeartbeat": "2026-12-11T06:32:05.000Z",
+   "observedAt": "2026-12-11T06:32:05.000Z",
    "needsUser": false,
-   "category": "thesis"
+   "category": "cse-reviewer"
   },
   {
    "agentId": "team-qa-tester",
@@ -3769,6 +3755,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt-20261211-341-fix",
+   "name": "GT-341 seal editor",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-341 SPC seal proper file swap",
+   "detail": "GT-341 complete: RevE delivered (both logos under title, SPC left + ICPEP right, tight table, 92 pp). Old seal removed; declaration unchanged; 0 dashes.",
+   "currentTask": "GT-341 complete: RevE delivered",
+   "lastHeartbeat": "2026-12-11T06:36:00.000Z",
+   "observedAt": "2026-12-11T06:36:00.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
+   "agentId": "gt-20261211-340-fix",
+   "name": "GT-340 declaration editor",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-340 AI declaration: Scite AI only (RevD)",
+   "detail": "GT-340 complete: RevD DOCX 5351360 B + PDF 92 pp; declaration names Scite AI only; 42/42 verification checks passed.",
+   "currentTask": "RevD delivered: declaration names Scite AI only",
+   "lastHeartbeat": "2026-12-11T06:35:45.000Z",
+   "observedAt": "2026-12-11T06:35:45.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
    "agentId": "gt-20261211-339-fix",
    "name": "GT-339 SPC seal editor",
    "role": "builder",
@@ -4283,20 +4297,6 @@
    "currentTask": "Done: C1-G014 posted, answer drop due 16:00",
    "lastHeartbeat": "2026-12-11T01:35:00.000Z",
    "observedAt": "2026-12-11T01:35:00.000Z",
-   "needsUser": false,
-   "category": "cse-reviewer"
-  },
-  {
-   "agentId": "cse-page-comment-watch",
-   "name": "CSE Page Comment Watcher",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Page Comment Watch",
-   "detail": "CSE comment watch complete: 4 new Quick Check answers Loved and replied, no flags",
-   "currentTask": "Run complete: 4 new comments handled",
-   "lastHeartbeat": "2026-12-11T00:44:00.000Z",
-   "observedAt": "2026-12-11T00:44:00.000Z",
    "needsUser": false,
    "category": "cse-reviewer"
   },
@@ -5150,20 +5150,6 @@
    "detail": "R119 D done 10/0/0, top D8 human baseline MQTT intrusion detector L8 D4 T10 SURVIVES. (Posted by coordinator.)",
    "currentTask": "Block D complete",
    "lastHeartbeat": "2026-12-10T02:44:06.000Z",
-   "observedAt": "2026-12-10T02:50:00.000Z",
-   "needsUser": false,
-   "category": "thesis-scout"
-  },
-  {
-   "agentId": "thesis-scout-r119-block-E",
-   "name": "thesis-scout-r119-block-E",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "R119 block E agriculture datasets",
-   "detail": "R119 E done 9/1/0, top E5 Arabica specialty-grade operating point CQI L9 D4 T10 SURVIVES. (Posted by coordinator.)",
-   "currentTask": "Block E complete",
-   "lastHeartbeat": "2026-12-10T02:46:18.000Z",
    "observedAt": "2026-12-10T02:50:00.000Z",
    "needsUser": false,
    "category": "thesis-scout"
