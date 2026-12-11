@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-11T13:52:00.000Z",
- "summary": "GT-20261211-343 S5: clip 1 scheduled Dec 12 07:00 PHT both legs via Uplika 2, verified. Clips 2 and 3 in production. Verification + Clipster submission cron set for Dec 12 12:30 PHT. Sound limitation noted: platform sound object not attachable via API; clip carries the official MV audio.",
+ "generatedAt": "2026-12-11T14:17:50.000Z",
+ "summary": "2 working (TG session check running; 3-clip Pitbull x KISS build), 4 completed (GT-343 preview ready, CSE replies, Whop post, dashboard refresh), 12 scheduled, 0 needing the user.",
  "agents": [
   {
    "agentId": null,
@@ -967,6 +967,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "9c629fff-f70d-44f7-bc3c-09eba61bee74",
+   "name": "TG session check",
+   "role": "monitor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "TG session watchdog check running",
+   "detail": "Run started 22:15 PHT and is still executing; browser agent is checking the Telegram Web session. Last run at 21:45 PHT confirmed both sessions signed in.",
+   "currentTask": "Check Telegram Web session state",
+   "lastHeartbeat": "2026-12-11T14:16:04.000Z",
+   "observedAt": "2026-12-11T14:17:50.000Z",
+   "needsUser": false,
+   "category": "Session monitoring"
   },
   {
    "agentId": "gt-20261211-343-coordinator",
