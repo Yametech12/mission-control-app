@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-11T12:10:00.000Z",
- "summary": "GT-342 CLOSED: deployed live, commit 7821303, smoke green, 477/477, 3 GO verdicts.",
+ "generatedAt": "2026-12-11T12:17:00.000Z",
+ "summary": "16 verified items: 1 needs action (Epimetheus Supabase down), 1 run in progress (Telegram session watch), 1 CSE evening slot completed, 13 schedules waiting for their next run. No artifact builds or workflow runs were active.",
  "agents": [
   {
    "agentId": null,
@@ -9,12 +9,12 @@
    "agentStatus": null,
    "status": "attention",
    "title": "Epimetheus Supabase keep-alive",
-   "detail": "DOWN at 19:08 PHT: auth and REST endpoints returned empty replies after retries. Third consecutive DOWN (Dec 5, 8, 11); restore the paused project from the Supabase dashboard.",
+   "detail": "Dec 11 check returned no reply from auth or REST endpoints, third consecutive DOWN; the project appears paused and needs restoring in Supabase.",
    "currentTask": null,
    "lastHeartbeat": null,
    "observedAt": "2026-12-11T11:08:38.000Z",
    "needsUser": true,
-   "category": "Website health"
+   "category": "Epimetheus"
   },
   {
    "agentId": "epimetheus-keepalive",
@@ -967,6 +967,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "gt-20261211-343-coordinator",
+   "name": "GT-343 coordinator",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-343 Clipster scout + start production",
+   "detail": "GT-20261211-343 started: S1 fresh campaign check; prep agent running for Pitbull x KISS clip 1",
+   "currentTask": "S1 fresh Clipster check; prep agent running for Pitbull x KISS clip 1",
+   "lastHeartbeat": "2026-12-11T12:14:30.000Z",
+   "observedAt": "2026-12-11T12:14:30.000Z",
+   "needsUser": false,
+   "category": "clipping"
   },
   {
    "agentId": "team-qa-tester",
