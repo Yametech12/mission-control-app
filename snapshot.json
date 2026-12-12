@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-12T10:34:44.000Z",
- "summary": "GT-20261212-346: build done and green (484/484). Independent QA, fresh-eye, and accessibility verification running; deploy follows their verdicts.",
+ "generatedAt": "2026-12-12T10:41:11.000Z",
+ "summary": "GT-20261212-346: fresh-eye found 2 desktop float overlaps; stage rebuilt as flex row, suite 485/485. Re-check running before deploy.",
  "agents": [
   {
    "agentId": null,
@@ -1045,10 +1045,10 @@
    "agentStatus": "active",
    "status": "working",
    "title": "Chatsuki 3D preview salvage (option B)",
-   "detail": "Build green: suite 484/484, desk 55/55 both TZs, lint + build clean. QA, fresh-eye, and accessibility checks running in parallel; deploy waits for all three GO verdicts.",
-   "currentTask": "Collect QA, fresh-eye, and accessibility verdicts, then deploy",
-   "lastHeartbeat": "2026-12-12T10:34:44.000Z",
-   "observedAt": "2026-12-12T10:34:44.000Z",
+   "detail": "QA GO, a11y GO-after-fix. Fresh-eye NO-GO on 2 float overlaps; stage rebuilt as flex row, 24px overlap. Suite 485/485. Re-check running.",
+   "currentTask": "Fresh-eye re-check of the D1/D2 float fix, then deploy",
+   "lastHeartbeat": "2026-12-12T10:41:11.000Z",
+   "observedAt": "2026-12-12T10:41:11.000Z",
    "needsUser": false,
    "category": "Chatsuki"
   },
