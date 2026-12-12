@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-12T10:41:11.000Z",
- "summary": "GT-20261212-346: fresh-eye found 2 desktop float overlaps; stage rebuilt as flex row, suite 485/485. Re-check running before deploy.",
+ "generatedAt": "2026-12-12T10:49:37.000Z",
+ "summary": "GT-20261212-346 done and live: 3D preview section deployed, all checks green.",
  "agents": [
   {
    "agentId": null,
@@ -1037,20 +1037,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "GT-20261212-346",
-   "name": "GT-346 coordinator",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Chatsuki 3D preview salvage (option B)",
-   "detail": "QA GO, a11y GO-after-fix. Fresh-eye NO-GO on 2 float overlaps; stage rebuilt as flex row, 24px overlap. Suite 485/485. Re-check running.",
-   "currentTask": "Fresh-eye re-check of the D1/D2 float fix, then deploy",
-   "lastHeartbeat": "2026-12-12T10:41:11.000Z",
-   "observedAt": "2026-12-12T10:41:11.000Z",
-   "needsUser": false,
-   "category": "Chatsuki"
   },
   {
    "agentId": "team-qa-tester",
@@ -3907,6 +3893,20 @@
    "observedAt": "2026-10-13T02:42:00.000Z",
    "needsUser": false,
    "category": "sase-exam"
+  },
+  {
+   "agentId": "GT-20261212-346",
+   "name": "GT-346 coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Chatsuki 3D preview salvage (option B)",
+   "detail": "Deployed live: 3D preview section, commit 125a328, deployment READY. Suite 485/485, smoke green. 1 Minor follow-up (D3).",
+   "currentTask": "Done. Live at chatsuki.vercel.app, commit 125a328.",
+   "lastHeartbeat": "2026-12-12T10:49:37.000Z",
+   "observedAt": "2026-12-12T10:49:37.000Z",
+   "needsUser": false,
+   "category": "Chatsuki"
   },
   {
    "agentId": "whop-townhall-posts",
