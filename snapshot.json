@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-12T12:16:25.000Z",
- "summary": "20:16 PHT check: 1 run active, Freecash clip 1 Eligible on all 3 legs, CSE evening slot done, Pitbull x KISS still missing from Clipster so nothing could be submitted. No failed runs in the last 100; clips 2-3 submit checks are queued for tonight.",
+ "generatedAt": "2026-12-12T12:20:00.000Z",
+ "summary": "GT-348 Tier S fix deployed and live",
  "agents": [
   {
    "agentId": null,
@@ -1065,20 +1065,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "GT-20261212-348",
-   "name": "GT-348 Tier S fix",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-348 Chatsuki Tier S fix",
-   "detail": "GT-348: fixing Sim1000 Tier S (S1 Replay blank, S2 indigo, S3 hairline); tests 487/487, QA in progress",
-   "currentTask": "Tier S fixes applied, QA checks running",
-   "lastHeartbeat": "2026-12-12T12:20:00.000Z",
-   "observedAt": "2026-12-12T12:20:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "team-qa-tester",
@@ -3935,6 +3921,20 @@
    "observedAt": "2026-10-13T02:42:00.000Z",
    "needsUser": false,
    "category": "sase-exam"
+  },
+  {
+   "agentId": "GT-20261212-348",
+   "name": "GT-348 Tier S fix",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-348 Chatsuki Tier S fix",
+   "detail": "GT-348 done: Tier S fixed and live (commit 3c1d5eb, dpl_6C1iiPjfTp7dF3o275KFik5H9zg1 READY, tests 487/487, smoke green)",
+   "currentTask": "Deployed and verified live; job closed",
+   "lastHeartbeat": "2026-12-12T12:20:00.000Z",
+   "observedAt": "2026-12-12T12:20:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "cse-qc-evening-1930",
