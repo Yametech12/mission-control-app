@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-12T08:05:00.000Z",
- "summary": "Consistency sweep on FINAL RevF drone thesis complete Dec 12, 2026. 13 new findings (2 medium, 11 low); report at Consistency_Sweep_Report_Dec12_2026.md.",
+ "generatedAt": "2026-12-12T07:52:00.000Z",
+ "summary": "Sim100 complete: all 100 passes done; master report written with 62 deduplicated problems (10 Tier S, 18 Tier A, 34 Tier B); kill question is sampling arithmetic capping unique cells at 300-500 vs the 600 target.",
  "agents": [
   {
    "agentId": null,
@@ -3889,6 +3889,20 @@
    "title": "Defense panel sim round 2 (RevF)",
    "detail": "Round 2 panel sim complete on FINAL RevF. 30 new attacks (10 statistician, 10 fieldwork, 10 critic), worst 10 ranked, 15 cannot-answer items. Top risks: no power analysis, unstated plot assignment, pooled headline counts cells 3 times.",
    "currentTask": "Done: 30 new attacks, worst 10, 15-item fix list",
+   "lastHeartbeat": "2026-12-12T07:52:00.000Z",
+   "observedAt": "2026-12-12T07:52:00.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
+   "agentId": "sim100-coordinator-dec12",
+   "name": "Sim100 Coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Sim100: 100-pass simulation on RevF drone thesis",
+   "detail": "Sim100 complete: 62 deduplicated problems (10 Tier S, 18 Tier A, 34 Tier B); kill question is sampling arithmetic capping unique cells at 300-500 vs 600 target.",
+   "currentTask": "Master report written; all 100 passes complete",
    "lastHeartbeat": "2026-12-12T07:52:00.000Z",
    "observedAt": "2026-12-12T07:52:00.000Z",
    "needsUser": false,
