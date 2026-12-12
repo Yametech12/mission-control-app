@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-12T18:16:14.000Z",
- "summary": "17 verified items: 1 run in progress (TG session watchdog), 11 scheduled, 5 CSE slots completed Dec 12. No failures, no running builds, no workflow runs. Clip 3 submit check due 04:27 PHT.",
+ "generatedAt": "2026-12-12T18:35:27.000Z",
+ "summary": "Whop Townhall post done: rotation 7 posted, next index 0.",
  "agents": [
   {
    "agentId": null,
@@ -1051,6 +1051,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "cse-page-comment-watch",
+   "name": "cse-page-comment-watch",
+   "role": "monitor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CSE Page comment watch",
+   "detail": "Comment watch run started: checking CSE Page posts Dec 6-13 for new comments.",
+   "currentTask": "Checking CSE Page posts Dec 6-13 for new comments",
+   "lastHeartbeat": "2026-12-12T18:32:00.000Z",
+   "observedAt": "2026-12-12T18:32:00.000Z",
+   "needsUser": false,
+   "category": "cse-reviewer"
   },
   {
    "agentId": "team-qa-tester",
@@ -3909,6 +3923,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "whop-townhall-posts",
+   "name": "whop-townhall-posts",
+   "role": "poster",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Whop Townhall post (rotation 7)",
+   "detail": "Posted rotation-7 text (intake matcher) in Townhall, verified 2:35 AM PHT; next index 0.",
+   "currentTask": "Done: rotation 7 posted to Townhall",
+   "lastHeartbeat": "2026-12-12T18:35:27.000Z",
+   "observedAt": "2026-12-12T18:35:27.000Z",
+   "needsUser": false,
+   "category": "whop"
+  },
+  {
    "agentId": "ojt-docs-prep",
    "name": "OJT documents prep",
    "role": "builder",
@@ -3951,20 +3979,6 @@
    "category": "research"
   },
   {
-   "agentId": "whop-townhall-posts",
-   "name": "whop-townhall-posts",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Whop Townhall Post",
-   "detail": "Posted rotation post 6 (Landing Page Build $79) to Ghostname Townhall, verified after reload; next index 7",
-   "currentTask": "Done: rotation post 6 posted to Townhall, verified after reload",
-   "lastHeartbeat": "2026-12-12T13:35:38.000Z",
-   "observedAt": "2026-12-12T13:35:38.000Z",
-   "needsUser": false,
-   "category": "whop"
-  },
-  {
    "agentId": "GT-20261212-349",
    "name": "GT-349 Sim1000 coordinator",
    "role": "coordinator",
@@ -3977,20 +3991,6 @@
    "observedAt": "2026-12-12T13:14:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "cse-page-comment-watch",
-   "name": "CSE Page Comment Watcher",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Page Comment Watch",
-   "detail": "CSE comment watch done: 7 new comments Loved, 5 replies posted, no payment claims or order intent.",
-   "currentTask": "Run complete: 7 hearts, 5 replies, no flags",
-   "lastHeartbeat": "2026-12-12T12:48:00.000Z",
-   "observedAt": "2026-12-12T12:48:00.000Z",
-   "needsUser": false,
-   "category": "civil-service-reviewer"
   },
   {
    "agentId": "GT-20261212-348",
