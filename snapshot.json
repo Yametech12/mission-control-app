@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-12T07:41:42.000Z",
- "summary": "Sim100 milestone: batch E done (54 findings, 35 new). 8 of 9 batches still running.",
+ "generatedAt": "2026-12-12T08:05:00.000Z",
+ "summary": "Consistency sweep on FINAL RevF drone thesis complete Dec 12, 2026. 13 new findings (2 medium, 11 low); report at Consistency_Sweep_Report_Dec12_2026.md.",
  "agents": [
   {
    "agentId": null,
@@ -1009,20 +1009,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "consistency-sweep-dec12",
-   "name": "consistency-sweep-dec12",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Consistency sweep: FINAL RevF drone thesis",
-   "detail": "Consistency sweep started on FINAL RevF drone thesis manuscript (92 pages). Auditing numbers, terms, cross-references, and Ch.1 vs Ch.3 promises.",
-   "currentTask": "Auditing numbers, terms, cross-references in RevF",
-   "lastHeartbeat": "2026-12-12T07:42:00.000Z",
-   "observedAt": "2026-12-12T07:42:00.000Z",
-   "needsUser": false,
-   "category": "thesis"
   },
   {
    "agentId": "team-qa-tester",
@@ -3447,20 +3433,6 @@
    "category": "Audit"
   },
   {
-   "agentId": "632ee423-9d37-42bc-a39d-37e258381d1e",
-   "name": "Sim100 Batch A",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Batch A: passes 5-16 personas",
-   "detail": "Batch A: 12 persona passes running.",
-   "currentTask": "Passes 5-16: panelist personas",
-   "lastHeartbeat": "2026-12-12T07:41:42.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "simulation"
-  },
-  {
    "agentId": "6df06267-8f54-418d-ae52-7da55456e961",
    "name": "Sim100 Batch B",
    "role": "auditor",
@@ -3469,21 +3441,7 @@
    "title": "Batch B: passes 17-26 framework",
    "detail": "Batch B: 10 framework deep dives running.",
    "currentTask": "Passes 17-26: framework deep dives",
-   "lastHeartbeat": "2026-12-12T07:41:42.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "simulation"
-  },
-  {
-   "agentId": "2f397224-1db7-4cd2-98e0-dbe5a0fec202",
-   "name": "Sim100 Batch C",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Batch C: passes 27-40 protocol",
-   "detail": "Batch C: 14 Chapter 3 protocol deep dives running.",
-   "currentTask": "Passes 27-40: Chapter 3 protocol deep dives",
-   "lastHeartbeat": "2026-12-12T07:41:42.000Z",
+   "lastHeartbeat": "2026-12-12T07:42:47.000Z",
    "observedAt": null,
    "needsUser": false,
    "category": "simulation"
@@ -3497,7 +3455,7 @@
    "title": "Batch D: passes 41-52 tables/figures",
    "detail": "Batch D: 12 table and figure audits running.",
    "currentTask": "Passes 41-52: tables and figures",
-   "lastHeartbeat": "2026-12-12T07:41:42.000Z",
+   "lastHeartbeat": "2026-12-12T07:42:47.000Z",
    "observedAt": null,
    "needsUser": false,
    "category": "simulation"
@@ -3511,35 +3469,7 @@
    "title": "Batch F: passes 63-70 comparisons",
    "detail": "Batch F: 8 comparison probes running.",
    "currentTask": "Passes 63-70: comparison probes",
-   "lastHeartbeat": "2026-12-12T07:41:42.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "simulation"
-  },
-  {
-   "agentId": "36d23806-b4f5-47d7-91d6-c93f4e32c109",
-   "name": "Sim100 Batch G1",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Batch G1: passes 71-78 claims",
-   "detail": "Batch G1: 8 single-claim stress tests running.",
-   "currentTask": "Passes 71-78: single-claim stress tests",
-   "lastHeartbeat": "2026-12-12T07:41:42.000Z",
-   "observedAt": null,
-   "needsUser": false,
-   "category": "simulation"
-  },
-  {
-   "agentId": "1affd75d-5c8c-4c85-a3a4-f6b991a92999",
-   "name": "Sim100 Batch G2",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "Batch G2: passes 79-86 claims",
-   "detail": "Batch G2: 8 single-claim stress tests running.",
-   "currentTask": "Passes 79-86: single-claim stress tests",
-   "lastHeartbeat": "2026-12-12T07:41:42.000Z",
+   "lastHeartbeat": "2026-12-12T07:42:47.000Z",
    "observedAt": null,
    "needsUser": false,
    "category": "simulation"
@@ -3553,7 +3483,7 @@
    "title": "Batch H: passes 87-100 audits",
    "detail": "Batch H: 14 cross-cutting audits running.",
    "currentTask": "Passes 87-100: cross-cutting audits",
-   "lastHeartbeat": "2026-12-12T07:41:42.000Z",
+   "lastHeartbeat": "2026-12-12T07:42:47.000Z",
    "observedAt": null,
    "needsUser": false,
    "category": "simulation"
@@ -3662,10 +3592,10 @@
    "role": "coordinator",
    "agentStatus": "active",
    "status": "working",
-   "title": "Sim100 coordinator: 1/9 batches done",
-   "detail": "Milestone: batch E (passes 53-62) complete, 54 findings, 35 new. 8 batches still running.",
-   "currentTask": "Coordinating passes 5-100; batch E done (1/9), 8 batches running; synthesis pending",
-   "lastHeartbeat": "2026-12-12T07:41:42.000Z",
+   "title": "Sim100 coordinator: 5/9 batches done",
+   "detail": "Halfway: 5 of 9 batches done (A, C, E, G1, G2). 393 findings, 318 new. 4 batches still running.",
+   "currentTask": "Coordinating passes 5-100; 5/9 batches done, 393 findings (318 new); synthesis after all batches",
+   "lastHeartbeat": "2026-12-12T07:42:47.000Z",
    "observedAt": null,
    "needsUser": false,
    "category": "simulation"
@@ -3935,6 +3865,20 @@
    "observedAt": "2026-10-13T02:42:00.000Z",
    "needsUser": false,
    "category": "sase-exam"
+  },
+  {
+   "agentId": "consistency-sweep-dec12",
+   "name": "consistency-sweep-dec12",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Consistency sweep: FINAL RevF drone thesis",
+   "detail": "Sweep complete on FINAL RevF (92 pp). 13 new findings: 2 medium, 11 low. Numbers, citations, figures, tables verified clean.",
+   "currentTask": "Consistency sweep complete; report saved",
+   "lastHeartbeat": "2026-12-12T08:05:00.000Z",
+   "observedAt": "2026-12-12T08:05:00.000Z",
+   "needsUser": false,
+   "category": "thesis"
   },
   {
    "agentId": "panel-sim-round2-dec12",
