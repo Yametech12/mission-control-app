@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-12T10:17:00.000Z",
- "summary": "18:20 PHT check: TG watchdog running; Freecash clip 1 submit at 18:20 and Pitbull verify at 18:30 due next; CSE slots on schedule; Pitbull TikTok legs still failed on creator cap with auto-retry open.",
+ "generatedAt": "2026-12-12T10:22:28.000Z",
+ "summary": "GT-20261212-346 started: salvage Dec 3 3D preview into Still Space. Disk/DB search found no saved copy of the paste; chat retrieval running in parallel, build prep under way.",
  "agents": [
   {
    "agentId": null,
@@ -1037,6 +1037,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "GT-20261212-346",
+   "name": "GT-346 coordinator",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Chatsuki 3D preview salvage (option B)",
+   "detail": "Started 18:16 PHT. No saved copy of Dec 3 paste on disk or in DB; retrieval child paging main chat to Dec 3. Build blocked on the paste per source rule.",
+   "currentTask": "Retrieve Dec 3 paste, then build 3D preview in Still Space",
+   "lastHeartbeat": "2026-12-12T10:22:28.000Z",
+   "observedAt": "2026-12-12T10:22:28.000Z",
+   "needsUser": false,
+   "category": "Chatsuki"
   },
   {
    "agentId": "team-qa-tester",
