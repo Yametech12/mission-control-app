@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-12T12:20:00.000Z",
- "summary": "GT-348 Tier S fix deployed and live",
+ "generatedAt": "2026-12-12T12:32:00.000Z",
+ "summary": "CSE comment watch run started at 20:32 PHT Dec 12.",
  "agents": [
   {
    "agentId": null,
@@ -1065,6 +1065,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "cse-page-comment-watch",
+   "name": "CSE Page Comment Watcher",
+   "role": "monitor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CSE Page Comment Watch",
+   "detail": "CSE comment watch running: checking Page posts Dec 5-12 for new genuine comments.",
+   "currentTask": "Checking CSE Page posts Dec 5-12 for new comments",
+   "lastHeartbeat": "2026-12-12T12:32:00.000Z",
+   "observedAt": "2026-12-12T12:32:00.000Z",
+   "needsUser": false,
+   "category": "civil-service-reviewer"
   },
   {
    "agentId": "team-qa-tester",
@@ -4201,20 +4215,6 @@
    "observedAt": "2026-12-12T07:39:45.000Z",
    "needsUser": false,
    "category": "thesis"
-  },
-  {
-   "agentId": "cse-page-comment-watch",
-   "name": "CSE Page Comment Watcher",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Page comment watch",
-   "detail": "Comment watch done: no new genuine comments on CSE Page posts Dec 5-12 or group shares. 0 hearts, 0 replies, nothing flagged. Session healthy, CSE identity verified.",
-   "currentTask": "Run complete: no new comments",
-   "lastHeartbeat": "2026-12-12T06:42:46.000Z",
-   "observedAt": "2026-12-12T06:42:46.000Z",
-   "needsUser": false,
-   "category": "cse-reviewer"
   },
   {
    "agentId": "defense-panel-sim-dec12",
