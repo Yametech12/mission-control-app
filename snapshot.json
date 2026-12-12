@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-12T06:16:24.000Z",
- "summary": "1 run active (TG session watch), 1 Clipster item needs attention (TikTok legs still failing), 3 CSE slots completed today, and 14 schedules waiting for their next run. No artifact builds or workflow runs active.",
+ "generatedAt": "2026-12-12T06:32:05.000Z",
+ "summary": "CSE Page comment watch run in progress.",
  "agents": [
   {
    "agentId": null,
@@ -995,6 +995,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "cse-page-comment-watch",
+   "name": "CSE Page Comment Watcher",
+   "role": "monitor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CSE Page comment watch",
+   "detail": "Comment watch run started: checking CSE Page posts Dec 5-12 and group shares for new comments since the 08:32 run.",
+   "currentTask": "Checking CSE Page posts Dec 5-12 and group shares for new comments",
+   "lastHeartbeat": "2026-12-12T06:32:05.000Z",
+   "observedAt": "2026-12-12T06:32:05.000Z",
+   "needsUser": false,
+   "category": "cse-reviewer"
   },
   {
    "agentId": "team-qa-tester",
@@ -3853,20 +3867,6 @@
    "category": "cse"
   },
   {
-   "agentId": "cse-page-comment-watch",
-   "name": "CSE comment watcher",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Page comment watch",
-   "detail": "Done: 31 posts Dec 5-12 checked, no new comments, 0 hearts, 0 replies, nothing flagged.",
-   "currentTask": "Run complete, no new comments",
-   "lastHeartbeat": "2026-12-12T00:54:00.000Z",
-   "observedAt": "2026-12-12T00:54:00.000Z",
-   "needsUser": false,
-   "category": "cse-reviewer"
-  },
-  {
    "agentId": "gt-20261211-343-coordinator",
    "name": "GT-343 coordinator",
    "role": "coordinator",
@@ -4859,20 +4859,6 @@
    "observedAt": "2026-12-10T10:03:47.000Z",
    "needsUser": false,
    "category": "cse"
-  },
-  {
-   "agentId": "ef4deee7-7882-44a4-ae51-071b332f17b2",
-   "name": "Outlier profile browser agent",
-   "role": "auditor",
-   "agentStatus": "idle",
-   "status": "completed",
-   "title": "Outlier profile fix",
-   "detail": "Outlier profile fix completed: VPN block cleared, profile strength now Strong, bio and 20h availability set, Expert Match on. Python and TypeScript skills still need a re-check.",
-   "currentTask": "Outlier profile fix and verification",
-   "lastHeartbeat": "2026-12-10T04:37:06.000Z",
-   "observedAt": "2026-12-10T06:17:00.000Z",
-   "needsUser": false,
-   "category": "Profile"
   }
  ]
 }
