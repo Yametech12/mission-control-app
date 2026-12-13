@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-13T04:38:00.000Z",
- "summary": "GT-354 done and live: header overlap fixed, What you get headings live.",
+ "generatedAt": "2026-12-13T04:47:00.000Z",
+ "summary": "GT-355 fix committed 745424f (557/557 suite, tsc/build clean, 0 em dashes). Coordinator verified key values, GT-354 work intact. QA, fresh-eye, and accessibility reviews now running.",
  "agents": [
   {
    "agentId": null,
@@ -1059,24 +1059,10 @@
    "agentStatus": "active",
    "status": "working",
    "title": "GT-355 landing text fit fix",
-   "detail": "Fix started: worktree off c437694, applying audit proposals (section pad, card pad, demo frame, footer, hero); GT-354 landed 04:34 UTC.",
-   "currentTask": "Fix worker applying text-fit tightening",
-   "lastHeartbeat": "2026-12-13T04:36:00.000Z",
-   "observedAt": "2026-12-13T04:36:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "GT-20261213-355-fix",
-   "name": "gt355-fix",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-355 text-fit fix",
-   "detail": "Fix worker started in isolated worktree off c437694; applying all 10 audit proposals plus per-block items, with new test pins.",
-   "currentTask": "Applying spacing tightening + tests",
-   "lastHeartbeat": "2026-12-13T04:36:00.000Z",
-   "observedAt": "2026-12-13T04:36:00.000Z",
+   "detail": "Fix verified by coordinator (745424f, 557/557 claimed); independent QA, fresh-eye, and accessibility reviews running.",
+   "currentTask": "Independent QA, fresh-eye, accessibility reviews",
+   "lastHeartbeat": "2026-12-13T04:47:00.000Z",
+   "observedAt": "2026-12-13T04:47:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4215,6 +4201,20 @@
    "observedAt": "2026-10-13T02:42:00.000Z",
    "needsUser": false,
    "category": "sase-exam"
+  },
+  {
+   "agentId": "GT-20261213-355-fix",
+   "name": "gt355-fix",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-355 text-fit fix",
+   "detail": "Fix committed 745424f, suite 557/557, tsc/build clean, awaiting merge/deploy (posted by job lead).",
+   "currentTask": "Fix complete, awaiting merge",
+   "lastHeartbeat": "2026-12-13T04:47:00.000Z",
+   "observedAt": "2026-12-13T04:47:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "whop-townhall-posts",
