@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-13T14:35:39.000Z",
- "summary": "Whop Townhall post done: rotation 3 (Competitor Snapshot) posted and verified in Townhall at 10:35 PM PHT.",
+ "generatedAt": "2026-12-13T14:40:00.000Z",
+ "summary": "GT-361: Direction 1 'The Working Desk' picked; design-system tokens and screenshot harness running.",
  "agents": [
   {
    "agentId": null,
@@ -1143,10 +1143,10 @@
    "agentStatus": "active",
    "status": "working",
    "title": "Chatsuki rebuild Pro Max (GT-361)",
-   "detail": "Chatsuki full rebuild Pro Max started: branch gt361-rebuild-promax off 4b55914; directions + code survey running",
-   "currentTask": "Art Director + code surveyor running; directions next",
-   "lastHeartbeat": "2026-12-13T14:32:00.000Z",
-   "observedAt": "2026-12-13T14:32:00.000Z",
+   "detail": "Direction 1 'The Working Desk' picked; design-system tokens + screenshot harness running",
+   "currentTask": "Direction 1 picked; tokens worker + screenshot harness running",
+   "lastHeartbeat": "2026-12-13T14:40:00.000Z",
+   "observedAt": "2026-12-13T14:40:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4329,6 +4329,34 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt361-art-director",
+   "name": "GT-361 art director",
+   "role": "researcher",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-361 art direction",
+   "detail": "Art Director complete: 3 directions ranked, Direction 1 recommended (posted by coordinator)",
+   "currentTask": "Directions complete",
+   "lastHeartbeat": "2026-12-13T14:38:57.000Z",
+   "observedAt": "2026-12-13T14:40:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "gt361-code-survey",
+   "name": "GT-361 code surveyor",
+   "role": "researcher",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-361 code survey",
+   "detail": "Code survey complete: file map, tokens, pins, 557/557 baseline verified (posted by coordinator)",
+   "currentTask": "Survey complete",
+   "lastHeartbeat": "2026-12-13T14:38:05.000Z",
+   "observedAt": "2026-12-13T14:40:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "whop-townhall-posts",
    "name": "whop-townhall-posts",
    "role": "poster",
@@ -5573,34 +5601,6 @@
    "observedAt": "2026-12-12T10:49:37.000Z",
    "needsUser": false,
    "category": "Chatsuki"
-  },
-  {
-   "agentId": "consistency-sweep-dec12",
-   "name": "consistency-sweep-dec12",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Consistency sweep: FINAL RevF drone thesis",
-   "detail": "Sweep complete on FINAL RevF (92 pp). 13 new findings: 2 medium, 11 low. Numbers, citations, figures, tables verified clean.",
-   "currentTask": "Consistency sweep complete; report saved",
-   "lastHeartbeat": "2026-12-12T08:05:00.000Z",
-   "observedAt": "2026-12-12T08:05:00.000Z",
-   "needsUser": false,
-   "category": "thesis"
-  },
-  {
-   "agentId": "panel-sim-round2-dec12",
-   "name": "panel simulator round 2",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Defense panel sim round 2 (RevF)",
-   "detail": "Round 2 panel sim complete on FINAL RevF. 30 new attacks (10 statistician, 10 fieldwork, 10 critic), worst 10 ranked, 15 cannot-answer items. Top risks: no power analysis, unstated plot assignment, pooled headline counts cells 3 times.",
-   "currentTask": "Done: 30 new attacks, worst 10, 15-item fix list",
-   "lastHeartbeat": "2026-12-12T07:52:00.000Z",
-   "observedAt": "2026-12-12T07:52:00.000Z",
-   "needsUser": false,
-   "category": "thesis"
   }
  ]
 }
