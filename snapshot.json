@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-13T03:41:24.000Z",
- "summary": "GT-352: preview worker done (10/10 items, 495/495 tests). Widget + landing still running.",
+ "generatedAt": "2026-12-13T03:48:36.000Z",
+ "summary": "GT-352: widget done (508/508 tests), preview done. Landing still running.",
  "agents": [
   {
    "agentId": null,
@@ -1059,10 +1059,10 @@
    "agentStatus": "active",
    "status": "working",
    "title": "GT-352 Chatsuki Tier S+A fixes",
-   "detail": "GT-352: preview worker done (10/10 items, 495/495 tests, commit 150d19b). Widget + landing still running.",
-   "currentTask": "Waiting on widget + landing workers; preview done",
-   "lastHeartbeat": "2026-12-13T03:41:24.000Z",
-   "observedAt": "2026-12-13T03:41:24.000Z",
+   "detail": "GT-352: widget done (508/508 tests, commit 04391a9). Preview done. Landing still running.",
+   "currentTask": "Waiting on landing worker; widget + preview done",
+   "lastHeartbeat": "2026-12-13T03:48:36.000Z",
+   "observedAt": "2026-12-13T03:48:36.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -1075,20 +1075,6 @@
    "title": "GT-352 landing fixes",
    "detail": "GT-352 landing worker started (posted by job lead): demo answers, pricing honesty, footer CTAs, nav, breakpoints.",
    "currentTask": "Fixing demo, pricing, FAQ, footer, nav, snapshot",
-   "lastHeartbeat": "2026-12-13T03:37:49.000Z",
-   "observedAt": "2026-12-13T03:37:49.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "GT-20261213-352-widget",
-   "name": "GT-352 widget worker",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-352 widget fixes",
-   "detail": "GT-352 widget worker started (posted by job lead): panel close controls, launcher, matcher answers, dialog focus.",
-   "currentTask": "Fixing chat panel, launcher, matcher, dialog focus",
    "lastHeartbeat": "2026-12-13T03:37:49.000Z",
    "observedAt": "2026-12-13T03:37:49.000Z",
    "needsUser": false,
@@ -4229,6 +4215,20 @@
    "observedAt": "2026-10-13T02:42:00.000Z",
    "needsUser": false,
    "category": "sase-exam"
+  },
+  {
+   "agentId": "GT-20261213-352-widget",
+   "name": "GT-352 widget worker",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-352 widget fixes",
+   "detail": "GT-352 widget worker done (posted by job lead): all items fixed, 508/508 tests, commit 04391a9 on gt352-widget.",
+   "currentTask": "Done: all items fixed, 508/508 tests, commit 04391a9",
+   "lastHeartbeat": "2026-12-13T03:48:36.000Z",
+   "observedAt": "2026-12-13T03:48:36.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "GT-20261213-352-preview",
