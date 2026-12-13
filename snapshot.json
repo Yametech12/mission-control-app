@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-13T04:31:29.000Z",
- "summary": "GT-355 text-fit audit done; fix waits for GT-354 to land on main, then rebase and deploy.",
+ "generatedAt": "2026-12-13T04:36:00.000Z",
+ "summary": "GT-354 landed as c437694. GT-355 fix worker started in an isolated worktree off c437694, applying the audit's 10 ranked tightening proposals.",
  "agents": [
   {
    "agentId": null,
@@ -1056,13 +1056,27 @@
    "agentId": "GT-20261213-355",
    "name": "gt355-coordinator",
    "role": "coordinator",
-   "agentStatus": "waiting",
+   "agentStatus": "active",
    "status": "working",
    "title": "GT-355 landing text fit fix",
-   "detail": "Coordinator waiting: GT-354 has not landed on main yet; fix starts after rebase onto it.",
-   "currentTask": "Waiting for GT-354 to land on main",
-   "lastHeartbeat": "2026-12-13T04:31:29.000Z",
-   "observedAt": "2026-12-13T04:31:29.000Z",
+   "detail": "Fix started: worktree off c437694, applying audit proposals (section pad, card pad, demo frame, footer, hero); GT-354 landed 04:34 UTC.",
+   "currentTask": "Fix worker applying text-fit tightening",
+   "lastHeartbeat": "2026-12-13T04:36:00.000Z",
+   "observedAt": "2026-12-13T04:36:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "GT-20261213-355-fix",
+   "name": "gt355-fix",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-355 text-fit fix",
+   "detail": "Fix worker started in isolated worktree off c437694; applying all 10 audit proposals plus per-block items, with new test pins.",
+   "currentTask": "Applying spacing tightening + tests",
+   "lastHeartbeat": "2026-12-13T04:36:00.000Z",
+   "observedAt": "2026-12-13T04:36:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4203,6 +4217,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "whop-townhall-posts",
+   "name": "whop-townhall-posts",
+   "role": "poster",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Whop Townhall post (rotation 1)",
+   "detail": "Posted rotation-1 text (Whop Listing Writer $9) in Townhall, verified visible at 12:35 PM PHT. Next index 2.",
+   "currentTask": "Done: rotation-1 posted to Townhall, state updated",
+   "lastHeartbeat": "2026-12-13T04:35:30.000Z",
+   "observedAt": "2026-12-13T04:35:30.000Z",
+   "needsUser": false,
+   "category": "whop"
+  },
+  {
    "agentId": "GT-20261213-355-audit",
    "name": "gt355-audit",
    "role": "auditor",
@@ -4817,20 +4845,6 @@
    "observedAt": "2026-12-13T00:52:05.000Z",
    "needsUser": false,
    "category": "cse-reviewer"
-  },
-  {
-   "agentId": "whop-townhall-posts",
-   "name": "whop-townhall-posts",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Whop Townhall post (rotation 0)",
-   "detail": "Posted rotation 0 (Free Sample Pack) in Townhall, verified visible at 7:35 AM PHT. Next: rotation 1.",
-   "currentTask": "Done: rotation 0 posted to Townhall",
-   "lastHeartbeat": "2026-12-12T23:35:14.000Z",
-   "observedAt": "2026-12-12T23:35:14.000Z",
-   "needsUser": false,
-   "category": "whop"
   },
   {
    "agentId": "cse-quick-check-6h",
@@ -5585,20 +5599,6 @@
    "currentTask": "Block A done",
    "lastHeartbeat": "2026-12-11T05:30:17.000Z",
    "observedAt": "2026-12-11T05:30:17.000Z",
-   "needsUser": false,
-   "category": "thesis-scout"
-  },
-  {
-   "agentId": "thesis-scout-r155-block-f",
-   "name": "Thesis Scout R155 Block F",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "R155 Block F done: 8/2/0",
-   "detail": "R155 Block F done: 8 SURVIVES / 2 CONDITIONAL / 0 WNS. Top F1 EdNet interaction.",
-   "currentTask": "Block F done",
-   "lastHeartbeat": "2026-12-11T05:30:03.000Z",
-   "observedAt": "2026-12-11T05:30:03.000Z",
    "needsUser": false,
    "category": "thesis-scout"
   }
