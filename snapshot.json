@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-13T07:06:30.000Z",
- "summary": "GT-357: fresh-eye GO, no blockers; QA + accessibility still running",
+ "generatedAt": "2026-12-13T07:09:00.000Z",
+ "summary": "GT-357 merged + QA GO; deploy pending GT-356 landing",
  "agents": [
+  {
+   "agentId": "GT-20261213-357-coordinator",
+   "name": "GT-357 coordinator",
+   "role": "coordinator",
+   "agentStatus": "waiting",
+   "status": "attention",
+   "title": "GT-357 SASE+CS upgrades",
+   "detail": "GT-357 merged (87c97d5), 383 checks pass, QA/fresh-eye/a11y GO; deploy pending GT-356 landing on main",
+   "currentTask": "Merged + QA GO; waiting for GT-356 to land for rebase + deploy",
+   "lastHeartbeat": "2026-12-13T07:09:00.000Z",
+   "observedAt": "2026-12-13T07:09:00.000Z",
+   "needsUser": false,
+   "category": "sase-cs-site"
+  },
   {
    "agentId": null,
    "name": "Pitbull x KISS campaign still missing from Clipster",
@@ -1051,20 +1065,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "GT-20261213-357-coordinator",
-   "name": "GT-357 coordinator",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-357 SASE+CS upgrades",
-   "detail": "GT-357: fresh-eye GO no blockers; QA + accessibility still running",
-   "currentTask": "Fresh-eye GO; QA and accessibility still running",
-   "lastHeartbeat": "2026-12-13T07:06:30.000Z",
-   "observedAt": "2026-12-13T07:06:30.000Z",
-   "needsUser": false,
-   "category": "sase-cs-site"
   },
   {
    "agentId": "GT-20261213-356-coordinator",
