@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-13T10:17:00.000Z",
- "summary": "GT-358: Phase 1 done and verified; Phase 2 fixes in progress.",
+ "generatedAt": "2026-12-13T10:16:50.000Z",
+ "summary": "GT-358 drone-thesis coordinator and Telegram session watch running; Epimetheus Vercel cleanup blocked. Five CSE/Whop jobs completed today; eleven schedules waiting, next is the CSE 19:30 evening slot.",
  "agents": [
+  {
+   "agentId": null,
+   "name": "Epimetheus Vercel cleanup",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Epimetheus Vercel cleanup",
+   "detail": "Blocked at step 1: no route could list the project deployments, so nothing was deleted and function storage remains at the 100% free-tier limit.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-13T09:26:14.000Z",
+   "needsUser": true,
+   "category": "Epimetheus"
+  },
   {
    "agentId": "GT-20261213-357-coordinator",
    "name": "GT-357 coordinator",
@@ -1093,6 +1107,34 @@
    "observedAt": "2026-12-13T10:17:00.000Z",
    "needsUser": false,
    "category": "thesis"
+  },
+  {
+   "agentId": "30dcc4c3-e9f1-42e4-95de-79fd1dc4dbe6",
+   "name": "GT-358 coordinator",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-358 drone thesis fix + 100 simulations",
+   "detail": "Coordinator running since 18:03 PHT: apply the Sim100 fix plan to a new RevG, then run a fresh 100-pass simulation.",
+   "currentTask": "Fix drone thesis per Sim100 plan, then run 100 simulations on RevG",
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-13T10:16:50.000Z",
+   "needsUser": false,
+   "category": "Thesis"
+  },
+  {
+   "agentId": "39638550-4ae0-4aa7-ac76-9754df44672a",
+   "name": "Telegram session check",
+   "role": "monitor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Telegram session watch",
+   "detail": "30-minute watchdog run started 18:15 PHT, checking whether the Telegram Web session is signed in; prior runs all signed in.",
+   "currentTask": "Check Telegram Web session: signed in or logged out",
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-13T10:15:52.000Z",
+   "needsUser": false,
+   "category": "Monitoring"
   },
   {
    "agentId": "GT-20261213-351-T",
@@ -5557,48 +5599,6 @@
    "currentTask": "GT-342 closed, deployed live",
    "lastHeartbeat": "2026-12-11T12:10:00.000Z",
    "observedAt": "2026-12-11T12:10:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-fresh-eye",
-   "name": "Fresh-Eye Reviewer",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-342 fresh-eye review",
-   "detail": "GT-342 S15 GO: fixes confirmed on fresh renders, 0 Critical, 0 Major, 1 non-blocking Minor (FE-1) (posted by job lead).",
-   "currentTask": "S15 fresh-eye review complete",
-   "lastHeartbeat": "2026-12-11T12:09:00.000Z",
-   "observedAt": "2026-12-11T12:09:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-qa-tester",
-   "name": "QA Tester",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-342 QA verification",
-   "detail": "GT-342 S14 GO: 477/477 TZ=UTC, desk 55/55 both TZs, lint and build clean, 0 defects (posted by job lead).",
-   "currentTask": "S14 suite re-run complete",
-   "lastHeartbeat": "2026-12-11T12:03:00.000Z",
-   "observedAt": "2026-12-11T12:03:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-accessibility-specialist",
-   "name": "Accessibility Specialist",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-342 accessibility verification",
-   "detail": "GT-342 S16 GO: N1/N2 fixed, F-02 closed, W-01 chip keyboard reachable, 0 defects (posted by job lead).",
-   "currentTask": "S16 accessibility re-check complete",
-   "lastHeartbeat": "2026-12-11T12:02:00.000Z",
-   "observedAt": "2026-12-11T12:02:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   }
