@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-13T13:41:00.000Z",
- "summary": "Freecash release 2: clip 4 LIVE (links to parent). Clips 5 and 6 QA PASS and SCHEDULED via Uplika 2 (go-live Dec 14 02:20 and 07:25 PHT). Open: fetch permalinks at go-live for Clipster submission within 30 min.",
+ "generatedAt": "2026-12-14T06:16:30.000Z",
+ "summary": "1 run active (TG session watch); 19 user-facing schedules verified. Freecash clip 5/6 submissions queued for Dec 14, all CSE slots ran today, OJT reminders set for Dec 16-17. No failures found.",
  "agents": [
   {
    "agentId": null,
@@ -155,48 +155,6 @@
    "observedAt": "2026-12-12T06:31:04.000Z",
    "needsUser": false,
    "category": "Clipping"
-  },
-  {
-   "agentId": null,
-   "name": "GT-343 Pitbull x KISS: Clipster and TikTok check",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "GT-343 Pitbull x KISS: Clipster and TikTok check",
-   "detail": "13:30 check: campaign still not listed in Clipster; both TikTok legs failed on creator cap; Instagram legs live but unsubmitted. Auto-retry continues hourly.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-12T05:30:22.000Z",
-   "needsUser": false,
-   "category": "Clip production"
-  },
-  {
-   "agentId": null,
-   "name": "GT-343 Pitbull x KISS verify 12:30 failed",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "GT-343 Pitbull x KISS verify 12:30 failed",
-   "detail": "Both Pitbull x KISS IG reels are live but unsubmitted: campaign not listed in Clipster; TikTok clips failed on creator cap.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-12T04:32:44.000Z",
-   "needsUser": false,
-   "category": "Clip production"
-  },
-  {
-   "agentId": null,
-   "name": "DICT Startup Grant Fund application",
-   "role": null,
-   "agentStatus": null,
-   "status": "attention",
-   "title": "DICT Startup Grant Fund application",
-   "detail": "The application form needs Google sign-in to view; the checker stopped without signing in. Owner must open the form.",
-   "currentTask": null,
-   "lastHeartbeat": null,
-   "observedAt": "2026-12-12T01:36:28.000Z",
-   "needsUser": true,
-   "category": "Grants"
   },
   {
    "agentId": "epimetheus-keepalive",
@@ -5599,6 +5557,20 @@
    "currentTask": "Master report written; all 100 passes complete",
    "lastHeartbeat": "2026-12-12T07:52:00.000Z",
    "observedAt": "2026-12-12T07:52:00.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
+   "agentId": "feasibility-stress-dec12",
+   "name": "Feasibility Stress Tester",
+   "role": "researcher",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Feasibility stress-test: drone thesis RevF",
+   "detail": "Feasibility stress-test complete. 12 failure scenarios simulated; verdict: plan has almost no slack, pilot gate + consent + CAAP are unrecorded pre-conditions.",
+   "currentTask": "Feasibility stress-test complete; report saved",
+   "lastHeartbeat": "2026-12-12T07:39:45.000Z",
+   "observedAt": "2026-12-12T07:39:45.000Z",
    "needsUser": false,
    "category": "thesis"
   }
