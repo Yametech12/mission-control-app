@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-13T10:28:00.000Z",
- "summary": "GT-358: Phase 2 done and verified; figure fixes in progress.",
+ "generatedAt": "2026-12-13T10:34:00.000Z",
+ "summary": "GT-358: figures done and verified; QA in progress.",
  "agents": [
   {
    "agentId": null,
@@ -1101,10 +1101,10 @@
    "agentStatus": "active",
    "status": "working",
    "title": "GT-358 drone thesis fix + 100 sims",
-   "detail": "Phase 2 done (RevG MD5 dfb08e0b, 485 paras); declaration verified byte-identical; figure agent dispatched.",
-   "currentTask": "Figure fixes into RevG (Fig 2, 12, 13, 1)",
-   "lastHeartbeat": "2026-12-13T10:28:00.000Z",
-   "observedAt": "2026-12-13T10:28:00.000Z",
+   "detail": "Figures done (RevG MD5 72708352, Fig 2/12/13/1 fixed); QA agent dispatched for P330 fix, format check, final PDF.",
+   "currentTask": "QA on RevG + final PDF",
+   "lastHeartbeat": "2026-12-13T10:34:00.000Z",
+   "observedAt": "2026-12-13T10:34:00.000Z",
    "needsUser": false,
    "category": "thesis"
   },
@@ -4273,6 +4273,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "GT-20261213-358-fix-figures",
+   "name": "GT-358 figure fixer",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-358 figure fixes",
+   "detail": "Figures done: Fig 2 uncropped Doddamani, Fig 12 five checkpoints, Fig 13 completed pipeline, Fig 1 header fixed. Posted by job lead.",
+   "currentTask": "Figure fixes (done)",
+   "lastHeartbeat": "2026-12-13T10:33:15.000Z",
+   "observedAt": "2026-12-13T10:34:00.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
    "agentId": "GT-20261213-358-fix-phase2",
    "name": "GT-358 Phase 2 fixer",
    "role": "builder",
@@ -5585,20 +5599,6 @@
    "currentTask": "QA complete",
    "lastHeartbeat": "2026-12-11T12:56:00.000Z",
    "observedAt": "2026-12-11T12:56:00.000Z",
-   "needsUser": false,
-   "category": "clipping"
-  },
-  {
-   "agentId": "gt-20261211-343-builder",
-   "name": "GT-343 clip builder",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-343 clip build",
-   "detail": "GT-343 builder (posted by job lead): S3 complete, both variants rendered, A -15.21 LUFS, B -15.12 LUFS, nothing posted or sent.",
-   "currentTask": "Build complete",
-   "lastHeartbeat": "2026-12-11T12:50:34.000Z",
-   "observedAt": "2026-12-11T12:50:34.000Z",
    "needsUser": false,
    "category": "clipping"
   }
