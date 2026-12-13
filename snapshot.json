@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-13T15:07:30.000Z",
- "summary": "GT-361: widget merged (582/582 verified); landing and preview builds still running.",
+ "generatedAt": "2026-12-13T15:17:00.000Z",
+ "summary": "1 run working, 8 completed today, 10 scheduled; no failures or blockers found in the verified user-facing schedules.",
  "agents": [
   {
    "agentId": null,
@@ -1143,10 +1143,10 @@
    "agentStatus": "active",
    "status": "working",
    "title": "Chatsuki rebuild Pro Max (GT-361)",
-   "detail": "Widget merged, suite 582/582; landing and preview still running",
-   "currentTask": "Widget merged (582/582); landing and preview builds running",
-   "lastHeartbeat": "2026-12-13T15:07:30.000Z",
-   "observedAt": "2026-12-13T15:07:30.000Z",
+   "detail": "Widget and preview merged, suite 599/599; landing still running",
+   "currentTask": "Widget and preview merged (599/599); landing build running",
+   "lastHeartbeat": "2026-12-13T15:11:30.000Z",
+   "observedAt": "2026-12-13T15:11:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4338,7 +4338,21 @@
    "detail": "Design-system tokens complete and merged: dark mode, indigo retired, 568/568 (posted by coordinator)",
    "currentTask": "Tokens complete and merged",
    "lastHeartbeat": "2026-12-13T14:50:58.000Z",
-   "observedAt": "2026-12-13T15:07:30.000Z",
+   "observedAt": "2026-12-13T15:11:30.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "gt361-preview",
+   "name": "GT-361 preview build",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-361 preview build",
+   "detail": "Preview complete and merged: scroll-scrubbed replay, one state machine, 599/599 (posted by coordinator)",
+   "currentTask": "Preview complete and merged",
+   "lastHeartbeat": "2026-12-13T15:11:03.000Z",
+   "observedAt": "2026-12-13T15:11:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4352,7 +4366,7 @@
    "detail": "Screenshot harness proven: 72/72 baseline shots vs 4b55914; dark capture waits on rebuild dark mode (posted by coordinator)",
    "currentTask": "Harness complete",
    "lastHeartbeat": "2026-12-13T14:44:33.000Z",
-   "observedAt": "2026-12-13T15:07:30.000Z",
+   "observedAt": "2026-12-13T15:11:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4366,7 +4380,7 @@
    "detail": "Widget complete and merged: panel geometry, launcher snap-back, presence honesty, 582/582 (posted by coordinator)",
    "currentTask": "Widget complete and merged",
    "lastHeartbeat": "2026-12-13T15:07:05.000Z",
-   "observedAt": "2026-12-13T15:07:30.000Z",
+   "observedAt": "2026-12-13T15:11:30.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -5583,20 +5597,6 @@
    "title": "GT-347 batch G (601-700)",
    "detail": "Batch G done: 100 passes, 40 findings, 24 unique (posted by job lead)",
    "currentTask": "Batch G complete",
-   "lastHeartbeat": "2026-12-12T11:07:48.000Z",
-   "observedAt": "2026-12-12T11:07:48.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "GT-20261212-347-H",
-   "name": "GT-347 batch H",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-347 batch H (701-800)",
-   "detail": "Batch H done: 100 passes, 16 findings, 4 unique (posted by job lead)",
-   "currentTask": "Batch H complete",
    "lastHeartbeat": "2026-12-12T11:07:48.000Z",
    "observedAt": "2026-12-12T11:07:48.000Z",
    "needsUser": false,
