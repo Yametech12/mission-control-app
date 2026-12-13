@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-13T01:16:15.000Z",
- "summary": "17 verified items: 1 run in progress, 3 completed this morning, 13 scheduled. No failures or blockers found in recent runs; no artifact builds or workflow runs active.",
+ "generatedAt": "2026-12-13T01:35:00.000Z",
+ "summary": "GT-350 fixing Chatsuki GT-349 Tier S problems",
  "agents": [
   {
    "agentId": null,
@@ -1051,6 +1051,34 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "GT-20261212-350",
+   "name": "GT-350 Tier S fix",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-350 Chatsuki Tier S fix",
+   "detail": "GT-350: fixing GT-349 Tier S, S1 phone menu break and S2 demo placeholder. Tests 489/489, QA in progress.",
+   "currentTask": "Fixing GT-349 Tier S (phone menu, demo placeholder)",
+   "lastHeartbeat": "2026-12-13T01:35:00.000Z",
+   "observedAt": "2026-12-13T01:35:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "cse-quick-check-0930",
+   "name": "CSE Quick Check 09:30 poster",
+   "role": "poster",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CSE Quick Check 09:30",
+   "detail": "Page post live (C1-N014, answer A 5), hook comment 10 verified; group copies in browser task",
+   "currentTask": "Group copies in progress via shared browser session (CSExamReview, 1462849333798229)",
+   "lastHeartbeat": "2026-12-13T01:32:00.000Z",
+   "observedAt": "2026-12-13T01:32:00.000Z",
+   "needsUser": false,
+   "category": "cse-reviewer"
   },
   {
    "agentId": "team-qa-tester",
@@ -4313,20 +4341,6 @@
    "observedAt": "2026-12-12T04:15:46.000Z",
    "needsUser": false,
    "category": "cse-reviewer"
-  },
-  {
-   "agentId": "cse-quick-check-0930",
-   "name": "CSE Quick Check 09:30",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Quick Check 09:30",
-   "detail": "Analytical C1-A013 live on Page; group copies pending approval in CSExamReview and 1462849333798229; answer drop due 16:00.",
-   "currentTask": "Done: Page post live, group copies pending approval",
-   "lastHeartbeat": "2026-12-12T01:37:00.000Z",
-   "observedAt": "2026-12-12T01:37:00.000Z",
-   "needsUser": false,
-   "category": "cse"
   },
   {
    "agentId": "gt-20261211-343-coordinator",
