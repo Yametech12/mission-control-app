@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-13T10:06:00.000Z",
- "summary": "GT-358 started: RevF verified, RevG draft copied, Phase 1 fixes in progress.",
+ "generatedAt": "2026-12-13T10:17:00.000Z",
+ "summary": "GT-358: Phase 1 done and verified; Phase 2 fixes in progress.",
  "agents": [
   {
    "agentId": "GT-20261213-357-coordinator",
@@ -1087,10 +1087,10 @@
    "agentStatus": "active",
    "status": "working",
    "title": "GT-358 drone thesis fix + 100 sims",
-   "detail": "RevF verified (MD5 match); RevG draft copied; Phase 1 fix agent dispatched.",
-   "currentTask": "Phase 1 fixes into RevG draft",
-   "lastHeartbeat": "2026-12-13T10:06:00.000Z",
-   "observedAt": "2026-12-13T10:06:00.000Z",
+   "detail": "Phase 1 done (RevG MD5 3d5f638e); declaration verified byte-identical; Phase 2 fix agent dispatched.",
+   "currentTask": "Phase 2 method fixes into RevG",
+   "lastHeartbeat": "2026-12-13T10:17:00.000Z",
+   "observedAt": "2026-12-13T10:17:00.000Z",
    "needsUser": false,
    "category": "thesis"
   },
@@ -4231,6 +4231,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "GT-20261213-358-fix-phase1",
+   "name": "GT-358 Phase 1 fixer",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-358 Phase 1 fixes",
+   "detail": "Phase 1 done: B1/B3/B7-text/B17-partial/B18/B19/B16-date/B34/B15/B20/B21/B28/B30/B32/B33-partial fixed; B22/B17-Cohen-PRISM/D11/delivery-format flagged. Posted by job lead; worker could not call savesnapshot.",
+   "currentTask": "Phase 1 fixes (done)",
+   "lastHeartbeat": "2026-12-13T10:15:26.000Z",
+   "observedAt": "2026-12-13T10:17:00.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
    "agentId": "cse-group-outreach",
    "name": "cse-group-outreach",
    "role": "monitor",
@@ -5585,20 +5599,6 @@
    "currentTask": "S16 accessibility re-check complete",
    "lastHeartbeat": "2026-12-11T12:02:00.000Z",
    "observedAt": "2026-12-11T12:02:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-site-builder",
-   "name": "Site Builder (widget)",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-342 widget fixes",
-   "detail": "GT-342 S11b done: phone greeting is a header-docked chip, 0 overlaps at all section scrolls; brand refs versioned (posted by job lead).",
-   "currentTask": "S11b widget fixes complete",
-   "lastHeartbeat": "2026-12-11T12:01:00.000Z",
-   "observedAt": "2026-12-11T12:01:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   }
