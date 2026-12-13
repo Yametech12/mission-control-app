@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-13T03:16:15.000Z",
- "summary": "18 items verified Dec 13, 11:16 PHT: 1 run in progress (TG session watch), 5 completed today, 12 scheduled. No failures or blockers found; no artifact builds or workflow runs active.",
+ "generatedAt": "2026-12-13T03:41:24.000Z",
+ "summary": "GT-352: preview worker done (10/10 items, 495/495 tests). Widget + landing still running.",
  "agents": [
   {
    "agentId": null,
@@ -1051,6 +1051,48 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "GT-20261213-352-coordinator",
+   "name": "GT-352 coordinator",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-352 Chatsuki Tier S+A fixes",
+   "detail": "GT-352: preview worker done (10/10 items, 495/495 tests, commit 150d19b). Widget + landing still running.",
+   "currentTask": "Waiting on widget + landing workers; preview done",
+   "lastHeartbeat": "2026-12-13T03:41:24.000Z",
+   "observedAt": "2026-12-13T03:41:24.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "GT-20261213-352-landing",
+   "name": "GT-352 landing worker",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-352 landing fixes",
+   "detail": "GT-352 landing worker started (posted by job lead): demo answers, pricing honesty, footer CTAs, nav, breakpoints.",
+   "currentTask": "Fixing demo, pricing, FAQ, footer, nav, snapshot",
+   "lastHeartbeat": "2026-12-13T03:37:49.000Z",
+   "observedAt": "2026-12-13T03:37:49.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
+   "agentId": "GT-20261213-352-widget",
+   "name": "GT-352 widget worker",
+   "role": "builder",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-352 widget fixes",
+   "detail": "GT-352 widget worker started (posted by job lead): panel close controls, launcher, matcher answers, dialog focus.",
+   "currentTask": "Fixing chat panel, launcher, matcher, dialog focus",
+   "lastHeartbeat": "2026-12-13T03:37:49.000Z",
+   "observedAt": "2026-12-13T03:37:49.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "GT-20261213-351-T",
@@ -4189,6 +4231,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "GT-20261213-352-preview",
+   "name": "GT-352 preview worker",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-352 preview fixes",
+   "detail": "GT-352 preview worker done (posted by job lead): 10/10 items, 495/495 tests, commit 150d19b on gt352-preview.",
+   "currentTask": "Done: 10/10 items fixed, 495/495 tests, commit 150d19b",
+   "lastHeartbeat": "2026-12-13T03:41:24.000Z",
+   "observedAt": "2026-12-13T03:41:24.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "GT-20261213-351-coordinator",
    "name": "GT-351 coordinator",
    "role": "coordinator",
@@ -5543,48 +5599,6 @@
    "currentTask": "Block I done",
    "lastHeartbeat": "2026-12-11T05:21:45.000Z",
    "observedAt": "2026-12-11T05:21:45.000Z",
-   "needsUser": false,
-   "category": "thesis-scout"
-  },
-  {
-   "agentId": "team-document-auditor",
-   "name": "Document Auditor",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-338 S2: Heading Map",
-   "detail": "S2 completed: heading map delivered (posted by job lead).",
-   "currentTask": "S2 map delivered",
-   "lastHeartbeat": "2026-12-11T05:21:42.000Z",
-   "observedAt": "2026-12-11T05:21:42.000Z",
-   "needsUser": false,
-   "category": "thesis"
-  },
-  {
-   "agentId": "thesis-scout-r154-block-j",
-   "name": "Thesis Scout R154 Block J",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "R154 Block J done: 8/2/0",
-   "detail": "R154 Block J done: 8 SURVIVES / 2 CONDITIONAL / 0 WNS. Top J3 IAM forecast horizon.",
-   "currentTask": "Block J done",
-   "lastHeartbeat": "2026-12-11T05:21:36.000Z",
-   "observedAt": "2026-12-11T05:21:36.000Z",
-   "needsUser": false,
-   "category": "thesis-scout"
-  },
-  {
-   "agentId": "thesis-scout-r144-155-coordinator",
-   "name": "Thesis Scout R144-155 Coordinator",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "completed",
-   "title": "Thesis Scout R153 merged: 74/26/0, total 14,070",
-   "detail": "R153 merged: 74 SURVIVES / 26 CONDITIONAL / 0 WNS. Total 14,070. Rank 1: A2 DiTEC-WDN drift forecast, L9 D4 T10. R144-R153 running: 782/218/0.",
-   "currentTask": "R153 merged; R154 workers spawning",
-   "lastHeartbeat": "2026-12-11T05:20:00.000Z",
-   "observedAt": "2026-12-11T05:20:00.000Z",
    "needsUser": false,
    "category": "thesis-scout"
   }
