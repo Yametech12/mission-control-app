@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-13T03:48:36.000Z",
- "summary": "GT-352: widget done (508/508 tests), preview done. Landing still running.",
+ "generatedAt": "2026-12-13T03:56:39.000Z",
+ "summary": "GT-352: all 3 workers done. Merging branches now.",
  "agents": [
   {
    "agentId": null,
@@ -1059,24 +1059,10 @@
    "agentStatus": "active",
    "status": "working",
    "title": "GT-352 Chatsuki Tier S+A fixes",
-   "detail": "GT-352: widget done (508/508 tests, commit 04391a9). Preview done. Landing still running.",
-   "currentTask": "Waiting on landing worker; widget + preview done",
-   "lastHeartbeat": "2026-12-13T03:48:36.000Z",
-   "observedAt": "2026-12-13T03:48:36.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "GT-20261213-352-landing",
-   "name": "GT-352 landing worker",
-   "role": "builder",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-352 landing fixes",
-   "detail": "GT-352 landing worker started (posted by job lead): demo answers, pricing honesty, footer CTAs, nav, breakpoints.",
-   "currentTask": "Fixing demo, pricing, FAQ, footer, nav, snapshot",
-   "lastHeartbeat": "2026-12-13T03:37:49.000Z",
-   "observedAt": "2026-12-13T03:37:49.000Z",
+   "detail": "GT-352: all 3 workers done. Merging widget 04391a9, landing 12a2f5e, preview 150d19b.",
+   "currentTask": "Merging 3 worker branches; then QA + deploy",
+   "lastHeartbeat": "2026-12-13T03:56:39.000Z",
+   "observedAt": "2026-12-13T03:56:39.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4215,6 +4201,20 @@
    "observedAt": "2026-10-13T02:42:00.000Z",
    "needsUser": false,
    "category": "sase-exam"
+  },
+  {
+   "agentId": "GT-20261213-352-landing",
+   "name": "GT-352 landing worker",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-352 landing fixes",
+   "detail": "GT-352 landing worker done (posted by job lead): all items fixed, 509/509 tests, commit 12a2f5e on gt352-landing.",
+   "currentTask": "Done: all items fixed, 509/509 tests, commit 12a2f5e",
+   "lastHeartbeat": "2026-12-13T03:56:39.000Z",
+   "observedAt": "2026-12-13T03:56:39.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "GT-20261213-352-widget",
