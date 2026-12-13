@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-13T15:29:30.000Z",
- "summary": "GT-361: all builds merged, B4 closed, snapshot regenerated (616/616); screenshots next.",
+ "generatedAt": "2026-12-13T15:59:00.000Z",
+ "summary": "GT-361: anchor-jump defect fixed and verified live; final screenshots 72/72 OK, 0 findings, dark verified; fresh-eye top fix resolved. QA verdict pending; no deploy.",
  "agents": [
   {
    "agentId": null,
@@ -3979,6 +3979,20 @@
    "category": "Ghostname Team job"
   },
   {
+   "agentId": "chatsuki-rebuild-dec13",
+   "name": "GT-361 coordinator",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-361 Chatsuki rebuild: anchor fix verified, QA pending",
+   "detail": "Anchor-jump defect fixed (commit 96dde82); final screenshots 72/72 OK, 0 findings; pricing/FAQ headings land whole. QA verdict pending; no deploy.",
+   "currentTask": "GT-361 Chatsuki rebuild: QA verdict pending",
+   "lastHeartbeat": "2026-12-13T15:59:00.000Z",
+   "observedAt": null,
+   "needsUser": false,
+   "category": "Chatsuki rebuild"
+  },
+  {
    "agentId": "sase-landing-portal-audit",
    "name": "Audit Coordinator",
    "role": "coordinator",
@@ -5583,20 +5597,6 @@
    "title": "GT-347 batch E (401-500)",
    "detail": "Batch E done: 100 passes, 85 findings, 33 unique (posted by job lead)",
    "currentTask": "Batch E complete",
-   "lastHeartbeat": "2026-12-12T11:07:48.000Z",
-   "observedAt": "2026-12-12T11:07:48.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "GT-20261212-347-F",
-   "name": "GT-347 batch F",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-347 batch F (501-600)",
-   "detail": "Batch F done: 100 passes, 46 findings, 10 unique (posted by job lead)",
-   "currentTask": "Batch F complete",
    "lastHeartbeat": "2026-12-12T11:07:48.000Z",
    "observedAt": "2026-12-12T11:07:48.000Z",
    "needsUser": false,
