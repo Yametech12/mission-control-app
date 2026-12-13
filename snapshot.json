@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-13T14:45:00.000Z",
- "summary": "GT-361: screenshot harness proven (72/72 baseline shots); design-system tokens worker still running.",
+ "generatedAt": "2026-12-13T14:51:00.000Z",
+ "summary": "GT-361: tokens merged (568/568 verified); landing, widget, and preview builds now running in parallel.",
  "agents": [
   {
    "agentId": null,
@@ -1143,10 +1143,10 @@
    "agentStatus": "active",
    "status": "working",
    "title": "Chatsuki rebuild Pro Max (GT-361)",
-   "detail": "Screenshot harness proven (72/72 baseline shots); tokens worker still running",
-   "currentTask": "Tokens worker running; harness done, waiting on tokens to merge",
-   "lastHeartbeat": "2026-12-13T14:45:00.000Z",
-   "observedAt": "2026-12-13T14:45:00.000Z",
+   "detail": "Tokens merged, suite 568/568; 3 build workers running in parallel",
+   "currentTask": "Tokens merged (568/568); landing/widget/preview builds running",
+   "lastHeartbeat": "2026-12-13T14:51:00.000Z",
+   "observedAt": "2026-12-13T14:51:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4329,6 +4329,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt361-tokens",
+   "name": "GT-361 design system",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-361 design tokens",
+   "detail": "Design-system tokens complete and merged: dark mode, indigo retired, 568/568 (posted by coordinator)",
+   "currentTask": "Tokens complete and merged",
+   "lastHeartbeat": "2026-12-13T14:50:58.000Z",
+   "observedAt": "2026-12-13T14:51:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt361-screenshot-harness",
    "name": "GT-361 screenshot harness",
    "role": "researcher",
@@ -4338,7 +4352,7 @@
    "detail": "Screenshot harness proven: 72/72 baseline shots vs 4b55914; dark capture waits on rebuild dark mode (posted by coordinator)",
    "currentTask": "Harness complete",
    "lastHeartbeat": "2026-12-13T14:44:33.000Z",
-   "observedAt": "2026-12-13T14:45:00.000Z",
+   "observedAt": "2026-12-13T14:51:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -5583,20 +5597,6 @@
    "title": "GT-347 batch I (801-900)",
    "detail": "Batch I done: 100 passes, 77 findings, 28 unique (posted by job lead)",
    "currentTask": "Batch I complete",
-   "lastHeartbeat": "2026-12-12T11:07:48.000Z",
-   "observedAt": "2026-12-12T11:07:48.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "GT-20261212-347-J",
-   "name": "GT-347 batch J",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-347 batch J (901-1000)",
-   "detail": "Batch J done: 100 passes, 86 findings, 20 unique (posted by job lead)",
-   "currentTask": "Batch J complete",
    "lastHeartbeat": "2026-12-12T11:07:48.000Z",
    "observedAt": "2026-12-12T11:07:48.000Z",
    "needsUser": false,
