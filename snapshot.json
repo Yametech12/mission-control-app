@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-13T09:16:23.000Z",
- "summary": "1 check running, 8 tasks completed today, 6 scheduled ahead. All CSE slots posted, Whop and PAGCOR checks done, no failures anywhere.",
+ "generatedAt": "2026-12-13T09:26:30.000Z",
+ "summary": "Cleanup blocked: no route can list or delete epimetheus.project deployments. Nothing deleted; production site still HTTP 200.",
  "agents": [
   {
    "agentId": "GT-20261213-357-coordinator",
@@ -967,6 +967,20 @@
    "observedAt": null,
    "needsUser": false,
    "category": "CSE Reviewer"
+  },
+  {
+   "agentId": "epimetheus-vercel-cleanup",
+   "name": "Epimetheus Vercel Cleanup",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "attention",
+   "title": "Epimetheus Vercel cleanup blocked",
+   "detail": "BLOCKED, nothing deleted. list_deployments 403, get_project 404, list_projects shows only chatsuki, no native CLI, no delete tool in connector. Production site still HTTP 200.",
+   "currentTask": "Blocked: connector cannot see epimetheus.project; no CLI/token route",
+   "lastHeartbeat": "2026-12-13T09:26:30.000Z",
+   "observedAt": null,
+   "needsUser": true,
+   "category": "vercel-cleanup"
   },
   {
    "agentId": "gt-245-dashboard-live",
@@ -5585,20 +5599,6 @@
    "currentTask": "S12 backend fixes complete",
    "lastHeartbeat": "2026-12-11T11:48:00.000Z",
    "observedAt": "2026-12-11T11:48:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-design-auditor",
-   "name": "Design Auditor",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-342 design audit",
-   "detail": "Design audit GT-342: census FAIL on checks 7 and 8 only, 0 Critical, 1 Major, 7 Minor (posted by job lead).",
-   "currentTask": "Design audit complete",
-   "lastHeartbeat": "2026-12-11T11:38:00.000Z",
-   "observedAt": "2026-12-11T11:38:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   }
