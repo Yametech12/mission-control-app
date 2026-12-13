@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-14T06:16:30.000Z",
- "summary": "1 run active (TG session watch); 19 user-facing schedules verified. Freecash clip 5/6 submissions queued for Dec 14, all CSE slots ran today, OJT reminders set for Dec 16-17. No failures found.",
+ "generatedAt": "2026-12-13T14:35:39.000Z",
+ "summary": "Whop Townhall post done: rotation 3 (Competitor Snapshot) posted and verified in Townhall at 10:35 PM PHT.",
  "agents": [
   {
    "agentId": null,
@@ -155,6 +155,48 @@
    "observedAt": "2026-12-12T06:31:04.000Z",
    "needsUser": false,
    "category": "Clipping"
+  },
+  {
+   "agentId": null,
+   "name": "GT-343 Pitbull x KISS: Clipster and TikTok check",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "GT-343 Pitbull x KISS: Clipster and TikTok check",
+   "detail": "13:30 check: campaign still not listed in Clipster; both TikTok legs failed on creator cap; Instagram legs live but unsubmitted. Auto-retry continues hourly.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-12T05:30:22.000Z",
+   "needsUser": false,
+   "category": "Clip production"
+  },
+  {
+   "agentId": null,
+   "name": "GT-343 Pitbull x KISS verify 12:30 failed",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "GT-343 Pitbull x KISS verify 12:30 failed",
+   "detail": "Both Pitbull x KISS IG reels are live but unsubmitted: campaign not listed in Clipster; TikTok clips failed on creator cap.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-12T04:32:44.000Z",
+   "needsUser": false,
+   "category": "Clip production"
+  },
+  {
+   "agentId": null,
+   "name": "DICT Startup Grant Fund application",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "DICT Startup Grant Fund application",
+   "detail": "The application form needs Google sign-in to view; the checker stopped without signing in. Owner must open the form.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-12T01:36:28.000Z",
+   "needsUser": true,
+   "category": "Grants"
   },
   {
    "agentId": "epimetheus-keepalive",
@@ -1093,6 +1135,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "chatsuki-rebuild-dec13",
+   "name": "GT-361 coordinator",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Chatsuki rebuild Pro Max (GT-361)",
+   "detail": "Chatsuki full rebuild Pro Max started: branch gt361-rebuild-promax off 4b55914; directions + code survey running",
+   "currentTask": "Art Director + code surveyor running; directions next",
+   "lastHeartbeat": "2026-12-13T14:32:00.000Z",
+   "observedAt": "2026-12-13T14:32:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "clipp-freecash-r2-dec13",
@@ -4273,6 +4329,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "whop-townhall-posts",
+   "name": "whop-townhall-posts",
+   "role": "poster",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "Whop Townhall post",
+   "detail": "Posted rotation 3 (Competitor Snapshot $9) to Ghostname Townhall, verified 10:35 PM PHT. Next index 4.",
+   "currentTask": "Done: rotation 3 posted to Townhall",
+   "lastHeartbeat": "2026-12-13T14:35:39.000Z",
+   "observedAt": "2026-12-13T14:35:39.000Z",
+   "needsUser": false,
+   "category": "whop"
+  },
+  {
    "agentId": "cse-page-comment-watch",
    "name": "CSE Page Comment Watcher",
    "role": "monitor",
@@ -4397,20 +4467,6 @@
    "observedAt": "2026-12-13T09:57:00.000Z",
    "needsUser": false,
    "category": "cse-outreach"
-  },
-  {
-   "agentId": "whop-townhall-posts",
-   "name": "whop-townhall-posts",
-   "role": "poster",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Whop Townhall post (rotation 2)",
-   "detail": "Posted Hook & Caption Agent ($9) to the Ghostname Whop Townhall, verified visible at 5:35 PM PHT. Next index 3.",
-   "currentTask": "Done: rotation-2 posted and verified in Townhall",
-   "lastHeartbeat": "2026-12-13T09:35:31.000Z",
-   "observedAt": "2026-12-13T09:35:31.000Z",
-   "needsUser": false,
-   "category": "whop"
   },
   {
    "agentId": "cse-quick-check-1600",
@@ -5543,34 +5599,6 @@
    "currentTask": "Done: 30 new attacks, worst 10, 15-item fix list",
    "lastHeartbeat": "2026-12-12T07:52:00.000Z",
    "observedAt": "2026-12-12T07:52:00.000Z",
-   "needsUser": false,
-   "category": "thesis"
-  },
-  {
-   "agentId": "sim100-coordinator-dec12",
-   "name": "Sim100 Coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Sim100: 100-pass simulation on RevF drone thesis",
-   "detail": "Sim100 complete: 62 deduplicated problems (10 Tier S, 18 Tier A, 34 Tier B); kill question is sampling arithmetic capping unique cells at 300-500 vs 600 target.",
-   "currentTask": "Master report written; all 100 passes complete",
-   "lastHeartbeat": "2026-12-12T07:52:00.000Z",
-   "observedAt": "2026-12-12T07:52:00.000Z",
-   "needsUser": false,
-   "category": "thesis"
-  },
-  {
-   "agentId": "feasibility-stress-dec12",
-   "name": "Feasibility Stress Tester",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Feasibility stress-test: drone thesis RevF",
-   "detail": "Feasibility stress-test complete. 12 failure scenarios simulated; verdict: plan has almost no slack, pilot gate + consent + CAAP are unrecorded pre-conditions.",
-   "currentTask": "Feasibility stress-test complete; report saved",
-   "lastHeartbeat": "2026-12-12T07:39:45.000Z",
-   "observedAt": "2026-12-12T07:39:45.000Z",
    "needsUser": false,
    "category": "thesis"
   }
