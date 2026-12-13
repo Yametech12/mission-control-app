@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-13T07:21:00.000Z",
- "summary": "GT-356 COMPLETE and deployed live: 32 Tier S+A problems fixed on the SASE+CSE sites, commit 0b2460a, live smoke and deployed-build proof green. Owner-blocked: GCash name display, refund wording, access duration.",
+ "generatedAt": "2026-12-13T07:24:00.000Z",
+ "summary": "GT-357 rebase done, suite green, pushing",
  "agents": [
   {
    "agentId": "GT-20261213-357-coordinator",
@@ -1065,6 +1065,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "GT-20261213-357-deploy-coordinator",
+   "name": "GT-357 deploy coordinator",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "GT-357 deploy: rebase + deploy SASE/CS upgrades",
+   "detail": "GT-357 rebase clean (1 landing.css conflict resolved, GT-356 kept + U-353-18 rule appended). Full suite 14/14 files, 464 checks, 0 failures. Pushing to main now.",
+   "currentTask": "Pushing rebased gt357-merged to main",
+   "lastHeartbeat": "2026-12-13T07:24:00.000Z",
+   "observedAt": "2026-12-13T07:24:00.000Z",
+   "needsUser": false,
+   "category": "sase-cs-website"
   },
   {
    "agentId": "GT-20261213-351-T",
@@ -5585,20 +5599,6 @@
    "currentTask": "Design audit complete",
    "lastHeartbeat": "2026-12-11T11:38:00.000Z",
    "observedAt": "2026-12-11T11:38:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-live-verifier",
-   "name": "Live Verifier",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-342 live checks",
-   "detail": "Live checks GT-342: 19 URLs, all public 200, manifest fixed, provenance resolved, 0 defects (posted by job lead).",
-   "currentTask": "Live checks complete",
-   "lastHeartbeat": "2026-12-11T11:35:00.000Z",
-   "observedAt": "2026-12-11T11:35:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   }
