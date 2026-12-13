@@ -1,6 +1,6 @@
 {
  "generatedAt": "2026-12-13T04:56:00.000Z",
- "summary": "GT-355 fresh-eye: GO, no blockers. All three reviews GO. Merging and deploying now.",
+ "summary": "GT-355 DONE and LIVE: text fit tightened (557/557, QA/fresh-eye/accessibility GO), deployment dpl_FjHXerJLwTTXAFRE9vH7AfCRCbZ3 READY, live smoke + deployed-build proof green.",
  "agents": [
   {
    "agentId": null,
@@ -1051,20 +1051,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "GT-20261213-355",
-   "name": "gt355-coordinator",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-355 landing text fit fix",
-   "detail": "All three reviews GO. Merging gt355-text-fit to main and deploying.",
-   "currentTask": "Merging to main and deploying",
-   "lastHeartbeat": "2026-12-13T04:56:00.000Z",
-   "observedAt": "2026-12-13T04:56:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   },
   {
    "agentId": "GT-20261213-351-T",
@@ -4217,6 +4203,20 @@
    "category": "chatsuki"
   },
   {
+   "agentId": "GT-20261213-355",
+   "name": "gt355-coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-355 landing text fit fix",
+   "detail": "DONE and LIVE: merge 4b55914, deployment dpl_FjHXerJLwTTXAFRE9vH7AfCRCbZ3 READY, live JS inlines new SHA, live CSS carries new spacing, 0 em dashes.",
+   "currentTask": "GT-355 complete and live",
+   "lastHeartbeat": "2026-12-13T04:56:00.000Z",
+   "observedAt": "2026-12-13T04:56:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "GT-20261213-355-a11y",
    "name": "gt355-a11y",
    "role": "auditor",
@@ -5587,20 +5587,6 @@
    "observedAt": "2026-12-11T05:34:09.000Z",
    "needsUser": false,
    "category": "thesis"
-  },
-  {
-   "agentId": "thesis-scout-r144-155-coordinator",
-   "name": "Thesis Scout R144-155 Coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Thesis Scout R155 merged: 74/26/0, FINAL total 14,270",
-   "detail": "FINAL: R155 merged 74/26/0. Total 14,270. Rank 1: I5 benzene leakage L9. R144-R155: 929 SURVIVES / 271 CONDITIONAL / 0 WNS.",
-   "currentTask": "Rounds 144-155 complete, final total 14,270",
-   "lastHeartbeat": "2026-12-11T05:32:00.000Z",
-   "observedAt": "2026-12-11T05:32:00.000Z",
-   "needsUser": false,
-   "category": "thesis-scout"
   }
  ]
 }
