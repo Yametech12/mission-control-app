@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-13T14:40:00.000Z",
- "summary": "GT-361: Direction 1 'The Working Desk' picked; design-system tokens and screenshot harness running.",
+ "generatedAt": "2026-12-13T14:45:00.000Z",
+ "summary": "GT-361: screenshot harness proven (72/72 baseline shots); design-system tokens worker still running.",
  "agents": [
   {
    "agentId": null,
@@ -1143,10 +1143,10 @@
    "agentStatus": "active",
    "status": "working",
    "title": "Chatsuki rebuild Pro Max (GT-361)",
-   "detail": "Direction 1 'The Working Desk' picked; design-system tokens + screenshot harness running",
-   "currentTask": "Direction 1 picked; tokens worker + screenshot harness running",
-   "lastHeartbeat": "2026-12-13T14:40:00.000Z",
-   "observedAt": "2026-12-13T14:40:00.000Z",
+   "detail": "Screenshot harness proven (72/72 baseline shots); tokens worker still running",
+   "currentTask": "Tokens worker running; harness done, waiting on tokens to merge",
+   "lastHeartbeat": "2026-12-13T14:45:00.000Z",
+   "observedAt": "2026-12-13T14:45:00.000Z",
    "needsUser": false,
    "category": "chatsuki"
   },
@@ -4329,6 +4329,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "gt361-screenshot-harness",
+   "name": "GT-361 screenshot harness",
+   "role": "researcher",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-361 screenshot harness",
+   "detail": "Screenshot harness proven: 72/72 baseline shots vs 4b55914; dark capture waits on rebuild dark mode (posted by coordinator)",
+   "currentTask": "Harness complete",
+   "lastHeartbeat": "2026-12-13T14:44:33.000Z",
+   "observedAt": "2026-12-13T14:45:00.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
+  },
+  {
    "agentId": "gt361-art-director",
    "name": "GT-361 art director",
    "role": "researcher",
@@ -5587,20 +5601,6 @@
    "observedAt": "2026-12-12T11:07:48.000Z",
    "needsUser": false,
    "category": "chatsuki"
-  },
-  {
-   "agentId": "GT-20261212-346",
-   "name": "GT-346 coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Chatsuki 3D preview salvage (option B)",
-   "detail": "Deployed live: 3D preview section, commit 125a328, deployment READY. Suite 485/485, smoke green. 1 Minor follow-up (D3).",
-   "currentTask": "Done. Live at chatsuki.vercel.app, commit 125a328.",
-   "lastHeartbeat": "2026-12-12T10:49:37.000Z",
-   "observedAt": "2026-12-12T10:49:37.000Z",
-   "needsUser": false,
-   "category": "Chatsuki"
   }
  ]
 }
