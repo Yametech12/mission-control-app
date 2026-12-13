@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-13T10:41:00.000Z",
- "summary": "GT-358: QA done; TOC fix in progress, sim next.",
+ "generatedAt": "2026-12-13T10:46:00.000Z",
+ "summary": "GT-358: TOC fixed; 100-pass simulation running.",
  "agents": [
   {
    "agentId": null,
@@ -1101,10 +1101,10 @@
    "agentStatus": "active",
    "status": "working",
    "title": "GT-358 drone thesis fix + 100 sims",
-   "detail": "QA done: RevG ready for sim, TOC stale (33/52 wrong). TOC fix agent dispatched; sim follows on final text.",
-   "currentTask": "TOC fix into RevG, then 100-pass sim",
-   "lastHeartbeat": "2026-12-13T10:41:00.000Z",
-   "observedAt": "2026-12-13T10:41:00.000Z",
+   "detail": "TOC fixed (62/62, LoT 3/3, LoF 13/13); RevG final-ready pending owner; 10 sim agents dispatched (100 passes).",
+   "currentTask": "100-pass simulation on RevG",
+   "lastHeartbeat": "2026-12-13T10:46:00.000Z",
+   "observedAt": "2026-12-13T10:46:00.000Z",
    "needsUser": false,
    "category": "thesis"
   },
@@ -4273,6 +4273,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "GT-20261213-358-toc-fix",
+   "name": "GT-358 TOC fixer",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-358 TOC fix",
+   "detail": "TOC done: 62/62, LoT 3/3, LoF 13/13 verified vs final PDF; RevG 108 pp. Posted by job lead.",
+   "currentTask": "TOC fix (done)",
+   "lastHeartbeat": "2026-12-13T10:45:58.000Z",
+   "observedAt": "2026-12-13T10:46:00.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
    "agentId": "GT-20261213-358-qa",
    "name": "GT-358 QA",
    "role": "auditor",
@@ -5587,20 +5601,6 @@
    "observedAt": "2026-12-12T04:15:46.000Z",
    "needsUser": false,
    "category": "cse-reviewer"
-  },
-  {
-   "agentId": "gt-20261211-343-coordinator",
-   "name": "GT-343 coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-343 Pitbull x KISS 3-clip release",
-   "detail": "GT-20261211-343 closed: clip 1 IG live, clip 1 TikTok failed on creator cap (auto-retry hourly), clips 2 and 3 scheduled 12:00 PHT. Clipster submission pending 12:30 cron.",
-   "currentTask": "Closed. Clipster submission and Eligible read-back owned by the 12:30 PHT verification cron.",
-   "lastHeartbeat": "2026-12-11T23:06:00.000Z",
-   "observedAt": "2026-12-11T23:06:00.000Z",
-   "needsUser": false,
-   "category": "clipping"
   }
  ]
 }
