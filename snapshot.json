@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-13T17:16:30.000Z",
- "summary": "GT-361 done: branch gt361-rebuild-promax tip 4e84582, QA GO + fresh-eye GO, suite 639/639, harness 72/72, JS gz 179,862. No deploy; owner verdict on phone screenshots next.",
+ "generatedAt": "2026-12-13T18:16:59.000Z",
+ "summary": "Telegram session watch is running now. Freecash clip submissions, CSE Quick Check slots, Zulti, PAGCOR watch, and OJT reminders are scheduled. Chatsuki rebuild QA passed and awaits the owner's deploy verdict. No failures found.",
  "agents": [
+  {
+   "agentId": null,
+   "name": "Chatsuki full rebuild (GT-361)",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Chatsuki full rebuild (GT-361)",
+   "detail": "Final QA and fresh-eye reviews passed on the rebuild branch. No deploy yet; waiting for the owner's verdict on the screenshots.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-13T17:16:24.000Z",
+   "needsUser": true,
+   "category": "Chatsuki"
+  },
   {
    "agentId": "qa-recheck-dec14",
    "name": "GT-361 QA re-check",
@@ -5585,20 +5599,6 @@
    "currentTask": "Deployed and verified live; job closed",
    "lastHeartbeat": "2026-12-12T12:20:00.000Z",
    "observedAt": "2026-12-12T12:20:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "GT-20261212-347",
-   "name": "GT-347 coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-347 Chatsuki redesign Sim1000",
-   "detail": "Sim1000 done: 1000 passes, 695 findings, 52 problems (S3/A18/B31). Kill: first Replay click blanks card.",
-   "currentTask": "Sim1000 complete; master report delivered",
-   "lastHeartbeat": "2026-12-12T11:07:48.000Z",
-   "observedAt": "2026-12-12T11:07:48.000Z",
    "needsUser": false,
    "category": "chatsuki"
   }
