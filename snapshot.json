@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-13T07:18:00.000Z",
- "summary": "1 Telegram session check running now; 7 user-facing runs completed today, including CSE morning posts, reel and comment watch; 9 schedules waiting, led by CSE afternoon/evening slots and OJT reminders. No artifact builds or workflow runs active; one CSE group copy still awaits admin approval.",
+ "generatedAt": "2026-12-13T07:21:00.000Z",
+ "summary": "GT-356 COMPLETE and deployed live: 32 Tier S+A problems fixed on the SASE+CSE sites, commit 0b2460a, live smoke and deployed-build proof green. Owner-blocked: GCash name display, refund wording, access duration.",
  "agents": [
   {
    "agentId": "GT-20261213-357-coordinator",
@@ -1065,20 +1065,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "GT-20261213-356-coordinator",
-   "name": "GT-356 coordinator",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-356 SASE+CS Tier S+A fixes (coordinator)",
-   "detail": "GT-356 coordinator: all 4 groups landed, hero verbatim swap verified 10/10 both tracks, credit line on all 8 pages, suite 11/11 pass. Reviews running before deploy.",
-   "currentTask": "Verifying all 4 groups, new test pins pass 77/77, QA/fresh-eye/a11y review running",
-   "lastHeartbeat": "2026-12-13T07:13:14.000Z",
-   "observedAt": "2026-12-13T07:13:14.000Z",
-   "needsUser": false,
-   "category": "sase-cse"
   },
   {
    "agentId": "GT-20261213-351-T",
@@ -4217,6 +4203,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "GT-20261213-356-coordinator",
+   "name": "GT-356 coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-356 SASE+CS Tier S+A fixes (coordinator)",
+   "detail": "GT-356 COMPLETE: 32 Tier S+A problems fixed, commit 0b2460a on main, deployed live, smoke + build proof green. Owner-blocked: name, refund wording, access duration.",
+   "currentTask": "Done: committed, pushed, deployed, live smoke + deployed-build proof green",
+   "lastHeartbeat": "2026-12-13T07:21:00.000Z",
+   "observedAt": "2026-12-13T07:21:00.000Z",
+   "needsUser": false,
+   "category": "sase-cse"
+  },
+  {
    "agentId": "GT-20261213-356-landing",
    "name": "GT-356 landing builder",
    "role": "builder",
@@ -4224,9 +4224,9 @@
    "status": "completed",
    "title": "GT-356 landing fixes (Group A)",
    "detail": "GT-356 landing group done (posted by job lead): 14 items fixed incl. topbar 900px breakpoint, after-pay box, m.me links; A-353-27 blocked, owner must supply access duration.",
-   "currentTask": "Done: 14 landing items fixed, 1 blocked (access duration, owner-supplied)",
+   "currentTask": "Done: 14 landing items fixed, 1 blocked (access duration)",
    "lastHeartbeat": "2026-12-13T07:01:00.000Z",
-   "observedAt": "2026-12-13T07:13:14.000Z",
+   "observedAt": "2026-12-13T07:21:00.000Z",
    "needsUser": false,
    "category": "sase-cse"
   },
@@ -4240,7 +4240,7 @@
    "detail": "GT-356 portal group done (posted by job lead): track-neutral exam shell, results track-aware, playback error + Retry, credit + seal, privacy both Pages + YouTube, 404 CSE routes.",
    "currentTask": "Done: 10 portal items fixed, credit on 4 pages",
    "lastHeartbeat": "2026-12-13T07:02:40.000Z",
-   "observedAt": "2026-12-13T07:13:14.000Z",
+   "observedAt": "2026-12-13T07:21:00.000Z",
    "needsUser": false,
    "category": "sase-cse"
   },
@@ -4254,7 +4254,7 @@
    "detail": "GT-356 sample group done (posted by job lead): CSE+SASE samples verbatim 10/10 vs bank, Skip button, noscript, score survives reload, per-track band text, m.me links.",
    "currentTask": "Done: 7 sample items fixed, hero handoff carried by coordinator",
    "lastHeartbeat": "2026-12-13T07:07:01.000Z",
-   "observedAt": "2026-12-13T07:13:14.000Z",
+   "observedAt": "2026-12-13T07:21:00.000Z",
    "needsUser": false,
    "category": "sase-cse"
   },
@@ -4268,7 +4268,7 @@
    "detail": "GT-356 verification group done (posted by job lead): webhook ID 1335770806292993 confirmed as SASE Graph Page ID, pay slip confirmed in live HTML, access duration owner-blocked.",
    "currentTask": "Done: webhook ID confirmed, pay slip confirmed, access duration owner-blocked",
    "lastHeartbeat": "2026-12-13T07:01:00.000Z",
-   "observedAt": "2026-12-13T07:13:14.000Z",
+   "observedAt": "2026-12-13T07:21:00.000Z",
    "needsUser": false,
    "category": "sase-cse"
   },
