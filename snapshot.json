@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-13T00:16:02.000Z",
- "summary": "17 verified items: 1 run active (TG session watchdog), 6 completed today, 10 scheduled. No failures in the recent 30 runs; no artifact builds or workflow runs active.",
+ "generatedAt": "2026-12-13T00:32:05.000Z",
+ "summary": "CSE Page comment watch run started at 08:32 PHT Dec 13, 2026.",
  "agents": [
   {
    "agentId": null,
@@ -1051,6 +1051,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "cse-page-comment-watch",
+   "name": "cse-page-comment-watch",
+   "role": "monitor",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "CSE Page Comment Watch",
+   "detail": "Comment watch run started: checking CSE Page posts Dec 6-13 for new comments to heart and reply to.",
+   "currentTask": "Checking CSE Page posts from the last 7 days for new comments",
+   "lastHeartbeat": "2026-12-13T00:32:05.000Z",
+   "observedAt": "2026-12-13T00:32:05.000Z",
+   "needsUser": false,
+   "category": "cse-reviewer"
   },
   {
    "agentId": "team-qa-tester",
@@ -3937,20 +3951,6 @@
    "category": "cse"
   },
   {
-   "agentId": "cse-page-comment-watch",
-   "name": "cse-page-comment-watch",
-   "role": "monitor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "CSE Page comment watch",
-   "detail": "Comment watch done: 2 new Quick Check answers (El Kirsten, Rosenda Dela Rosa) Loved and replied; no new Page posts, no flags.",
-   "currentTask": "Run complete: 2 new comments hearted and replied",
-   "lastHeartbeat": "2026-12-12T18:38:00.000Z",
-   "observedAt": "2026-12-12T18:38:00.000Z",
-   "needsUser": false,
-   "category": "cse-reviewer"
-  },
-  {
    "agentId": "ojt-docs-prep",
    "name": "OJT documents prep",
    "role": "builder",
@@ -5083,104 +5083,6 @@
    "observedAt": "2026-12-11T05:04:45.000Z",
    "needsUser": false,
    "category": "thesis"
-  },
-  {
-   "agentId": "gt-20261211-335-coordinator",
-   "name": "GT-335 Coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-335 Chatsuki upgrade and fix-all",
-   "detail": "GT-335 COMPLETE (posted by lead): deployed dpl_6csUVZTc3FTe2NWQJSwMjQnPDjnK, READY, chatsuki.vercel.app. Suite 473/473, 3 GO verdicts, 0 blockers.",
-   "currentTask": "GT-335 complete: deployed live, all verdicts GO",
-   "lastHeartbeat": "2026-12-11T00:28:00.000Z",
-   "observedAt": "2026-12-11T00:28:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-site-builder-landing",
-   "name": "Site Builder (landing)",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-335 S11 landing fixes",
-   "detail": "S11 done (posted by lead): 11/12 shipped, commit dec9a78, suite 472/472.",
-   "currentTask": "S11 complete",
-   "lastHeartbeat": "2026-12-11T00:28:00.000Z",
-   "observedAt": "2026-12-11T00:28:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-site-builder-widget",
-   "name": "Site Builder (widget/a11y)",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-335 S11b widget and a11y fixes",
-   "detail": "S11b done (posted by lead): 9/10 shipped, commit b259b15, suite 464/464.",
-   "currentTask": "S11b complete",
-   "lastHeartbeat": "2026-12-11T00:28:00.000Z",
-   "observedAt": "2026-12-11T00:28:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-systems-builder",
-   "name": "Systems Builder",
-   "role": "builder",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-335 S12 backend fixes",
-   "detail": "S12 done (posted by lead): 5 items, commit c96a319, suite 465/465, desk 53/53 both TZs.",
-   "currentTask": "S12 complete",
-   "lastHeartbeat": "2026-12-11T00:28:00.000Z",
-   "observedAt": "2026-12-11T00:28:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-qa-tester",
-   "name": "QA Tester",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-335 S14 QA verification",
-   "detail": "S14 done (posted by lead): verdict GO, no blockers. Suite 473/473, string diff clean.",
-   "currentTask": "S14 complete",
-   "lastHeartbeat": "2026-12-11T00:28:00.000Z",
-   "observedAt": "2026-12-11T00:28:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-fresh-eye",
-   "name": "Fresh-Eye Reviewer",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-335 S15 fresh-eye review",
-   "detail": "S15 done (posted by lead): verdict GO, no blockers. All 6 Majors closed.",
-   "currentTask": "S15 complete",
-   "lastHeartbeat": "2026-12-11T00:28:00.000Z",
-   "observedAt": "2026-12-11T00:28:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "team-accessibility-specialist",
-   "name": "Accessibility Specialist",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-335 S16 accessibility re-check",
-   "detail": "S16 done (posted by lead): verdict GO, no blockers. Ratios recomputed, modal walked.",
-   "currentTask": "S16 complete",
-   "lastHeartbeat": "2026-12-11T00:28:00.000Z",
-   "observedAt": "2026-12-11T00:28:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   }
  ]
 }
