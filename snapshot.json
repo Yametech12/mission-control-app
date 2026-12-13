@@ -1,7 +1,35 @@
 {
- "generatedAt": "2026-12-13T13:05:00.000Z",
- "summary": "Clipp Team: Freecash Christmas Express 2 release 2. 3 clips picked and scripted; renders running.",
+ "generatedAt": "2026-12-13T13:17:00.000Z",
+ "summary": "1 run active (TG session watch), Clipp Team hunting a new campaign, Herald build blocked on its logo rule. CSE slots all ran today and resume tomorrow; OJT reminders set for Dec 16-17.",
  "agents": [
+  {
+   "agentId": null,
+   "name": "Herald Championship build blocked",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Herald Championship build blocked",
+   "detail": "Build stopped: campaign rules require the Herald logo in every video and forbid other brand logos or watermarks, and no usable logo asset was found.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-13T12:59:16.000Z",
+   "needsUser": true,
+   "category": "Clipping"
+  },
+  {
+   "agentId": null,
+   "name": "Herald Discord question needs sign-in",
+   "role": null,
+   "agentStatus": null,
+   "status": "attention",
+   "title": "Herald Discord question needs sign-in",
+   "detail": "Could not post the campaign question to the Herald Discord server: no Discord session is signed in, so the owner must sign in first.",
+   "currentTask": null,
+   "lastHeartbeat": null,
+   "observedAt": "2026-12-13T12:42:12.000Z",
+   "needsUser": true,
+   "category": "Clipping"
+  },
   {
    "agentId": "clipp-new-campaign-dec13",
    "name": "Clipp Team coordinator",
@@ -1107,6 +1135,20 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
+  },
+  {
+   "agentId": "59e225b9-3029-4465-9698-0e66d1c77a11",
+   "name": "Clipp Team coordinator",
+   "role": "coordinator",
+   "agentStatus": "active",
+   "status": "working",
+   "title": "Clipp Team: find a new campaign",
+   "detail": "Coordinator running since 20:41 PST on owner order to find another Clipster campaign and decide it, after the Herald pick was blocked.",
+   "currentTask": "Find a new Clipster clipping campaign and decide it (owner order Dec 13, 20:40 PHT)",
+   "lastHeartbeat": "2026-12-13T13:16:30.000Z",
+   "observedAt": "2026-12-13T13:16:30.000Z",
+   "needsUser": false,
+   "category": "Clipping"
   },
   {
    "agentId": "clipp-freecash-r2-dec13",
@@ -5559,48 +5601,6 @@
    "observedAt": "2026-12-12T07:52:00.000Z",
    "needsUser": false,
    "category": "thesis"
-  },
-  {
-   "agentId": "feasibility-stress-dec12",
-   "name": "Feasibility Stress Tester",
-   "role": "researcher",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Feasibility stress-test: drone thesis RevF",
-   "detail": "Feasibility stress-test complete. 12 failure scenarios simulated; verdict: plan has almost no slack, pilot gate + consent + CAAP are unrecorded pre-conditions.",
-   "currentTask": "Feasibility stress-test complete; report saved",
-   "lastHeartbeat": "2026-12-12T07:39:45.000Z",
-   "observedAt": "2026-12-12T07:39:45.000Z",
-   "needsUser": false,
-   "category": "thesis"
-  },
-  {
-   "agentId": "defense-panel-sim-dec12",
-   "name": "Defense Panel Simulator",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "Defense panel sim: drone mapping thesis",
-   "detail": "Defense panel sim complete: worst ten, 38-question attack set with anchored answers, 15-item cannot-answer-yet list. Report saved.",
-   "currentTask": "Report delivered",
-   "lastHeartbeat": "2026-12-12T05:05:00.000Z",
-   "observedAt": "2026-12-12T05:05:00.000Z",
-   "needsUser": false,
-   "category": "thesis"
-  },
-  {
-   "agentId": "9bf600c9-1924-434d-8bab-ecee4afb7653",
-   "name": "Defense panel simulator",
-   "role": "researcher",
-   "agentStatus": "idle",
-   "status": "completed",
-   "title": "Drone thesis defense panel simulation",
-   "detail": "Full panel simulation on the drone thesis manuscript finished; report saved with 38 attack questions and top risks.",
-   "currentTask": "Drone thesis defense panel simulation",
-   "lastHeartbeat": "2026-12-12T04:56:47.000Z",
-   "observedAt": "2026-12-12T04:56:47.000Z",
-   "needsUser": false,
-   "category": "Thesis"
   }
  ]
 }
