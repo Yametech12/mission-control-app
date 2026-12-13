@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-13T10:34:00.000Z",
- "summary": "GT-358: figures done and verified; QA in progress.",
+ "generatedAt": "2026-12-13T10:41:00.000Z",
+ "summary": "GT-358: QA done; TOC fix in progress, sim next.",
  "agents": [
   {
    "agentId": null,
@@ -1101,10 +1101,10 @@
    "agentStatus": "active",
    "status": "working",
    "title": "GT-358 drone thesis fix + 100 sims",
-   "detail": "Figures done (RevG MD5 72708352, Fig 2/12/13/1 fixed); QA agent dispatched for P330 fix, format check, final PDF.",
-   "currentTask": "QA on RevG + final PDF",
-   "lastHeartbeat": "2026-12-13T10:34:00.000Z",
-   "observedAt": "2026-12-13T10:34:00.000Z",
+   "detail": "QA done: RevG ready for sim, TOC stale (33/52 wrong). TOC fix agent dispatched; sim follows on final text.",
+   "currentTask": "TOC fix into RevG, then 100-pass sim",
+   "lastHeartbeat": "2026-12-13T10:41:00.000Z",
+   "observedAt": "2026-12-13T10:41:00.000Z",
    "needsUser": false,
    "category": "thesis"
   },
@@ -4273,6 +4273,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "GT-20261213-358-qa",
+   "name": "GT-358 QA",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-358 QA",
+   "detail": "QA done: format/declaration/spot-checks pass; RevG 108 pp; TOC stale (19/52 correct). Posted by job lead.",
+   "currentTask": "QA on RevG (done)",
+   "lastHeartbeat": "2026-12-13T10:40:12.000Z",
+   "observedAt": "2026-12-13T10:41:00.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
    "agentId": "GT-20261213-358-fix-figures",
    "name": "GT-358 figure fixer",
    "role": "builder",
@@ -5585,20 +5599,6 @@
    "currentTask": "Closed. Clipster submission and Eligible read-back owned by the 12:30 PHT verification cron.",
    "lastHeartbeat": "2026-12-11T23:06:00.000Z",
    "observedAt": "2026-12-11T23:06:00.000Z",
-   "needsUser": false,
-   "category": "clipping"
-  },
-  {
-   "agentId": "gt-20261211-343-qa",
-   "name": "GT-343 QA checker",
-   "role": "auditor",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-343 clip QA",
-   "detail": "GT-343 QA (posted by job lead): variant A GO all 7 gates, variant B NO-GO Gate 2. Independently measured, read-only.",
-   "currentTask": "QA complete",
-   "lastHeartbeat": "2026-12-11T12:56:00.000Z",
-   "observedAt": "2026-12-11T12:56:00.000Z",
    "needsUser": false,
    "category": "clipping"
   }
