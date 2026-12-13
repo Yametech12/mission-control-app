@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-13T10:16:50.000Z",
- "summary": "GT-358 drone-thesis coordinator and Telegram session watch running; Epimetheus Vercel cleanup blocked. Five CSE/Whop jobs completed today; eleven schedules waiting, next is the CSE 19:30 evening slot.",
+ "generatedAt": "2026-12-13T10:28:00.000Z",
+ "summary": "GT-358: Phase 2 done and verified; figure fixes in progress.",
  "agents": [
   {
    "agentId": null,
@@ -1101,10 +1101,10 @@
    "agentStatus": "active",
    "status": "working",
    "title": "GT-358 drone thesis fix + 100 sims",
-   "detail": "Phase 1 done (RevG MD5 3d5f638e); declaration verified byte-identical; Phase 2 fix agent dispatched.",
-   "currentTask": "Phase 2 method fixes into RevG",
-   "lastHeartbeat": "2026-12-13T10:17:00.000Z",
-   "observedAt": "2026-12-13T10:17:00.000Z",
+   "detail": "Phase 2 done (RevG MD5 dfb08e0b, 485 paras); declaration verified byte-identical; figure agent dispatched.",
+   "currentTask": "Figure fixes into RevG (Fig 2, 12, 13, 1)",
+   "lastHeartbeat": "2026-12-13T10:28:00.000Z",
+   "observedAt": "2026-12-13T10:28:00.000Z",
    "needsUser": false,
    "category": "thesis"
   },
@@ -4273,6 +4273,20 @@
    "category": "sase-exam"
   },
   {
+   "agentId": "GT-20261213-358-fix-phase2",
+   "name": "GT-358 Phase 2 fixer",
+   "role": "builder",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-358 Phase 2 fixes",
+   "detail": "Phase 2 done: 21 items/parts fixed; decision items flagged (D1-D14); S3 Doddamani verified. Posted by job lead.",
+   "currentTask": "Phase 2 method fixes (done)",
+   "lastHeartbeat": "2026-12-13T10:25:40.000Z",
+   "observedAt": "2026-12-13T10:28:00.000Z",
+   "needsUser": false,
+   "category": "thesis"
+  },
+  {
    "agentId": "GT-20261213-358-fix-phase1",
    "name": "GT-358 Phase 1 fixer",
    "role": "builder",
@@ -5587,20 +5601,6 @@
    "observedAt": "2026-12-11T12:50:34.000Z",
    "needsUser": false,
    "category": "clipping"
-  },
-  {
-   "agentId": "gt-20261211-342-coordinator",
-   "name": "GT-342 Coordinator",
-   "role": "coordinator",
-   "agentStatus": "offline",
-   "status": "completed",
-   "title": "GT-342 Chatsuki full-force round 2",
-   "detail": "GT-342 CLOSED: deployed live dpl_9eiCSNL2ohghwR1nrQ6XrWHcACzA, commit 7821303, smoke green, 477/477. Distillation written.",
-   "currentTask": "GT-342 closed, deployed live",
-   "lastHeartbeat": "2026-12-11T12:10:00.000Z",
-   "observedAt": "2026-12-11T12:10:00.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
   }
  ]
 }
