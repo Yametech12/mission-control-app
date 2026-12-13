@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-13T10:46:00.000Z",
- "summary": "GT-358: TOC fixed; 100-pass simulation running.",
+ "generatedAt": "2026-12-13T11:02:00.000Z",
+ "summary": "GT-358 COMPLETE. RevG fixes done, 100-pass sim done, Phase 4 verified. Kill question NOT CLOSED, blocked on D1. RevG final-ready; owner confirms.",
  "agents": [
   {
    "agentId": null,
@@ -1093,20 +1093,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "GT-20261213-358-coordinator",
-   "name": "GT-358 coordinator",
-   "role": "coordinator",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-358 drone thesis fix + 100 sims",
-   "detail": "TOC fixed (62/62, LoT 3/3, LoF 13/13); RevG final-ready pending owner; 10 sim agents dispatched (100 passes).",
-   "currentTask": "100-pass simulation on RevG",
-   "lastHeartbeat": "2026-12-13T10:46:00.000Z",
-   "observedAt": "2026-12-13T10:46:00.000Z",
-   "needsUser": false,
-   "category": "thesis"
   },
   {
    "agentId": "30dcc4c3-e9f1-42e4-95de-79fd1dc4dbe6",
@@ -4271,6 +4257,20 @@
    "observedAt": "2026-10-13T02:42:00.000Z",
    "needsUser": false,
    "category": "sase-exam"
+  },
+  {
+   "agentId": "GT-20261213-358-coordinator",
+   "name": "GT-358 coordinator",
+   "role": "coordinator",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-358 drone thesis RevG fix + 100 sims",
+   "detail": "RevG fixes + 100-pass sim done. 41/62 problems closed; kill question NOT CLOSED, blocked on D1. Phase 4 verified; RevG final-ready, owner confirms.",
+   "currentTask": "GT-358 complete; job record and master report done",
+   "lastHeartbeat": "2026-12-13T11:02:00.000Z",
+   "observedAt": "2026-12-13T11:02:00.000Z",
+   "needsUser": false,
+   "category": "thesis"
   },
   {
    "agentId": "GT-20261213-358-toc-fix",
