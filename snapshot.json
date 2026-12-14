@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-14T01:29:09.000Z",
- "summary": "GT-362 BLA pilot started: local Chatsuki build copy only, production untouched.",
+ "generatedAt": "2026-12-14T01:33:01.000Z",
+ "summary": "CSE Quick Check 09:30 done: Verbal C1-V046 live on Page, 2 group copies pending approval.",
  "agents": [
   {
    "agentId": null,
@@ -1177,34 +1177,6 @@
    "observedAt": null,
    "needsUser": true,
    "category": "Trading sprint"
-  },
-  {
-   "agentId": "bla-pilot-dec14",
-   "name": "bla-pilot-dec14",
-   "role": "auditor",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "GT-362 BLA pilot on Chatsuki build copy",
-   "detail": "Testing BLA anti-copy hardening on a local copy of the Chatsuki build. Production untouched.",
-   "currentTask": "GT-362 BLA pilot: local Chatsuki build copy only",
-   "lastHeartbeat": "2026-12-14T01:29:09.000Z",
-   "observedAt": "2026-12-14T01:29:09.000Z",
-   "needsUser": false,
-   "category": "chatsuki"
-  },
-  {
-   "agentId": "cse-quick-check-0930",
-   "name": "cse-quick-check-0930",
-   "role": "poster",
-   "agentStatus": "active",
-   "status": "working",
-   "title": "CSE Quick Check 09:30 poster",
-   "detail": "Building Verbal poster C1-V025, then Page post and group copies.",
-   "currentTask": "Building and verifying Verbal poster C1-V025",
-   "lastHeartbeat": "2026-12-14T01:27:19.000Z",
-   "observedAt": "2026-12-14T01:27:19.000Z",
-   "needsUser": false,
-   "category": "cse"
   },
   {
    "agentId": "clipp-freecash-r2-dec13",
@@ -4397,6 +4369,34 @@
    "observedAt": "2026-10-13T02:42:00.000Z",
    "needsUser": false,
    "category": "sase-exam"
+  },
+  {
+   "agentId": "cse-quick-check-0930",
+   "name": "cse-quick-check-0930",
+   "role": "poster",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "CSE Quick Check 09:30 poster",
+   "detail": "Verbal C1-V046 live on Page; CSExamReview and 1462849333798229 copies pending admin approval; answer drop 16:00.",
+   "currentTask": "Done: Page post live, group copies pending",
+   "lastHeartbeat": "2026-12-14T01:33:01.000Z",
+   "observedAt": "2026-12-14T01:33:01.000Z",
+   "needsUser": false,
+   "category": "cse"
+  },
+  {
+   "agentId": "bla-pilot-dec14",
+   "name": "bla-pilot-dec14",
+   "role": "auditor",
+   "agentStatus": "offline",
+   "status": "completed",
+   "title": "GT-362 BLA pilot on Chatsuki build copy",
+   "detail": "BLA pilot done on local copy: stealth JS gz 688 KB (3.4x over cap), bankrupt 3.27 MB. Recommendation: not for Chatsuki or SASE/CS production; APKs only if shipped.",
+   "currentTask": "GT-362 BLA pilot complete",
+   "lastHeartbeat": "2026-12-14T01:32:47.000Z",
+   "observedAt": "2026-12-14T01:32:47.000Z",
+   "needsUser": false,
+   "category": "chatsuki"
   },
   {
    "agentId": "cse-page-comment-watch",
